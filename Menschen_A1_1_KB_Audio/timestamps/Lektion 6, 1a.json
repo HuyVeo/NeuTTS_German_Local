@@ -1,0 +1,177 @@
+{
+  "id": "Lektion 6, 1a",
+  "audio_file": "Lektion 6, 1a.mp3",
+  "text_file": "Lektion 6, 1a.txt",
+  "duration": 79.8,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134910.658518,
+  "raw_text": "Lektion 6 Ich brauche kein Büro. Aufgabe 1a . Ah! Ich habe einen Laptop und drei Handys. Ich brauche kein Büro.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion 6 Ich brauche kein Büro.",
+      "start": 0.0,
+      "end": 5.04,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.16
+        },
+        {
+          "index": 1,
+          "text": "6",
+          "start": 1.16,
+          "end": 2.4
+        },
+        {
+          "index": 2,
+          "text": "Ich",
+          "start": 2.4,
+          "end": 3.14
+        },
+        {
+          "index": 3,
+          "text": "brauche",
+          "start": 3.14,
+          "end": 3.62
+        },
+        {
+          "index": 4,
+          "text": "kein",
+          "start": 3.62,
+          "end": 4.0
+        },
+        {
+          "index": 5,
+          "text": "Büro.",
+          "start": 4.0,
+          "end": 5.04
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Aufgabe 1a .",
+      "start": 5.04,
+      "end": 20.7,
+      "words": [
+        {
+          "index": 6,
+          "text": "Aufgabe",
+          "start": 5.04,
+          "end": 6.16
+        },
+        {
+          "index": 7,
+          "text": "1a",
+          "start": 6.16,
+          "end": 7.88
+        },
+        {
+          "index": 8,
+          "text": ".",
+          "start": 20.0,
+          "end": 20.7
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Ah!",
+      "start": 40.0,
+      "end": 40.7,
+      "words": [
+        {
+          "index": 9,
+          "text": "Ah!",
+          "start": 40.0,
+          "end": 40.7
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Ich habe einen Laptop und drei Handys.",
+      "start": 60.0,
+      "end": 73.66,
+      "words": [
+        {
+          "index": 10,
+          "text": "Ich",
+          "start": 60.0,
+          "end": 60.7
+        },
+        {
+          "index": 11,
+          "text": "habe",
+          "start": 65.02,
+          "end": 65.72
+        },
+        {
+          "index": 12,
+          "text": "einen",
+          "start": 70.66,
+          "end": 70.92
+        },
+        {
+          "index": 13,
+          "text": "Laptop",
+          "start": 70.92,
+          "end": 71.56
+        },
+        {
+          "index": 14,
+          "text": "und",
+          "start": 71.56,
+          "end": 72.36
+        },
+        {
+          "index": 15,
+          "text": "drei",
+          "start": 72.36,
+          "end": 72.64
+        },
+        {
+          "index": 16,
+          "text": "Handys.",
+          "start": 72.64,
+          "end": 73.66
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ich brauche kein Büro.",
+      "start": 73.66,
+      "end": 75.78,
+      "words": [
+        {
+          "index": 17,
+          "text": "Ich",
+          "start": 73.66,
+          "end": 74.56
+        },
+        {
+          "index": 18,
+          "text": "brauche",
+          "start": 74.56,
+          "end": 74.96
+        },
+        {
+          "index": 19,
+          "text": "kein",
+          "start": 74.96,
+          "end": 75.22
+        },
+        {
+          "index": 20,
+          "text": "Büro.",
+          "start": 75.22,
+          "end": 75.78
+        }
+      ]
+    }
+  ]
+}

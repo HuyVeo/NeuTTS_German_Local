@@ -12,4 +12,7 @@ dependencies = [
     "soundfile",
     "numpy",
     "python-dotenv",
+    "transformers>=5.20.2",
+    "torch>=2.14.1",
+    "imageio-ffmpeg>=0.8.2",
 ]

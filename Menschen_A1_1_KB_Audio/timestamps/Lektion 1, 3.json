@@ -1,0 +1,313 @@
+{
+  "id": "Lektion 1, 3",
+  "audio_file": "Lektion 1, 3.mp3",
+  "text_file": "Lektion 1, 3.txt",
+  "duration": 44.49,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134825.1802104,
+  "raw_text": "Woher kommst du, Paco? Aus Spanien? Nein, ich komme aus Mexiko. Aus Mexiko? Wow! Und woher kommst du? Nein, Moment, du kommst aus Deutschland, hm? Ah, aus der Schweiz? Nein, ich komme aus Österreich. Ah, aus Österreich.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Woher kommst du, Paco?",
+      "start": 0.0,
+      "end": 0.348,
+      "words": [
+        {
+          "index": 0,
+          "text": "Woher",
+          "start": 0.0,
+          "end": 0.102
+        },
+        {
+          "index": 1,
+          "text": "kommst",
+          "start": 0.102,
+          "end": 0.225
+        },
+        {
+          "index": 2,
+          "text": "du,",
+          "start": 0.225,
+          "end": 0.266
+        },
+        {
+          "index": 3,
+          "text": "Paco?",
+          "start": 0.266,
+          "end": 0.348
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Aus Spanien?",
+      "start": 0.348,
+      "end": 0.553,
+      "words": [
+        {
+          "index": 4,
+          "text": "Aus",
+          "start": 0.348,
+          "end": 0.409
+        },
+        {
+          "index": 5,
+          "text": "Spanien?",
+          "start": 0.409,
+          "end": 0.553
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Nein, ich komme aus Mexiko.",
+      "start": 0.553,
+      "end": 0.982,
+      "words": [
+        {
+          "index": 6,
+          "text": "Nein,",
+          "start": 0.553,
+          "end": 0.634
+        },
+        {
+          "index": 7,
+          "text": "ich",
+          "start": 0.634,
+          "end": 0.696
+        },
+        {
+          "index": 8,
+          "text": "komme",
+          "start": 0.696,
+          "end": 0.798
+        },
+        {
+          "index": 9,
+          "text": "aus",
+          "start": 0.798,
+          "end": 0.86
+        },
+        {
+          "index": 10,
+          "text": "Mexiko.",
+          "start": 0.86,
+          "end": 0.982
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Aus Mexiko?",
+      "start": 0.982,
+      "end": 1.167,
+      "words": [
+        {
+          "index": 11,
+          "text": "Aus",
+          "start": 0.982,
+          "end": 1.044
+        },
+        {
+          "index": 12,
+          "text": "Mexiko?",
+          "start": 1.044,
+          "end": 1.167
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Wow!",
+      "start": 1.167,
+      "end": 1.228,
+      "words": [
+        {
+          "index": 13,
+          "text": "Wow!",
+          "start": 1.167,
+          "end": 1.228
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Und woher kommst du?",
+      "start": 1.228,
+      "end": 1.555,
+      "words": [
+        {
+          "index": 14,
+          "text": "Und",
+          "start": 1.228,
+          "end": 1.289
+        },
+        {
+          "index": 15,
+          "text": "woher",
+          "start": 1.289,
+          "end": 1.392
+        },
+        {
+          "index": 16,
+          "text": "kommst",
+          "start": 1.392,
+          "end": 1.514
+        },
+        {
+          "index": 17,
+          "text": "du?",
+          "start": 1.514,
+          "end": 1.555
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Nein, Moment, du kommst aus Deutschland, hm?",
+      "start": 1.555,
+      "end": 22.38,
+      "words": [
+        {
+          "index": 18,
+          "text": "Nein,",
+          "start": 1.555,
+          "end": 1.637
+        },
+        {
+          "index": 19,
+          "text": "Moment,",
+          "start": 1.637,
+          "end": 1.76
+        },
+        {
+          "index": 20,
+          "text": "du",
+          "start": 20.0,
+          "end": 20.6
+        },
+        {
+          "index": 21,
+          "text": "kommst",
+          "start": 20.6,
+          "end": 21.06
+        },
+        {
+          "index": 22,
+          "text": "aus",
+          "start": 21.06,
+          "end": 21.24
+        },
+        {
+          "index": 23,
+          "text": "Deutschland,",
+          "start": 21.24,
+          "end": 22.02
+        },
+        {
+          "index": 24,
+          "text": "hm?",
+          "start": 22.02,
+          "end": 22.38
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ah, aus der Schweiz?",
+      "start": 24.58,
+      "end": 26.28,
+      "words": [
+        {
+          "index": 25,
+          "text": "Ah,",
+          "start": 24.58,
+          "end": 25.14
+        },
+        {
+          "index": 26,
+          "text": "aus",
+          "start": 25.14,
+          "end": 25.48
+        },
+        {
+          "index": 27,
+          "text": "der",
+          "start": 25.48,
+          "end": 25.64
+        },
+        {
+          "index": 28,
+          "text": "Schweiz?",
+          "start": 25.64,
+          "end": 26.28
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Nein, ich komme aus Österreich.",
+      "start": 26.66,
+      "end": 29.56,
+      "words": [
+        {
+          "index": 29,
+          "text": "Nein,",
+          "start": 26.66,
+          "end": 27.48
+        },
+        {
+          "index": 30,
+          "text": "ich",
+          "start": 27.48,
+          "end": 27.9
+        },
+        {
+          "index": 31,
+          "text": "komme",
+          "start": 27.9,
+          "end": 28.2
+        },
+        {
+          "index": 32,
+          "text": "aus",
+          "start": 28.2,
+          "end": 28.48
+        },
+        {
+          "index": 33,
+          "text": "Österreich.",
+          "start": 28.48,
+          "end": 29.56
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ah, aus Österreich.",
+      "start": 29.88,
+      "end": 31.96,
+      "words": [
+        {
+          "index": 34,
+          "text": "Ah,",
+          "start": 29.88,
+          "end": 30.5
+        },
+        {
+          "index": 35,
+          "text": "aus",
+          "start": 30.5,
+          "end": 30.94
+        },
+        {
+          "index": 36,
+          "text": "Österreich.",
+          "start": 30.94,
+          "end": 31.96
+        }
+      ]
+    }
+  ]
+}

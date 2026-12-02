@@ -1,0 +1,991 @@
+{
+  "id": "Lektion 9, 2",
+  "audio_file": "Lektion 9, 2.mp3",
+  "text_file": "Lektion 9, 2.txt",
+  "duration": 92.24,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134926.450009,
+  "raw_text": "Lektion neun. Ich möchte was essen, Onkel Harry. Aufgabe zwei. Gute Nacht, Tim. Gute Nacht. Onkel Harry? Ja? Wann kommt Mama? Morgen früh. So, jetzt schläfst du aber. Gute Nacht. Gute Nacht. Uncle Harry? Ja? Ich möchte was essen. Was, jetzt noch? Ja, ich hab so Hunger. Na gut, dann komm. So, mal sehen. Möchtest du ein Schinkenbrot? Nein, Schinken mag ich nicht. Möchtest du ein Käsebrot? Bäh, Käse. Käse mag ich auch nicht. Käse magst du auch nicht? Ja, was magst du denn? Schokolade. Tut mir leid, ich habe keine Schokolade. Ich möchte aber Schokolade. Du, warte mal, Tim. Hier ist noch ein Stück Kuchen. Möchtest du das haben? Ja, ich liebe Kuchen. Na, so ein Glück!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion neun.",
+      "start": 0.0,
+      "end": 2.02,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.08
+        },
+        {
+          "index": 1,
+          "text": "neun.",
+          "start": 1.08,
+          "end": 2.02
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich möchte was essen, Onkel Harry.",
+      "start": 2.02,
+      "end": 5.2,
+      "words": [
+        {
+          "index": 2,
+          "text": "Ich",
+          "start": 2.02,
+          "end": 2.68
+        },
+        {
+          "index": 3,
+          "text": "möchte",
+          "start": 2.68,
+          "end": 2.98
+        },
+        {
+          "index": 4,
+          "text": "was",
+          "start": 2.98,
+          "end": 3.24
+        },
+        {
+          "index": 5,
+          "text": "essen,",
+          "start": 3.24,
+          "end": 3.96
+        },
+        {
+          "index": 6,
+          "text": "Onkel",
+          "start": 3.96,
+          "end": 4.22
+        },
+        {
+          "index": 7,
+          "text": "Harry.",
+          "start": 4.22,
+          "end": 5.2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe zwei.",
+      "start": 5.2,
+      "end": 7.14,
+      "words": [
+        {
+          "index": 8,
+          "text": "Aufgabe",
+          "start": 5.2,
+          "end": 6.0
+        },
+        {
+          "index": 9,
+          "text": "zwei.",
+          "start": 6.0,
+          "end": 7.14
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Gute Nacht, Tim.",
+      "start": 12.56,
+      "end": 13.76,
+      "words": [
+        {
+          "index": 10,
+          "text": "Gute",
+          "start": 12.56,
+          "end": 12.9
+        },
+        {
+          "index": 11,
+          "text": "Nacht,",
+          "start": 12.9,
+          "end": 13.28
+        },
+        {
+          "index": 12,
+          "text": "Tim.",
+          "start": 13.28,
+          "end": 13.76
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Gute Nacht.",
+      "start": 13.76,
+      "end": 15.58,
+      "words": [
+        {
+          "index": 13,
+          "text": "Gute",
+          "start": 13.76,
+          "end": 14.44
+        },
+        {
+          "index": 14,
+          "text": "Nacht.",
+          "start": 14.44,
+          "end": 15.58
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Onkel Harry?",
+      "start": 15.58,
+      "end": 19.74,
+      "words": [
+        {
+          "index": 15,
+          "text": "Onkel",
+          "start": 15.58,
+          "end": 16.28
+        },
+        {
+          "index": 16,
+          "text": "Harry?",
+          "start": 19.12,
+          "end": 19.74
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ja?",
+      "start": 19.74,
+      "end": 20.58,
+      "words": [
+        {
+          "index": 17,
+          "text": "Ja?",
+          "start": 19.74,
+          "end": 20.58
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Wann kommt Mama?",
+      "start": 20.58,
+      "end": 22.18,
+      "words": [
+        {
+          "index": 18,
+          "text": "Wann",
+          "start": 20.58,
+          "end": 21.22
+        },
+        {
+          "index": 19,
+          "text": "kommt",
+          "start": 21.22,
+          "end": 21.46
+        },
+        {
+          "index": 20,
+          "text": "Mama?",
+          "start": 21.46,
+          "end": 22.18
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Morgen früh.",
+      "start": 22.18,
+      "end": 23.98,
+      "words": [
+        {
+          "index": 21,
+          "text": "Morgen",
+          "start": 22.18,
+          "end": 22.9
+        },
+        {
+          "index": 22,
+          "text": "früh.",
+          "start": 22.9,
+          "end": 23.98
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "So, jetzt schläfst du aber.",
+      "start": 23.98,
+      "end": 26.5,
+      "words": [
+        {
+          "index": 23,
+          "text": "So,",
+          "start": 23.98,
+          "end": 24.94
+        },
+        {
+          "index": 24,
+          "text": "jetzt",
+          "start": 24.94,
+          "end": 25.36
+        },
+        {
+          "index": 25,
+          "text": "schläfst",
+          "start": 25.36,
+          "end": 25.82
+        },
+        {
+          "index": 26,
+          "text": "du",
+          "start": 25.82,
+          "end": 25.92
+        },
+        {
+          "index": 27,
+          "text": "aber.",
+          "start": 25.92,
+          "end": 26.5
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Gute Nacht.",
+      "start": 26.5,
+      "end": 27.74,
+      "words": [
+        {
+          "index": 28,
+          "text": "Gute",
+          "start": 26.5,
+          "end": 27.28
+        },
+        {
+          "index": 29,
+          "text": "Nacht.",
+          "start": 27.28,
+          "end": 27.74
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Gute Nacht.",
+      "start": 28.4,
+      "end": 29.8,
+      "words": [
+        {
+          "index": 30,
+          "text": "Gute",
+          "start": 28.4,
+          "end": 28.9
+        },
+        {
+          "index": 31,
+          "text": "Nacht.",
+          "start": 28.9,
+          "end": 29.8
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Uncle Harry?",
+      "start": 32.66,
+      "end": 33.62,
+      "words": [
+        {
+          "index": 32,
+          "text": "Uncle",
+          "start": 32.66,
+          "end": 33.0
+        },
+        {
+          "index": 33,
+          "text": "Harry?",
+          "start": 33.0,
+          "end": 33.62
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Ja?",
+      "start": 34.12,
+      "end": 34.62,
+      "words": [
+        {
+          "index": 34,
+          "text": "Ja?",
+          "start": 34.12,
+          "end": 34.62
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Ich möchte was essen.",
+      "start": 35.02,
+      "end": 36.36,
+      "words": [
+        {
+          "index": 35,
+          "text": "Ich",
+          "start": 35.02,
+          "end": 35.22
+        },
+        {
+          "index": 36,
+          "text": "möchte",
+          "start": 35.22,
+          "end": 35.54
+        },
+        {
+          "index": 37,
+          "text": "was",
+          "start": 35.54,
+          "end": 35.76
+        },
+        {
+          "index": 38,
+          "text": "essen.",
+          "start": 35.76,
+          "end": 36.36
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Was, jetzt noch?",
+      "start": 36.84,
+      "end": 38.34,
+      "words": [
+        {
+          "index": 39,
+          "text": "Was,",
+          "start": 36.84,
+          "end": 37.42
+        },
+        {
+          "index": 40,
+          "text": "jetzt",
+          "start": 37.42,
+          "end": 37.84
+        },
+        {
+          "index": 41,
+          "text": "noch?",
+          "start": 37.84,
+          "end": 38.34
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Ja, ich hab so Hunger.",
+      "start": 38.84,
+      "end": 40.66,
+      "words": [
+        {
+          "index": 42,
+          "text": "Ja,",
+          "start": 38.84,
+          "end": 39.28
+        },
+        {
+          "index": 43,
+          "text": "ich",
+          "start": 39.28,
+          "end": 39.44
+        },
+        {
+          "index": 44,
+          "text": "hab",
+          "start": 39.44,
+          "end": 39.58
+        },
+        {
+          "index": 45,
+          "text": "so",
+          "start": 39.58,
+          "end": 39.84
+        },
+        {
+          "index": 46,
+          "text": "Hunger.",
+          "start": 39.84,
+          "end": 40.66
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Na gut, dann komm.",
+      "start": 41.42,
+      "end": 45.18,
+      "words": [
+        {
+          "index": 47,
+          "text": "Na",
+          "start": 41.42,
+          "end": 41.64
+        },
+        {
+          "index": 48,
+          "text": "gut,",
+          "start": 41.64,
+          "end": 42.22
+        },
+        {
+          "index": 49,
+          "text": "dann",
+          "start": 42.22,
+          "end": 42.62
+        },
+        {
+          "index": 50,
+          "text": "komm.",
+          "start": 42.62,
+          "end": 45.18
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "So, mal sehen.",
+      "start": 45.18,
+      "end": 50.3,
+      "words": [
+        {
+          "index": 51,
+          "text": "So,",
+          "start": 45.18,
+          "end": 45.88
+        },
+        {
+          "index": 52,
+          "text": "mal",
+          "start": 48.52,
+          "end": 49.48
+        },
+        {
+          "index": 53,
+          "text": "sehen.",
+          "start": 49.48,
+          "end": 50.3
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Möchtest du ein Schinkenbrot?",
+      "start": 50.3,
+      "end": 52.92,
+      "words": [
+        {
+          "index": 54,
+          "text": "Möchtest",
+          "start": 50.3,
+          "end": 51.66
+        },
+        {
+          "index": 55,
+          "text": "du",
+          "start": 51.66,
+          "end": 51.76
+        },
+        {
+          "index": 56,
+          "text": "ein",
+          "start": 51.76,
+          "end": 51.94
+        },
+        {
+          "index": 57,
+          "text": "Schinkenbrot?",
+          "start": 51.94,
+          "end": 52.92
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Nein, Schinken mag ich nicht.",
+      "start": 53.22,
+      "end": 55.74,
+      "words": [
+        {
+          "index": 58,
+          "text": "Nein,",
+          "start": 53.22,
+          "end": 53.74
+        },
+        {
+          "index": 59,
+          "text": "Schinken",
+          "start": 53.74,
+          "end": 54.14
+        },
+        {
+          "index": 60,
+          "text": "mag",
+          "start": 54.14,
+          "end": 54.42
+        },
+        {
+          "index": 61,
+          "text": "ich",
+          "start": 54.42,
+          "end": 54.56
+        },
+        {
+          "index": 62,
+          "text": "nicht.",
+          "start": 54.56,
+          "end": 55.74
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Möchtest du ein Käsebrot?",
+      "start": 55.74,
+      "end": 59.48,
+      "words": [
+        {
+          "index": 63,
+          "text": "Möchtest",
+          "start": 55.74,
+          "end": 58.18
+        },
+        {
+          "index": 64,
+          "text": "du",
+          "start": 58.18,
+          "end": 58.28
+        },
+        {
+          "index": 65,
+          "text": "ein",
+          "start": 58.28,
+          "end": 58.42
+        },
+        {
+          "index": 66,
+          "text": "Käsebrot?",
+          "start": 58.42,
+          "end": 59.48
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Bäh, Käse.",
+      "start": 59.74,
+      "end": 61.12,
+      "words": [
+        {
+          "index": 67,
+          "text": "Bäh,",
+          "start": 59.74,
+          "end": 60.38
+        },
+        {
+          "index": 68,
+          "text": "Käse.",
+          "start": 60.38,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Käse mag ich auch nicht.",
+      "start": 61.12,
+      "end": 63.1,
+      "words": [
+        {
+          "index": 69,
+          "text": "Käse",
+          "start": 61.12,
+          "end": 61.88
+        },
+        {
+          "index": 70,
+          "text": "mag",
+          "start": 61.88,
+          "end": 62.06
+        },
+        {
+          "index": 71,
+          "text": "ich",
+          "start": 62.06,
+          "end": 62.22
+        },
+        {
+          "index": 72,
+          "text": "auch",
+          "start": 62.22,
+          "end": 62.44
+        },
+        {
+          "index": 73,
+          "text": "nicht.",
+          "start": 62.44,
+          "end": 63.1
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Käse magst du auch nicht?",
+      "start": 63.1,
+      "end": 65.22,
+      "words": [
+        {
+          "index": 74,
+          "text": "Käse",
+          "start": 63.1,
+          "end": 63.94
+        },
+        {
+          "index": 75,
+          "text": "magst",
+          "start": 63.94,
+          "end": 64.22
+        },
+        {
+          "index": 76,
+          "text": "du",
+          "start": 64.22,
+          "end": 64.32
+        },
+        {
+          "index": 77,
+          "text": "auch",
+          "start": 64.32,
+          "end": 64.54
+        },
+        {
+          "index": 78,
+          "text": "nicht?",
+          "start": 64.54,
+          "end": 65.22
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Ja, was magst du denn?",
+      "start": 65.22,
+      "end": 68.04,
+      "words": [
+        {
+          "index": 79,
+          "text": "Ja,",
+          "start": 65.22,
+          "end": 66.2
+        },
+        {
+          "index": 80,
+          "text": "was",
+          "start": 66.2,
+          "end": 67.14
+        },
+        {
+          "index": 81,
+          "text": "magst",
+          "start": 67.14,
+          "end": 67.48
+        },
+        {
+          "index": 82,
+          "text": "du",
+          "start": 67.48,
+          "end": 67.56
+        },
+        {
+          "index": 83,
+          "text": "denn?",
+          "start": 67.56,
+          "end": 68.04
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Schokolade.",
+      "start": 68.6,
+      "end": 69.5,
+      "words": [
+        {
+          "index": 84,
+          "text": "Schokolade.",
+          "start": 68.6,
+          "end": 69.5
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Tut mir leid, ich habe keine Schokolade.",
+      "start": 69.96,
+      "end": 72.86,
+      "words": [
+        {
+          "index": 85,
+          "text": "Tut",
+          "start": 69.96,
+          "end": 70.16
+        },
+        {
+          "index": 86,
+          "text": "mir",
+          "start": 70.16,
+          "end": 70.34
+        },
+        {
+          "index": 87,
+          "text": "leid,",
+          "start": 70.34,
+          "end": 70.98
+        },
+        {
+          "index": 88,
+          "text": "ich",
+          "start": 70.98,
+          "end": 71.54
+        },
+        {
+          "index": 89,
+          "text": "habe",
+          "start": 71.54,
+          "end": 71.74
+        },
+        {
+          "index": 90,
+          "text": "keine",
+          "start": 71.74,
+          "end": 71.98
+        },
+        {
+          "index": 91,
+          "text": "Schokolade.",
+          "start": 71.98,
+          "end": 72.86
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Ich möchte aber Schokolade.",
+      "start": 74.8,
+      "end": 76.58,
+      "words": [
+        {
+          "index": 92,
+          "text": "Ich",
+          "start": 74.8,
+          "end": 75.06
+        },
+        {
+          "index": 93,
+          "text": "möchte",
+          "start": 75.06,
+          "end": 75.4
+        },
+        {
+          "index": 94,
+          "text": "aber",
+          "start": 75.4,
+          "end": 75.64
+        },
+        {
+          "index": 95,
+          "text": "Schokolade.",
+          "start": 75.64,
+          "end": 76.58
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "Du, warte mal, Tim.",
+      "start": 78.12,
+      "end": 79.52,
+      "words": [
+        {
+          "index": 96,
+          "text": "Du,",
+          "start": 78.12,
+          "end": 78.46
+        },
+        {
+          "index": 97,
+          "text": "warte",
+          "start": 78.46,
+          "end": 78.64
+        },
+        {
+          "index": 98,
+          "text": "mal,",
+          "start": 78.64,
+          "end": 78.9
+        },
+        {
+          "index": 99,
+          "text": "Tim.",
+          "start": 78.9,
+          "end": 79.52
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Hier ist noch ein Stück Kuchen.",
+      "start": 79.52,
+      "end": 81.76,
+      "words": [
+        {
+          "index": 100,
+          "text": "Hier",
+          "start": 79.52,
+          "end": 80.26
+        },
+        {
+          "index": 101,
+          "text": "ist",
+          "start": 80.26,
+          "end": 80.46
+        },
+        {
+          "index": 102,
+          "text": "noch",
+          "start": 80.46,
+          "end": 80.64
+        },
+        {
+          "index": 103,
+          "text": "ein",
+          "start": 80.64,
+          "end": 80.84
+        },
+        {
+          "index": 104,
+          "text": "Stück",
+          "start": 80.84,
+          "end": 81.0
+        },
+        {
+          "index": 105,
+          "text": "Kuchen.",
+          "start": 81.0,
+          "end": 81.76
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "Möchtest du das haben?",
+      "start": 81.76,
+      "end": 83.4,
+      "words": [
+        {
+          "index": 106,
+          "text": "Möchtest",
+          "start": 81.76,
+          "end": 82.58
+        },
+        {
+          "index": 107,
+          "text": "du",
+          "start": 82.58,
+          "end": 82.68
+        },
+        {
+          "index": 108,
+          "text": "das",
+          "start": 82.68,
+          "end": 82.92
+        },
+        {
+          "index": 109,
+          "text": "haben?",
+          "start": 82.92,
+          "end": 83.4
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "Ja, ich liebe Kuchen.",
+      "start": 83.5,
+      "end": 85.22,
+      "words": [
+        {
+          "index": 110,
+          "text": "Ja,",
+          "start": 83.5,
+          "end": 83.94
+        },
+        {
+          "index": 111,
+          "text": "ich",
+          "start": 83.94,
+          "end": 84.08
+        },
+        {
+          "index": 112,
+          "text": "liebe",
+          "start": 84.08,
+          "end": 84.4
+        },
+        {
+          "index": 113,
+          "text": "Kuchen.",
+          "start": 84.4,
+          "end": 85.22
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "Na, so ein Glück!",
+      "start": 85.7,
+      "end": 86.86,
+      "words": [
+        {
+          "index": 114,
+          "text": "Na,",
+          "start": 85.7,
+          "end": 86.08
+        },
+        {
+          "index": 115,
+          "text": "so",
+          "start": 86.08,
+          "end": 86.16
+        },
+        {
+          "index": 116,
+          "text": "ein",
+          "start": 86.16,
+          "end": 86.4
+        },
+        {
+          "index": 117,
+          "text": "Glück!",
+          "start": 86.4,
+          "end": 86.86
+        }
+      ]
+    }
+  ]
+}

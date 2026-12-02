@@ -1,0 +1,407 @@
+{
+  "id": "Lektion 4, 4b",
+  "audio_file": "Lektion 4, 4b.mp3",
+  "text_file": "Lektion 4, 4b.txt",
+  "duration": 156.45,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134899.9254534,
+  "raw_text": "Der Tisch, das Sofa, der Teppich, die Couch, der Stuhl, das Bett, der Sessel, die Lampe, der Schrank, Tisch, Sofa, Teppich, Couch, Stuhl, Bett, Sessel, Lampe, Schrank, Sofa, Stuhl, Sessel, Bett, Teppich, Schrank, Lampe, Stuhl, Schrank, Bett, Teppich, Tisch, Lampe, Teppich, Schrank, Sofa, Bett, Schrank, Tisch, Stuhl, Teppich, Sofa, Schrank, Tisch, Couch, Stuhl, Sessel, Lampe, Schrank, Teppich, Lampe, Stuhl, Schrank, Bett, Teppich.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Der Tisch, das Sofa, der Teppich, die Couch, der Stuhl, das Bett, der Sessel, die Lampe, der Schrank, Tisch, Sofa, Teppich, Couch, Stuhl, Bett,",
+      "start": 11.44,
+      "end": 70.98,
+      "words": [
+        {
+          "index": 0,
+          "text": "Der",
+          "start": 11.44,
+          "end": 12.5
+        },
+        {
+          "index": 1,
+          "text": "Tisch,",
+          "start": 12.5,
+          "end": 13.48
+        },
+        {
+          "index": 2,
+          "text": "das",
+          "start": 13.48,
+          "end": 14.18
+        },
+        {
+          "index": 3,
+          "text": "Sofa,",
+          "start": 16.52,
+          "end": 17.92
+        },
+        {
+          "index": 4,
+          "text": "der",
+          "start": 17.92,
+          "end": 20.62
+        },
+        {
+          "index": 5,
+          "text": "Teppich,",
+          "start": 20.62,
+          "end": 21.72
+        },
+        {
+          "index": 6,
+          "text": "die",
+          "start": 21.72,
+          "end": 22.42
+        },
+        {
+          "index": 7,
+          "text": "Couch,",
+          "start": 24.68,
+          "end": 25.92
+        },
+        {
+          "index": 8,
+          "text": "der",
+          "start": 25.92,
+          "end": 28.66
+        },
+        {
+          "index": 9,
+          "text": "Stuhl,",
+          "start": 28.66,
+          "end": 29.64
+        },
+        {
+          "index": 10,
+          "text": "das",
+          "start": 29.64,
+          "end": 30.34
+        },
+        {
+          "index": 11,
+          "text": "Bett,",
+          "start": 32.78,
+          "end": 33.94
+        },
+        {
+          "index": 12,
+          "text": "der",
+          "start": 33.94,
+          "end": 36.52
+        },
+        {
+          "index": 13,
+          "text": "Sessel,",
+          "start": 36.52,
+          "end": 37.72
+        },
+        {
+          "index": 14,
+          "text": "die",
+          "start": 37.72,
+          "end": 40.44
+        },
+        {
+          "index": 15,
+          "text": "Lampe,",
+          "start": 40.44,
+          "end": 41.5
+        },
+        {
+          "index": 16,
+          "text": "der",
+          "start": 41.5,
+          "end": 42.2
+        },
+        {
+          "index": 17,
+          "text": "Schrank,",
+          "start": 44.42,
+          "end": 45.48
+        },
+        {
+          "index": 18,
+          "text": "Tisch,",
+          "start": 45.48,
+          "end": 46.32
+        },
+        {
+          "index": 19,
+          "text": "Sofa,",
+          "start": 54.0,
+          "end": 54.7
+        },
+        {
+          "index": 20,
+          "text": "Teppich,",
+          "start": 57.96,
+          "end": 59.08
+        },
+        {
+          "index": 21,
+          "text": "Couch,",
+          "start": 62.68,
+          "end": 63.52
+        },
+        {
+          "index": 22,
+          "text": "Stuhl,",
+          "start": 66.72,
+          "end": 67.56
+        },
+        {
+          "index": 23,
+          "text": "Bett,",
+          "start": 70.28,
+          "end": 70.98
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Sessel, Lampe, Schrank, Sofa, Stuhl, Sessel, Bett, Teppich, Schrank, Lampe, Stuhl, Schrank, Bett, Teppich, Tisch, Lampe, Teppich, Schrank, Sofa, Bett, Schrank, Tisch, Stuhl, Teppich,",
+      "start": 73.96,
+      "end": 128.84,
+      "words": [
+        {
+          "index": 24,
+          "text": "Sessel,",
+          "start": 73.96,
+          "end": 74.94
+        },
+        {
+          "index": 25,
+          "text": "Lampe,",
+          "start": 77.94,
+          "end": 78.78
+        },
+        {
+          "index": 26,
+          "text": "Schrank,",
+          "start": 81.7,
+          "end": 82.82
+        },
+        {
+          "index": 27,
+          "text": "Sofa,",
+          "start": 85.9,
+          "end": 87.96
+        },
+        {
+          "index": 28,
+          "text": "Stuhl,",
+          "start": 87.96,
+          "end": 90.22
+        },
+        {
+          "index": 29,
+          "text": "Sessel,",
+          "start": 90.22,
+          "end": 92.54
+        },
+        {
+          "index": 30,
+          "text": "Bett,",
+          "start": 92.54,
+          "end": 94.16
+        },
+        {
+          "index": 31,
+          "text": "Teppich,",
+          "start": 94.16,
+          "end": 96.16
+        },
+        {
+          "index": 32,
+          "text": "Schrank,",
+          "start": 96.16,
+          "end": 97.76
+        },
+        {
+          "index": 33,
+          "text": "Lampe,",
+          "start": 97.76,
+          "end": 99.82
+        },
+        {
+          "index": 34,
+          "text": "Stuhl,",
+          "start": 99.82,
+          "end": 101.96
+        },
+        {
+          "index": 35,
+          "text": "Schrank,",
+          "start": 101.96,
+          "end": 103.86
+        },
+        {
+          "index": 36,
+          "text": "Bett,",
+          "start": 103.92,
+          "end": 105.94
+        },
+        {
+          "index": 37,
+          "text": "Teppich,",
+          "start": 105.94,
+          "end": 108.42
+        },
+        {
+          "index": 38,
+          "text": "Tisch,",
+          "start": 108.42,
+          "end": 110.16
+        },
+        {
+          "index": 39,
+          "text": "Lampe,",
+          "start": 110.16,
+          "end": 112.0
+        },
+        {
+          "index": 40,
+          "text": "Teppich,",
+          "start": 112.0,
+          "end": 114.16
+        },
+        {
+          "index": 41,
+          "text": "Schrank,",
+          "start": 114.16,
+          "end": 115.86
+        },
+        {
+          "index": 42,
+          "text": "Sofa,",
+          "start": 115.86,
+          "end": 118.02
+        },
+        {
+          "index": 43,
+          "text": "Bett,",
+          "start": 118.02,
+          "end": 119.96
+        },
+        {
+          "index": 44,
+          "text": "Schrank,",
+          "start": 119.96,
+          "end": 121.52
+        },
+        {
+          "index": 45,
+          "text": "Tisch,",
+          "start": 121.52,
+          "end": 123.68
+        },
+        {
+          "index": 46,
+          "text": "Stuhl,",
+          "start": 123.68,
+          "end": 124.52
+        },
+        {
+          "index": 47,
+          "text": "Teppich,",
+          "start": 126.7,
+          "end": 128.84
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Sofa, Schrank, Tisch, Couch, Stuhl, Sessel, Lampe, Schrank, Teppich, Lampe, Stuhl, Schrank, Bett, Teppich.",
+      "start": 128.84,
+      "end": 155.44,
+      "words": [
+        {
+          "index": 48,
+          "text": "Sofa,",
+          "start": 128.84,
+          "end": 130.22
+        },
+        {
+          "index": 49,
+          "text": "Schrank,",
+          "start": 130.22,
+          "end": 132.14
+        },
+        {
+          "index": 50,
+          "text": "Tisch,",
+          "start": 132.14,
+          "end": 134.64
+        },
+        {
+          "index": 51,
+          "text": "Couch,",
+          "start": 134.64,
+          "end": 135.94
+        },
+        {
+          "index": 52,
+          "text": "Stuhl,",
+          "start": 135.94,
+          "end": 138.18
+        },
+        {
+          "index": 53,
+          "text": "Sessel,",
+          "start": 138.18,
+          "end": 139.92
+        },
+        {
+          "index": 54,
+          "text": "Lampe,",
+          "start": 139.92,
+          "end": 141.94
+        },
+        {
+          "index": 55,
+          "text": "Schrank,",
+          "start": 141.94,
+          "end": 143.6
+        },
+        {
+          "index": 56,
+          "text": "Teppich,",
+          "start": 143.6,
+          "end": 145.72
+        },
+        {
+          "index": 57,
+          "text": "Lampe,",
+          "start": 145.72,
+          "end": 146.56
+        },
+        {
+          "index": 58,
+          "text": "Stuhl,",
+          "start": 148.56,
+          "end": 149.52
+        },
+        {
+          "index": 59,
+          "text": "Schrank,",
+          "start": 149.52,
+          "end": 152.24
+        },
+        {
+          "index": 60,
+          "text": "Bett,",
+          "start": 152.24,
+          "end": 153.82
+        },
+        {
+          "index": 61,
+          "text": "Teppich.",
+          "start": 153.82,
+          "end": 155.44
+        }
+      ]
+    }
+  ]
+}

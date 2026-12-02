@@ -1,0 +1,623 @@
+{
+  "id": "Lektion 2, 3c",
+  "audio_file": "Lektion 2, 3c.mp3",
+  "text_file": "Lektion 2, 3c.txt",
+  "duration": 65.38,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134885.3931303,
+  "raw_text": "Ich bin 38, ich lebe in Bonn, ich bin verheiratet, ich habe zwei Kinder, ich bin Architekt. Ich bin 32 und komme aus der Schweiz, ich wohne in Köln. Ich lebe getrennt. Ich habe zwei Kinder. Ich arbeite als Journalistin bei X-Media. Ich wohne in Berlin. Ich bin fünfundzwanzig. Ich bin nicht verheiratet. Ich bin Diplom-Informatiker und arbeite als IT-Spezialist bei Galaxist. Ich komme aus Belgien und wohne in Berlin. Ich bin 25 und nicht verheiratet. Ich studiere Marketingmanagement und ich mache ein Praktikum bei Nextrom.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Ich bin 38, ich lebe in Bonn, ich bin verheiratet, ich habe zwei Kinder, ich bin Architekt.",
+      "start": 3.88,
+      "end": 15.62,
+      "words": [
+        {
+          "index": 0,
+          "text": "Ich",
+          "start": 3.88,
+          "end": 5.96
+        },
+        {
+          "index": 1,
+          "text": "bin",
+          "start": 5.96,
+          "end": 6.26
+        },
+        {
+          "index": 2,
+          "text": "38,",
+          "start": 6.26,
+          "end": 7.66
+        },
+        {
+          "index": 3,
+          "text": "ich",
+          "start": 7.66,
+          "end": 8.44
+        },
+        {
+          "index": 4,
+          "text": "lebe",
+          "start": 8.44,
+          "end": 8.82
+        },
+        {
+          "index": 5,
+          "text": "in",
+          "start": 8.82,
+          "end": 8.98
+        },
+        {
+          "index": 6,
+          "text": "Bonn,",
+          "start": 8.98,
+          "end": 9.5
+        },
+        {
+          "index": 7,
+          "text": "ich",
+          "start": 9.5,
+          "end": 10.46
+        },
+        {
+          "index": 8,
+          "text": "bin",
+          "start": 10.46,
+          "end": 10.68
+        },
+        {
+          "index": 9,
+          "text": "verheiratet,",
+          "start": 10.68,
+          "end": 11.9
+        },
+        {
+          "index": 10,
+          "text": "ich",
+          "start": 11.9,
+          "end": 12.36
+        },
+        {
+          "index": 11,
+          "text": "habe",
+          "start": 12.36,
+          "end": 12.66
+        },
+        {
+          "index": 12,
+          "text": "zwei",
+          "start": 12.66,
+          "end": 13.0
+        },
+        {
+          "index": 13,
+          "text": "Kinder,",
+          "start": 13.0,
+          "end": 13.86
+        },
+        {
+          "index": 14,
+          "text": "ich",
+          "start": 13.86,
+          "end": 14.28
+        },
+        {
+          "index": 15,
+          "text": "bin",
+          "start": 14.28,
+          "end": 14.58
+        },
+        {
+          "index": 16,
+          "text": "Architekt.",
+          "start": 14.58,
+          "end": 15.62
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich bin 32 und komme aus der Schweiz, ich wohne in Köln.",
+      "start": 15.62,
+      "end": 25.26,
+      "words": [
+        {
+          "index": 17,
+          "text": "Ich",
+          "start": 15.62,
+          "end": 17.36
+        },
+        {
+          "index": 18,
+          "text": "bin",
+          "start": 17.36,
+          "end": 19.46
+        },
+        {
+          "index": 19,
+          "text": "32",
+          "start": 19.46,
+          "end": 20.56
+        },
+        {
+          "index": 20,
+          "text": "und",
+          "start": 20.56,
+          "end": 21.02
+        },
+        {
+          "index": 21,
+          "text": "komme",
+          "start": 21.02,
+          "end": 21.34
+        },
+        {
+          "index": 22,
+          "text": "aus",
+          "start": 21.34,
+          "end": 21.54
+        },
+        {
+          "index": 23,
+          "text": "der",
+          "start": 21.54,
+          "end": 21.72
+        },
+        {
+          "index": 24,
+          "text": "Schweiz,",
+          "start": 21.72,
+          "end": 22.72
+        },
+        {
+          "index": 25,
+          "text": "ich",
+          "start": 22.72,
+          "end": 23.62
+        },
+        {
+          "index": 26,
+          "text": "wohne",
+          "start": 23.62,
+          "end": 23.98
+        },
+        {
+          "index": 27,
+          "text": "in",
+          "start": 23.98,
+          "end": 24.12
+        },
+        {
+          "index": 28,
+          "text": "Köln.",
+          "start": 24.12,
+          "end": 25.26
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Ich lebe getrennt.",
+      "start": 25.26,
+      "end": 27.48,
+      "words": [
+        {
+          "index": 29,
+          "text": "Ich",
+          "start": 25.26,
+          "end": 26.04
+        },
+        {
+          "index": 30,
+          "text": "lebe",
+          "start": 26.04,
+          "end": 26.3
+        },
+        {
+          "index": 31,
+          "text": "getrennt.",
+          "start": 26.3,
+          "end": 27.48
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Ich habe zwei Kinder.",
+      "start": 27.48,
+      "end": 30.1,
+      "words": [
+        {
+          "index": 32,
+          "text": "Ich",
+          "start": 27.48,
+          "end": 28.18
+        },
+        {
+          "index": 33,
+          "text": "habe",
+          "start": 28.18,
+          "end": 28.4
+        },
+        {
+          "index": 34,
+          "text": "zwei",
+          "start": 28.4,
+          "end": 28.76
+        },
+        {
+          "index": 35,
+          "text": "Kinder.",
+          "start": 28.76,
+          "end": 30.1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ich arbeite als Journalistin bei X-Media.",
+      "start": 30.1,
+      "end": 36.7,
+      "words": [
+        {
+          "index": 36,
+          "text": "Ich",
+          "start": 30.1,
+          "end": 30.88
+        },
+        {
+          "index": 37,
+          "text": "arbeite",
+          "start": 30.88,
+          "end": 31.36
+        },
+        {
+          "index": 38,
+          "text": "als",
+          "start": 31.36,
+          "end": 31.56
+        },
+        {
+          "index": 39,
+          "text": "Journalistin",
+          "start": 31.56,
+          "end": 32.42
+        },
+        {
+          "index": 40,
+          "text": "bei",
+          "start": 32.42,
+          "end": 32.84
+        },
+        {
+          "index": 41,
+          "text": "X-Media.",
+          "start": 32.84,
+          "end": 36.7
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Ich wohne in Berlin.",
+      "start": 36.7,
+      "end": 38.72,
+      "words": [
+        {
+          "index": 42,
+          "text": "Ich",
+          "start": 36.7,
+          "end": 37.48
+        },
+        {
+          "index": 43,
+          "text": "wohne",
+          "start": 37.48,
+          "end": 37.8
+        },
+        {
+          "index": 44,
+          "text": "in",
+          "start": 37.8,
+          "end": 37.98
+        },
+        {
+          "index": 45,
+          "text": "Berlin.",
+          "start": 37.98,
+          "end": 38.72
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ich bin fünfundzwanzig.",
+      "start": 38.72,
+      "end": 41.06,
+      "words": [
+        {
+          "index": 46,
+          "text": "Ich",
+          "start": 38.72,
+          "end": 39.56
+        },
+        {
+          "index": 47,
+          "text": "bin",
+          "start": 39.56,
+          "end": 39.74
+        },
+        {
+          "index": 48,
+          "text": "fünfundzwanzig.",
+          "start": 39.74,
+          "end": 41.06
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ich bin nicht verheiratet.",
+      "start": 41.06,
+      "end": 43.6,
+      "words": [
+        {
+          "index": 49,
+          "text": "Ich",
+          "start": 41.06,
+          "end": 41.9
+        },
+        {
+          "index": 50,
+          "text": "bin",
+          "start": 41.9,
+          "end": 42.08
+        },
+        {
+          "index": 51,
+          "text": "nicht",
+          "start": 42.08,
+          "end": 42.32
+        },
+        {
+          "index": 52,
+          "text": "verheiratet.",
+          "start": 42.32,
+          "end": 43.6
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ich bin Diplom-Informatiker und arbeite als IT-Spezialist bei Galaxist.",
+      "start": 43.6,
+      "end": 49.46,
+      "words": [
+        {
+          "index": 53,
+          "text": "Ich",
+          "start": 43.6,
+          "end": 44.28
+        },
+        {
+          "index": 54,
+          "text": "bin",
+          "start": 44.28,
+          "end": 44.44
+        },
+        {
+          "index": 55,
+          "text": "Diplom-Informatiker",
+          "start": 44.44,
+          "end": 45.72
+        },
+        {
+          "index": 56,
+          "text": "und",
+          "start": 45.72,
+          "end": 46.38
+        },
+        {
+          "index": 57,
+          "text": "arbeite",
+          "start": 46.38,
+          "end": 46.8
+        },
+        {
+          "index": 58,
+          "text": "als",
+          "start": 46.8,
+          "end": 47.06
+        },
+        {
+          "index": 59,
+          "text": "IT-Spezialist",
+          "start": 47.06,
+          "end": 48.16
+        },
+        {
+          "index": 60,
+          "text": "bei",
+          "start": 48.16,
+          "end": 48.34
+        },
+        {
+          "index": 61,
+          "text": "Galaxist.",
+          "start": 48.34,
+          "end": 49.46
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ich komme aus Belgien und wohne in Berlin.",
+      "start": 52.68,
+      "end": 55.66,
+      "words": [
+        {
+          "index": 62,
+          "text": "Ich",
+          "start": 52.68,
+          "end": 52.88
+        },
+        {
+          "index": 63,
+          "text": "komme",
+          "start": 52.88,
+          "end": 53.12
+        },
+        {
+          "index": 64,
+          "text": "aus",
+          "start": 53.12,
+          "end": 53.34
+        },
+        {
+          "index": 65,
+          "text": "Belgien",
+          "start": 53.34,
+          "end": 53.98
+        },
+        {
+          "index": 66,
+          "text": "und",
+          "start": 53.98,
+          "end": 54.48
+        },
+        {
+          "index": 67,
+          "text": "wohne",
+          "start": 54.48,
+          "end": 54.78
+        },
+        {
+          "index": 68,
+          "text": "in",
+          "start": 54.78,
+          "end": 54.9
+        },
+        {
+          "index": 69,
+          "text": "Berlin.",
+          "start": 54.9,
+          "end": 55.66
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Ich bin 25 und nicht verheiratet.",
+      "start": 55.66,
+      "end": 58.84,
+      "words": [
+        {
+          "index": 70,
+          "text": "Ich",
+          "start": 55.66,
+          "end": 56.16
+        },
+        {
+          "index": 71,
+          "text": "bin",
+          "start": 56.16,
+          "end": 56.3
+        },
+        {
+          "index": 72,
+          "text": "25",
+          "start": 56.3,
+          "end": 56.76
+        },
+        {
+          "index": 73,
+          "text": "und",
+          "start": 56.76,
+          "end": 57.64
+        },
+        {
+          "index": 74,
+          "text": "nicht",
+          "start": 57.64,
+          "end": 57.84
+        },
+        {
+          "index": 75,
+          "text": "verheiratet.",
+          "start": 57.84,
+          "end": 58.84
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Ich studiere Marketingmanagement und ich mache ein Praktikum bei Nextrom.",
+      "start": 59.38,
+      "end": 64.48,
+      "words": [
+        {
+          "index": 76,
+          "text": "Ich",
+          "start": 59.38,
+          "end": 59.54
+        },
+        {
+          "index": 77,
+          "text": "studiere",
+          "start": 59.54,
+          "end": 59.94
+        },
+        {
+          "index": 78,
+          "text": "Marketingmanagement",
+          "start": 59.94,
+          "end": 61.06
+        },
+        {
+          "index": 79,
+          "text": "und",
+          "start": 61.06,
+          "end": 61.8
+        },
+        {
+          "index": 80,
+          "text": "ich",
+          "start": 61.8,
+          "end": 62.0
+        },
+        {
+          "index": 81,
+          "text": "mache",
+          "start": 62.0,
+          "end": 62.24
+        },
+        {
+          "index": 82,
+          "text": "ein",
+          "start": 62.24,
+          "end": 62.44
+        },
+        {
+          "index": 83,
+          "text": "Praktikum",
+          "start": 62.44,
+          "end": 63.1
+        },
+        {
+          "index": 84,
+          "text": "bei",
+          "start": 63.1,
+          "end": 63.5
+        },
+        {
+          "index": 85,
+          "text": "Nextrom.",
+          "start": 63.5,
+          "end": 64.48
+        }
+      ]
+    }
+  ]
+}

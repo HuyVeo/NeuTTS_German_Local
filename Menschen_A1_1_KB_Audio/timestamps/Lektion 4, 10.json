@@ -1,0 +1,243 @@
+{
+  "id": "Lektion 4, 10",
+  "audio_file": "Lektion 4, 10.mp3",
+  "text_file": "Lektion 4, 10.txt",
+  "duration": 45.51,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134892.8610182,
+  "raw_text": "Aufgabe 10 A Brauchen Sie Hilfe? Ja, bitte. B Kaffee? Nein, danke. C Das macht dann 9, Euro fünfundneunzig bitte. D Wie bitte? E Oh, vielen Dank. Bitte.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 10 A Brauchen Sie Hilfe?",
+      "start": 0.0,
+      "end": 7.22,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 0.96
+        },
+        {
+          "index": 1,
+          "text": "10",
+          "start": 0.96,
+          "end": 2.02
+        },
+        {
+          "index": 2,
+          "text": "A",
+          "start": 2.02,
+          "end": 3.62
+        },
+        {
+          "index": 3,
+          "text": "Brauchen",
+          "start": 3.62,
+          "end": 6.3
+        },
+        {
+          "index": 4,
+          "text": "Sie",
+          "start": 6.3,
+          "end": 6.44
+        },
+        {
+          "index": 5,
+          "text": "Hilfe?",
+          "start": 6.44,
+          "end": 7.22
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ja, bitte.",
+      "start": 7.22,
+      "end": 8.62,
+      "words": [
+        {
+          "index": 6,
+          "text": "Ja,",
+          "start": 7.22,
+          "end": 8.12
+        },
+        {
+          "index": 7,
+          "text": "bitte.",
+          "start": 8.12,
+          "end": 8.62
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "B Kaffee?",
+      "start": 11.92,
+      "end": 14.96,
+      "words": [
+        {
+          "index": 8,
+          "text": "B",
+          "start": 11.92,
+          "end": 12.88
+        },
+        {
+          "index": 9,
+          "text": "Kaffee?",
+          "start": 12.88,
+          "end": 14.96
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Nein, danke.",
+      "start": 14.96,
+      "end": 16.3,
+      "words": [
+        {
+          "index": 10,
+          "text": "Nein,",
+          "start": 14.96,
+          "end": 15.78
+        },
+        {
+          "index": 11,
+          "text": "danke.",
+          "start": 15.78,
+          "end": 16.3
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "C Das macht dann 9, Euro fünfundneunzig bitte.",
+      "start": 17.7,
+      "end": 24.42,
+      "words": [
+        {
+          "index": 12,
+          "text": "C",
+          "start": 17.7,
+          "end": 18.8
+        },
+        {
+          "index": 13,
+          "text": "Das",
+          "start": 18.8,
+          "end": 19.5
+        },
+        {
+          "index": 14,
+          "text": "macht",
+          "start": 21.62,
+          "end": 21.88
+        },
+        {
+          "index": 15,
+          "text": "dann",
+          "start": 21.88,
+          "end": 22.14
+        },
+        {
+          "index": 16,
+          "text": "9,",
+          "start": 22.14,
+          "end": 22.98
+        },
+        {
+          "index": 17,
+          "text": "Euro",
+          "start": 22.98,
+          "end": 23.02
+        },
+        {
+          "index": 18,
+          "text": "fünfundneunzig",
+          "start": 23.02,
+          "end": 24.04
+        },
+        {
+          "index": 19,
+          "text": "bitte.",
+          "start": 24.04,
+          "end": 24.42
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "D Wie bitte?",
+      "start": 28.54,
+      "end": 34.16,
+      "words": [
+        {
+          "index": 20,
+          "text": "D",
+          "start": 28.54,
+          "end": 28.82
+        },
+        {
+          "index": 21,
+          "text": "Wie",
+          "start": 33.18,
+          "end": 33.5
+        },
+        {
+          "index": 22,
+          "text": "bitte?",
+          "start": 33.5,
+          "end": 34.16
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "E Oh, vielen Dank.",
+      "start": 40.0,
+      "end": 43.4,
+      "words": [
+        {
+          "index": 23,
+          "text": "E",
+          "start": 40.0,
+          "end": 40.34
+        },
+        {
+          "index": 24,
+          "text": "Oh,",
+          "start": 41.72,
+          "end": 42.32
+        },
+        {
+          "index": 25,
+          "text": "vielen",
+          "start": 42.32,
+          "end": 42.82
+        },
+        {
+          "index": 26,
+          "text": "Dank.",
+          "start": 42.82,
+          "end": 43.4
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Bitte.",
+      "start": 43.7,
+      "end": 44.16,
+      "words": [
+        {
+          "index": 27,
+          "text": "Bitte.",
+          "start": 43.7,
+          "end": 44.16
+        }
+      ]
+    }
+  ]
+}

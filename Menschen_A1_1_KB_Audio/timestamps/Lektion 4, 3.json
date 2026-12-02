@@ -1,0 +1,955 @@
+{
+  "id": "Lektion 4, 3",
+  "audio_file": "Lektion 4, 3.mp3",
+  "text_file": "Lektion 4, 3.txt",
+  "duration": 115.75,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134897.340125,
+  "raw_text": "Der Tisch ist modern. Modern und praktisch. So, so. Hey, Sibylle, das Bett ist nicht schlecht. Hallo, brauchen Sie Hilfe? Ja, bitte. Wie viel kostet denn der Tisch? Der Tisch kostet, ähm, 1.478 Euro. Was? 1.478 Euro? Das ist aber sehr teuer. Finden Sie? Ja, das ist zu teuer. Tja. Äh, und die Lampe? Was kostet die Lampe? Die Lampe kostet nur einhundertneunzehn Euro. Das ist sehr günstig. Ein Sonderangebot. So. Sie kommt aus Italien. Der Designer heisst Enzo Carotti. Ach wirklich? Vielen Dank. Bitte, bitte. Enzo Carotti. Die Lampe ist wirklich sehr schön. Und nicht teuer. Du, Arthur! Arthur! Arthur! Ach! Möbel Stegmann. Das Bett, der Tisch, die Lampe, Möbel Stegmann.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Der Tisch ist modern.",
+      "start": 0.0,
+      "end": 5.98,
+      "words": [
+        {
+          "index": 0,
+          "text": "Der",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "index": 1,
+          "text": "Tisch",
+          "start": 4.56,
+          "end": 4.82
+        },
+        {
+          "index": 2,
+          "text": "ist",
+          "start": 4.82,
+          "end": 5.06
+        },
+        {
+          "index": 3,
+          "text": "modern.",
+          "start": 5.06,
+          "end": 5.98
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Modern und praktisch.",
+      "start": 5.98,
+      "end": 9.02,
+      "words": [
+        {
+          "index": 4,
+          "text": "Modern",
+          "start": 5.98,
+          "end": 7.3
+        },
+        {
+          "index": 5,
+          "text": "und",
+          "start": 7.3,
+          "end": 7.94
+        },
+        {
+          "index": 6,
+          "text": "praktisch.",
+          "start": 7.94,
+          "end": 9.02
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "So, so.",
+      "start": 9.88,
+      "end": 11.5,
+      "words": [
+        {
+          "index": 7,
+          "text": "So,",
+          "start": 9.88,
+          "end": 10.32
+        },
+        {
+          "index": 8,
+          "text": "so.",
+          "start": 10.32,
+          "end": 11.5
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Hey, Sibylle, das Bett ist nicht schlecht.",
+      "start": 11.5,
+      "end": 16.88,
+      "words": [
+        {
+          "index": 9,
+          "text": "Hey,",
+          "start": 11.5,
+          "end": 14.14
+        },
+        {
+          "index": 10,
+          "text": "Sibylle,",
+          "start": 14.14,
+          "end": 15.16
+        },
+        {
+          "index": 11,
+          "text": "das",
+          "start": 15.16,
+          "end": 15.72
+        },
+        {
+          "index": 12,
+          "text": "Bett",
+          "start": 15.72,
+          "end": 15.92
+        },
+        {
+          "index": 13,
+          "text": "ist",
+          "start": 15.92,
+          "end": 16.12
+        },
+        {
+          "index": 14,
+          "text": "nicht",
+          "start": 16.12,
+          "end": 16.28
+        },
+        {
+          "index": 15,
+          "text": "schlecht.",
+          "start": 16.28,
+          "end": 16.88
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Hallo, brauchen Sie Hilfe?",
+      "start": 16.88,
+      "end": 27.82,
+      "words": [
+        {
+          "index": 16,
+          "text": "Hallo,",
+          "start": 16.88,
+          "end": 17.72
+        },
+        {
+          "index": 17,
+          "text": "brauchen",
+          "start": 26.3,
+          "end": 26.94
+        },
+        {
+          "index": 18,
+          "text": "Sie",
+          "start": 26.94,
+          "end": 27.1
+        },
+        {
+          "index": 19,
+          "text": "Hilfe?",
+          "start": 27.1,
+          "end": 27.82
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Ja, bitte.",
+      "start": 28.58,
+      "end": 36.046,
+      "words": [
+        {
+          "index": 20,
+          "text": "Ja,",
+          "start": 28.58,
+          "end": 29.24
+        },
+        {
+          "index": 21,
+          "text": "bitte.",
+          "start": 35.86,
+          "end": 36.046
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Wie viel kostet denn der Tisch?",
+      "start": 36.046,
+      "end": 36.978,
+      "words": [
+        {
+          "index": 22,
+          "text": "Wie",
+          "start": 36.046,
+          "end": 36.158
+        },
+        {
+          "index": 23,
+          "text": "viel",
+          "start": 36.158,
+          "end": 36.307
+        },
+        {
+          "index": 24,
+          "text": "kostet",
+          "start": 36.307,
+          "end": 36.531
+        },
+        {
+          "index": 25,
+          "text": "denn",
+          "start": 36.531,
+          "end": 36.68
+        },
+        {
+          "index": 26,
+          "text": "der",
+          "start": 36.68,
+          "end": 36.791
+        },
+        {
+          "index": 27,
+          "text": "Tisch?",
+          "start": 36.791,
+          "end": 36.978
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Der Tisch kostet, ähm, 1.478 Euro.",
+      "start": 36.978,
+      "end": 38.34,
+      "words": [
+        {
+          "index": 28,
+          "text": "Der",
+          "start": 36.978,
+          "end": 37.089
+        },
+        {
+          "index": 29,
+          "text": "Tisch",
+          "start": 37.089,
+          "end": 37.276
+        },
+        {
+          "index": 30,
+          "text": "kostet,",
+          "start": 37.276,
+          "end": 37.499
+        },
+        {
+          "index": 31,
+          "text": "ähm,",
+          "start": 37.499,
+          "end": 37.611
+        },
+        {
+          "index": 32,
+          "text": "1.478",
+          "start": 37.611,
+          "end": 37.76
+        },
+        {
+          "index": 33,
+          "text": "Euro.",
+          "start": 37.76,
+          "end": 38.34
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Was?",
+      "start": 38.66,
+      "end": 39.36,
+      "words": [
+        {
+          "index": 34,
+          "text": "Was?",
+          "start": 38.66,
+          "end": 39.36
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "1.478 Euro?",
+      "start": 39.36,
+      "end": 43.1,
+      "words": [
+        {
+          "index": 35,
+          "text": "1.478",
+          "start": 39.36,
+          "end": 42.3
+        },
+        {
+          "index": 36,
+          "text": "Euro?",
+          "start": 42.3,
+          "end": 43.1
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Das ist aber sehr teuer.",
+      "start": 43.1,
+      "end": 45.52,
+      "words": [
+        {
+          "index": 37,
+          "text": "Das",
+          "start": 43.1,
+          "end": 44.12
+        },
+        {
+          "index": 38,
+          "text": "ist",
+          "start": 44.12,
+          "end": 44.28
+        },
+        {
+          "index": 39,
+          "text": "aber",
+          "start": 44.28,
+          "end": 44.5
+        },
+        {
+          "index": 40,
+          "text": "sehr",
+          "start": 44.5,
+          "end": 44.8
+        },
+        {
+          "index": 41,
+          "text": "teuer.",
+          "start": 44.8,
+          "end": 45.52
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Finden Sie?",
+      "start": 46.16,
+      "end": 46.98,
+      "words": [
+        {
+          "index": 42,
+          "text": "Finden",
+          "start": 46.16,
+          "end": 46.54
+        },
+        {
+          "index": 43,
+          "text": "Sie?",
+          "start": 46.54,
+          "end": 46.98
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Ja, das ist zu teuer.",
+      "start": 47.4,
+      "end": 49.54,
+      "words": [
+        {
+          "index": 44,
+          "text": "Ja,",
+          "start": 47.4,
+          "end": 48.02
+        },
+        {
+          "index": 45,
+          "text": "das",
+          "start": 48.02,
+          "end": 48.52
+        },
+        {
+          "index": 46,
+          "text": "ist",
+          "start": 48.52,
+          "end": 48.7
+        },
+        {
+          "index": 47,
+          "text": "zu",
+          "start": 48.7,
+          "end": 48.96
+        },
+        {
+          "index": 48,
+          "text": "teuer.",
+          "start": 48.96,
+          "end": 49.54
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Tja.",
+      "start": 50.28,
+      "end": 50.9,
+      "words": [
+        {
+          "index": 49,
+          "text": "Tja.",
+          "start": 50.28,
+          "end": 50.9
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Äh, und die Lampe?",
+      "start": 52.88,
+      "end": 53.82,
+      "words": [
+        {
+          "index": 50,
+          "text": "Äh,",
+          "start": 52.88,
+          "end": 52.92
+        },
+        {
+          "index": 51,
+          "text": "und",
+          "start": 52.92,
+          "end": 53.12
+        },
+        {
+          "index": 52,
+          "text": "die",
+          "start": 53.12,
+          "end": 53.26
+        },
+        {
+          "index": 53,
+          "text": "Lampe?",
+          "start": 53.26,
+          "end": 53.82
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Was kostet die Lampe?",
+      "start": 53.82,
+      "end": 55.88,
+      "words": [
+        {
+          "index": 54,
+          "text": "Was",
+          "start": 53.82,
+          "end": 54.68
+        },
+        {
+          "index": 55,
+          "text": "kostet",
+          "start": 54.68,
+          "end": 55.12
+        },
+        {
+          "index": 56,
+          "text": "die",
+          "start": 55.12,
+          "end": 55.26
+        },
+        {
+          "index": 57,
+          "text": "Lampe?",
+          "start": 55.26,
+          "end": 55.88
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Die Lampe kostet nur einhundertneunzehn Euro.",
+      "start": 56.52,
+      "end": 59.46,
+      "words": [
+        {
+          "index": 58,
+          "text": "Die",
+          "start": 56.52,
+          "end": 56.72
+        },
+        {
+          "index": 59,
+          "text": "Lampe",
+          "start": 56.72,
+          "end": 57.12
+        },
+        {
+          "index": 60,
+          "text": "kostet",
+          "start": 57.12,
+          "end": 57.62
+        },
+        {
+          "index": 61,
+          "text": "nur",
+          "start": 57.62,
+          "end": 57.82
+        },
+        {
+          "index": 62,
+          "text": "einhundertneunzehn",
+          "start": 57.82,
+          "end": 58.84
+        },
+        {
+          "index": 63,
+          "text": "Euro.",
+          "start": 58.84,
+          "end": 59.46
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Das ist sehr günstig.",
+      "start": 59.46,
+      "end": 61.24,
+      "words": [
+        {
+          "index": 64,
+          "text": "Das",
+          "start": 59.46,
+          "end": 60.06
+        },
+        {
+          "index": 65,
+          "text": "ist",
+          "start": 60.06,
+          "end": 60.28
+        },
+        {
+          "index": 66,
+          "text": "sehr",
+          "start": 60.28,
+          "end": 60.52
+        },
+        {
+          "index": 67,
+          "text": "günstig.",
+          "start": 60.52,
+          "end": 61.24
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Ein Sonderangebot.",
+      "start": 61.24,
+      "end": 62.88,
+      "words": [
+        {
+          "index": 68,
+          "text": "Ein",
+          "start": 61.24,
+          "end": 61.78
+        },
+        {
+          "index": 69,
+          "text": "Sonderangebot.",
+          "start": 61.78,
+          "end": 62.88
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "So.",
+      "start": 63.48,
+      "end": 64.24,
+      "words": [
+        {
+          "index": 70,
+          "text": "So.",
+          "start": 63.48,
+          "end": 64.24
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Sie kommt aus Italien.",
+      "start": 64.92,
+      "end": 66.58,
+      "words": [
+        {
+          "index": 71,
+          "text": "Sie",
+          "start": 64.92,
+          "end": 65.08
+        },
+        {
+          "index": 72,
+          "text": "kommt",
+          "start": 65.08,
+          "end": 65.36
+        },
+        {
+          "index": 73,
+          "text": "aus",
+          "start": 65.36,
+          "end": 65.6
+        },
+        {
+          "index": 74,
+          "text": "Italien.",
+          "start": 65.6,
+          "end": 66.58
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Der Designer heisst Enzo Carotti.",
+      "start": 66.58,
+      "end": 69.4,
+      "words": [
+        {
+          "index": 75,
+          "text": "Der",
+          "start": 66.58,
+          "end": 67.14
+        },
+        {
+          "index": 76,
+          "text": "Designer",
+          "start": 67.14,
+          "end": 67.58
+        },
+        {
+          "index": 77,
+          "text": "heisst",
+          "start": 67.58,
+          "end": 68.04
+        },
+        {
+          "index": 78,
+          "text": "Enzo",
+          "start": 68.04,
+          "end": 68.7
+        },
+        {
+          "index": 79,
+          "text": "Carotti.",
+          "start": 68.7,
+          "end": 69.4
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Ach wirklich?",
+      "start": 70.14,
+      "end": 71.6,
+      "words": [
+        {
+          "index": 80,
+          "text": "Ach",
+          "start": 70.14,
+          "end": 70.66
+        },
+        {
+          "index": 81,
+          "text": "wirklich?",
+          "start": 70.66,
+          "end": 71.6
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Vielen Dank.",
+      "start": 71.6,
+      "end": 73.12,
+      "words": [
+        {
+          "index": 82,
+          "text": "Vielen",
+          "start": 71.6,
+          "end": 72.44
+        },
+        {
+          "index": 83,
+          "text": "Dank.",
+          "start": 72.44,
+          "end": 73.12
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Bitte, bitte.",
+      "start": 73.82,
+      "end": 74.62,
+      "words": [
+        {
+          "index": 84,
+          "text": "Bitte,",
+          "start": 73.82,
+          "end": 74.18
+        },
+        {
+          "index": 85,
+          "text": "bitte.",
+          "start": 74.18,
+          "end": 74.62
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Enzo Carotti.",
+      "start": 77.92,
+      "end": 80.02,
+      "words": [
+        {
+          "index": 86,
+          "text": "Enzo",
+          "start": 77.92,
+          "end": 78.66
+        },
+        {
+          "index": 87,
+          "text": "Carotti.",
+          "start": 78.66,
+          "end": 80.02
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Die Lampe ist wirklich sehr schön.",
+      "start": 80.02,
+      "end": 85.48,
+      "words": [
+        {
+          "index": 88,
+          "text": "Die",
+          "start": 80.02,
+          "end": 80.72
+        },
+        {
+          "index": 89,
+          "text": "Lampe",
+          "start": 82.9,
+          "end": 83.42
+        },
+        {
+          "index": 90,
+          "text": "ist",
+          "start": 83.42,
+          "end": 83.76
+        },
+        {
+          "index": 91,
+          "text": "wirklich",
+          "start": 83.76,
+          "end": 84.3
+        },
+        {
+          "index": 92,
+          "text": "sehr",
+          "start": 84.3,
+          "end": 84.7
+        },
+        {
+          "index": 93,
+          "text": "schön.",
+          "start": 84.7,
+          "end": 85.48
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Und nicht teuer.",
+      "start": 85.48,
+      "end": 87.66,
+      "words": [
+        {
+          "index": 94,
+          "text": "Und",
+          "start": 85.48,
+          "end": 86.48
+        },
+        {
+          "index": 95,
+          "text": "nicht",
+          "start": 86.48,
+          "end": 86.8
+        },
+        {
+          "index": 96,
+          "text": "teuer.",
+          "start": 86.8,
+          "end": 87.66
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Du, Arthur!",
+      "start": 87.66,
+      "end": 90.243,
+      "words": [
+        {
+          "index": 97,
+          "text": "Du,",
+          "start": 87.66,
+          "end": 88.36
+        },
+        {
+          "index": 98,
+          "text": "Arthur!",
+          "start": 88.36,
+          "end": 90.243
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "Arthur!",
+      "start": 90.243,
+      "end": 92.127,
+      "words": [
+        {
+          "index": 99,
+          "text": "Arthur!",
+          "start": 90.243,
+          "end": 92.127
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Arthur!",
+      "start": 92.127,
+      "end": 94.01,
+      "words": [
+        {
+          "index": 100,
+          "text": "Arthur!",
+          "start": 92.127,
+          "end": 94.01
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "Ach!",
+      "start": 94.01,
+      "end": 94.951,
+      "words": [
+        {
+          "index": 101,
+          "text": "Ach!",
+          "start": 94.01,
+          "end": 94.951
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "Möbel Stegmann.",
+      "start": 94.951,
+      "end": 99.032,
+      "words": [
+        {
+          "index": 102,
+          "text": "Möbel",
+          "start": 94.951,
+          "end": 96.521
+        },
+        {
+          "index": 103,
+          "text": "Stegmann.",
+          "start": 96.521,
+          "end": 99.032
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "Das Bett, der Tisch, die Lampe, Möbel Stegmann.",
+      "start": 99.032,
+      "end": 107.62,
+      "words": [
+        {
+          "index": 104,
+          "text": "Das",
+          "start": 99.032,
+          "end": 99.973
+        },
+        {
+          "index": 105,
+          "text": "Bett,",
+          "start": 99.973,
+          "end": 101.229
+        },
+        {
+          "index": 106,
+          "text": "der",
+          "start": 101.229,
+          "end": 102.171
+        },
+        {
+          "index": 107,
+          "text": "Tisch,",
+          "start": 102.171,
+          "end": 103.74
+        },
+        {
+          "index": 108,
+          "text": "die",
+          "start": 103.74,
+          "end": 104.28
+        },
+        {
+          "index": 109,
+          "text": "Lampe,",
+          "start": 104.28,
+          "end": 105.18
+        },
+        {
+          "index": 110,
+          "text": "Möbel",
+          "start": 105.18,
+          "end": 106.7
+        },
+        {
+          "index": 111,
+          "text": "Stegmann.",
+          "start": 106.7,
+          "end": 107.62
+        }
+      ]
+    }
+  ]
+}

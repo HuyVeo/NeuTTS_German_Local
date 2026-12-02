@@ -1,0 +1,251 @@
+{
+  "id": "Lektion 7, 8 2",
+  "audio_file": "Lektion 7, 8 2.mp3",
+  "text_file": "Lektion 7, 8 2.txt",
+  "duration": 30.15,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134920.4529045,
+  "raw_text": "Hi, ich bin Justus. Ich liebe die Natur. Ich mache sehr gern Ausflüge. Oft gehe ich spazieren oder fahre Rad. Und natürlich mache ich auch gern mal eine Pause. So wie jetzt.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Hi, ich bin Justus.",
+      "start": 0.0,
+      "end": 7.0,
+      "words": [
+        {
+          "index": 0,
+          "text": "Hi,",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "index": 1,
+          "text": "ich",
+          "start": 5.2,
+          "end": 5.94
+        },
+        {
+          "index": 2,
+          "text": "bin",
+          "start": 5.94,
+          "end": 6.12
+        },
+        {
+          "index": 3,
+          "text": "Justus.",
+          "start": 6.12,
+          "end": 7.0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich liebe die Natur.",
+      "start": 7.0,
+      "end": 9.08,
+      "words": [
+        {
+          "index": 4,
+          "text": "Ich",
+          "start": 7.0,
+          "end": 7.72
+        },
+        {
+          "index": 5,
+          "text": "liebe",
+          "start": 7.72,
+          "end": 8.14
+        },
+        {
+          "index": 6,
+          "text": "die",
+          "start": 8.14,
+          "end": 8.32
+        },
+        {
+          "index": 7,
+          "text": "Natur.",
+          "start": 8.32,
+          "end": 9.08
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Ich mache sehr gern Ausflüge.",
+      "start": 9.08,
+      "end": 12.72,
+      "words": [
+        {
+          "index": 8,
+          "text": "Ich",
+          "start": 9.08,
+          "end": 10.12
+        },
+        {
+          "index": 9,
+          "text": "mache",
+          "start": 10.12,
+          "end": 10.38
+        },
+        {
+          "index": 10,
+          "text": "sehr",
+          "start": 10.38,
+          "end": 10.68
+        },
+        {
+          "index": 11,
+          "text": "gern",
+          "start": 10.68,
+          "end": 11.04
+        },
+        {
+          "index": 12,
+          "text": "Ausflüge.",
+          "start": 11.04,
+          "end": 12.72
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Oft gehe ich spazieren oder fahre Rad.",
+      "start": 12.72,
+      "end": 16.74,
+      "words": [
+        {
+          "index": 13,
+          "text": "Oft",
+          "start": 12.72,
+          "end": 13.62
+        },
+        {
+          "index": 14,
+          "text": "gehe",
+          "start": 13.62,
+          "end": 13.88
+        },
+        {
+          "index": 15,
+          "text": "ich",
+          "start": 13.88,
+          "end": 14.0
+        },
+        {
+          "index": 16,
+          "text": "spazieren",
+          "start": 14.0,
+          "end": 14.64
+        },
+        {
+          "index": 17,
+          "text": "oder",
+          "start": 14.64,
+          "end": 15.5
+        },
+        {
+          "index": 18,
+          "text": "fahre",
+          "start": 15.5,
+          "end": 16.06
+        },
+        {
+          "index": 19,
+          "text": "Rad.",
+          "start": 16.06,
+          "end": 16.74
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Und natürlich mache ich auch gern mal eine Pause.",
+      "start": 16.74,
+      "end": 20.86,
+      "words": [
+        {
+          "index": 20,
+          "text": "Und",
+          "start": 16.74,
+          "end": 18.22
+        },
+        {
+          "index": 21,
+          "text": "natürlich",
+          "start": 18.22,
+          "end": 18.68
+        },
+        {
+          "index": 22,
+          "text": "mache",
+          "start": 18.68,
+          "end": 19.04
+        },
+        {
+          "index": 23,
+          "text": "ich",
+          "start": 19.04,
+          "end": 19.16
+        },
+        {
+          "index": 24,
+          "text": "auch",
+          "start": 19.16,
+          "end": 19.32
+        },
+        {
+          "index": 25,
+          "text": "gern",
+          "start": 19.32,
+          "end": 19.54
+        },
+        {
+          "index": 26,
+          "text": "mal",
+          "start": 19.54,
+          "end": 19.84
+        },
+        {
+          "index": 27,
+          "text": "eine",
+          "start": 19.84,
+          "end": 20.16
+        },
+        {
+          "index": 28,
+          "text": "Pause.",
+          "start": 20.16,
+          "end": 20.86
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "So wie jetzt.",
+      "start": 20.9,
+      "end": 25.14,
+      "words": [
+        {
+          "index": 29,
+          "text": "So",
+          "start": 20.9,
+          "end": 21.6
+        },
+        {
+          "index": 30,
+          "text": "wie",
+          "start": 24.34,
+          "end": 24.56
+        },
+        {
+          "index": 31,
+          "text": "jetzt.",
+          "start": 24.56,
+          "end": 25.14
+        }
+      ]
+    }
+  ]
+}

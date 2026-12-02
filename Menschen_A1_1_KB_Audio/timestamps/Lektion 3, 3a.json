@@ -1,0 +1,421 @@
+{
+  "id": "Lektion 3, 3a",
+  "audio_file": "Lektion 3, 3a.mp3",
+  "text_file": "Lektion 3, 3a.txt",
+  "duration": 39.05,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134891.3137698,
+  "raw_text": "Aufgabe 3a Elvira, wer ist das? Ist das deine Frau? Nein, das ist meine Mutter. Deine Mutter? Das ist nicht deine Mutter. Doch. Sie ist nicht sehr alt, hm? Doch, sie ist 74. Ach, Herbert, ist das deine Frau? Elvira, bitte. Bist du verheiratet? Nein, Elvira, ich bin nicht verheiratet. Nein?",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 3a Elvira, wer ist das?",
+      "start": 0.0,
+      "end": 4.719,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.32
+        },
+        {
+          "index": 1,
+          "text": "3a",
+          "start": 1.32,
+          "end": 2.2
+        },
+        {
+          "index": 2,
+          "text": "Elvira,",
+          "start": 2.2,
+          "end": 3.208
+        },
+        {
+          "index": 3,
+          "text": "wer",
+          "start": 3.208,
+          "end": 3.711
+        },
+        {
+          "index": 4,
+          "text": "ist",
+          "start": 3.711,
+          "end": 4.215
+        },
+        {
+          "index": 5,
+          "text": "das?",
+          "start": 4.215,
+          "end": 4.719
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ist das deine Frau?",
+      "start": 4.719,
+      "end": 7.238,
+      "words": [
+        {
+          "index": 6,
+          "text": "Ist",
+          "start": 4.719,
+          "end": 5.223
+        },
+        {
+          "index": 7,
+          "text": "das",
+          "start": 5.223,
+          "end": 5.726
+        },
+        {
+          "index": 8,
+          "text": "deine",
+          "start": 5.726,
+          "end": 6.566
+        },
+        {
+          "index": 9,
+          "text": "Frau?",
+          "start": 6.566,
+          "end": 7.238
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Nein, das ist meine Mutter.",
+      "start": 7.238,
+      "end": 10.764,
+      "words": [
+        {
+          "index": 10,
+          "text": "Nein,",
+          "start": 7.238,
+          "end": 7.909
+        },
+        {
+          "index": 11,
+          "text": "das",
+          "start": 7.909,
+          "end": 8.413
+        },
+        {
+          "index": 12,
+          "text": "ist",
+          "start": 8.413,
+          "end": 8.917
+        },
+        {
+          "index": 13,
+          "text": "meine",
+          "start": 8.917,
+          "end": 9.757
+        },
+        {
+          "index": 14,
+          "text": "Mutter.",
+          "start": 9.757,
+          "end": 10.764
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Deine Mutter?",
+      "start": 10.764,
+      "end": 12.611,
+      "words": [
+        {
+          "index": 15,
+          "text": "Deine",
+          "start": 10.764,
+          "end": 11.604
+        },
+        {
+          "index": 16,
+          "text": "Mutter?",
+          "start": 11.604,
+          "end": 12.611
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Das ist nicht deine Mutter.",
+      "start": 12.611,
+      "end": 16.306,
+      "words": [
+        {
+          "index": 17,
+          "text": "Das",
+          "start": 12.611,
+          "end": 13.115
+        },
+        {
+          "index": 18,
+          "text": "ist",
+          "start": 13.115,
+          "end": 13.619
+        },
+        {
+          "index": 19,
+          "text": "nicht",
+          "start": 13.619,
+          "end": 14.458
+        },
+        {
+          "index": 20,
+          "text": "deine",
+          "start": 14.458,
+          "end": 15.298
+        },
+        {
+          "index": 21,
+          "text": "Mutter.",
+          "start": 15.298,
+          "end": 16.306
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Doch.",
+      "start": 16.306,
+      "end": 16.977,
+      "words": [
+        {
+          "index": 22,
+          "text": "Doch.",
+          "start": 16.306,
+          "end": 16.977
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Sie ist nicht sehr alt, hm?",
+      "start": 16.977,
+      "end": 20.96,
+      "words": [
+        {
+          "index": 23,
+          "text": "Sie",
+          "start": 16.977,
+          "end": 17.481
+        },
+        {
+          "index": 24,
+          "text": "ist",
+          "start": 17.481,
+          "end": 17.985
+        },
+        {
+          "index": 25,
+          "text": "nicht",
+          "start": 17.985,
+          "end": 18.825
+        },
+        {
+          "index": 26,
+          "text": "sehr",
+          "start": 18.825,
+          "end": 19.496
+        },
+        {
+          "index": 27,
+          "text": "alt,",
+          "start": 19.496,
+          "end": 20.0
+        },
+        {
+          "index": 28,
+          "text": "hm?",
+          "start": 20.0,
+          "end": 20.96
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Doch, sie ist 74.",
+      "start": 20.96,
+      "end": 23.58,
+      "words": [
+        {
+          "index": 29,
+          "text": "Doch,",
+          "start": 20.96,
+          "end": 22.0
+        },
+        {
+          "index": 30,
+          "text": "sie",
+          "start": 22.0,
+          "end": 22.12
+        },
+        {
+          "index": 31,
+          "text": "ist",
+          "start": 22.12,
+          "end": 22.38
+        },
+        {
+          "index": 32,
+          "text": "74.",
+          "start": 22.38,
+          "end": 23.58
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ach, Herbert, ist das deine Frau?",
+      "start": 23.58,
+      "end": 27.54,
+      "words": [
+        {
+          "index": 33,
+          "text": "Ach,",
+          "start": 23.58,
+          "end": 24.3
+        },
+        {
+          "index": 34,
+          "text": "Herbert,",
+          "start": 24.3,
+          "end": 25.44
+        },
+        {
+          "index": 35,
+          "text": "ist",
+          "start": 25.44,
+          "end": 26.26
+        },
+        {
+          "index": 36,
+          "text": "das",
+          "start": 26.26,
+          "end": 26.52
+        },
+        {
+          "index": 37,
+          "text": "deine",
+          "start": 26.52,
+          "end": 26.84
+        },
+        {
+          "index": 38,
+          "text": "Frau?",
+          "start": 26.84,
+          "end": 27.54
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Elvira, bitte.",
+      "start": 27.86,
+      "end": 29.72,
+      "words": [
+        {
+          "index": 39,
+          "text": "Elvira,",
+          "start": 27.86,
+          "end": 28.86
+        },
+        {
+          "index": 40,
+          "text": "bitte.",
+          "start": 28.86,
+          "end": 29.72
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Bist du verheiratet?",
+      "start": 29.72,
+      "end": 31.96,
+      "words": [
+        {
+          "index": 41,
+          "text": "Bist",
+          "start": 29.72,
+          "end": 30.66
+        },
+        {
+          "index": 42,
+          "text": "du",
+          "start": 30.66,
+          "end": 30.84
+        },
+        {
+          "index": 43,
+          "text": "verheiratet?",
+          "start": 30.84,
+          "end": 31.96
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Nein, Elvira, ich bin nicht verheiratet.",
+      "start": 31.96,
+      "end": 35.28,
+      "words": [
+        {
+          "index": 44,
+          "text": "Nein,",
+          "start": 31.96,
+          "end": 32.82
+        },
+        {
+          "index": 45,
+          "text": "Elvira,",
+          "start": 32.82,
+          "end": 33.52
+        },
+        {
+          "index": 46,
+          "text": "ich",
+          "start": 33.52,
+          "end": 33.84
+        },
+        {
+          "index": 47,
+          "text": "bin",
+          "start": 33.84,
+          "end": 34.04
+        },
+        {
+          "index": 48,
+          "text": "nicht",
+          "start": 34.04,
+          "end": 34.26
+        },
+        {
+          "index": 49,
+          "text": "verheiratet.",
+          "start": 34.26,
+          "end": 35.28
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Nein?",
+      "start": 35.28,
+      "end": 36.2,
+      "words": [
+        {
+          "index": 50,
+          "text": "Nein?",
+          "start": 35.28,
+          "end": 36.2
+        }
+      ]
+    }
+  ]
+}

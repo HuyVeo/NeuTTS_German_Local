@@ -1,0 +1,877 @@
+{
+  "id": "Lektion 12, 4a",
+  "audio_file": "Lektion 12, 4a.mp3",
+  "text_file": "Lektion 12, 4a.txt",
+  "duration": 63.9,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134879.783812,
+  "raw_text": "Du heisst? Ich heisse Henry. Und du kommst aus? Aus Australien, aus Sydney. Aber du lebst hier? Ja, ich bin vor drei Monaten nach Hamburg gekommen. Ich studiere hier. Warst du vorher schon mal in Deutschland? Ja, einmal. Letztes Jahr im September bin ich mit ein paar Freunden nach München geflogen. Ah, zum Oktoberfest. Genau. Und, hat's Spaß gemacht? Ja, total. Ich habe tausend nette Leute getroffen. Wir haben Bier getrunken und gesungen und auf dem Tisch getanzt. Dann gehst du dieses Jahr sicher wieder zum Oktoberfest, oder? Na klar! Aber dieses Mal ist es nicht so teuer. Von Hamburg nach München kann ich ja mit dem Zug fahren. Na dann, viel Spass, Henry. Danke!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Du heisst?",
+      "start": 0.0,
+      "end": 0.086,
+      "words": [
+        {
+          "index": 0,
+          "text": "Du",
+          "start": 0.0,
+          "end": 0.04
+        },
+        {
+          "index": 1,
+          "text": "heisst?",
+          "start": 0.021,
+          "end": 0.086
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich heisse Henry.",
+      "start": 0.086,
+      "end": 0.236,
+      "words": [
+        {
+          "index": 2,
+          "text": "Ich",
+          "start": 0.086,
+          "end": 0.126
+        },
+        {
+          "index": 3,
+          "text": "heisse",
+          "start": 0.118,
+          "end": 0.182
+        },
+        {
+          "index": 4,
+          "text": "Henry.",
+          "start": 0.182,
+          "end": 0.236
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Und du kommst aus?",
+      "start": 0.236,
+      "end": 0.394,
+      "words": [
+        {
+          "index": 5,
+          "text": "Und",
+          "start": 0.236,
+          "end": 0.276
+        },
+        {
+          "index": 6,
+          "text": "du",
+          "start": 0.268,
+          "end": 0.308
+        },
+        {
+          "index": 7,
+          "text": "kommst",
+          "start": 0.289,
+          "end": 0.354
+        },
+        {
+          "index": 8,
+          "text": "aus?",
+          "start": 0.354,
+          "end": 0.394
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Aus Australien, aus Sydney.",
+      "start": 0.386,
+      "end": 0.621,
+      "words": [
+        {
+          "index": 9,
+          "text": "Aus",
+          "start": 0.386,
+          "end": 0.426
+        },
+        {
+          "index": 10,
+          "text": "Australien,",
+          "start": 0.418,
+          "end": 0.525
+        },
+        {
+          "index": 11,
+          "text": "aus",
+          "start": 0.525,
+          "end": 0.565
+        },
+        {
+          "index": 12,
+          "text": "Sydney.",
+          "start": 0.557,
+          "end": 0.621
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Aber du lebst hier?",
+      "start": 0.621,
+      "end": 0.782,
+      "words": [
+        {
+          "index": 13,
+          "text": "Aber",
+          "start": 0.621,
+          "end": 0.664
+        },
+        {
+          "index": 14,
+          "text": "du",
+          "start": 0.664,
+          "end": 0.704
+        },
+        {
+          "index": 15,
+          "text": "lebst",
+          "start": 0.686,
+          "end": 0.739
+        },
+        {
+          "index": 16,
+          "text": "hier?",
+          "start": 0.739,
+          "end": 0.782
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Ja, ich bin vor drei Monaten nach Hamburg gekommen.",
+      "start": 0.782,
+      "end": 1.221,
+      "words": [
+        {
+          "index": 17,
+          "text": "Ja,",
+          "start": 0.782,
+          "end": 0.822
+        },
+        {
+          "index": 18,
+          "text": "ich",
+          "start": 0.804,
+          "end": 0.844
+        },
+        {
+          "index": 19,
+          "text": "bin",
+          "start": 0.836,
+          "end": 0.876
+        },
+        {
+          "index": 20,
+          "text": "vor",
+          "start": 0.868,
+          "end": 0.908
+        },
+        {
+          "index": 21,
+          "text": "drei",
+          "start": 0.9,
+          "end": 0.943
+        },
+        {
+          "index": 22,
+          "text": "Monaten",
+          "start": 0.943,
+          "end": 1.018
+        },
+        {
+          "index": 23,
+          "text": "nach",
+          "start": 1.018,
+          "end": 1.061
+        },
+        {
+          "index": 24,
+          "text": "Hamburg",
+          "start": 1.061,
+          "end": 1.136
+        },
+        {
+          "index": 25,
+          "text": "gekommen.",
+          "start": 1.136,
+          "end": 1.221
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ich studiere hier.",
+      "start": 1.221,
+      "end": 1.382,
+      "words": [
+        {
+          "index": 26,
+          "text": "Ich",
+          "start": 1.221,
+          "end": 1.261
+        },
+        {
+          "index": 27,
+          "text": "studiere",
+          "start": 1.254,
+          "end": 1.339
+        },
+        {
+          "index": 28,
+          "text": "hier.",
+          "start": 1.339,
+          "end": 1.382
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Warst du vorher schon mal in Deutschland?",
+      "start": 1.382,
+      "end": 1.746,
+      "words": [
+        {
+          "index": 29,
+          "text": "Warst",
+          "start": 1.382,
+          "end": 1.436
+        },
+        {
+          "index": 30,
+          "text": "du",
+          "start": 1.436,
+          "end": 1.476
+        },
+        {
+          "index": 31,
+          "text": "vorher",
+          "start": 1.457,
+          "end": 1.521
+        },
+        {
+          "index": 32,
+          "text": "schon",
+          "start": 1.521,
+          "end": 1.575
+        },
+        {
+          "index": 33,
+          "text": "mal",
+          "start": 1.575,
+          "end": 1.615
+        },
+        {
+          "index": 34,
+          "text": "in",
+          "start": 1.607,
+          "end": 1.647
+        },
+        {
+          "index": 35,
+          "text": "Deutschland?",
+          "start": 1.629,
+          "end": 1.746
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ja, einmal.",
+      "start": 1.746,
+      "end": 1.832,
+      "words": [
+        {
+          "index": 36,
+          "text": "Ja,",
+          "start": 1.746,
+          "end": 1.786
+        },
+        {
+          "index": 37,
+          "text": "einmal.",
+          "start": 1.768,
+          "end": 1.832
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Letztes Jahr im September bin ich mit ein paar Freunden nach München geflogen.",
+      "start": 1.832,
+      "end": 2.529,
+      "words": [
+        {
+          "index": 38,
+          "text": "Letztes",
+          "start": 1.832,
+          "end": 1.907
+        },
+        {
+          "index": 39,
+          "text": "Jahr",
+          "start": 1.907,
+          "end": 1.95
+        },
+        {
+          "index": 40,
+          "text": "im",
+          "start": 1.95,
+          "end": 1.99
+        },
+        {
+          "index": 41,
+          "text": "September",
+          "start": 1.971,
+          "end": 2.068
+        },
+        {
+          "index": 42,
+          "text": "bin",
+          "start": 2.068,
+          "end": 2.108
+        },
+        {
+          "index": 43,
+          "text": "ich",
+          "start": 2.1,
+          "end": 2.14
+        },
+        {
+          "index": 44,
+          "text": "mit",
+          "start": 2.132,
+          "end": 2.172
+        },
+        {
+          "index": 45,
+          "text": "ein",
+          "start": 2.164,
+          "end": 2.204
+        },
+        {
+          "index": 46,
+          "text": "paar",
+          "start": 2.196,
+          "end": 2.239
+        },
+        {
+          "index": 47,
+          "text": "Freunden",
+          "start": 2.239,
+          "end": 2.325
+        },
+        {
+          "index": 48,
+          "text": "nach",
+          "start": 2.325,
+          "end": 2.368
+        },
+        {
+          "index": 49,
+          "text": "München",
+          "start": 2.368,
+          "end": 2.443
+        },
+        {
+          "index": 50,
+          "text": "geflogen.",
+          "start": 2.443,
+          "end": 2.529
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Ah, zum Oktoberfest.",
+      "start": 2.529,
+      "end": 2.7,
+      "words": [
+        {
+          "index": 51,
+          "text": "Ah,",
+          "start": 2.529,
+          "end": 2.569
+        },
+        {
+          "index": 52,
+          "text": "zum",
+          "start": 2.55,
+          "end": 2.59
+        },
+        {
+          "index": 53,
+          "text": "Oktoberfest.",
+          "start": 2.582,
+          "end": 2.7
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Genau.",
+      "start": 33.76,
+      "end": 34.44,
+      "words": [
+        {
+          "index": 54,
+          "text": "Genau.",
+          "start": 33.76,
+          "end": 34.44
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Und, hat's Spaß gemacht?",
+      "start": 35.0,
+      "end": 36.88,
+      "words": [
+        {
+          "index": 55,
+          "text": "Und,",
+          "start": 35.0,
+          "end": 35.62
+        },
+        {
+          "index": 56,
+          "text": "hat's",
+          "start": 35.62,
+          "end": 35.96
+        },
+        {
+          "index": 57,
+          "text": "Spaß",
+          "start": 35.96,
+          "end": 36.24
+        },
+        {
+          "index": 58,
+          "text": "gemacht?",
+          "start": 36.24,
+          "end": 36.88
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Ja, total.",
+      "start": 37.18,
+      "end": 38.5,
+      "words": [
+        {
+          "index": 59,
+          "text": "Ja,",
+          "start": 37.18,
+          "end": 37.68
+        },
+        {
+          "index": 60,
+          "text": "total.",
+          "start": 37.68,
+          "end": 38.5
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Ich habe tausend nette Leute getroffen.",
+      "start": 38.5,
+      "end": 41.1,
+      "words": [
+        {
+          "index": 61,
+          "text": "Ich",
+          "start": 38.5,
+          "end": 38.98
+        },
+        {
+          "index": 62,
+          "text": "habe",
+          "start": 38.98,
+          "end": 39.22
+        },
+        {
+          "index": 63,
+          "text": "tausend",
+          "start": 39.22,
+          "end": 39.76
+        },
+        {
+          "index": 64,
+          "text": "nette",
+          "start": 39.76,
+          "end": 40.08
+        },
+        {
+          "index": 65,
+          "text": "Leute",
+          "start": 40.08,
+          "end": 40.34
+        },
+        {
+          "index": 66,
+          "text": "getroffen.",
+          "start": 40.34,
+          "end": 41.1
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Wir haben Bier getrunken und gesungen und auf dem Tisch getanzt.",
+      "start": 41.1,
+      "end": 45.0,
+      "words": [
+        {
+          "index": 67,
+          "text": "Wir",
+          "start": 41.1,
+          "end": 41.52
+        },
+        {
+          "index": 68,
+          "text": "haben",
+          "start": 41.52,
+          "end": 41.74
+        },
+        {
+          "index": 69,
+          "text": "Bier",
+          "start": 41.74,
+          "end": 42.1
+        },
+        {
+          "index": 70,
+          "text": "getrunken",
+          "start": 42.1,
+          "end": 42.72
+        },
+        {
+          "index": 71,
+          "text": "und",
+          "start": 42.72,
+          "end": 42.96
+        },
+        {
+          "index": 72,
+          "text": "gesungen",
+          "start": 42.96,
+          "end": 43.42
+        },
+        {
+          "index": 73,
+          "text": "und",
+          "start": 43.42,
+          "end": 43.72
+        },
+        {
+          "index": 74,
+          "text": "auf",
+          "start": 43.72,
+          "end": 43.9
+        },
+        {
+          "index": 75,
+          "text": "dem",
+          "start": 43.9,
+          "end": 44.06
+        },
+        {
+          "index": 76,
+          "text": "Tisch",
+          "start": 44.06,
+          "end": 44.28
+        },
+        {
+          "index": 77,
+          "text": "getanzt.",
+          "start": 44.28,
+          "end": 45.0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Dann gehst du dieses Jahr sicher wieder zum Oktoberfest, oder?",
+      "start": 45.3,
+      "end": 48.66,
+      "words": [
+        {
+          "index": 78,
+          "text": "Dann",
+          "start": 45.3,
+          "end": 45.46
+        },
+        {
+          "index": 79,
+          "text": "gehst",
+          "start": 45.46,
+          "end": 45.78
+        },
+        {
+          "index": 80,
+          "text": "du",
+          "start": 45.78,
+          "end": 45.88
+        },
+        {
+          "index": 81,
+          "text": "dieses",
+          "start": 45.88,
+          "end": 46.2
+        },
+        {
+          "index": 82,
+          "text": "Jahr",
+          "start": 46.2,
+          "end": 46.48
+        },
+        {
+          "index": 83,
+          "text": "sicher",
+          "start": 46.48,
+          "end": 46.74
+        },
+        {
+          "index": 84,
+          "text": "wieder",
+          "start": 46.74,
+          "end": 47.06
+        },
+        {
+          "index": 85,
+          "text": "zum",
+          "start": 47.06,
+          "end": 47.34
+        },
+        {
+          "index": 86,
+          "text": "Oktoberfest,",
+          "start": 47.34,
+          "end": 48.32
+        },
+        {
+          "index": 87,
+          "text": "oder?",
+          "start": 48.32,
+          "end": 48.66
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Na klar!",
+      "start": 49.12,
+      "end": 49.96,
+      "words": [
+        {
+          "index": 88,
+          "text": "Na",
+          "start": 49.12,
+          "end": 49.28
+        },
+        {
+          "index": 89,
+          "text": "klar!",
+          "start": 49.28,
+          "end": 49.96
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Aber dieses Mal ist es nicht so teuer.",
+      "start": 49.96,
+      "end": 52.64,
+      "words": [
+        {
+          "index": 90,
+          "text": "Aber",
+          "start": 49.96,
+          "end": 50.76
+        },
+        {
+          "index": 91,
+          "text": "dieses",
+          "start": 50.76,
+          "end": 51.08
+        },
+        {
+          "index": 92,
+          "text": "Mal",
+          "start": 51.08,
+          "end": 51.34
+        },
+        {
+          "index": 93,
+          "text": "ist",
+          "start": 51.34,
+          "end": 51.56
+        },
+        {
+          "index": 94,
+          "text": "es",
+          "start": 51.56,
+          "end": 51.68
+        },
+        {
+          "index": 95,
+          "text": "nicht",
+          "start": 51.68,
+          "end": 51.86
+        },
+        {
+          "index": 96,
+          "text": "so",
+          "start": 51.86,
+          "end": 52.04
+        },
+        {
+          "index": 97,
+          "text": "teuer.",
+          "start": 52.04,
+          "end": 52.64
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Von Hamburg nach München kann ich ja mit dem Zug fahren.",
+      "start": 52.64,
+      "end": 55.88,
+      "words": [
+        {
+          "index": 98,
+          "text": "Von",
+          "start": 52.64,
+          "end": 53.18
+        },
+        {
+          "index": 99,
+          "text": "Hamburg",
+          "start": 53.18,
+          "end": 53.58
+        },
+        {
+          "index": 100,
+          "text": "nach",
+          "start": 53.58,
+          "end": 53.8
+        },
+        {
+          "index": 101,
+          "text": "München",
+          "start": 53.8,
+          "end": 54.2
+        },
+        {
+          "index": 102,
+          "text": "kann",
+          "start": 54.2,
+          "end": 54.44
+        },
+        {
+          "index": 103,
+          "text": "ich",
+          "start": 54.44,
+          "end": 54.6
+        },
+        {
+          "index": 104,
+          "text": "ja",
+          "start": 54.6,
+          "end": 54.7
+        },
+        {
+          "index": 105,
+          "text": "mit",
+          "start": 54.7,
+          "end": 54.84
+        },
+        {
+          "index": 106,
+          "text": "dem",
+          "start": 54.84,
+          "end": 55.0
+        },
+        {
+          "index": 107,
+          "text": "Zug",
+          "start": 55.0,
+          "end": 55.28
+        },
+        {
+          "index": 108,
+          "text": "fahren.",
+          "start": 55.28,
+          "end": 55.88
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Na dann, viel Spass, Henry.",
+      "start": 56.22,
+      "end": 58.5,
+      "words": [
+        {
+          "index": 109,
+          "text": "Na",
+          "start": 56.22,
+          "end": 56.44
+        },
+        {
+          "index": 110,
+          "text": "dann,",
+          "start": 56.44,
+          "end": 56.98
+        },
+        {
+          "index": 111,
+          "text": "viel",
+          "start": 56.98,
+          "end": 57.44
+        },
+        {
+          "index": 112,
+          "text": "Spass,",
+          "start": 57.44,
+          "end": 57.96
+        },
+        {
+          "index": 113,
+          "text": "Henry.",
+          "start": 57.96,
+          "end": 58.5
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Danke!",
+      "start": 58.9,
+      "end": 59.44,
+      "words": [
+        {
+          "index": 114,
+          "text": "Danke!",
+          "start": 58.9,
+          "end": 59.44
+        }
+      ]
+    }
+  ]
+}

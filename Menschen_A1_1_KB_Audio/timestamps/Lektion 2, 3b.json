@@ -1,0 +1,487 @@
+{
+  "id": "Lektion 2, 3b",
+  "audio_file": "Lektion 2, 3b.mp3",
+  "text_file": "Lektion 2, 3b.txt",
+  "duration": 48.48,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134883.5725493,
+  "raw_text": "Test, Test, so, bitte. Hallo, mein Name ist Markus Beuerlein. Ich heisse Barbara Meinhardt. Meinhardt Beuerlein. Wie bitte? Barbara Meinhardt Beuerlein. Sie Meinhardt-Bäuerlein. Wir sind verheiratet. Wir leben nicht zusammen. Wir sind nicht geschieden. Und wir haben zwei Kinder. Wir leben getrennt. Die Kinder und ich, wir leben in Köln. Er wohnt in Bonn. Aha, danke. Vielen Dank.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Test, Test, so, bitte.",
+      "start": 7.36,
+      "end": 11.8,
+      "words": [
+        {
+          "index": 0,
+          "text": "Test,",
+          "start": 7.36,
+          "end": 8.1
+        },
+        {
+          "index": 1,
+          "text": "Test,",
+          "start": 8.1,
+          "end": 9.46
+        },
+        {
+          "index": 2,
+          "text": "so,",
+          "start": 9.46,
+          "end": 11.14
+        },
+        {
+          "index": 3,
+          "text": "bitte.",
+          "start": 11.14,
+          "end": 11.8
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Hallo, mein Name ist Markus Beuerlein.",
+      "start": 12.46,
+      "end": 16.16,
+      "words": [
+        {
+          "index": 4,
+          "text": "Hallo,",
+          "start": 12.46,
+          "end": 13.42
+        },
+        {
+          "index": 5,
+          "text": "mein",
+          "start": 13.42,
+          "end": 14.48
+        },
+        {
+          "index": 6,
+          "text": "Name",
+          "start": 14.48,
+          "end": 14.76
+        },
+        {
+          "index": 7,
+          "text": "ist",
+          "start": 14.76,
+          "end": 15.02
+        },
+        {
+          "index": 8,
+          "text": "Markus",
+          "start": 15.02,
+          "end": 15.46
+        },
+        {
+          "index": 9,
+          "text": "Beuerlein.",
+          "start": 15.46,
+          "end": 16.16
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Ich heisse Barbara Meinhardt.",
+      "start": 16.54,
+      "end": 18.74,
+      "words": [
+        {
+          "index": 10,
+          "text": "Ich",
+          "start": 16.54,
+          "end": 16.82
+        },
+        {
+          "index": 11,
+          "text": "heisse",
+          "start": 16.82,
+          "end": 17.22
+        },
+        {
+          "index": 12,
+          "text": "Barbara",
+          "start": 17.22,
+          "end": 17.74
+        },
+        {
+          "index": 13,
+          "text": "Meinhardt.",
+          "start": 17.74,
+          "end": 18.74
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Meinhardt Beuerlein.",
+      "start": 19.46,
+      "end": 21.02,
+      "words": [
+        {
+          "index": 14,
+          "text": "Meinhardt",
+          "start": 19.46,
+          "end": 20.32
+        },
+        {
+          "index": 15,
+          "text": "Beuerlein.",
+          "start": 20.32,
+          "end": 21.02
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Wie bitte?",
+      "start": 21.28,
+      "end": 21.86,
+      "words": [
+        {
+          "index": 16,
+          "text": "Wie",
+          "start": 21.28,
+          "end": 21.42
+        },
+        {
+          "index": 17,
+          "text": "bitte?",
+          "start": 21.42,
+          "end": 21.86
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Barbara Meinhardt Beuerlein.",
+      "start": 22.26,
+      "end": 24.26,
+      "words": [
+        {
+          "index": 18,
+          "text": "Barbara",
+          "start": 22.26,
+          "end": 22.64
+        },
+        {
+          "index": 19,
+          "text": "Meinhardt",
+          "start": 22.64,
+          "end": 23.42
+        },
+        {
+          "index": 20,
+          "text": "Beuerlein.",
+          "start": 23.42,
+          "end": 24.26
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Sie Meinhardt-Bäuerlein.",
+      "start": 24.26,
+      "end": 26.92,
+      "words": [
+        {
+          "index": 21,
+          "text": "Sie",
+          "start": 24.26,
+          "end": 24.84
+        },
+        {
+          "index": 22,
+          "text": "Meinhardt-Bäuerlein.",
+          "start": 24.84,
+          "end": 26.92
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Wir sind verheiratet.",
+      "start": 26.92,
+      "end": 28.4,
+      "words": [
+        {
+          "index": 23,
+          "text": "Wir",
+          "start": 26.92,
+          "end": 27.44
+        },
+        {
+          "index": 24,
+          "text": "sind",
+          "start": 27.44,
+          "end": 27.62
+        },
+        {
+          "index": 25,
+          "text": "verheiratet.",
+          "start": 27.62,
+          "end": 28.4
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Wir leben nicht zusammen.",
+      "start": 28.78,
+      "end": 30.74,
+      "words": [
+        {
+          "index": 26,
+          "text": "Wir",
+          "start": 28.78,
+          "end": 29.02
+        },
+        {
+          "index": 27,
+          "text": "leben",
+          "start": 29.02,
+          "end": 29.4
+        },
+        {
+          "index": 28,
+          "text": "nicht",
+          "start": 29.4,
+          "end": 29.76
+        },
+        {
+          "index": 29,
+          "text": "zusammen.",
+          "start": 29.76,
+          "end": 30.74
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Wir sind nicht geschieden.",
+      "start": 30.74,
+      "end": 32.6,
+      "words": [
+        {
+          "index": 30,
+          "text": "Wir",
+          "start": 30.74,
+          "end": 31.3
+        },
+        {
+          "index": 31,
+          "text": "sind",
+          "start": 31.3,
+          "end": 31.5
+        },
+        {
+          "index": 32,
+          "text": "nicht",
+          "start": 31.5,
+          "end": 31.82
+        },
+        {
+          "index": 33,
+          "text": "geschieden.",
+          "start": 31.82,
+          "end": 32.6
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Und wir haben zwei Kinder.",
+      "start": 32.6,
+      "end": 34.74,
+      "words": [
+        {
+          "index": 34,
+          "text": "Und",
+          "start": 32.6,
+          "end": 33.1
+        },
+        {
+          "index": 35,
+          "text": "wir",
+          "start": 33.1,
+          "end": 33.54
+        },
+        {
+          "index": 36,
+          "text": "haben",
+          "start": 33.54,
+          "end": 33.82
+        },
+        {
+          "index": 37,
+          "text": "zwei",
+          "start": 33.82,
+          "end": 34.08
+        },
+        {
+          "index": 38,
+          "text": "Kinder.",
+          "start": 34.08,
+          "end": 34.74
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Wir leben getrennt.",
+      "start": 35.1,
+      "end": 36.98,
+      "words": [
+        {
+          "index": 39,
+          "text": "Wir",
+          "start": 35.1,
+          "end": 35.34
+        },
+        {
+          "index": 40,
+          "text": "leben",
+          "start": 35.34,
+          "end": 35.74
+        },
+        {
+          "index": 41,
+          "text": "getrennt.",
+          "start": 35.74,
+          "end": 36.98
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Die Kinder und ich, wir leben in Köln.",
+      "start": 36.98,
+      "end": 40.0,
+      "words": [
+        {
+          "index": 42,
+          "text": "Die",
+          "start": 36.98,
+          "end": 37.6
+        },
+        {
+          "index": 43,
+          "text": "Kinder",
+          "start": 37.6,
+          "end": 37.92
+        },
+        {
+          "index": 44,
+          "text": "und",
+          "start": 37.92,
+          "end": 38.12
+        },
+        {
+          "index": 45,
+          "text": "ich,",
+          "start": 38.12,
+          "end": 38.62
+        },
+        {
+          "index": 46,
+          "text": "wir",
+          "start": 38.62,
+          "end": 38.98
+        },
+        {
+          "index": 47,
+          "text": "leben",
+          "start": 38.98,
+          "end": 39.18
+        },
+        {
+          "index": 48,
+          "text": "in",
+          "start": 39.18,
+          "end": 39.36
+        },
+        {
+          "index": 49,
+          "text": "Köln.",
+          "start": 39.36,
+          "end": 40.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Er wohnt in Bonn.",
+      "start": 40.0,
+      "end": 41.92,
+      "words": [
+        {
+          "index": 50,
+          "text": "Er",
+          "start": 40.0,
+          "end": 40.58
+        },
+        {
+          "index": 51,
+          "text": "wohnt",
+          "start": 40.58,
+          "end": 41.0
+        },
+        {
+          "index": 52,
+          "text": "in",
+          "start": 41.0,
+          "end": 41.16
+        },
+        {
+          "index": 53,
+          "text": "Bonn.",
+          "start": 41.16,
+          "end": 41.92
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Aha, danke.",
+      "start": 42.4,
+      "end": 43.94,
+      "words": [
+        {
+          "index": 54,
+          "text": "Aha,",
+          "start": 42.4,
+          "end": 43.22
+        },
+        {
+          "index": 55,
+          "text": "danke.",
+          "start": 43.22,
+          "end": 43.94
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Vielen Dank.",
+      "start": 43.94,
+      "end": 45.1,
+      "words": [
+        {
+          "index": 56,
+          "text": "Vielen",
+          "start": 43.94,
+          "end": 44.62
+        },
+        {
+          "index": 57,
+          "text": "Dank.",
+          "start": 44.62,
+          "end": 45.1
+        }
+      ]
+    }
+  ]
+}

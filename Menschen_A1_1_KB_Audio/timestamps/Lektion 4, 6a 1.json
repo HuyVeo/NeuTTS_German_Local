@@ -1,0 +1,199 @@
+{
+  "id": "Lektion 4, 6a 1",
+  "audio_file": "Lektion 4, 6a 1.mp3",
+  "text_file": "Lektion 4, 6a 1.txt",
+  "duration": 22.18,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134901.42167,
+  "raw_text": "Ähm, Entschuldigung? Ja, bitte? Wie viel kostet denn das Bett bitte? Das Bett? Das kostet neunundneunzig Euro. Ah, vielen Dank. Bitte gern.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Ähm, Entschuldigung?",
+      "start": 7.12,
+      "end": 9.08,
+      "words": [
+        {
+          "index": 0,
+          "text": "Ähm,",
+          "start": 7.12,
+          "end": 7.9
+        },
+        {
+          "index": 1,
+          "text": "Entschuldigung?",
+          "start": 7.9,
+          "end": 9.08
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ja, bitte?",
+      "start": 9.08,
+      "end": 10.08,
+      "words": [
+        {
+          "index": 2,
+          "text": "Ja,",
+          "start": 9.08,
+          "end": 9.64
+        },
+        {
+          "index": 3,
+          "text": "bitte?",
+          "start": 9.64,
+          "end": 10.08
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Wie viel kostet denn das Bett bitte?",
+      "start": 10.08,
+      "end": 12.8,
+      "words": [
+        {
+          "index": 4,
+          "text": "Wie",
+          "start": 10.08,
+          "end": 10.72
+        },
+        {
+          "index": 5,
+          "text": "viel",
+          "start": 10.72,
+          "end": 10.98
+        },
+        {
+          "index": 6,
+          "text": "kostet",
+          "start": 10.98,
+          "end": 11.52
+        },
+        {
+          "index": 7,
+          "text": "denn",
+          "start": 11.52,
+          "end": 11.76
+        },
+        {
+          "index": 8,
+          "text": "das",
+          "start": 11.76,
+          "end": 12.0
+        },
+        {
+          "index": 9,
+          "text": "Bett",
+          "start": 12.0,
+          "end": 12.26
+        },
+        {
+          "index": 10,
+          "text": "bitte?",
+          "start": 12.26,
+          "end": 12.8
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Das Bett?",
+      "start": 13.42,
+      "end": 14.1,
+      "words": [
+        {
+          "index": 11,
+          "text": "Das",
+          "start": 13.42,
+          "end": 13.62
+        },
+        {
+          "index": 12,
+          "text": "Bett?",
+          "start": 13.62,
+          "end": 14.1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Das kostet neunundneunzig Euro.",
+      "start": 14.1,
+      "end": 16.48,
+      "words": [
+        {
+          "index": 13,
+          "text": "Das",
+          "start": 14.1,
+          "end": 14.64
+        },
+        {
+          "index": 14,
+          "text": "kostet",
+          "start": 14.64,
+          "end": 15.04
+        },
+        {
+          "index": 15,
+          "text": "neunundneunzig",
+          "start": 15.04,
+          "end": 15.68
+        },
+        {
+          "index": 16,
+          "text": "Euro.",
+          "start": 15.68,
+          "end": 16.48
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Ah, vielen Dank.",
+      "start": 16.48,
+      "end": 18.52,
+      "words": [
+        {
+          "index": 17,
+          "text": "Ah,",
+          "start": 16.48,
+          "end": 17.42
+        },
+        {
+          "index": 18,
+          "text": "vielen",
+          "start": 17.42,
+          "end": 17.8
+        },
+        {
+          "index": 19,
+          "text": "Dank.",
+          "start": 17.8,
+          "end": 18.52
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Bitte gern.",
+      "start": 18.52,
+      "end": 19.5,
+      "words": [
+        {
+          "index": 20,
+          "text": "Bitte",
+          "start": 18.52,
+          "end": 19.04
+        },
+        {
+          "index": 21,
+          "text": "gern.",
+          "start": 19.04,
+          "end": 19.5
+        }
+      ]
+    }
+  ]
+}

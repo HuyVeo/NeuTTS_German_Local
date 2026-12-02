@@ -1,0 +1,335 @@
+{
+  "id": "Lektion 1, 6c",
+  "audio_file": "Lektion 1, 6c.mp3",
+  "text_file": "Lektion 1, 6c.txt",
+  "duration": 33.23,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134829.3885832,
+  "raw_text": "Ähm, ach ja, das ist Paco. Und das ist Frau Wachter. Guten Tag, Frau Wachter. Guten Tag, Herr, ähm ... Rodriguez. Rodriguez? Woher kommen Sie? Aus Spanien? Nein, ich ... Er kommt aus Mexiko. Ah, aus Mexiko. Ja.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Ähm, ach ja, das ist Paco.",
+      "start": 6.06,
+      "end": 9.38,
+      "words": [
+        {
+          "index": 0,
+          "text": "Ähm,",
+          "start": 6.06,
+          "end": 6.94
+        },
+        {
+          "index": 1,
+          "text": "ach",
+          "start": 6.94,
+          "end": 7.16
+        },
+        {
+          "index": 2,
+          "text": "ja,",
+          "start": 7.16,
+          "end": 7.88
+        },
+        {
+          "index": 3,
+          "text": "das",
+          "start": 7.88,
+          "end": 8.5
+        },
+        {
+          "index": 4,
+          "text": "ist",
+          "start": 8.5,
+          "end": 8.74
+        },
+        {
+          "index": 5,
+          "text": "Paco.",
+          "start": 8.74,
+          "end": 9.38
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Und das ist Frau Wachter.",
+      "start": 9.38,
+      "end": 11.54,
+      "words": [
+        {
+          "index": 6,
+          "text": "Und",
+          "start": 9.38,
+          "end": 10.14
+        },
+        {
+          "index": 7,
+          "text": "das",
+          "start": 10.14,
+          "end": 10.38
+        },
+        {
+          "index": 8,
+          "text": "ist",
+          "start": 10.38,
+          "end": 10.6
+        },
+        {
+          "index": 9,
+          "text": "Frau",
+          "start": 10.6,
+          "end": 10.84
+        },
+        {
+          "index": 10,
+          "text": "Wachter.",
+          "start": 10.84,
+          "end": 11.54
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Guten Tag, Frau Wachter.",
+      "start": 12.02,
+      "end": 13.42,
+      "words": [
+        {
+          "index": 11,
+          "text": "Guten",
+          "start": 12.02,
+          "end": 12.28
+        },
+        {
+          "index": 12,
+          "text": "Tag,",
+          "start": 12.28,
+          "end": 12.7
+        },
+        {
+          "index": 13,
+          "text": "Frau",
+          "start": 12.7,
+          "end": 12.8
+        },
+        {
+          "index": 14,
+          "text": "Wachter.",
+          "start": 12.8,
+          "end": 13.42
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Guten Tag, Herr, ähm ...",
+      "start": 13.8,
+      "end": 16.54,
+      "words": [
+        {
+          "index": 15,
+          "text": "Guten",
+          "start": 13.8,
+          "end": 14.08
+        },
+        {
+          "index": 16,
+          "text": "Tag,",
+          "start": 14.08,
+          "end": 14.74
+        },
+        {
+          "index": 17,
+          "text": "Herr,",
+          "start": 14.74,
+          "end": 15.4
+        },
+        {
+          "index": 18,
+          "text": "ähm",
+          "start": 15.4,
+          "end": 16.3
+        },
+        {
+          "index": 19,
+          "text": "...",
+          "start": 16.3,
+          "end": 16.54
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Rodriguez.",
+      "start": 16.54,
+      "end": 17.5,
+      "words": [
+        {
+          "index": 20,
+          "text": "Rodriguez.",
+          "start": 16.54,
+          "end": 17.5
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Rodriguez?",
+      "start": 17.8,
+      "end": 19.06,
+      "words": [
+        {
+          "index": 21,
+          "text": "Rodriguez?",
+          "start": 17.8,
+          "end": 19.06
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Woher kommen Sie?",
+      "start": 19.06,
+      "end": 22.28,
+      "words": [
+        {
+          "index": 22,
+          "text": "Woher",
+          "start": 19.06,
+          "end": 21.36
+        },
+        {
+          "index": 23,
+          "text": "kommen",
+          "start": 21.36,
+          "end": 21.7
+        },
+        {
+          "index": 24,
+          "text": "Sie?",
+          "start": 21.7,
+          "end": 22.28
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Aus Spanien?",
+      "start": 22.28,
+      "end": 23.76,
+      "words": [
+        {
+          "index": 25,
+          "text": "Aus",
+          "start": 22.28,
+          "end": 22.82
+        },
+        {
+          "index": 26,
+          "text": "Spanien?",
+          "start": 22.82,
+          "end": 23.76
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Nein, ich ...",
+      "start": 24.2,
+      "end": 25.08,
+      "words": [
+        {
+          "index": 27,
+          "text": "Nein,",
+          "start": 24.2,
+          "end": 24.72
+        },
+        {
+          "index": 28,
+          "text": "ich",
+          "start": 24.72,
+          "end": 24.94
+        },
+        {
+          "index": 29,
+          "text": "...",
+          "start": 24.94,
+          "end": 25.08
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Er kommt aus Mexiko.",
+      "start": 25.08,
+      "end": 26.36,
+      "words": [
+        {
+          "index": 30,
+          "text": "Er",
+          "start": 25.08,
+          "end": 25.12
+        },
+        {
+          "index": 31,
+          "text": "kommt",
+          "start": 25.12,
+          "end": 25.32
+        },
+        {
+          "index": 32,
+          "text": "aus",
+          "start": 25.32,
+          "end": 25.52
+        },
+        {
+          "index": 33,
+          "text": "Mexiko.",
+          "start": 25.52,
+          "end": 26.36
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Ah, aus Mexiko.",
+      "start": 26.76,
+      "end": 29.32,
+      "words": [
+        {
+          "index": 34,
+          "text": "Ah,",
+          "start": 26.76,
+          "end": 27.6
+        },
+        {
+          "index": 35,
+          "text": "aus",
+          "start": 27.6,
+          "end": 28.18
+        },
+        {
+          "index": 36,
+          "text": "Mexiko.",
+          "start": 28.18,
+          "end": 29.32
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Ja.",
+      "start": 29.8,
+      "end": 30.46,
+      "words": [
+        {
+          "index": 37,
+          "text": "Ja.",
+          "start": 29.8,
+          "end": 30.46
+        }
+      ]
+    }
+  ]
+}

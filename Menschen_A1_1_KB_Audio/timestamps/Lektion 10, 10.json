@@ -1,0 +1,447 @@
+{
+  "id": "Lektion 10, 10",
+  "audio_file": "Lektion 10, 10.mp3",
+  "text_file": "Lektion 10, 10.txt",
+  "duration": 47.05,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134848.43228,
+  "raw_text": "Hallo, Verena? So, jetzt bin ich zu Hause. Was ich heute noch mache? Och, vielleicht kaufe ich noch was ein. Und was machst du noch? Siehst du noch ein bisschen fern? Mhm. Rufst du mich morgen mal an? Ja? Das ist schön. Also dann. Ja, bis bald. Ja, ich hab dich auch lieb. Tschüss!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Hallo, Verena?",
+      "start": 10.52,
+      "end": 12.68,
+      "words": [
+        {
+          "index": 0,
+          "text": "Hallo,",
+          "start": 10.52,
+          "end": 11.26
+        },
+        {
+          "index": 1,
+          "text": "Verena?",
+          "start": 11.26,
+          "end": 12.68
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "So, jetzt bin ich zu Hause.",
+      "start": 12.68,
+      "end": 15.96,
+      "words": [
+        {
+          "index": 2,
+          "text": "So,",
+          "start": 12.68,
+          "end": 14.1
+        },
+        {
+          "index": 3,
+          "text": "jetzt",
+          "start": 14.1,
+          "end": 14.56
+        },
+        {
+          "index": 4,
+          "text": "bin",
+          "start": 14.56,
+          "end": 14.8
+        },
+        {
+          "index": 5,
+          "text": "ich",
+          "start": 14.8,
+          "end": 15.14
+        },
+        {
+          "index": 6,
+          "text": "zu",
+          "start": 15.14,
+          "end": 15.36
+        },
+        {
+          "index": 7,
+          "text": "Hause.",
+          "start": 15.36,
+          "end": 15.96
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Was ich heute noch mache?",
+      "start": 15.96,
+      "end": 18.76,
+      "words": [
+        {
+          "index": 8,
+          "text": "Was",
+          "start": 15.96,
+          "end": 17.5
+        },
+        {
+          "index": 9,
+          "text": "ich",
+          "start": 17.5,
+          "end": 17.68
+        },
+        {
+          "index": 10,
+          "text": "heute",
+          "start": 17.68,
+          "end": 17.96
+        },
+        {
+          "index": 11,
+          "text": "noch",
+          "start": 17.96,
+          "end": 18.2
+        },
+        {
+          "index": 12,
+          "text": "mache?",
+          "start": 18.2,
+          "end": 18.76
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Och, vielleicht kaufe ich noch was ein.",
+      "start": 19.74,
+      "end": 22.92,
+      "words": [
+        {
+          "index": 13,
+          "text": "Och,",
+          "start": 19.74,
+          "end": 20.46
+        },
+        {
+          "index": 14,
+          "text": "vielleicht",
+          "start": 20.46,
+          "end": 21.12
+        },
+        {
+          "index": 15,
+          "text": "kaufe",
+          "start": 21.12,
+          "end": 21.58
+        },
+        {
+          "index": 16,
+          "text": "ich",
+          "start": 21.58,
+          "end": 21.72
+        },
+        {
+          "index": 17,
+          "text": "noch",
+          "start": 21.72,
+          "end": 21.9
+        },
+        {
+          "index": 18,
+          "text": "was",
+          "start": 21.9,
+          "end": 22.16
+        },
+        {
+          "index": 19,
+          "text": "ein.",
+          "start": 22.16,
+          "end": 22.92
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Und was machst du noch?",
+      "start": 22.92,
+      "end": 25.54,
+      "words": [
+        {
+          "index": 20,
+          "text": "Und",
+          "start": 22.92,
+          "end": 23.88
+        },
+        {
+          "index": 21,
+          "text": "was",
+          "start": 23.88,
+          "end": 24.28
+        },
+        {
+          "index": 22,
+          "text": "machst",
+          "start": 24.3,
+          "end": 24.58
+        },
+        {
+          "index": 23,
+          "text": "du",
+          "start": 24.58,
+          "end": 24.74
+        },
+        {
+          "index": 24,
+          "text": "noch?",
+          "start": 24.74,
+          "end": 25.54
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Siehst du noch ein bisschen fern?",
+      "start": 25.54,
+      "end": 27.8,
+      "words": [
+        {
+          "index": 25,
+          "text": "Siehst",
+          "start": 25.54,
+          "end": 26.5
+        },
+        {
+          "index": 26,
+          "text": "du",
+          "start": 26.5,
+          "end": 26.58
+        },
+        {
+          "index": 27,
+          "text": "noch",
+          "start": 26.58,
+          "end": 26.74
+        },
+        {
+          "index": 28,
+          "text": "ein",
+          "start": 26.74,
+          "end": 26.92
+        },
+        {
+          "index": 29,
+          "text": "bisschen",
+          "start": 26.92,
+          "end": 27.2
+        },
+        {
+          "index": 30,
+          "text": "fern?",
+          "start": 27.2,
+          "end": 27.8
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Mhm.",
+      "start": 29.06,
+      "end": 30.42,
+      "words": [
+        {
+          "index": 31,
+          "text": "Mhm.",
+          "start": 29.06,
+          "end": 30.42
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Rufst du mich morgen mal an?",
+      "start": 30.42,
+      "end": 32.74,
+      "words": [
+        {
+          "index": 32,
+          "text": "Rufst",
+          "start": 30.42,
+          "end": 31.36
+        },
+        {
+          "index": 33,
+          "text": "du",
+          "start": 31.36,
+          "end": 31.46
+        },
+        {
+          "index": 34,
+          "text": "mich",
+          "start": 31.46,
+          "end": 31.6
+        },
+        {
+          "index": 35,
+          "text": "morgen",
+          "start": 31.6,
+          "end": 31.92
+        },
+        {
+          "index": 36,
+          "text": "mal",
+          "start": 31.92,
+          "end": 32.1
+        },
+        {
+          "index": 37,
+          "text": "an?",
+          "start": 32.1,
+          "end": 32.74
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ja?",
+      "start": 32.74,
+      "end": 34.08,
+      "words": [
+        {
+          "index": 38,
+          "text": "Ja?",
+          "start": 32.74,
+          "end": 34.08
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Das ist schön.",
+      "start": 34.08,
+      "end": 35.86,
+      "words": [
+        {
+          "index": 39,
+          "text": "Das",
+          "start": 34.08,
+          "end": 34.9
+        },
+        {
+          "index": 40,
+          "text": "ist",
+          "start": 34.9,
+          "end": 35.12
+        },
+        {
+          "index": 41,
+          "text": "schön.",
+          "start": 35.12,
+          "end": 35.86
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Also dann.",
+      "start": 35.86,
+      "end": 37.24,
+      "words": [
+        {
+          "index": 42,
+          "text": "Also",
+          "start": 35.86,
+          "end": 36.58
+        },
+        {
+          "index": 43,
+          "text": "dann.",
+          "start": 36.58,
+          "end": 37.24
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Ja, bis bald.",
+      "start": 37.24,
+      "end": 39.04,
+      "words": [
+        {
+          "index": 44,
+          "text": "Ja,",
+          "start": 37.24,
+          "end": 38.06
+        },
+        {
+          "index": 45,
+          "text": "bis",
+          "start": 38.06,
+          "end": 38.32
+        },
+        {
+          "index": 46,
+          "text": "bald.",
+          "start": 38.32,
+          "end": 39.04
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Ja, ich hab dich auch lieb.",
+      "start": 39.04,
+      "end": 41.92,
+      "words": [
+        {
+          "index": 47,
+          "text": "Ja,",
+          "start": 39.04,
+          "end": 40.22
+        },
+        {
+          "index": 48,
+          "text": "ich",
+          "start": 40.22,
+          "end": 40.58
+        },
+        {
+          "index": 49,
+          "text": "hab",
+          "start": 40.58,
+          "end": 40.8
+        },
+        {
+          "index": 50,
+          "text": "dich",
+          "start": 40.8,
+          "end": 40.96
+        },
+        {
+          "index": 51,
+          "text": "auch",
+          "start": 40.96,
+          "end": 41.26
+        },
+        {
+          "index": 52,
+          "text": "lieb.",
+          "start": 41.26,
+          "end": 41.92
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Tschüss!",
+      "start": 41.92,
+      "end": 42.92,
+      "words": [
+        {
+          "index": 53,
+          "text": "Tschüss!",
+          "start": 41.92,
+          "end": 42.92
+        }
+      ]
+    }
+  ]
+}

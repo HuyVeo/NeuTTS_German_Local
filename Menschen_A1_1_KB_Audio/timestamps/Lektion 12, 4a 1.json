@@ -1,0 +1,677 @@
+{
+  "id": "Lektion 12, 4a 1",
+  "audio_file": "Lektion 12, 4a 1.mp3",
+  "text_file": "Lektion 12, 4a 1.txt",
+  "duration": 63.5,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134877.8754027,
+  "raw_text": "Hallo, woher kommt ihr? Aus Sancona. Aber wir studieren zurzeit hier in Hamburg. Eine Frage, wart ihr in Deutschland schon mal auf einem richtig grossen Fest? Auf einem grossen Fest? Doch, na klar, im Mai, bei Rock am Ring. Und, wie hat es euch da gefallen? Gut, es hat Spass gemacht. Drei Tage lang Musik. Fahrt ihr nächstes Jahr auch wieder hin? Nein, leider nicht. Nächstes Jahr sind wir nicht mehr in Deutschland. Aber im Dezember fahren wir nach Berlin, zur Silvesterparty am Brandenburger Tor. Na dann, viel Spass! Danke, ciao!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Hallo, woher kommt ihr?",
+      "start": 4.68,
+      "end": 6.46,
+      "words": [
+        {
+          "index": 0,
+          "text": "Hallo,",
+          "start": 4.68,
+          "end": 5.24
+        },
+        {
+          "index": 1,
+          "text": "woher",
+          "start": 5.24,
+          "end": 5.76
+        },
+        {
+          "index": 2,
+          "text": "kommt",
+          "start": 5.76,
+          "end": 6.02
+        },
+        {
+          "index": 3,
+          "text": "ihr?",
+          "start": 6.02,
+          "end": 6.46
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Aus Sancona.",
+      "start": 6.96,
+      "end": 7.94,
+      "words": [
+        {
+          "index": 4,
+          "text": "Aus",
+          "start": 6.96,
+          "end": 7.22
+        },
+        {
+          "index": 5,
+          "text": "Sancona.",
+          "start": 7.22,
+          "end": 7.94
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aber wir studieren zurzeit hier in Hamburg.",
+      "start": 8.64,
+      "end": 12.68,
+      "words": [
+        {
+          "index": 6,
+          "text": "Aber",
+          "start": 8.64,
+          "end": 9.02
+        },
+        {
+          "index": 7,
+          "text": "wir",
+          "start": 9.02,
+          "end": 9.9
+        },
+        {
+          "index": 8,
+          "text": "studieren",
+          "start": 9.9,
+          "end": 10.52
+        },
+        {
+          "index": 9,
+          "text": "zurzeit",
+          "start": 10.52,
+          "end": 11.14
+        },
+        {
+          "index": 10,
+          "text": "hier",
+          "start": 11.14,
+          "end": 11.6
+        },
+        {
+          "index": 11,
+          "text": "in",
+          "start": 11.6,
+          "end": 11.94
+        },
+        {
+          "index": 12,
+          "text": "Hamburg.",
+          "start": 11.94,
+          "end": 12.68
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Eine Frage, wart ihr in Deutschland schon mal auf einem richtig grossen Fest?",
+      "start": 13.28,
+      "end": 17.5,
+      "words": [
+        {
+          "index": 13,
+          "text": "Eine",
+          "start": 13.28,
+          "end": 13.5
+        },
+        {
+          "index": 14,
+          "text": "Frage,",
+          "start": 13.5,
+          "end": 14.22
+        },
+        {
+          "index": 15,
+          "text": "wart",
+          "start": 14.22,
+          "end": 14.72
+        },
+        {
+          "index": 16,
+          "text": "ihr",
+          "start": 14.72,
+          "end": 14.88
+        },
+        {
+          "index": 17,
+          "text": "in",
+          "start": 14.88,
+          "end": 15.0
+        },
+        {
+          "index": 18,
+          "text": "Deutschland",
+          "start": 15.0,
+          "end": 15.3
+        },
+        {
+          "index": 19,
+          "text": "schon",
+          "start": 15.3,
+          "end": 15.62
+        },
+        {
+          "index": 20,
+          "text": "mal",
+          "start": 15.62,
+          "end": 15.78
+        },
+        {
+          "index": 21,
+          "text": "auf",
+          "start": 15.78,
+          "end": 15.92
+        },
+        {
+          "index": 22,
+          "text": "einem",
+          "start": 15.92,
+          "end": 16.14
+        },
+        {
+          "index": 23,
+          "text": "richtig",
+          "start": 16.14,
+          "end": 16.5
+        },
+        {
+          "index": 24,
+          "text": "grossen",
+          "start": 16.5,
+          "end": 16.98
+        },
+        {
+          "index": 25,
+          "text": "Fest?",
+          "start": 16.98,
+          "end": 17.5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Auf einem grossen Fest?",
+      "start": 18.06,
+      "end": 19.64,
+      "words": [
+        {
+          "index": 26,
+          "text": "Auf",
+          "start": 18.06,
+          "end": 18.26
+        },
+        {
+          "index": 27,
+          "text": "einem",
+          "start": 18.26,
+          "end": 18.54
+        },
+        {
+          "index": 28,
+          "text": "grossen",
+          "start": 18.54,
+          "end": 19.04
+        },
+        {
+          "index": 29,
+          "text": "Fest?",
+          "start": 19.04,
+          "end": 19.64
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Doch, na klar, im Mai, bei Rock am Ring.",
+      "start": 20.16,
+      "end": 24.24,
+      "words": [
+        {
+          "index": 30,
+          "text": "Doch,",
+          "start": 20.16,
+          "end": 20.82
+        },
+        {
+          "index": 31,
+          "text": "na",
+          "start": 20.82,
+          "end": 21.1
+        },
+        {
+          "index": 32,
+          "text": "klar,",
+          "start": 21.1,
+          "end": 21.84
+        },
+        {
+          "index": 33,
+          "text": "im",
+          "start": 21.84,
+          "end": 22.34
+        },
+        {
+          "index": 34,
+          "text": "Mai,",
+          "start": 22.34,
+          "end": 22.9
+        },
+        {
+          "index": 35,
+          "text": "bei",
+          "start": 22.9,
+          "end": 23.36
+        },
+        {
+          "index": 36,
+          "text": "Rock",
+          "start": 23.36,
+          "end": 23.58
+        },
+        {
+          "index": 37,
+          "text": "am",
+          "start": 23.58,
+          "end": 23.72
+        },
+        {
+          "index": 38,
+          "text": "Ring.",
+          "start": 23.72,
+          "end": 24.24
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Und, wie hat es euch da gefallen?",
+      "start": 24.94,
+      "end": 27.3,
+      "words": [
+        {
+          "index": 39,
+          "text": "Und,",
+          "start": 24.94,
+          "end": 25.46
+        },
+        {
+          "index": 40,
+          "text": "wie",
+          "start": 25.46,
+          "end": 26.02
+        },
+        {
+          "index": 41,
+          "text": "hat",
+          "start": 26.02,
+          "end": 26.22
+        },
+        {
+          "index": 42,
+          "text": "es",
+          "start": 26.22,
+          "end": 26.36
+        },
+        {
+          "index": 43,
+          "text": "euch",
+          "start": 26.36,
+          "end": 26.5
+        },
+        {
+          "index": 44,
+          "text": "da",
+          "start": 26.5,
+          "end": 26.64
+        },
+        {
+          "index": 45,
+          "text": "gefallen?",
+          "start": 26.64,
+          "end": 27.3
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Gut, es hat Spass gemacht.",
+      "start": 28.18,
+      "end": 30.7,
+      "words": [
+        {
+          "index": 46,
+          "text": "Gut,",
+          "start": 28.18,
+          "end": 28.94
+        },
+        {
+          "index": 47,
+          "text": "es",
+          "start": 28.94,
+          "end": 29.56
+        },
+        {
+          "index": 48,
+          "text": "hat",
+          "start": 29.56,
+          "end": 29.7
+        },
+        {
+          "index": 49,
+          "text": "Spass",
+          "start": 29.7,
+          "end": 30.08
+        },
+        {
+          "index": 50,
+          "text": "gemacht.",
+          "start": 30.08,
+          "end": 30.7
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Drei Tage lang Musik.",
+      "start": 31.26,
+      "end": 32.72,
+      "words": [
+        {
+          "index": 51,
+          "text": "Drei",
+          "start": 31.26,
+          "end": 31.56
+        },
+        {
+          "index": 52,
+          "text": "Tage",
+          "start": 31.56,
+          "end": 31.84
+        },
+        {
+          "index": 53,
+          "text": "lang",
+          "start": 31.84,
+          "end": 32.1
+        },
+        {
+          "index": 54,
+          "text": "Musik.",
+          "start": 32.1,
+          "end": 32.72
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Fahrt ihr nächstes Jahr auch wieder hin?",
+      "start": 38.6,
+      "end": 40.6,
+      "words": [
+        {
+          "index": 55,
+          "text": "Fahrt",
+          "start": 38.6,
+          "end": 39.0
+        },
+        {
+          "index": 56,
+          "text": "ihr",
+          "start": 39.0,
+          "end": 39.08
+        },
+        {
+          "index": 57,
+          "text": "nächstes",
+          "start": 39.08,
+          "end": 39.5
+        },
+        {
+          "index": 58,
+          "text": "Jahr",
+          "start": 39.5,
+          "end": 39.68
+        },
+        {
+          "index": 59,
+          "text": "auch",
+          "start": 39.68,
+          "end": 39.92
+        },
+        {
+          "index": 60,
+          "text": "wieder",
+          "start": 39.92,
+          "end": 40.18
+        },
+        {
+          "index": 61,
+          "text": "hin?",
+          "start": 40.18,
+          "end": 40.6
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Nein, leider nicht.",
+      "start": 41.14,
+      "end": 42.32,
+      "words": [
+        {
+          "index": 62,
+          "text": "Nein,",
+          "start": 41.14,
+          "end": 41.54
+        },
+        {
+          "index": 63,
+          "text": "leider",
+          "start": 41.54,
+          "end": 41.76
+        },
+        {
+          "index": 64,
+          "text": "nicht.",
+          "start": 41.76,
+          "end": 42.32
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Nächstes Jahr sind wir nicht mehr in Deutschland.",
+      "start": 42.74,
+      "end": 44.92,
+      "words": [
+        {
+          "index": 65,
+          "text": "Nächstes",
+          "start": 42.74,
+          "end": 43.22
+        },
+        {
+          "index": 66,
+          "text": "Jahr",
+          "start": 43.22,
+          "end": 43.36
+        },
+        {
+          "index": 67,
+          "text": "sind",
+          "start": 43.36,
+          "end": 43.58
+        },
+        {
+          "index": 68,
+          "text": "wir",
+          "start": 43.58,
+          "end": 43.72
+        },
+        {
+          "index": 69,
+          "text": "nicht",
+          "start": 43.72,
+          "end": 43.9
+        },
+        {
+          "index": 70,
+          "text": "mehr",
+          "start": 43.9,
+          "end": 44.08
+        },
+        {
+          "index": 71,
+          "text": "in",
+          "start": 44.08,
+          "end": 44.24
+        },
+        {
+          "index": 72,
+          "text": "Deutschland.",
+          "start": 44.24,
+          "end": 44.92
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Aber im Dezember fahren wir nach Berlin, zur Silvesterparty am Brandenburger Tor.",
+      "start": 45.5,
+      "end": 51.92,
+      "words": [
+        {
+          "index": 73,
+          "text": "Aber",
+          "start": 45.5,
+          "end": 45.88
+        },
+        {
+          "index": 74,
+          "text": "im",
+          "start": 45.88,
+          "end": 46.5
+        },
+        {
+          "index": 75,
+          "text": "Dezember",
+          "start": 46.5,
+          "end": 47.1
+        },
+        {
+          "index": 76,
+          "text": "fahren",
+          "start": 47.1,
+          "end": 47.5
+        },
+        {
+          "index": 77,
+          "text": "wir",
+          "start": 47.5,
+          "end": 47.72
+        },
+        {
+          "index": 78,
+          "text": "nach",
+          "start": 47.72,
+          "end": 47.96
+        },
+        {
+          "index": 79,
+          "text": "Berlin,",
+          "start": 47.96,
+          "end": 48.62
+        },
+        {
+          "index": 80,
+          "text": "zur",
+          "start": 48.62,
+          "end": 49.08
+        },
+        {
+          "index": 81,
+          "text": "Silvesterparty",
+          "start": 49.08,
+          "end": 50.08
+        },
+        {
+          "index": 82,
+          "text": "am",
+          "start": 50.08,
+          "end": 50.52
+        },
+        {
+          "index": 83,
+          "text": "Brandenburger",
+          "start": 50.52,
+          "end": 51.18
+        },
+        {
+          "index": 84,
+          "text": "Tor.",
+          "start": 51.18,
+          "end": 51.92
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Na dann, viel Spass!",
+      "start": 52.54,
+      "end": 54.16,
+      "words": [
+        {
+          "index": 85,
+          "text": "Na",
+          "start": 52.54,
+          "end": 52.72
+        },
+        {
+          "index": 86,
+          "text": "dann,",
+          "start": 52.72,
+          "end": 53.18
+        },
+        {
+          "index": 87,
+          "text": "viel",
+          "start": 53.18,
+          "end": 53.48
+        },
+        {
+          "index": 88,
+          "text": "Spass!",
+          "start": 53.48,
+          "end": 54.16
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Danke, ciao!",
+      "start": 54.68,
+      "end": 56.44,
+      "words": [
+        {
+          "index": 89,
+          "text": "Danke,",
+          "start": 54.68,
+          "end": 55.56
+        },
+        {
+          "index": 90,
+          "text": "ciao!",
+          "start": 55.56,
+          "end": 56.44
+        }
+      ]
+    }
+  ]
+}

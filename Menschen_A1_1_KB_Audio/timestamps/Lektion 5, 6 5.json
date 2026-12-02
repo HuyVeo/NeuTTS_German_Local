@@ -1,0 +1,381 @@
+{
+  "id": "Lektion 5, 6 5",
+  "audio_file": "Lektion 5, 6 5.mp3",
+  "text_file": "Lektion 5, 6 5.txt",
+  "duration": 68.88,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134909.6804698,
+  "raw_text": "Äh, Entschuldigung, wie heisst das auf Deutsch? Was? Naja, das ist Geld. Nein, nein, nicht das. Das da. Wie heisst das? Ach, das. Na, das ist eine Geldbörse. Eine Geld, eine Geld E. Die Geldbörse. Geldbörse mit Ö. Richtig. Vielen Dank. Kein Problem.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Äh, Entschuldigung, wie heisst das auf Deutsch?",
+      "start": 0.0,
+      "end": 0.484,
+      "words": [
+        {
+          "index": 0,
+          "text": "Äh,",
+          "start": 0.0,
+          "end": 0.04
+        },
+        {
+          "index": 1,
+          "text": "Entschuldigung,",
+          "start": 0.025,
+          "end": 0.204
+        },
+        {
+          "index": 2,
+          "text": "wie",
+          "start": 0.204,
+          "end": 0.244
+        },
+        {
+          "index": 3,
+          "text": "heisst",
+          "start": 0.242,
+          "end": 0.318
+        },
+        {
+          "index": 4,
+          "text": "das",
+          "start": 0.318,
+          "end": 0.358
+        },
+        {
+          "index": 5,
+          "text": "auf",
+          "start": 0.356,
+          "end": 0.396
+        },
+        {
+          "index": 6,
+          "text": "Deutsch?",
+          "start": 0.395,
+          "end": 0.484
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Was?",
+      "start": 0.484,
+      "end": 0.524,
+      "words": [
+        {
+          "index": 7,
+          "text": "Was?",
+          "start": 0.484,
+          "end": 0.524
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Naja, das ist Geld.",
+      "start": 0.522,
+      "end": 0.7,
+      "words": [
+        {
+          "index": 8,
+          "text": "Naja,",
+          "start": 0.522,
+          "end": 0.573
+        },
+        {
+          "index": 9,
+          "text": "das",
+          "start": 0.573,
+          "end": 0.613
+        },
+        {
+          "index": 10,
+          "text": "ist",
+          "start": 0.611,
+          "end": 0.651
+        },
+        {
+          "index": 11,
+          "text": "Geld.",
+          "start": 0.649,
+          "end": 0.7
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Nein, nein, nicht das.",
+      "start": 20.0,
+      "end": 21.38,
+      "words": [
+        {
+          "index": 12,
+          "text": "Nein,",
+          "start": 20.0,
+          "end": 20.36
+        },
+        {
+          "index": 13,
+          "text": "nein,",
+          "start": 20.36,
+          "end": 20.58
+        },
+        {
+          "index": 14,
+          "text": "nicht",
+          "start": 20.58,
+          "end": 20.74
+        },
+        {
+          "index": 15,
+          "text": "das.",
+          "start": 20.74,
+          "end": 21.38
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Das da.",
+      "start": 21.38,
+      "end": 22.46,
+      "words": [
+        {
+          "index": 16,
+          "text": "Das",
+          "start": 21.38,
+          "end": 21.88
+        },
+        {
+          "index": 17,
+          "text": "da.",
+          "start": 21.88,
+          "end": 22.46
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Wie heisst das?",
+      "start": 22.46,
+      "end": 23.74,
+      "words": [
+        {
+          "index": 18,
+          "text": "Wie",
+          "start": 22.46,
+          "end": 23.06
+        },
+        {
+          "index": 19,
+          "text": "heisst",
+          "start": 23.06,
+          "end": 23.28
+        },
+        {
+          "index": 20,
+          "text": "das?",
+          "start": 23.28,
+          "end": 23.74
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ach, das.",
+      "start": 24.22,
+      "end": 25.44,
+      "words": [
+        {
+          "index": 21,
+          "text": "Ach,",
+          "start": 24.22,
+          "end": 24.58
+        },
+        {
+          "index": 22,
+          "text": "das.",
+          "start": 24.58,
+          "end": 25.44
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Na, das ist eine Geldbörse.",
+      "start": 25.44,
+      "end": 28.46,
+      "words": [
+        {
+          "index": 23,
+          "text": "Na,",
+          "start": 25.44,
+          "end": 26.7
+        },
+        {
+          "index": 24,
+          "text": "das",
+          "start": 26.7,
+          "end": 26.84
+        },
+        {
+          "index": 25,
+          "text": "ist",
+          "start": 26.84,
+          "end": 27.06
+        },
+        {
+          "index": 26,
+          "text": "eine",
+          "start": 27.06,
+          "end": 27.34
+        },
+        {
+          "index": 27,
+          "text": "Geldbörse.",
+          "start": 27.34,
+          "end": 28.46
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Eine Geld, eine Geld E.",
+      "start": 29.14,
+      "end": 48.28,
+      "words": [
+        {
+          "index": 28,
+          "text": "Eine",
+          "start": 29.14,
+          "end": 29.52
+        },
+        {
+          "index": 29,
+          "text": "Geld,",
+          "start": 29.52,
+          "end": 30.36
+        },
+        {
+          "index": 30,
+          "text": "eine",
+          "start": 30.36,
+          "end": 31.06
+        },
+        {
+          "index": 31,
+          "text": "Geld",
+          "start": 31.06,
+          "end": 31.52
+        },
+        {
+          "index": 32,
+          "text": "E.",
+          "start": 47.56,
+          "end": 48.28
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Die Geldbörse.",
+      "start": 48.28,
+      "end": 50.34,
+      "words": [
+        {
+          "index": 33,
+          "text": "Die",
+          "start": 48.28,
+          "end": 49.08
+        },
+        {
+          "index": 34,
+          "text": "Geldbörse.",
+          "start": 49.08,
+          "end": 50.34
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Geldbörse mit Ö.",
+      "start": 51.34,
+      "end": 54.48,
+      "words": [
+        {
+          "index": 35,
+          "text": "Geldbörse",
+          "start": 51.34,
+          "end": 52.56
+        },
+        {
+          "index": 36,
+          "text": "mit",
+          "start": 52.56,
+          "end": 53.36
+        },
+        {
+          "index": 37,
+          "text": "Ö.",
+          "start": 53.36,
+          "end": 54.48
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Richtig.",
+      "start": 55.0,
+      "end": 55.9,
+      "words": [
+        {
+          "index": 38,
+          "text": "Richtig.",
+          "start": 55.0,
+          "end": 55.9
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Vielen Dank.",
+      "start": 56.26,
+      "end": 57.48,
+      "words": [
+        {
+          "index": 39,
+          "text": "Vielen",
+          "start": 56.26,
+          "end": 56.78
+        },
+        {
+          "index": 40,
+          "text": "Dank.",
+          "start": 56.78,
+          "end": 57.48
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Kein Problem.",
+      "start": 58.04,
+      "end": 58.94,
+      "words": [
+        {
+          "index": 41,
+          "text": "Kein",
+          "start": 58.04,
+          "end": 58.28
+        },
+        {
+          "index": 42,
+          "text": "Problem.",
+          "start": 58.28,
+          "end": 58.94
+        }
+      ]
+    }
+  ]
+}

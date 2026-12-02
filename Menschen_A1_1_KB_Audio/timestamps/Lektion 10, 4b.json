@@ -1,0 +1,361 @@
+{
+  "id": "Lektion 10, 4b",
+  "audio_file": "Lektion 10, 4b.mp3",
+  "text_file": "Lektion 10, 4b.txt",
+  "duration": 130.87,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134858.6206808,
+  "raw_text": "Am Bahnsteig zwei fährt gerade die U2 Richtung Messestadt München ein. Bitte Vorsicht an der Bahnsteigkante. Ah! Achtung, bitte zurückbleiben! Nächster Halt ins Brucker Ring, aussteigen bitte in Fahrtrichtung links. Achtung, bitte zurückbleiben! Untertitelung des ZDF für funk, 2017 Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Am Bahnsteig zwei fährt gerade die U2 Richtung Messestadt München ein.",
+      "start": 0.0,
+      "end": 12.98,
+      "words": [
+        {
+          "index": 0,
+          "text": "Am",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "index": 1,
+          "text": "Bahnsteig",
+          "start": 7.68,
+          "end": 8.26
+        },
+        {
+          "index": 2,
+          "text": "zwei",
+          "start": 8.26,
+          "end": 8.56
+        },
+        {
+          "index": 3,
+          "text": "fährt",
+          "start": 8.56,
+          "end": 8.96
+        },
+        {
+          "index": 4,
+          "text": "gerade",
+          "start": 8.96,
+          "end": 9.36
+        },
+        {
+          "index": 5,
+          "text": "die",
+          "start": 9.36,
+          "end": 9.58
+        },
+        {
+          "index": 6,
+          "text": "U2",
+          "start": 9.58,
+          "end": 10.14
+        },
+        {
+          "index": 7,
+          "text": "Richtung",
+          "start": 10.14,
+          "end": 11.18
+        },
+        {
+          "index": 8,
+          "text": "Messestadt",
+          "start": 11.18,
+          "end": 11.86
+        },
+        {
+          "index": 9,
+          "text": "München",
+          "start": 11.86,
+          "end": 12.38
+        },
+        {
+          "index": 10,
+          "text": "ein.",
+          "start": 12.38,
+          "end": 12.98
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Bitte Vorsicht an der Bahnsteigkante.",
+      "start": 12.98,
+      "end": 15.6,
+      "words": [
+        {
+          "index": 11,
+          "text": "Bitte",
+          "start": 12.98,
+          "end": 13.64
+        },
+        {
+          "index": 12,
+          "text": "Vorsicht",
+          "start": 13.64,
+          "end": 14.2
+        },
+        {
+          "index": 13,
+          "text": "an",
+          "start": 14.2,
+          "end": 14.38
+        },
+        {
+          "index": 14,
+          "text": "der",
+          "start": 14.38,
+          "end": 14.5
+        },
+        {
+          "index": 15,
+          "text": "Bahnsteigkante.",
+          "start": 14.5,
+          "end": 15.6
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Ah!",
+      "start": 20.0,
+      "end": 37.86,
+      "words": [
+        {
+          "index": 16,
+          "text": "Ah!",
+          "start": 20.0,
+          "end": 37.86
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Achtung, bitte zurückbleiben!",
+      "start": 40.0,
+      "end": 52.62,
+      "words": [
+        {
+          "index": 17,
+          "text": "Achtung,",
+          "start": 40.0,
+          "end": 41.12
+        },
+        {
+          "index": 18,
+          "text": "bitte",
+          "start": 51.0,
+          "end": 51.38
+        },
+        {
+          "index": 19,
+          "text": "zurückbleiben!",
+          "start": 51.38,
+          "end": 52.62
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Nächster Halt ins Brucker Ring, aussteigen bitte in Fahrtrichtung links.",
+      "start": 52.62,
+      "end": 73.72,
+      "words": [
+        {
+          "index": 20,
+          "text": "Nächster",
+          "start": 52.62,
+          "end": 53.74
+        },
+        {
+          "index": 21,
+          "text": "Halt",
+          "start": 68.66,
+          "end": 68.94
+        },
+        {
+          "index": 22,
+          "text": "ins",
+          "start": 68.94,
+          "end": 69.9
+        },
+        {
+          "index": 23,
+          "text": "Brucker",
+          "start": 69.9,
+          "end": 70.38
+        },
+        {
+          "index": 24,
+          "text": "Ring,",
+          "start": 70.38,
+          "end": 71.0
+        },
+        {
+          "index": 25,
+          "text": "aussteigen",
+          "start": 71.0,
+          "end": 72.02
+        },
+        {
+          "index": 26,
+          "text": "bitte",
+          "start": 72.02,
+          "end": 72.26
+        },
+        {
+          "index": 27,
+          "text": "in",
+          "start": 72.26,
+          "end": 72.5
+        },
+        {
+          "index": 28,
+          "text": "Fahrtrichtung",
+          "start": 72.5,
+          "end": 73.16
+        },
+        {
+          "index": 29,
+          "text": "links.",
+          "start": 73.16,
+          "end": 73.72
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Achtung, bitte zurückbleiben!",
+      "start": 80.0,
+      "end": 98.74,
+      "words": [
+        {
+          "index": 30,
+          "text": "Achtung,",
+          "start": 80.0,
+          "end": 81.12
+        },
+        {
+          "index": 31,
+          "text": "bitte",
+          "start": 97.2,
+          "end": 97.56
+        },
+        {
+          "index": 32,
+          "text": "zurückbleiben!",
+          "start": 97.56,
+          "end": 98.74
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Untertitelung des ZDF für funk, 2017 Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+      "start": 100.0,
+      "end": 130.36,
+      "words": [
+        {
+          "index": 33,
+          "text": "Untertitelung",
+          "start": 100.0,
+          "end": 112.983
+        },
+        {
+          "index": 34,
+          "text": "des",
+          "start": 112.983,
+          "end": 115.979
+        },
+        {
+          "index": 35,
+          "text": "ZDF",
+          "start": 115.979,
+          "end": 118.975
+        },
+        {
+          "index": 36,
+          "text": "für",
+          "start": 118.975,
+          "end": 121.971
+        },
+        {
+          "index": 37,
+          "text": "funk,",
+          "start": 121.971,
+          "end": 125.965
+        },
+        {
+          "index": 38,
+          "text": "2017",
+          "start": 125.965,
+          "end": 129.96
+        },
+        {
+          "index": 39,
+          "text": "Vertraue",
+          "start": 129.96,
+          "end": 130.0
+        },
+        {
+          "index": 40,
+          "text": "und",
+          "start": 130.0,
+          "end": 130.04
+        },
+        {
+          "index": 41,
+          "text": "glaube,",
+          "start": 130.04,
+          "end": 130.08
+        },
+        {
+          "index": 42,
+          "text": "es",
+          "start": 130.08,
+          "end": 130.12
+        },
+        {
+          "index": 43,
+          "text": "hilft,",
+          "start": 130.12,
+          "end": 130.16
+        },
+        {
+          "index": 44,
+          "text": "es",
+          "start": 130.16,
+          "end": 130.2
+        },
+        {
+          "index": 45,
+          "text": "heilt",
+          "start": 130.2,
+          "end": 130.24
+        },
+        {
+          "index": 46,
+          "text": "die",
+          "start": 130.24,
+          "end": 130.28
+        },
+        {
+          "index": 47,
+          "text": "göttliche",
+          "start": 130.28,
+          "end": 130.32
+        },
+        {
+          "index": 48,
+          "text": "Kraft!",
+          "start": 130.32,
+          "end": 130.36
+        }
+      ]
+    }
+  ]
+}

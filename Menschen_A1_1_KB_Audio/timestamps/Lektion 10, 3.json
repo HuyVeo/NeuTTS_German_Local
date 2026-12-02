@@ -1,0 +1,1295 @@
+{
+  "id": "Lektion 10, 3",
+  "audio_file": "Lektion 10, 3.mp3",
+  "text_file": "Lektion 10, 3.txt",
+  "duration": 313.55,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134855.2315426,
+  "raw_text": "Achtung, auf Gleis 22 fährt der Intercity-Express 621 aus Essen über Köln, Frankfurt, Würzburg, Nürnberg ein. Planmässige Ankunft 14.04 Uhr. Bitte nicht einsteigen, dieser Zug endet hier. Armin! Ja? Hallo, Verena! Nein, nein, ich bin noch nicht zu Hause. Ich bin jetzt ... Warte, hör doch mal! Hörst du, wo ich bin? Ja, genau! Ja, den Koffer habe ich und die Tasche auch. Mach dir doch nicht immer so viele Sorgen, mein Schatz. Ich bin schon erwachsen, weisst du? Ich steige jetzt in die U-Bahn ein und München ein. Bitte Vorsicht an der Bahnsteigkante! Achtung, bitte zurückbleiben! Nächster Halt, ins Brucker Ring, aussteigen bitte in Fahrtrichtung links. Achtung, bitte zurückbleiben! Untertitelung des ZDF für funk, 2017 Hallo, Verena? So, jetzt bin ich zu Hause. Was ich heute noch mache? Och, vielleicht kaufe ich noch was ein. Und was machst du noch? Siehst du noch ein bisschen fern? Mhm. Rufst du mich morgen mal an? Ja? Das ist schön. Also dann. Ja, bis bald. Ja, ich hab dich auch lieb. Tschüss!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Achtung, auf Gleis 22 fährt der Intercity-Express 621 aus Essen über Köln, Frankfurt, Würzburg, Nürnberg ein.",
+      "start": 0.0,
+      "end": 23.88,
+      "words": [
+        {
+          "index": 0,
+          "text": "Achtung,",
+          "start": 0.0,
+          "end": 1.12
+        },
+        {
+          "index": 1,
+          "text": "auf",
+          "start": 12.04,
+          "end": 12.54
+        },
+        {
+          "index": 2,
+          "text": "Gleis",
+          "start": 12.54,
+          "end": 12.96
+        },
+        {
+          "index": 3,
+          "text": "22",
+          "start": 12.96,
+          "end": 13.56
+        },
+        {
+          "index": 4,
+          "text": "fährt",
+          "start": 13.56,
+          "end": 14.6
+        },
+        {
+          "index": 5,
+          "text": "der",
+          "start": 14.6,
+          "end": 14.84
+        },
+        {
+          "index": 6,
+          "text": "Intercity-Express",
+          "start": 14.84,
+          "end": 16.1
+        },
+        {
+          "index": 7,
+          "text": "621",
+          "start": 16.1,
+          "end": 17.42
+        },
+        {
+          "index": 8,
+          "text": "aus",
+          "start": 17.42,
+          "end": 18.32
+        },
+        {
+          "index": 9,
+          "text": "Essen",
+          "start": 18.32,
+          "end": 18.7
+        },
+        {
+          "index": 10,
+          "text": "über",
+          "start": 18.7,
+          "end": 19.44
+        },
+        {
+          "index": 11,
+          "text": "Köln,",
+          "start": 19.44,
+          "end": 20.36
+        },
+        {
+          "index": 12,
+          "text": "Frankfurt,",
+          "start": 20.36,
+          "end": 21.52
+        },
+        {
+          "index": 13,
+          "text": "Würzburg,",
+          "start": 21.52,
+          "end": 22.48
+        },
+        {
+          "index": 14,
+          "text": "Nürnberg",
+          "start": 22.48,
+          "end": 23.3
+        },
+        {
+          "index": 15,
+          "text": "ein.",
+          "start": 23.3,
+          "end": 23.88
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Planmässige Ankunft 14.04 Uhr.",
+      "start": 23.88,
+      "end": 28.42,
+      "words": [
+        {
+          "index": 16,
+          "text": "Planmässige",
+          "start": 23.88,
+          "end": 25.6
+        },
+        {
+          "index": 17,
+          "text": "Ankunft",
+          "start": 25.6,
+          "end": 26.28
+        },
+        {
+          "index": 18,
+          "text": "14.04",
+          "start": 26.28,
+          "end": 27.7
+        },
+        {
+          "index": 19,
+          "text": "Uhr.",
+          "start": 27.7,
+          "end": 28.42
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Bitte nicht einsteigen, dieser Zug endet hier.",
+      "start": 28.42,
+      "end": 32.6,
+      "words": [
+        {
+          "index": 20,
+          "text": "Bitte",
+          "start": 28.42,
+          "end": 29.2
+        },
+        {
+          "index": 21,
+          "text": "nicht",
+          "start": 29.2,
+          "end": 29.54
+        },
+        {
+          "index": 22,
+          "text": "einsteigen,",
+          "start": 29.54,
+          "end": 30.66
+        },
+        {
+          "index": 23,
+          "text": "dieser",
+          "start": 30.66,
+          "end": 31.28
+        },
+        {
+          "index": 24,
+          "text": "Zug",
+          "start": 31.28,
+          "end": 31.66
+        },
+        {
+          "index": 25,
+          "text": "endet",
+          "start": 31.66,
+          "end": 32.1
+        },
+        {
+          "index": 26,
+          "text": "hier.",
+          "start": 32.1,
+          "end": 32.6
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Armin!",
+      "start": 40.0,
+      "end": 49.98,
+      "words": [
+        {
+          "index": 27,
+          "text": "Armin!",
+          "start": 40.0,
+          "end": 49.98
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ja?",
+      "start": 60.0,
+      "end": 60.7,
+      "words": [
+        {
+          "index": 28,
+          "text": "Ja?",
+          "start": 60.0,
+          "end": 60.7
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Hallo, Verena!",
+      "start": 71.68,
+      "end": 74.24,
+      "words": [
+        {
+          "index": 29,
+          "text": "Hallo,",
+          "start": 71.68,
+          "end": 72.74
+        },
+        {
+          "index": 30,
+          "text": "Verena!",
+          "start": 72.74,
+          "end": 74.24
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Nein, nein, ich bin noch nicht zu Hause.",
+      "start": 74.24,
+      "end": 76.98,
+      "words": [
+        {
+          "index": 31,
+          "text": "Nein,",
+          "start": 74.24,
+          "end": 75.06
+        },
+        {
+          "index": 32,
+          "text": "nein,",
+          "start": 75.06,
+          "end": 75.44
+        },
+        {
+          "index": 33,
+          "text": "ich",
+          "start": 75.44,
+          "end": 75.64
+        },
+        {
+          "index": 34,
+          "text": "bin",
+          "start": 75.64,
+          "end": 75.86
+        },
+        {
+          "index": 35,
+          "text": "noch",
+          "start": 75.86,
+          "end": 76.02
+        },
+        {
+          "index": 36,
+          "text": "nicht",
+          "start": 76.02,
+          "end": 76.22
+        },
+        {
+          "index": 37,
+          "text": "zu",
+          "start": 76.22,
+          "end": 76.42
+        },
+        {
+          "index": 38,
+          "text": "Hause.",
+          "start": 76.42,
+          "end": 76.98
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ich bin jetzt ...",
+      "start": 76.98,
+      "end": 78.68,
+      "words": [
+        {
+          "index": 39,
+          "text": "Ich",
+          "start": 76.98,
+          "end": 77.68
+        },
+        {
+          "index": 40,
+          "text": "bin",
+          "start": 77.68,
+          "end": 77.88
+        },
+        {
+          "index": 41,
+          "text": "jetzt",
+          "start": 77.88,
+          "end": 78.26
+        },
+        {
+          "index": 42,
+          "text": "...",
+          "start": 78.26,
+          "end": 78.68
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Warte, hör doch mal!",
+      "start": 78.68,
+      "end": 88.34,
+      "words": [
+        {
+          "index": 43,
+          "text": "Warte,",
+          "start": 78.68,
+          "end": 79.7
+        },
+        {
+          "index": 44,
+          "text": "hör",
+          "start": 88.22,
+          "end": 88.26
+        },
+        {
+          "index": 45,
+          "text": "doch",
+          "start": 88.26,
+          "end": 88.3
+        },
+        {
+          "index": 46,
+          "text": "mal!",
+          "start": 88.3,
+          "end": 88.34
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Hörst du, wo ich bin?",
+      "start": 88.34,
+      "end": 88.54,
+      "words": [
+        {
+          "index": 47,
+          "text": "Hörst",
+          "start": 88.34,
+          "end": 88.38
+        },
+        {
+          "index": 48,
+          "text": "du,",
+          "start": 88.38,
+          "end": 88.42
+        },
+        {
+          "index": 49,
+          "text": "wo",
+          "start": 88.42,
+          "end": 88.46
+        },
+        {
+          "index": 50,
+          "text": "ich",
+          "start": 88.46,
+          "end": 88.5
+        },
+        {
+          "index": 51,
+          "text": "bin?",
+          "start": 88.5,
+          "end": 88.54
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Ja, genau!",
+      "start": 88.54,
+      "end": 88.62,
+      "words": [
+        {
+          "index": 52,
+          "text": "Ja,",
+          "start": 88.54,
+          "end": 88.58
+        },
+        {
+          "index": 53,
+          "text": "genau!",
+          "start": 88.58,
+          "end": 88.62
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Ja, den Koffer habe ich und die Tasche auch.",
+      "start": 88.62,
+      "end": 93.2,
+      "words": [
+        {
+          "index": 54,
+          "text": "Ja,",
+          "start": 88.62,
+          "end": 90.42
+        },
+        {
+          "index": 55,
+          "text": "den",
+          "start": 90.42,
+          "end": 90.6
+        },
+        {
+          "index": 56,
+          "text": "Koffer",
+          "start": 90.6,
+          "end": 91.02
+        },
+        {
+          "index": 57,
+          "text": "habe",
+          "start": 91.02,
+          "end": 91.28
+        },
+        {
+          "index": 58,
+          "text": "ich",
+          "start": 91.28,
+          "end": 91.56
+        },
+        {
+          "index": 59,
+          "text": "und",
+          "start": 91.56,
+          "end": 92.02
+        },
+        {
+          "index": 60,
+          "text": "die",
+          "start": 92.02,
+          "end": 92.28
+        },
+        {
+          "index": 61,
+          "text": "Tasche",
+          "start": 92.28,
+          "end": 92.62
+        },
+        {
+          "index": 62,
+          "text": "auch.",
+          "start": 92.62,
+          "end": 93.2
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Mach dir doch nicht immer so viele Sorgen, mein Schatz.",
+      "start": 95.1,
+      "end": 98.04,
+      "words": [
+        {
+          "index": 63,
+          "text": "Mach",
+          "start": 95.1,
+          "end": 95.46
+        },
+        {
+          "index": 64,
+          "text": "dir",
+          "start": 95.46,
+          "end": 95.62
+        },
+        {
+          "index": 65,
+          "text": "doch",
+          "start": 95.62,
+          "end": 95.76
+        },
+        {
+          "index": 66,
+          "text": "nicht",
+          "start": 95.76,
+          "end": 95.94
+        },
+        {
+          "index": 67,
+          "text": "immer",
+          "start": 95.94,
+          "end": 96.32
+        },
+        {
+          "index": 68,
+          "text": "so",
+          "start": 96.32,
+          "end": 96.5
+        },
+        {
+          "index": 69,
+          "text": "viele",
+          "start": 96.5,
+          "end": 96.78
+        },
+        {
+          "index": 70,
+          "text": "Sorgen,",
+          "start": 96.78,
+          "end": 97.32
+        },
+        {
+          "index": 71,
+          "text": "mein",
+          "start": 97.32,
+          "end": 97.46
+        },
+        {
+          "index": 72,
+          "text": "Schatz.",
+          "start": 97.46,
+          "end": 98.04
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Ich bin schon erwachsen, weisst du?",
+      "start": 98.04,
+      "end": 101.58,
+      "words": [
+        {
+          "index": 73,
+          "text": "Ich",
+          "start": 98.04,
+          "end": 99.26
+        },
+        {
+          "index": 74,
+          "text": "bin",
+          "start": 99.26,
+          "end": 99.48
+        },
+        {
+          "index": 75,
+          "text": "schon",
+          "start": 99.48,
+          "end": 99.74
+        },
+        {
+          "index": 76,
+          "text": "erwachsen,",
+          "start": 99.74,
+          "end": 100.88
+        },
+        {
+          "index": 77,
+          "text": "weisst",
+          "start": 100.88,
+          "end": 101.26
+        },
+        {
+          "index": 78,
+          "text": "du?",
+          "start": 101.26,
+          "end": 101.58
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Ich steige jetzt in die U-Bahn ein und München ein.",
+      "start": 103.0,
+      "end": 147.5,
+      "words": [
+        {
+          "index": 79,
+          "text": "Ich",
+          "start": 103.0,
+          "end": 104.22
+        },
+        {
+          "index": 80,
+          "text": "steige",
+          "start": 104.22,
+          "end": 104.7
+        },
+        {
+          "index": 81,
+          "text": "jetzt",
+          "start": 104.7,
+          "end": 105.02
+        },
+        {
+          "index": 82,
+          "text": "in",
+          "start": 105.02,
+          "end": 105.22
+        },
+        {
+          "index": 83,
+          "text": "die",
+          "start": 105.22,
+          "end": 105.38
+        },
+        {
+          "index": 84,
+          "text": "U-Bahn",
+          "start": 105.38,
+          "end": 105.96
+        },
+        {
+          "index": 85,
+          "text": "ein",
+          "start": 105.96,
+          "end": 106.5
+        },
+        {
+          "index": 86,
+          "text": "und",
+          "start": 106.5,
+          "end": 107.06
+        },
+        {
+          "index": 87,
+          "text": "München",
+          "start": 146.18,
+          "end": 146.74
+        },
+        {
+          "index": 88,
+          "text": "ein.",
+          "start": 146.74,
+          "end": 147.5
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Bitte Vorsicht an der Bahnsteigkante!",
+      "start": 147.5,
+      "end": 178.401,
+      "words": [
+        {
+          "index": 89,
+          "text": "Bitte",
+          "start": 147.5,
+          "end": 152.328
+        },
+        {
+          "index": 90,
+          "text": "Vorsicht",
+          "start": 152.328,
+          "end": 160.053
+        },
+        {
+          "index": 91,
+          "text": "an",
+          "start": 160.053,
+          "end": 161.985
+        },
+        {
+          "index": 92,
+          "text": "der",
+          "start": 161.985,
+          "end": 164.882
+        },
+        {
+          "index": 93,
+          "text": "Bahnsteigkante!",
+          "start": 164.882,
+          "end": 178.401
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Achtung, bitte zurückbleiben!",
+      "start": 178.401,
+      "end": 186.86,
+      "words": [
+        {
+          "index": 94,
+          "text": "Achtung,",
+          "start": 178.401,
+          "end": 185.16
+        },
+        {
+          "index": 95,
+          "text": "bitte",
+          "start": 185.16,
+          "end": 185.7
+        },
+        {
+          "index": 96,
+          "text": "zurückbleiben!",
+          "start": 185.7,
+          "end": 186.86
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Nächster Halt, ins Brucker Ring, aussteigen bitte in Fahrtrichtung links.",
+      "start": 202.42,
+      "end": 208.04,
+      "words": [
+        {
+          "index": 97,
+          "text": "Nächster",
+          "start": 202.42,
+          "end": 202.98
+        },
+        {
+          "index": 98,
+          "text": "Halt,",
+          "start": 202.98,
+          "end": 203.9
+        },
+        {
+          "index": 99,
+          "text": "ins",
+          "start": 203.9,
+          "end": 204.24
+        },
+        {
+          "index": 100,
+          "text": "Brucker",
+          "start": 204.24,
+          "end": 204.72
+        },
+        {
+          "index": 101,
+          "text": "Ring,",
+          "start": 204.72,
+          "end": 205.4
+        },
+        {
+          "index": 102,
+          "text": "aussteigen",
+          "start": 205.4,
+          "end": 206.36
+        },
+        {
+          "index": 103,
+          "text": "bitte",
+          "start": 206.36,
+          "end": 206.6
+        },
+        {
+          "index": 104,
+          "text": "in",
+          "start": 206.6,
+          "end": 206.84
+        },
+        {
+          "index": 105,
+          "text": "Fahrtrichtung",
+          "start": 206.84,
+          "end": 207.5
+        },
+        {
+          "index": 106,
+          "text": "links.",
+          "start": 207.5,
+          "end": 208.04
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Achtung, bitte zurückbleiben!",
+      "start": 220.0,
+      "end": 233.14,
+      "words": [
+        {
+          "index": 107,
+          "text": "Achtung,",
+          "start": 220.0,
+          "end": 221.12
+        },
+        {
+          "index": 108,
+          "text": "bitte",
+          "start": 231.6,
+          "end": 231.9
+        },
+        {
+          "index": 109,
+          "text": "zurückbleiben!",
+          "start": 231.9,
+          "end": 233.14
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Untertitelung des ZDF für funk, 2017 Hallo, Verena?",
+      "start": 240.0,
+      "end": 279.28,
+      "words": [
+        {
+          "index": 110,
+          "text": "Untertitelung",
+          "start": 240.0,
+          "end": 241.8
+        },
+        {
+          "index": 111,
+          "text": "des",
+          "start": 269.98,
+          "end": 270.02
+        },
+        {
+          "index": 112,
+          "text": "ZDF",
+          "start": 270.02,
+          "end": 270.06
+        },
+        {
+          "index": 113,
+          "text": "für",
+          "start": 270.06,
+          "end": 270.1
+        },
+        {
+          "index": 114,
+          "text": "funk,",
+          "start": 270.1,
+          "end": 270.14
+        },
+        {
+          "index": 115,
+          "text": "2017",
+          "start": 270.14,
+          "end": 270.18
+        },
+        {
+          "index": 116,
+          "text": "Hallo,",
+          "start": 270.18,
+          "end": 271.02
+        },
+        {
+          "index": 117,
+          "text": "Verena?",
+          "start": 277.78,
+          "end": 279.28
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "So, jetzt bin ich zu Hause.",
+      "start": 279.28,
+      "end": 282.42,
+      "words": [
+        {
+          "index": 118,
+          "text": "So,",
+          "start": 279.28,
+          "end": 280.6
+        },
+        {
+          "index": 119,
+          "text": "jetzt",
+          "start": 280.6,
+          "end": 281.06
+        },
+        {
+          "index": 120,
+          "text": "bin",
+          "start": 281.06,
+          "end": 281.32
+        },
+        {
+          "index": 121,
+          "text": "ich",
+          "start": 281.32,
+          "end": 281.64
+        },
+        {
+          "index": 122,
+          "text": "zu",
+          "start": 281.64,
+          "end": 281.86
+        },
+        {
+          "index": 123,
+          "text": "Hause.",
+          "start": 281.86,
+          "end": 282.42
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Was ich heute noch mache?",
+      "start": 282.42,
+      "end": 285.58,
+      "words": [
+        {
+          "index": 124,
+          "text": "Was",
+          "start": 282.42,
+          "end": 284.0
+        },
+        {
+          "index": 125,
+          "text": "ich",
+          "start": 284.0,
+          "end": 284.18
+        },
+        {
+          "index": 126,
+          "text": "heute",
+          "start": 284.18,
+          "end": 284.48
+        },
+        {
+          "index": 127,
+          "text": "noch",
+          "start": 284.48,
+          "end": 284.7
+        },
+        {
+          "index": 128,
+          "text": "mache?",
+          "start": 284.7,
+          "end": 285.58
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Och, vielleicht kaufe ich noch was ein.",
+      "start": 285.58,
+      "end": 289.48,
+      "words": [
+        {
+          "index": 129,
+          "text": "Och,",
+          "start": 285.58,
+          "end": 286.98
+        },
+        {
+          "index": 130,
+          "text": "vielleicht",
+          "start": 286.98,
+          "end": 287.62
+        },
+        {
+          "index": 131,
+          "text": "kaufe",
+          "start": 287.62,
+          "end": 288.06
+        },
+        {
+          "index": 132,
+          "text": "ich",
+          "start": 288.06,
+          "end": 288.22
+        },
+        {
+          "index": 133,
+          "text": "noch",
+          "start": 288.22,
+          "end": 288.42
+        },
+        {
+          "index": 134,
+          "text": "was",
+          "start": 288.42,
+          "end": 288.66
+        },
+        {
+          "index": 135,
+          "text": "ein.",
+          "start": 288.66,
+          "end": 289.48
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Und was machst du noch?",
+      "start": 289.48,
+      "end": 292.24,
+      "words": [
+        {
+          "index": 136,
+          "text": "Und",
+          "start": 289.48,
+          "end": 290.36
+        },
+        {
+          "index": 137,
+          "text": "was",
+          "start": 290.36,
+          "end": 290.78
+        },
+        {
+          "index": 138,
+          "text": "machst",
+          "start": 290.78,
+          "end": 291.08
+        },
+        {
+          "index": 139,
+          "text": "du",
+          "start": 291.08,
+          "end": 291.24
+        },
+        {
+          "index": 140,
+          "text": "noch?",
+          "start": 291.24,
+          "end": 292.24
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Siehst du noch ein bisschen fern?",
+      "start": 292.24,
+      "end": 294.34,
+      "words": [
+        {
+          "index": 141,
+          "text": "Siehst",
+          "start": 292.24,
+          "end": 292.98
+        },
+        {
+          "index": 142,
+          "text": "du",
+          "start": 292.98,
+          "end": 293.1
+        },
+        {
+          "index": 143,
+          "text": "noch",
+          "start": 293.1,
+          "end": 293.24
+        },
+        {
+          "index": 144,
+          "text": "ein",
+          "start": 293.24,
+          "end": 293.42
+        },
+        {
+          "index": 145,
+          "text": "bisschen",
+          "start": 293.42,
+          "end": 293.7
+        },
+        {
+          "index": 146,
+          "text": "fern?",
+          "start": 293.7,
+          "end": 294.34
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Mhm.",
+      "start": 295.56,
+      "end": 297.16,
+      "words": [
+        {
+          "index": 147,
+          "text": "Mhm.",
+          "start": 295.56,
+          "end": 297.16
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Rufst du mich morgen mal an?",
+      "start": 297.16,
+      "end": 299.52,
+      "words": [
+        {
+          "index": 148,
+          "text": "Rufst",
+          "start": 297.16,
+          "end": 297.86
+        },
+        {
+          "index": 149,
+          "text": "du",
+          "start": 297.86,
+          "end": 297.94
+        },
+        {
+          "index": 150,
+          "text": "mich",
+          "start": 297.94,
+          "end": 298.1
+        },
+        {
+          "index": 151,
+          "text": "morgen",
+          "start": 298.1,
+          "end": 298.42
+        },
+        {
+          "index": 152,
+          "text": "mal",
+          "start": 298.42,
+          "end": 298.6
+        },
+        {
+          "index": 153,
+          "text": "an?",
+          "start": 298.6,
+          "end": 299.52
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Ja?",
+      "start": 299.52,
+      "end": 300.52,
+      "words": [
+        {
+          "index": 154,
+          "text": "Ja?",
+          "start": 299.52,
+          "end": 300.52
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Das ist schön.",
+      "start": 300.52,
+      "end": 302.38,
+      "words": [
+        {
+          "index": 155,
+          "text": "Das",
+          "start": 300.52,
+          "end": 301.36
+        },
+        {
+          "index": 156,
+          "text": "ist",
+          "start": 301.36,
+          "end": 301.62
+        },
+        {
+          "index": 157,
+          "text": "schön.",
+          "start": 301.62,
+          "end": 302.38
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "Also dann.",
+      "start": 302.38,
+      "end": 303.8,
+      "words": [
+        {
+          "index": 158,
+          "text": "Also",
+          "start": 302.38,
+          "end": 303.08
+        },
+        {
+          "index": 159,
+          "text": "dann.",
+          "start": 303.08,
+          "end": 303.8
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Ja, bis bald.",
+      "start": 303.8,
+      "end": 305.76,
+      "words": [
+        {
+          "index": 160,
+          "text": "Ja,",
+          "start": 303.8,
+          "end": 304.56
+        },
+        {
+          "index": 161,
+          "text": "bis",
+          "start": 304.56,
+          "end": 304.82
+        },
+        {
+          "index": 162,
+          "text": "bald.",
+          "start": 304.82,
+          "end": 305.76
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "Ja, ich hab dich auch lieb.",
+      "start": 305.76,
+      "end": 308.44,
+      "words": [
+        {
+          "index": 163,
+          "text": "Ja,",
+          "start": 305.76,
+          "end": 306.78
+        },
+        {
+          "index": 164,
+          "text": "ich",
+          "start": 306.78,
+          "end": 307.08
+        },
+        {
+          "index": 165,
+          "text": "hab",
+          "start": 307.08,
+          "end": 307.3
+        },
+        {
+          "index": 166,
+          "text": "dich",
+          "start": 307.3,
+          "end": 307.46
+        },
+        {
+          "index": 167,
+          "text": "auch",
+          "start": 307.46,
+          "end": 307.76
+        },
+        {
+          "index": 168,
+          "text": "lieb.",
+          "start": 307.76,
+          "end": 308.44
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "Tschüss!",
+      "start": 308.44,
+      "end": 309.4,
+      "words": [
+        {
+          "index": 169,
+          "text": "Tschüss!",
+          "start": 308.44,
+          "end": 309.4
+        }
+      ]
+    }
+  ]
+}

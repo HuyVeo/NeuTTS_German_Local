@@ -1,0 +1,613 @@
+{
+  "id": "Lektion 1, 5",
+  "audio_file": "Lektion 1, 5.mp3",
+  "text_file": "Lektion 1, 5.txt",
+  "duration": 61.57,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134828.3718035,
+  "raw_text": "Winfried, baram bam bam bam bam bara! Ja, hallo! Hallo Frau Wachter, wie geht's? Gut, danke. Und wie geht's Ihnen? Auch gut. Ähm, ach ja, das ist Paco. Und das ist Frau Wachter. Guten Tag, Frau Wachter. Guten Tag, Herr, ähm... Rodriguez. Rodriguez? Woher kommen Sie? Aus Spanien? Nein, ich... Er kommt aus Mexiko. Ah, aus Mexiko. Ja. Tja, also dann auf Wiedersehen, Herr Rodriguez. Auf Wiedersehen, Frau Wachter. Tschüss. Tschüss.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Winfried, baram bam bam bam bam bara!",
+      "start": 0.0,
+      "end": 2.06,
+      "words": [
+        {
+          "index": 0,
+          "text": "Winfried,",
+          "start": 0.0,
+          "end": 0.568
+        },
+        {
+          "index": 1,
+          "text": "baram",
+          "start": 0.568,
+          "end": 0.923
+        },
+        {
+          "index": 2,
+          "text": "bam",
+          "start": 0.923,
+          "end": 1.137
+        },
+        {
+          "index": 3,
+          "text": "bam",
+          "start": 1.137,
+          "end": 1.35
+        },
+        {
+          "index": 4,
+          "text": "bam",
+          "start": 1.35,
+          "end": 1.563
+        },
+        {
+          "index": 5,
+          "text": "bam",
+          "start": 1.563,
+          "end": 1.776
+        },
+        {
+          "index": 6,
+          "text": "bara!",
+          "start": 1.776,
+          "end": 2.06
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ja, hallo!",
+      "start": 11.3,
+      "end": 16.56,
+      "words": [
+        {
+          "index": 7,
+          "text": "Ja,",
+          "start": 11.3,
+          "end": 12.0
+        },
+        {
+          "index": 8,
+          "text": "hallo!",
+          "start": 15.96,
+          "end": 16.56
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Hallo Frau Wachter, wie geht's?",
+      "start": 16.56,
+      "end": 19.22,
+      "words": [
+        {
+          "index": 9,
+          "text": "Hallo",
+          "start": 16.56,
+          "end": 17.28
+        },
+        {
+          "index": 10,
+          "text": "Frau",
+          "start": 17.28,
+          "end": 17.36
+        },
+        {
+          "index": 11,
+          "text": "Wachter,",
+          "start": 17.36,
+          "end": 18.12
+        },
+        {
+          "index": 12,
+          "text": "wie",
+          "start": 18.12,
+          "end": 18.64
+        },
+        {
+          "index": 13,
+          "text": "geht's?",
+          "start": 18.64,
+          "end": 19.22
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Gut, danke.",
+      "start": 19.6,
+      "end": 20.74,
+      "words": [
+        {
+          "index": 14,
+          "text": "Gut,",
+          "start": 19.6,
+          "end": 20.08
+        },
+        {
+          "index": 15,
+          "text": "danke.",
+          "start": 20.08,
+          "end": 20.74
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Und wie geht's Ihnen?",
+      "start": 20.74,
+      "end": 22.38,
+      "words": [
+        {
+          "index": 16,
+          "text": "Und",
+          "start": 20.74,
+          "end": 21.34
+        },
+        {
+          "index": 17,
+          "text": "wie",
+          "start": 21.34,
+          "end": 21.5
+        },
+        {
+          "index": 18,
+          "text": "geht's",
+          "start": 21.5,
+          "end": 21.86
+        },
+        {
+          "index": 19,
+          "text": "Ihnen?",
+          "start": 21.86,
+          "end": 22.38
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Auch gut.",
+      "start": 22.38,
+      "end": 23.52,
+      "words": [
+        {
+          "index": 20,
+          "text": "Auch",
+          "start": 22.38,
+          "end": 22.92
+        },
+        {
+          "index": 21,
+          "text": "gut.",
+          "start": 22.92,
+          "end": 23.52
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ähm, ach ja, das ist Paco.",
+      "start": 24.0,
+      "end": 27.42,
+      "words": [
+        {
+          "index": 22,
+          "text": "Ähm,",
+          "start": 24.0,
+          "end": 25.02
+        },
+        {
+          "index": 23,
+          "text": "ach",
+          "start": 25.02,
+          "end": 25.2
+        },
+        {
+          "index": 24,
+          "text": "ja,",
+          "start": 25.2,
+          "end": 25.8
+        },
+        {
+          "index": 25,
+          "text": "das",
+          "start": 25.8,
+          "end": 26.52
+        },
+        {
+          "index": 26,
+          "text": "ist",
+          "start": 26.52,
+          "end": 26.78
+        },
+        {
+          "index": 27,
+          "text": "Paco.",
+          "start": 26.78,
+          "end": 27.42
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Und das ist Frau Wachter.",
+      "start": 27.42,
+      "end": 29.56,
+      "words": [
+        {
+          "index": 28,
+          "text": "Und",
+          "start": 27.42,
+          "end": 28.18
+        },
+        {
+          "index": 29,
+          "text": "das",
+          "start": 28.18,
+          "end": 28.42
+        },
+        {
+          "index": 30,
+          "text": "ist",
+          "start": 28.42,
+          "end": 28.64
+        },
+        {
+          "index": 31,
+          "text": "Frau",
+          "start": 28.64,
+          "end": 28.86
+        },
+        {
+          "index": 32,
+          "text": "Wachter.",
+          "start": 28.86,
+          "end": 29.56
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Guten Tag, Frau Wachter.",
+      "start": 30.02,
+      "end": 31.44,
+      "words": [
+        {
+          "index": 33,
+          "text": "Guten",
+          "start": 30.02,
+          "end": 30.32
+        },
+        {
+          "index": 34,
+          "text": "Tag,",
+          "start": 30.32,
+          "end": 30.72
+        },
+        {
+          "index": 35,
+          "text": "Frau",
+          "start": 30.72,
+          "end": 30.82
+        },
+        {
+          "index": 36,
+          "text": "Wachter.",
+          "start": 30.82,
+          "end": 31.44
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Guten Tag, Herr, ähm...",
+      "start": 31.84,
+      "end": 34.26,
+      "words": [
+        {
+          "index": 37,
+          "text": "Guten",
+          "start": 31.84,
+          "end": 32.1
+        },
+        {
+          "index": 38,
+          "text": "Tag,",
+          "start": 32.1,
+          "end": 32.76
+        },
+        {
+          "index": 39,
+          "text": "Herr,",
+          "start": 32.76,
+          "end": 33.36
+        },
+        {
+          "index": 40,
+          "text": "ähm...",
+          "start": 33.36,
+          "end": 34.26
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Rodriguez.",
+      "start": 35.14,
+      "end": 35.46,
+      "words": [
+        {
+          "index": 41,
+          "text": "Rodriguez.",
+          "start": 35.14,
+          "end": 35.46
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Rodriguez?",
+      "start": 35.84,
+      "end": 37.16,
+      "words": [
+        {
+          "index": 42,
+          "text": "Rodriguez?",
+          "start": 35.84,
+          "end": 37.16
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Woher kommen Sie?",
+      "start": 37.16,
+      "end": 40.28,
+      "words": [
+        {
+          "index": 43,
+          "text": "Woher",
+          "start": 37.16,
+          "end": 39.4
+        },
+        {
+          "index": 44,
+          "text": "kommen",
+          "start": 39.4,
+          "end": 39.74
+        },
+        {
+          "index": 45,
+          "text": "Sie?",
+          "start": 39.74,
+          "end": 40.28
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Aus Spanien?",
+      "start": 40.28,
+      "end": 41.68,
+      "words": [
+        {
+          "index": 46,
+          "text": "Aus",
+          "start": 40.28,
+          "end": 40.86
+        },
+        {
+          "index": 47,
+          "text": "Spanien?",
+          "start": 40.86,
+          "end": 41.68
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Nein, ich...",
+      "start": 42.24,
+      "end": 43.08,
+      "words": [
+        {
+          "index": 48,
+          "text": "Nein,",
+          "start": 42.24,
+          "end": 42.8
+        },
+        {
+          "index": 49,
+          "text": "ich...",
+          "start": 42.8,
+          "end": 43.08
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Er kommt aus Mexiko.",
+      "start": 43.14,
+      "end": 44.38,
+      "words": [
+        {
+          "index": 50,
+          "text": "Er",
+          "start": 43.14,
+          "end": 43.18
+        },
+        {
+          "index": 51,
+          "text": "kommt",
+          "start": 43.18,
+          "end": 43.36
+        },
+        {
+          "index": 52,
+          "text": "aus",
+          "start": 43.36,
+          "end": 43.56
+        },
+        {
+          "index": 53,
+          "text": "Mexiko.",
+          "start": 43.56,
+          "end": 44.38
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Ah, aus Mexiko.",
+      "start": 44.82,
+      "end": 47.32,
+      "words": [
+        {
+          "index": 54,
+          "text": "Ah,",
+          "start": 44.82,
+          "end": 45.6
+        },
+        {
+          "index": 55,
+          "text": "aus",
+          "start": 45.6,
+          "end": 46.2
+        },
+        {
+          "index": 56,
+          "text": "Mexiko.",
+          "start": 46.2,
+          "end": 47.32
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Ja.",
+      "start": 47.84,
+      "end": 48.36,
+      "words": [
+        {
+          "index": 57,
+          "text": "Ja.",
+          "start": 47.84,
+          "end": 48.36
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Tja, also dann auf Wiedersehen, Herr Rodriguez.",
+      "start": 48.86,
+      "end": 53.76,
+      "words": [
+        {
+          "index": 58,
+          "text": "Tja,",
+          "start": 48.86,
+          "end": 49.52
+        },
+        {
+          "index": 59,
+          "text": "also",
+          "start": 49.52,
+          "end": 49.94
+        },
+        {
+          "index": 60,
+          "text": "dann",
+          "start": 49.94,
+          "end": 50.62
+        },
+        {
+          "index": 61,
+          "text": "auf",
+          "start": 50.62,
+          "end": 51.78
+        },
+        {
+          "index": 62,
+          "text": "Wiedersehen,",
+          "start": 51.78,
+          "end": 52.62
+        },
+        {
+          "index": 63,
+          "text": "Herr",
+          "start": 52.62,
+          "end": 52.84
+        },
+        {
+          "index": 64,
+          "text": "Rodriguez.",
+          "start": 52.84,
+          "end": 53.76
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Auf Wiedersehen, Frau Wachter.",
+      "start": 53.92,
+      "end": 55.52,
+      "words": [
+        {
+          "index": 65,
+          "text": "Auf",
+          "start": 53.92,
+          "end": 54.12
+        },
+        {
+          "index": 66,
+          "text": "Wiedersehen,",
+          "start": 54.12,
+          "end": 54.76
+        },
+        {
+          "index": 67,
+          "text": "Frau",
+          "start": 54.76,
+          "end": 54.9
+        },
+        {
+          "index": 68,
+          "text": "Wachter.",
+          "start": 54.9,
+          "end": 55.52
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Tschüss.",
+      "start": 55.78,
+      "end": 56.46,
+      "words": [
+        {
+          "index": 69,
+          "text": "Tschüss.",
+          "start": 55.78,
+          "end": 56.46
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Tschüss.",
+      "start": 56.78,
+      "end": 57.5,
+      "words": [
+        {
+          "index": 70,
+          "text": "Tschüss.",
+          "start": 56.78,
+          "end": 57.5
+        }
+      ]
+    }
+  ]
+}

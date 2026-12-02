@@ -1,0 +1,333 @@
+{
+  "id": "Lektion 5, 6 1",
+  "audio_file": "Lektion 5, 6 1.mp3",
+  "text_file": "Lektion 5, 6 1.txt",
+  "duration": 45.98,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134904.6095476,
+  "raw_text": "Entschuldigung, wie heisst das auf Deutsch? Das ist eine Uhr. Wie bitte? Eine was? Eine Uhr. Eine Uhr. Aha, und wie schreibt man Uhr? U-A, Uhr? Nein, nein, nein, U-H-R, die Uhr. Aha, U-H-R, Uhr, vielen Dank. Bitte, bitte.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Entschuldigung, wie heisst das auf Deutsch?",
+      "start": 9.96,
+      "end": 12.88,
+      "words": [
+        {
+          "index": 0,
+          "text": "Entschuldigung,",
+          "start": 9.96,
+          "end": 10.92
+        },
+        {
+          "index": 1,
+          "text": "wie",
+          "start": 10.92,
+          "end": 11.46
+        },
+        {
+          "index": 2,
+          "text": "heisst",
+          "start": 11.46,
+          "end": 11.78
+        },
+        {
+          "index": 3,
+          "text": "das",
+          "start": 11.78,
+          "end": 12.04
+        },
+        {
+          "index": 4,
+          "text": "auf",
+          "start": 12.04,
+          "end": 12.26
+        },
+        {
+          "index": 5,
+          "text": "Deutsch?",
+          "start": 12.26,
+          "end": 12.88
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Das ist eine Uhr.",
+      "start": 13.5,
+      "end": 14.98,
+      "words": [
+        {
+          "index": 6,
+          "text": "Das",
+          "start": 13.5,
+          "end": 13.72
+        },
+        {
+          "index": 7,
+          "text": "ist",
+          "start": 13.72,
+          "end": 13.98
+        },
+        {
+          "index": 8,
+          "text": "eine",
+          "start": 13.98,
+          "end": 14.34
+        },
+        {
+          "index": 9,
+          "text": "Uhr.",
+          "start": 14.34,
+          "end": 14.98
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Wie bitte?",
+      "start": 15.64,
+      "end": 16.48,
+      "words": [
+        {
+          "index": 10,
+          "text": "Wie",
+          "start": 15.64,
+          "end": 15.84
+        },
+        {
+          "index": 11,
+          "text": "bitte?",
+          "start": 15.84,
+          "end": 16.48
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Eine was?",
+      "start": 16.48,
+      "end": 18.04,
+      "words": [
+        {
+          "index": 12,
+          "text": "Eine",
+          "start": 16.48,
+          "end": 17.1
+        },
+        {
+          "index": 13,
+          "text": "was?",
+          "start": 17.1,
+          "end": 18.04
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Eine Uhr.",
+      "start": 18.66,
+      "end": 19.78,
+      "words": [
+        {
+          "index": 14,
+          "text": "Eine",
+          "start": 18.66,
+          "end": 19.0
+        },
+        {
+          "index": 15,
+          "text": "Uhr.",
+          "start": 19.0,
+          "end": 19.78
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Eine Uhr.",
+      "start": 20.44,
+      "end": 21.98,
+      "words": [
+        {
+          "index": 16,
+          "text": "Eine",
+          "start": 20.44,
+          "end": 20.82
+        },
+        {
+          "index": 17,
+          "text": "Uhr.",
+          "start": 20.82,
+          "end": 21.98
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Aha, und wie schreibt man Uhr?",
+      "start": 21.98,
+      "end": 26.34,
+      "words": [
+        {
+          "index": 18,
+          "text": "Aha,",
+          "start": 21.98,
+          "end": 23.48
+        },
+        {
+          "index": 19,
+          "text": "und",
+          "start": 23.48,
+          "end": 24.36
+        },
+        {
+          "index": 20,
+          "text": "wie",
+          "start": 24.36,
+          "end": 24.52
+        },
+        {
+          "index": 21,
+          "text": "schreibt",
+          "start": 24.52,
+          "end": 24.84
+        },
+        {
+          "index": 22,
+          "text": "man",
+          "start": 24.84,
+          "end": 25.04
+        },
+        {
+          "index": 23,
+          "text": "Uhr?",
+          "start": 25.04,
+          "end": 26.34
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "U-A, Uhr?",
+      "start": 26.34,
+      "end": 28.96,
+      "words": [
+        {
+          "index": 24,
+          "text": "U-A,",
+          "start": 26.34,
+          "end": 28.26
+        },
+        {
+          "index": 25,
+          "text": "Uhr?",
+          "start": 28.26,
+          "end": 28.96
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Nein, nein, nein, U-H-R, die Uhr.",
+      "start": 29.7,
+      "end": 35.4,
+      "words": [
+        {
+          "index": 26,
+          "text": "Nein,",
+          "start": 29.7,
+          "end": 30.18
+        },
+        {
+          "index": 27,
+          "text": "nein,",
+          "start": 30.18,
+          "end": 30.58
+        },
+        {
+          "index": 28,
+          "text": "nein,",
+          "start": 30.58,
+          "end": 31.44
+        },
+        {
+          "index": 29,
+          "text": "U-H-R,",
+          "start": 31.44,
+          "end": 33.54
+        },
+        {
+          "index": 30,
+          "text": "die",
+          "start": 33.54,
+          "end": 34.26
+        },
+        {
+          "index": 31,
+          "text": "Uhr.",
+          "start": 34.26,
+          "end": 35.4
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Aha, U-H-R, Uhr, vielen Dank.",
+      "start": 35.88,
+      "end": 41.96,
+      "words": [
+        {
+          "index": 32,
+          "text": "Aha,",
+          "start": 35.88,
+          "end": 36.78
+        },
+        {
+          "index": 33,
+          "text": "U-H-R,",
+          "start": 36.78,
+          "end": 39.3
+        },
+        {
+          "index": 34,
+          "text": "Uhr,",
+          "start": 39.3,
+          "end": 40.38
+        },
+        {
+          "index": 35,
+          "text": "vielen",
+          "start": 40.38,
+          "end": 41.32
+        },
+        {
+          "index": 36,
+          "text": "Dank.",
+          "start": 41.32,
+          "end": 41.96
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Bitte, bitte.",
+      "start": 42.36,
+      "end": 43.5,
+      "words": [
+        {
+          "index": 37,
+          "text": "Bitte,",
+          "start": 42.36,
+          "end": 42.98
+        },
+        {
+          "index": 38,
+          "text": "bitte.",
+          "start": 42.98,
+          "end": 43.5
+        }
+      ]
+    }
+  ]
+}

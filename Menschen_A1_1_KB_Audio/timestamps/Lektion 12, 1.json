@@ -1,0 +1,93 @@
+{
+  "id": "Lektion 12, 1",
+  "audio_file": "Lektion 12, 1.mp3",
+  "text_file": "Lektion 12, 1.txt",
+  "duration": 30.3,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134874.4642155,
+  "raw_text": "Lektion 12 Was ist denn hier passiert? Aufgabe 1 Vielen Dank.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion 12 Was ist denn hier passiert?",
+      "start": 0.0,
+      "end": 5.4,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.2
+        },
+        {
+          "index": 1,
+          "text": "12",
+          "start": 1.2,
+          "end": 2.1
+        },
+        {
+          "index": 2,
+          "text": "Was",
+          "start": 2.1,
+          "end": 3.12
+        },
+        {
+          "index": 3,
+          "text": "ist",
+          "start": 3.12,
+          "end": 3.42
+        },
+        {
+          "index": 4,
+          "text": "denn",
+          "start": 3.42,
+          "end": 3.68
+        },
+        {
+          "index": 5,
+          "text": "hier",
+          "start": 3.68,
+          "end": 3.96
+        },
+        {
+          "index": 6,
+          "text": "passiert?",
+          "start": 3.96,
+          "end": 5.4
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Aufgabe 1 Vielen Dank.",
+      "start": 5.4,
+      "end": 21.2,
+      "words": [
+        {
+          "index": 7,
+          "text": "Aufgabe",
+          "start": 5.4,
+          "end": 6.62
+        },
+        {
+          "index": 8,
+          "text": "1",
+          "start": 6.62,
+          "end": 8.58
+        },
+        {
+          "index": 9,
+          "text": "Vielen",
+          "start": 20.0,
+          "end": 21.16
+        },
+        {
+          "index": 10,
+          "text": "Dank.",
+          "start": 21.16,
+          "end": 21.2
+        }
+      ]
+    }
+  ]
+}

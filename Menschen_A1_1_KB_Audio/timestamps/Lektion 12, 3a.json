@@ -1,0 +1,179 @@
+{
+  "id": "Lektion 12, 3a",
+  "audio_file": "Lektion 12, 3a.mp3",
+  "text_file": "Lektion 12, 3a.txt",
+  "duration": 135.52,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134876.1754904,
+  "raw_text": "Aufgabe 3a 1 Zwei Drei. Drüben geht's noch ein bisschen besser in der Tür. Ihr habt alle sehnsüchtig gebraucht und auf die göttliche Kraft!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 3a 1 Zwei Drei.",
+      "start": 0.0,
+      "end": 40.7,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.3
+        },
+        {
+          "index": 1,
+          "text": "3a",
+          "start": 1.3,
+          "end": 2.92
+        },
+        {
+          "index": 2,
+          "text": "1",
+          "start": 2.92,
+          "end": 27.0
+        },
+        {
+          "index": 3,
+          "text": "Zwei",
+          "start": 27.0,
+          "end": 27.16
+        },
+        {
+          "index": 4,
+          "text": "Drei.",
+          "start": 40.0,
+          "end": 40.7
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Drüben geht's noch ein bisschen besser in der Tür.",
+      "start": 60.0,
+      "end": 79.166,
+      "words": [
+        {
+          "index": 5,
+          "text": "Drüben",
+          "start": 60.0,
+          "end": 62.875
+        },
+        {
+          "index": 6,
+          "text": "geht's",
+          "start": 62.875,
+          "end": 65.271
+        },
+        {
+          "index": 7,
+          "text": "noch",
+          "start": 65.271,
+          "end": 67.187
+        },
+        {
+          "index": 8,
+          "text": "ein",
+          "start": 67.187,
+          "end": 68.625
+        },
+        {
+          "index": 9,
+          "text": "bisschen",
+          "start": 68.625,
+          "end": 72.458
+        },
+        {
+          "index": 10,
+          "text": "besser",
+          "start": 72.458,
+          "end": 75.333
+        },
+        {
+          "index": 11,
+          "text": "in",
+          "start": 75.333,
+          "end": 76.291
+        },
+        {
+          "index": 12,
+          "text": "der",
+          "start": 76.291,
+          "end": 77.729
+        },
+        {
+          "index": 13,
+          "text": "Tür.",
+          "start": 77.729,
+          "end": 79.166
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Ihr habt alle sehnsüchtig gebraucht und auf die göttliche Kraft!",
+      "start": 79.166,
+      "end": 133.72,
+      "words": [
+        {
+          "index": 14,
+          "text": "Ihr",
+          "start": 79.166,
+          "end": 80.603
+        },
+        {
+          "index": 15,
+          "text": "habt",
+          "start": 80.603,
+          "end": 82.52
+        },
+        {
+          "index": 16,
+          "text": "alle",
+          "start": 88.96,
+          "end": 89.66
+        },
+        {
+          "index": 17,
+          "text": "sehnsüchtig",
+          "start": 106.56,
+          "end": 107.36
+        },
+        {
+          "index": 18,
+          "text": "gebraucht",
+          "start": 107.36,
+          "end": 121.12
+        },
+        {
+          "index": 19,
+          "text": "und",
+          "start": 133.36,
+          "end": 133.4
+        },
+        {
+          "index": 20,
+          "text": "auf",
+          "start": 133.4,
+          "end": 133.6
+        },
+        {
+          "index": 21,
+          "text": "die",
+          "start": 133.6,
+          "end": 133.64
+        },
+        {
+          "index": 22,
+          "text": "göttliche",
+          "start": 133.64,
+          "end": 133.68
+        },
+        {
+          "index": 23,
+          "text": "Kraft!",
+          "start": 133.68,
+          "end": 133.72
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "Lektion 3, 6a",
+  "audio_file": "Lektion 3, 6a.mp3",
+  "text_file": "Lektion 3, 6a.txt",
+  "duration": 43.7,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134892.0549438,
+  "raw_text": "Aufgabe 6a Vater, Mutter, Eltern, Sohn, Tochter, Bruder, Schwester, Geschwister, Grossvater, Opa, Grossmutter, Oma, Grosseltern, Enkelin, Enkel, Ehemann, Ehefrau.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 6a Vater, Mutter, Eltern, Sohn, Tochter, Bruder, Schwester, Geschwister, Grossvater, Opa, Grossmutter, Oma, Grosseltern, Enkelin, Enkel, Ehemann, Ehefrau.",
+      "start": 0.0,
+      "end": 42.88,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.16
+        },
+        {
+          "index": 1,
+          "text": "6a",
+          "start": 1.16,
+          "end": 2.28
+        },
+        {
+          "index": 2,
+          "text": "Vater,",
+          "start": 2.28,
+          "end": 4.82
+        },
+        {
+          "index": 3,
+          "text": "Mutter,",
+          "start": 4.82,
+          "end": 7.34
+        },
+        {
+          "index": 4,
+          "text": "Eltern,",
+          "start": 7.34,
+          "end": 8.32
+        },
+        {
+          "index": 5,
+          "text": "Sohn,",
+          "start": 10.84,
+          "end": 12.76
+        },
+        {
+          "index": 6,
+          "text": "Tochter,",
+          "start": 12.76,
+          "end": 14.44
+        },
+        {
+          "index": 7,
+          "text": "Bruder,",
+          "start": 14.44,
+          "end": 16.92
+        },
+        {
+          "index": 8,
+          "text": "Schwester,",
+          "start": 16.92,
+          "end": 18.32
+        },
+        {
+          "index": 9,
+          "text": "Geschwister,",
+          "start": 19.76,
+          "end": 21.44
+        },
+        {
+          "index": 10,
+          "text": "Grossvater,",
+          "start": 22.88,
+          "end": 25.28
+        },
+        {
+          "index": 11,
+          "text": "Opa,",
+          "start": 25.28,
+          "end": 27.3
+        },
+        {
+          "index": 12,
+          "text": "Grossmutter,",
+          "start": 27.3,
+          "end": 29.78
+        },
+        {
+          "index": 13,
+          "text": "Oma,",
+          "start": 29.78,
+          "end": 31.84
+        },
+        {
+          "index": 14,
+          "text": "Grosseltern,",
+          "start": 31.84,
+          "end": 33.64
+        },
+        {
+          "index": 15,
+          "text": "Enkelin,",
+          "start": 33.64,
+          "end": 34.76
+        },
+        {
+          "index": 16,
+          "text": "Enkel,",
+          "start": 36.82,
+          "end": 38.96
+        },
+        {
+          "index": 17,
+          "text": "Ehemann,",
+          "start": 38.96,
+          "end": 41.48
+        },
+        {
+          "index": 18,
+          "text": "Ehefrau.",
+          "start": 41.48,
+          "end": 42.88
+        }
+      ]
+    }
+  ]
+}

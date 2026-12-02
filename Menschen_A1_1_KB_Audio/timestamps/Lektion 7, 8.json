@@ -1,0 +1,483 @@
+{
+  "id": "Lektion 7, 8",
+  "audio_file": "Lektion 7, 8.mp3",
+  "text_file": "Lektion 7, 8.txt",
+  "duration": 42.58,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134921.5202596,
+  "raw_text": "Hallo, ich bin der Andi. Mein Hobby ist Fussball. Das da sind meine Freunde. Wir spielen nicht im Verein, wir sind nur eine Freizeitmannschaft. Aber wir können alle ganz gut Fussball spielen. Wir spielen zwei bis drei Male im Monat hier im Park. Das macht Spass. Hey, Andi, was ist? Kommst du? Ja! Also, tschüss! Ich komme! Hier, Werner! Hier!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Hallo, ich bin der Andi.",
+      "start": 8.06,
+      "end": 9.92,
+      "words": [
+        {
+          "index": 0,
+          "text": "Hallo,",
+          "start": 8.06,
+          "end": 8.66
+        },
+        {
+          "index": 1,
+          "text": "ich",
+          "start": 8.66,
+          "end": 9.0
+        },
+        {
+          "index": 2,
+          "text": "bin",
+          "start": 9.0,
+          "end": 9.16
+        },
+        {
+          "index": 3,
+          "text": "der",
+          "start": 9.16,
+          "end": 9.32
+        },
+        {
+          "index": 4,
+          "text": "Andi.",
+          "start": 9.32,
+          "end": 9.92
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Mein Hobby ist Fussball.",
+      "start": 9.92,
+      "end": 13.2,
+      "words": [
+        {
+          "index": 5,
+          "text": "Mein",
+          "start": 9.92,
+          "end": 11.22
+        },
+        {
+          "index": 6,
+          "text": "Hobby",
+          "start": 11.22,
+          "end": 11.52
+        },
+        {
+          "index": 7,
+          "text": "ist",
+          "start": 11.52,
+          "end": 11.76
+        },
+        {
+          "index": 8,
+          "text": "Fussball.",
+          "start": 11.76,
+          "end": 13.2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Das da sind meine Freunde.",
+      "start": 13.2,
+      "end": 15.54,
+      "words": [
+        {
+          "index": 9,
+          "text": "Das",
+          "start": 13.2,
+          "end": 13.82
+        },
+        {
+          "index": 10,
+          "text": "da",
+          "start": 13.82,
+          "end": 13.98
+        },
+        {
+          "index": 11,
+          "text": "sind",
+          "start": 13.98,
+          "end": 14.14
+        },
+        {
+          "index": 12,
+          "text": "meine",
+          "start": 14.14,
+          "end": 14.36
+        },
+        {
+          "index": 13,
+          "text": "Freunde.",
+          "start": 14.36,
+          "end": 15.54
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Wir spielen nicht im Verein, wir sind nur eine Freizeitmannschaft.",
+      "start": 15.54,
+      "end": 19.92,
+      "words": [
+        {
+          "index": 14,
+          "text": "Wir",
+          "start": 15.54,
+          "end": 16.16
+        },
+        {
+          "index": 15,
+          "text": "spielen",
+          "start": 16.16,
+          "end": 16.52
+        },
+        {
+          "index": 16,
+          "text": "nicht",
+          "start": 16.52,
+          "end": 16.72
+        },
+        {
+          "index": 17,
+          "text": "im",
+          "start": 16.72,
+          "end": 16.9
+        },
+        {
+          "index": 18,
+          "text": "Verein,",
+          "start": 16.9,
+          "end": 17.76
+        },
+        {
+          "index": 19,
+          "text": "wir",
+          "start": 17.76,
+          "end": 18.14
+        },
+        {
+          "index": 20,
+          "text": "sind",
+          "start": 18.14,
+          "end": 18.32
+        },
+        {
+          "index": 21,
+          "text": "nur",
+          "start": 18.32,
+          "end": 18.48
+        },
+        {
+          "index": 22,
+          "text": "eine",
+          "start": 18.48,
+          "end": 18.68
+        },
+        {
+          "index": 23,
+          "text": "Freizeitmannschaft.",
+          "start": 18.68,
+          "end": 19.92
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Aber wir können alle ganz gut Fussball spielen.",
+      "start": 19.92,
+      "end": 23.18,
+      "words": [
+        {
+          "index": 24,
+          "text": "Aber",
+          "start": 19.92,
+          "end": 20.9
+        },
+        {
+          "index": 25,
+          "text": "wir",
+          "start": 20.9,
+          "end": 21.06
+        },
+        {
+          "index": 26,
+          "text": "können",
+          "start": 21.06,
+          "end": 21.3
+        },
+        {
+          "index": 27,
+          "text": "alle",
+          "start": 21.3,
+          "end": 21.58
+        },
+        {
+          "index": 28,
+          "text": "ganz",
+          "start": 21.58,
+          "end": 21.84
+        },
+        {
+          "index": 29,
+          "text": "gut",
+          "start": 21.84,
+          "end": 22.02
+        },
+        {
+          "index": 30,
+          "text": "Fussball",
+          "start": 22.02,
+          "end": 22.48
+        },
+        {
+          "index": 31,
+          "text": "spielen.",
+          "start": 22.48,
+          "end": 23.18
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Wir spielen zwei bis drei Male im Monat hier im Park.",
+      "start": 23.18,
+      "end": 27.14,
+      "words": [
+        {
+          "index": 32,
+          "text": "Wir",
+          "start": 23.18,
+          "end": 24.04
+        },
+        {
+          "index": 33,
+          "text": "spielen",
+          "start": 24.04,
+          "end": 24.36
+        },
+        {
+          "index": 34,
+          "text": "zwei",
+          "start": 24.36,
+          "end": 24.68
+        },
+        {
+          "index": 35,
+          "text": "bis",
+          "start": 24.68,
+          "end": 25.0
+        },
+        {
+          "index": 36,
+          "text": "drei",
+          "start": 25.0,
+          "end": 25.34
+        },
+        {
+          "index": 37,
+          "text": "Male",
+          "start": 25.34,
+          "end": 25.66
+        },
+        {
+          "index": 38,
+          "text": "im",
+          "start": 25.66,
+          "end": 25.82
+        },
+        {
+          "index": 39,
+          "text": "Monat",
+          "start": 25.82,
+          "end": 26.12
+        },
+        {
+          "index": 40,
+          "text": "hier",
+          "start": 26.12,
+          "end": 26.32
+        },
+        {
+          "index": 41,
+          "text": "im",
+          "start": 26.32,
+          "end": 26.5
+        },
+        {
+          "index": 42,
+          "text": "Park.",
+          "start": 26.5,
+          "end": 27.14
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Das macht Spass.",
+      "start": 27.14,
+      "end": 28.66,
+      "words": [
+        {
+          "index": 43,
+          "text": "Das",
+          "start": 27.14,
+          "end": 27.82
+        },
+        {
+          "index": 44,
+          "text": "macht",
+          "start": 27.82,
+          "end": 28.02
+        },
+        {
+          "index": 45,
+          "text": "Spass.",
+          "start": 28.02,
+          "end": 28.66
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Hey, Andi, was ist?",
+      "start": 29.4,
+      "end": 31.48,
+      "words": [
+        {
+          "index": 46,
+          "text": "Hey,",
+          "start": 29.4,
+          "end": 29.88
+        },
+        {
+          "index": 47,
+          "text": "Andi,",
+          "start": 29.88,
+          "end": 30.44
+        },
+        {
+          "index": 48,
+          "text": "was",
+          "start": 30.44,
+          "end": 30.9
+        },
+        {
+          "index": 49,
+          "text": "ist?",
+          "start": 30.9,
+          "end": 31.48
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Kommst du?",
+      "start": 31.48,
+      "end": 32.6,
+      "words": [
+        {
+          "index": 50,
+          "text": "Kommst",
+          "start": 31.48,
+          "end": 32.1
+        },
+        {
+          "index": 51,
+          "text": "du?",
+          "start": 32.1,
+          "end": 32.6
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ja!",
+      "start": 32.6,
+      "end": 33.88,
+      "words": [
+        {
+          "index": 52,
+          "text": "Ja!",
+          "start": 32.6,
+          "end": 33.88
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Also, tschüss!",
+      "start": 33.88,
+      "end": 35.84,
+      "words": [
+        {
+          "index": 53,
+          "text": "Also,",
+          "start": 33.88,
+          "end": 35.02
+        },
+        {
+          "index": 54,
+          "text": "tschüss!",
+          "start": 35.02,
+          "end": 35.84
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Ich komme!",
+      "start": 37.04,
+      "end": 38.26,
+      "words": [
+        {
+          "index": 55,
+          "text": "Ich",
+          "start": 37.04,
+          "end": 37.28
+        },
+        {
+          "index": 56,
+          "text": "komme!",
+          "start": 37.28,
+          "end": 38.26
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Hier, Werner!",
+      "start": 38.26,
+      "end": 40.58,
+      "words": [
+        {
+          "index": 57,
+          "text": "Hier,",
+          "start": 38.26,
+          "end": 39.34
+        },
+        {
+          "index": 58,
+          "text": "Werner!",
+          "start": 39.34,
+          "end": 40.58
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Hier!",
+      "start": 40.58,
+      "end": 41.5,
+      "words": [
+        {
+          "index": 59,
+          "text": "Hier!",
+          "start": 40.58,
+          "end": 41.5
+        }
+      ]
+    }
+  ]
+}

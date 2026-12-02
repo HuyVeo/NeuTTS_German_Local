@@ -1,0 +1,245 @@
+{
+  "id": "Lektion 4, 6a 3",
+  "audio_file": "Lektion 4, 6a 3.mp3",
+  "text_file": "Lektion 4, 6a 3.txt",
+  "duration": 22.31,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134902.3719168,
+  "raw_text": "Guten Tag, ich habe eine Frage. Ja, gern. Der Teppich, wie viel kostet der denn? Der Teppich kostet nur neun Euro achtundneunzig. Das ist ein Sonderangebot. Das ist wirklich sehr günstig.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Guten Tag, ich habe eine Frage.",
+      "start": 0.0,
+      "end": 6.24,
+      "words": [
+        {
+          "index": 0,
+          "text": "Guten",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "index": 1,
+          "text": "Tag,",
+          "start": 3.8,
+          "end": 4.56
+        },
+        {
+          "index": 2,
+          "text": "ich",
+          "start": 4.56,
+          "end": 5.08
+        },
+        {
+          "index": 3,
+          "text": "habe",
+          "start": 5.08,
+          "end": 5.32
+        },
+        {
+          "index": 4,
+          "text": "eine",
+          "start": 5.32,
+          "end": 5.54
+        },
+        {
+          "index": 5,
+          "text": "Frage.",
+          "start": 5.54,
+          "end": 6.24
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ja, gern.",
+      "start": 6.74,
+      "end": 7.48,
+      "words": [
+        {
+          "index": 6,
+          "text": "Ja,",
+          "start": 6.74,
+          "end": 7.06
+        },
+        {
+          "index": 7,
+          "text": "gern.",
+          "start": 7.06,
+          "end": 7.48
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Der Teppich, wie viel kostet der denn?",
+      "start": 8.2,
+      "end": 10.84,
+      "words": [
+        {
+          "index": 8,
+          "text": "Der",
+          "start": 8.2,
+          "end": 8.34
+        },
+        {
+          "index": 9,
+          "text": "Teppich,",
+          "start": 8.34,
+          "end": 9.02
+        },
+        {
+          "index": 10,
+          "text": "wie",
+          "start": 9.02,
+          "end": 9.5
+        },
+        {
+          "index": 11,
+          "text": "viel",
+          "start": 9.5,
+          "end": 9.68
+        },
+        {
+          "index": 12,
+          "text": "kostet",
+          "start": 9.68,
+          "end": 10.14
+        },
+        {
+          "index": 13,
+          "text": "der",
+          "start": 10.14,
+          "end": 10.32
+        },
+        {
+          "index": 14,
+          "text": "denn?",
+          "start": 10.32,
+          "end": 10.84
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Der Teppich kostet nur neun Euro achtundneunzig.",
+      "start": 11.56,
+      "end": 14.72,
+      "words": [
+        {
+          "index": 15,
+          "text": "Der",
+          "start": 11.56,
+          "end": 11.72
+        },
+        {
+          "index": 16,
+          "text": "Teppich",
+          "start": 11.72,
+          "end": 12.12
+        },
+        {
+          "index": 17,
+          "text": "kostet",
+          "start": 12.12,
+          "end": 12.56
+        },
+        {
+          "index": 18,
+          "text": "nur",
+          "start": 12.56,
+          "end": 12.74
+        },
+        {
+          "index": 19,
+          "text": "neun",
+          "start": 12.74,
+          "end": 13.12
+        },
+        {
+          "index": 20,
+          "text": "Euro",
+          "start": 13.12,
+          "end": 13.48
+        },
+        {
+          "index": 21,
+          "text": "achtundneunzig.",
+          "start": 13.48,
+          "end": 14.72
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Das ist ein Sonderangebot.",
+      "start": 14.72,
+      "end": 17.0,
+      "words": [
+        {
+          "index": 22,
+          "text": "Das",
+          "start": 14.72,
+          "end": 15.5
+        },
+        {
+          "index": 23,
+          "text": "ist",
+          "start": 15.5,
+          "end": 15.68
+        },
+        {
+          "index": 24,
+          "text": "ein",
+          "start": 15.68,
+          "end": 15.86
+        },
+        {
+          "index": 25,
+          "text": "Sonderangebot.",
+          "start": 15.86,
+          "end": 17.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Das ist wirklich sehr günstig.",
+      "start": 17.82,
+      "end": 19.94,
+      "words": [
+        {
+          "index": 26,
+          "text": "Das",
+          "start": 17.82,
+          "end": 18.06
+        },
+        {
+          "index": 27,
+          "text": "ist",
+          "start": 18.06,
+          "end": 18.26
+        },
+        {
+          "index": 28,
+          "text": "wirklich",
+          "start": 18.26,
+          "end": 18.62
+        },
+        {
+          "index": 29,
+          "text": "sehr",
+          "start": 18.62,
+          "end": 19.1
+        },
+        {
+          "index": 30,
+          "text": "günstig.",
+          "start": 19.1,
+          "end": 19.94
+        }
+      ]
+    }
+  ]
+}

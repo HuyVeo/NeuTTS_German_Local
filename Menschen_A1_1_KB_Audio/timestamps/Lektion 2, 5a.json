@@ -1,0 +1,565 @@
+{
+  "id": "Lektion 2, 5a",
+  "audio_file": "Lektion 2, 5a.mp3",
+  "text_file": "Lektion 2, 5a.txt",
+  "duration": 49.89,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134888.0543897,
+  "raw_text": "Aufgabe 5a Hallo! Super Musik, was? Ähm, wie heisst du? Ähm, wie alt bist du? Ich bin fünfundzwanzig. Hey, super! Ich bin auch fünfundzwanzig. So? Ja, und wo wohnst du? Ich wohne in Berlin. Hey, wow! Ich wohne auch in Berlin. Ach ja? Ja, ich bin fünfundzwanzig und lebe in Berlin. Und wie heisst du? Ich heisse Sven Henken-Johann. Hey, toll! Ich heisse auch Sven Henken-Johann. Was?",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 5a Hallo!",
+      "start": 0.0,
+      "end": 3.312,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.22
+        },
+        {
+          "index": 1,
+          "text": "5a",
+          "start": 1.22,
+          "end": 2.12
+        },
+        {
+          "index": 2,
+          "text": "Hallo!",
+          "start": 2.12,
+          "end": 3.312
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Super Musik, was?",
+      "start": 3.312,
+      "end": 6.411,
+      "words": [
+        {
+          "index": 3,
+          "text": "Super",
+          "start": 3.312,
+          "end": 4.504
+        },
+        {
+          "index": 4,
+          "text": "Musik,",
+          "start": 4.504,
+          "end": 5.696
+        },
+        {
+          "index": 5,
+          "text": "was?",
+          "start": 5.696,
+          "end": 6.411
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Ähm, wie heisst du?",
+      "start": 6.411,
+      "end": 9.749,
+      "words": [
+        {
+          "index": 6,
+          "text": "Ähm,",
+          "start": 6.411,
+          "end": 7.126
+        },
+        {
+          "index": 7,
+          "text": "wie",
+          "start": 7.126,
+          "end": 7.842
+        },
+        {
+          "index": 8,
+          "text": "heisst",
+          "start": 7.842,
+          "end": 9.272
+        },
+        {
+          "index": 9,
+          "text": "du?",
+          "start": 9.272,
+          "end": 9.749
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Ähm, wie alt bist du?",
+      "start": 9.749,
+      "end": 13.325,
+      "words": [
+        {
+          "index": 10,
+          "text": "Ähm,",
+          "start": 9.749,
+          "end": 10.464
+        },
+        {
+          "index": 11,
+          "text": "wie",
+          "start": 10.464,
+          "end": 11.179
+        },
+        {
+          "index": 12,
+          "text": "alt",
+          "start": 11.179,
+          "end": 11.894
+        },
+        {
+          "index": 13,
+          "text": "bist",
+          "start": 11.894,
+          "end": 12.848
+        },
+        {
+          "index": 14,
+          "text": "du?",
+          "start": 12.848,
+          "end": 13.325
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ich bin fünfundzwanzig.",
+      "start": 13.325,
+      "end": 18.093,
+      "words": [
+        {
+          "index": 15,
+          "text": "Ich",
+          "start": 13.325,
+          "end": 14.04
+        },
+        {
+          "index": 16,
+          "text": "bin",
+          "start": 14.04,
+          "end": 14.755
+        },
+        {
+          "index": 17,
+          "text": "fünfundzwanzig.",
+          "start": 14.755,
+          "end": 18.093
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Hey, super!",
+      "start": 18.093,
+      "end": 20.0,
+      "words": [
+        {
+          "index": 18,
+          "text": "Hey,",
+          "start": 18.093,
+          "end": 18.808
+        },
+        {
+          "index": 19,
+          "text": "super!",
+          "start": 18.808,
+          "end": 20.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ich bin auch fünfundzwanzig.",
+      "start": 20.0,
+      "end": 21.56,
+      "words": [
+        {
+          "index": 20,
+          "text": "Ich",
+          "start": 20.0,
+          "end": 20.14
+        },
+        {
+          "index": 21,
+          "text": "bin",
+          "start": 20.14,
+          "end": 20.28
+        },
+        {
+          "index": 22,
+          "text": "auch",
+          "start": 20.28,
+          "end": 20.5
+        },
+        {
+          "index": 23,
+          "text": "fünfundzwanzig.",
+          "start": 20.5,
+          "end": 21.56
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "So?",
+      "start": 21.7,
+      "end": 22.24,
+      "words": [
+        {
+          "index": 24,
+          "text": "So?",
+          "start": 21.7,
+          "end": 22.24
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ja, und wo wohnst du?",
+      "start": 22.44,
+      "end": 24.78,
+      "words": [
+        {
+          "index": 25,
+          "text": "Ja,",
+          "start": 22.44,
+          "end": 23.08
+        },
+        {
+          "index": 26,
+          "text": "und",
+          "start": 23.08,
+          "end": 23.96
+        },
+        {
+          "index": 27,
+          "text": "wo",
+          "start": 23.96,
+          "end": 24.14
+        },
+        {
+          "index": 28,
+          "text": "wohnst",
+          "start": 24.14,
+          "end": 24.48
+        },
+        {
+          "index": 29,
+          "text": "du?",
+          "start": 24.48,
+          "end": 24.78
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ich wohne in Berlin.",
+      "start": 25.42,
+      "end": 26.74,
+      "words": [
+        {
+          "index": 30,
+          "text": "Ich",
+          "start": 25.42,
+          "end": 25.66
+        },
+        {
+          "index": 31,
+          "text": "wohne",
+          "start": 25.66,
+          "end": 25.96
+        },
+        {
+          "index": 32,
+          "text": "in",
+          "start": 25.96,
+          "end": 26.1
+        },
+        {
+          "index": 33,
+          "text": "Berlin.",
+          "start": 26.1,
+          "end": 26.74
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Hey, wow!",
+      "start": 27.06,
+      "end": 28.02,
+      "words": [
+        {
+          "index": 34,
+          "text": "Hey,",
+          "start": 27.06,
+          "end": 27.52
+        },
+        {
+          "index": 35,
+          "text": "wow!",
+          "start": 27.52,
+          "end": 28.02
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Ich wohne auch in Berlin.",
+      "start": 28.02,
+      "end": 29.98,
+      "words": [
+        {
+          "index": 36,
+          "text": "Ich",
+          "start": 28.02,
+          "end": 28.74
+        },
+        {
+          "index": 37,
+          "text": "wohne",
+          "start": 28.74,
+          "end": 29.02
+        },
+        {
+          "index": 38,
+          "text": "auch",
+          "start": 29.02,
+          "end": 29.2
+        },
+        {
+          "index": 39,
+          "text": "in",
+          "start": 29.2,
+          "end": 29.38
+        },
+        {
+          "index": 40,
+          "text": "Berlin.",
+          "start": 29.38,
+          "end": 29.98
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Ach ja?",
+      "start": 30.34,
+      "end": 31.1,
+      "words": [
+        {
+          "index": 41,
+          "text": "Ach",
+          "start": 30.34,
+          "end": 30.58
+        },
+        {
+          "index": 42,
+          "text": "ja?",
+          "start": 30.58,
+          "end": 31.1
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Ja, ich bin fünfundzwanzig und lebe in Berlin.",
+      "start": 31.76,
+      "end": 35.54,
+      "words": [
+        {
+          "index": 43,
+          "text": "Ja,",
+          "start": 31.76,
+          "end": 32.34
+        },
+        {
+          "index": 44,
+          "text": "ich",
+          "start": 32.34,
+          "end": 33.18
+        },
+        {
+          "index": 45,
+          "text": "bin",
+          "start": 33.18,
+          "end": 33.38
+        },
+        {
+          "index": 46,
+          "text": "fünfundzwanzig",
+          "start": 33.38,
+          "end": 34.34
+        },
+        {
+          "index": 47,
+          "text": "und",
+          "start": 34.34,
+          "end": 34.56
+        },
+        {
+          "index": 48,
+          "text": "lebe",
+          "start": 34.56,
+          "end": 34.82
+        },
+        {
+          "index": 49,
+          "text": "in",
+          "start": 34.82,
+          "end": 34.96
+        },
+        {
+          "index": 50,
+          "text": "Berlin.",
+          "start": 34.96,
+          "end": 35.54
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Und wie heisst du?",
+      "start": 35.96,
+      "end": 37.32,
+      "words": [
+        {
+          "index": 51,
+          "text": "Und",
+          "start": 35.96,
+          "end": 36.3
+        },
+        {
+          "index": 52,
+          "text": "wie",
+          "start": 36.3,
+          "end": 36.58
+        },
+        {
+          "index": 53,
+          "text": "heisst",
+          "start": 36.58,
+          "end": 36.96
+        },
+        {
+          "index": 54,
+          "text": "du?",
+          "start": 36.96,
+          "end": 37.32
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Ich heisse Sven Henken-Johann.",
+      "start": 37.78,
+      "end": 39.7,
+      "words": [
+        {
+          "index": 55,
+          "text": "Ich",
+          "start": 37.78,
+          "end": 38.0
+        },
+        {
+          "index": 56,
+          "text": "heisse",
+          "start": 38.0,
+          "end": 38.28
+        },
+        {
+          "index": 57,
+          "text": "Sven",
+          "start": 38.28,
+          "end": 38.66
+        },
+        {
+          "index": 58,
+          "text": "Henken-Johann.",
+          "start": 38.66,
+          "end": 39.7
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Hey, toll!",
+      "start": 40.2,
+      "end": 41.66,
+      "words": [
+        {
+          "index": 59,
+          "text": "Hey,",
+          "start": 40.2,
+          "end": 40.86
+        },
+        {
+          "index": 60,
+          "text": "toll!",
+          "start": 40.86,
+          "end": 41.66
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Ich heisse auch Sven Henken-Johann.",
+      "start": 41.66,
+      "end": 44.24,
+      "words": [
+        {
+          "index": 61,
+          "text": "Ich",
+          "start": 41.66,
+          "end": 42.24
+        },
+        {
+          "index": 62,
+          "text": "heisse",
+          "start": 42.24,
+          "end": 42.56
+        },
+        {
+          "index": 63,
+          "text": "auch",
+          "start": 42.56,
+          "end": 42.84
+        },
+        {
+          "index": 64,
+          "text": "Sven",
+          "start": 42.84,
+          "end": 43.16
+        },
+        {
+          "index": 65,
+          "text": "Henken-Johann.",
+          "start": 43.16,
+          "end": 44.24
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Was?",
+      "start": 44.66,
+      "end": 45.32,
+      "words": [
+        {
+          "index": 66,
+          "text": "Was?",
+          "start": 44.66,
+          "end": 45.32
+        }
+      ]
+    }
+  ]
+}

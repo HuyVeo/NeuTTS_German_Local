@@ -1,0 +1,1081 @@
+{
+  "id": "Modul 2, 2_3",
+  "audio_file": "Modul 2, 2_3.mp3",
+  "text_file": "Modul 2, 2_3.txt",
+  "duration": 190.04,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134932.3775744,
+  "raw_text": "Modul zwei Ausklang Hubertus Grille braucht eine Brille. Hubertus Grille braucht eine Brille, Marina Hartner sucht einen Partner, Benjamin Rüssel hat keinen Schl alles, das ist ja klar, wir lernen sehr schnell, es ist ja nicht schwer, wir brauchen keine Hilfe, nein, nein, nein, danke sehr. Alina Hampe braucht eine Lampe, Liane Rühle hat keine Stühle, Johannes Frisch hat keinen Tisch, Elena Blücher kauft keine Bücher. Wir suchen hier, wir suchen da, wir finden alles, das ist ja klar. Wir lernen sehr schnell, es ist ja nicht schwer, wir brauchenlinge hat keine Ringe, Florian Masche braucht eine Tasche, Larissa Nur hat keine Uhr. Wir suchen hier, wir suchen da, wir finden alles, das ist ja klar, wir lernen sehr schnell, es ist ja nicht schwer, wir brauchen keine Hilfe, nein, nein, nein, danke sehr. Wir suchen hier, wir suchen da, wir finden alles, das ist ja klar, wir lernen sehr schnell, es ist ja nicht schwer, wir brauchen keine Hilfe, nein, nein, nein, danke sehr.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Modul zwei Ausklang Hubertus Grille braucht eine Brille.",
+      "start": 0.0,
+      "end": 4.49,
+      "words": [
+        {
+          "index": 0,
+          "text": "Modul",
+          "start": 0.0,
+          "end": 0.9
+        },
+        {
+          "index": 1,
+          "text": "zwei",
+          "start": 0.9,
+          "end": 1.4
+        },
+        {
+          "index": 2,
+          "text": "Ausklang",
+          "start": 1.4,
+          "end": 3.24
+        },
+        {
+          "index": 3,
+          "text": "Hubertus",
+          "start": 3.24,
+          "end": 3.563
+        },
+        {
+          "index": 4,
+          "text": "Grille",
+          "start": 3.563,
+          "end": 3.805
+        },
+        {
+          "index": 5,
+          "text": "braucht",
+          "start": 3.805,
+          "end": 4.087
+        },
+        {
+          "index": 6,
+          "text": "eine",
+          "start": 4.087,
+          "end": 4.248
+        },
+        {
+          "index": 7,
+          "text": "Brille.",
+          "start": 4.248,
+          "end": 4.49
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Hubertus Grille braucht eine Brille, Marina Hartner sucht einen Partner, Benjamin Rüssel hat keinen Schl alles, das ist ja klar, wir lernen sehr schnell,",
+      "start": 4.248,
+      "end": 57.46,
+      "words": [
+        {
+          "index": 8,
+          "text": "Hubertus",
+          "start": 4.248,
+          "end": 5.34
+        },
+        {
+          "index": 9,
+          "text": "Grille",
+          "start": 5.34,
+          "end": 5.82
+        },
+        {
+          "index": 10,
+          "text": "braucht",
+          "start": 21.32,
+          "end": 22.66
+        },
+        {
+          "index": 11,
+          "text": "eine",
+          "start": 22.66,
+          "end": 23.14
+        },
+        {
+          "index": 12,
+          "text": "Brille,",
+          "start": 23.14,
+          "end": 24.48
+        },
+        {
+          "index": 13,
+          "text": "Marina",
+          "start": 24.48,
+          "end": 25.66
+        },
+        {
+          "index": 14,
+          "text": "Hartner",
+          "start": 25.66,
+          "end": 26.48
+        },
+        {
+          "index": 15,
+          "text": "sucht",
+          "start": 26.48,
+          "end": 27.84
+        },
+        {
+          "index": 16,
+          "text": "einen",
+          "start": 27.84,
+          "end": 28.2
+        },
+        {
+          "index": 17,
+          "text": "Partner,",
+          "start": 28.2,
+          "end": 29.34
+        },
+        {
+          "index": 18,
+          "text": "Benjamin",
+          "start": 29.34,
+          "end": 30.54
+        },
+        {
+          "index": 19,
+          "text": "Rüssel",
+          "start": 30.54,
+          "end": 31.74
+        },
+        {
+          "index": 20,
+          "text": "hat",
+          "start": 31.74,
+          "end": 32.66
+        },
+        {
+          "index": 21,
+          "text": "keinen",
+          "start": 32.66,
+          "end": 33.24
+        },
+        {
+          "index": 22,
+          "text": "Schl",
+          "start": 33.24,
+          "end": 50.9
+        },
+        {
+          "index": 23,
+          "text": "alles,",
+          "start": 50.9,
+          "end": 52.36
+        },
+        {
+          "index": 24,
+          "text": "das",
+          "start": 52.36,
+          "end": 53.0
+        },
+        {
+          "index": 25,
+          "text": "ist",
+          "start": 53.0,
+          "end": 53.3
+        },
+        {
+          "index": 26,
+          "text": "ja",
+          "start": 53.3,
+          "end": 53.52
+        },
+        {
+          "index": 27,
+          "text": "klar,",
+          "start": 53.52,
+          "end": 54.14
+        },
+        {
+          "index": 28,
+          "text": "wir",
+          "start": 54.14,
+          "end": 55.44
+        },
+        {
+          "index": 29,
+          "text": "lernen",
+          "start": 55.44,
+          "end": 55.96
+        },
+        {
+          "index": 30,
+          "text": "sehr",
+          "start": 55.96,
+          "end": 56.42
+        },
+        {
+          "index": 31,
+          "text": "schnell,",
+          "start": 56.42,
+          "end": 57.46
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "es ist ja nicht schwer, wir brauchen keine Hilfe, nein, nein, nein, danke sehr.",
+      "start": 57.46,
+      "end": 65.32,
+      "words": [
+        {
+          "index": 32,
+          "text": "es",
+          "start": 57.46,
+          "end": 57.96
+        },
+        {
+          "index": 33,
+          "text": "ist",
+          "start": 57.96,
+          "end": 58.2
+        },
+        {
+          "index": 34,
+          "text": "ja",
+          "start": 58.2,
+          "end": 58.36
+        },
+        {
+          "index": 35,
+          "text": "nicht",
+          "start": 58.36,
+          "end": 58.58
+        },
+        {
+          "index": 36,
+          "text": "schwer,",
+          "start": 58.58,
+          "end": 59.26
+        },
+        {
+          "index": 37,
+          "text": "wir",
+          "start": 59.26,
+          "end": 60.46
+        },
+        {
+          "index": 38,
+          "text": "brauchen",
+          "start": 60.46,
+          "end": 60.98
+        },
+        {
+          "index": 39,
+          "text": "keine",
+          "start": 60.98,
+          "end": 61.6
+        },
+        {
+          "index": 40,
+          "text": "Hilfe,",
+          "start": 61.6,
+          "end": 62.54
+        },
+        {
+          "index": 41,
+          "text": "nein,",
+          "start": 62.54,
+          "end": 63.26
+        },
+        {
+          "index": 42,
+          "text": "nein,",
+          "start": 63.26,
+          "end": 63.84
+        },
+        {
+          "index": 43,
+          "text": "nein,",
+          "start": 63.84,
+          "end": 64.44
+        },
+        {
+          "index": 44,
+          "text": "danke",
+          "start": 64.44,
+          "end": 64.76
+        },
+        {
+          "index": 45,
+          "text": "sehr.",
+          "start": 64.76,
+          "end": 65.32
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Alina Hampe braucht eine Lampe, Liane Rühle hat keine Stühle, Johannes Frisch hat keinen Tisch, Elena Blücher kauft keine Bücher.",
+      "start": 70.38,
+      "end": 91.24,
+      "words": [
+        {
+          "index": 46,
+          "text": "Alina",
+          "start": 70.38,
+          "end": 71.22
+        },
+        {
+          "index": 47,
+          "text": "Hampe",
+          "start": 71.22,
+          "end": 71.88
+        },
+        {
+          "index": 48,
+          "text": "braucht",
+          "start": 71.88,
+          "end": 73.18
+        },
+        {
+          "index": 49,
+          "text": "eine",
+          "start": 73.18,
+          "end": 73.62
+        },
+        {
+          "index": 50,
+          "text": "Lampe,",
+          "start": 73.62,
+          "end": 74.72
+        },
+        {
+          "index": 51,
+          "text": "Liane",
+          "start": 74.72,
+          "end": 76.18
+        },
+        {
+          "index": 52,
+          "text": "Rühle",
+          "start": 76.18,
+          "end": 77.0
+        },
+        {
+          "index": 53,
+          "text": "hat",
+          "start": 77.0,
+          "end": 78.16
+        },
+        {
+          "index": 54,
+          "text": "keine",
+          "start": 78.16,
+          "end": 78.74
+        },
+        {
+          "index": 55,
+          "text": "Stühle,",
+          "start": 78.74,
+          "end": 79.88
+        },
+        {
+          "index": 56,
+          "text": "Johannes",
+          "start": 79.88,
+          "end": 81.44
+        },
+        {
+          "index": 57,
+          "text": "Frisch",
+          "start": 81.44,
+          "end": 82.32
+        },
+        {
+          "index": 58,
+          "text": "hat",
+          "start": 82.32,
+          "end": 83.28
+        },
+        {
+          "index": 59,
+          "text": "keinen",
+          "start": 83.28,
+          "end": 83.78
+        },
+        {
+          "index": 60,
+          "text": "Tisch,",
+          "start": 83.78,
+          "end": 85.54
+        },
+        {
+          "index": 61,
+          "text": "Elena",
+          "start": 85.54,
+          "end": 86.28
+        },
+        {
+          "index": 62,
+          "text": "Blücher",
+          "start": 86.28,
+          "end": 87.92
+        },
+        {
+          "index": 63,
+          "text": "kauft",
+          "start": 87.92,
+          "end": 89.64
+        },
+        {
+          "index": 64,
+          "text": "keine",
+          "start": 89.64,
+          "end": 90.1
+        },
+        {
+          "index": 65,
+          "text": "Bücher.",
+          "start": 90.1,
+          "end": 91.24
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Wir suchen hier, wir suchen da, wir finden alles, das ist ja klar.",
+      "start": 91.24,
+      "end": 104.86,
+      "words": [
+        {
+          "index": 66,
+          "text": "Wir",
+          "start": 91.24,
+          "end": 91.94
+        },
+        {
+          "index": 67,
+          "text": "suchen",
+          "start": 95.86,
+          "end": 96.44
+        },
+        {
+          "index": 68,
+          "text": "hier,",
+          "start": 96.44,
+          "end": 97.28
+        },
+        {
+          "index": 69,
+          "text": "wir",
+          "start": 97.28,
+          "end": 98.4
+        },
+        {
+          "index": 70,
+          "text": "suchen",
+          "start": 98.4,
+          "end": 98.98
+        },
+        {
+          "index": 71,
+          "text": "da,",
+          "start": 98.98,
+          "end": 99.92
+        },
+        {
+          "index": 72,
+          "text": "wir",
+          "start": 99.92,
+          "end": 100.9
+        },
+        {
+          "index": 73,
+          "text": "finden",
+          "start": 100.9,
+          "end": 101.42
+        },
+        {
+          "index": 74,
+          "text": "alles,",
+          "start": 101.42,
+          "end": 102.84
+        },
+        {
+          "index": 75,
+          "text": "das",
+          "start": 102.84,
+          "end": 103.54
+        },
+        {
+          "index": 76,
+          "text": "ist",
+          "start": 103.54,
+          "end": 103.82
+        },
+        {
+          "index": 77,
+          "text": "ja",
+          "start": 103.82,
+          "end": 104.08
+        },
+        {
+          "index": 78,
+          "text": "klar.",
+          "start": 104.08,
+          "end": 104.86
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Wir lernen sehr schnell, es ist ja nicht schwer, wir brauchenlinge hat keine Ringe, Florian Masche braucht eine Tasche, Larissa Nur hat keine Uhr.",
+      "start": 104.86,
+      "end": 141.66,
+      "words": [
+        {
+          "index": 79,
+          "text": "Wir",
+          "start": 104.86,
+          "end": 105.96
+        },
+        {
+          "index": 80,
+          "text": "lernen",
+          "start": 105.96,
+          "end": 106.48
+        },
+        {
+          "index": 81,
+          "text": "sehr",
+          "start": 106.48,
+          "end": 106.96
+        },
+        {
+          "index": 82,
+          "text": "schnell,",
+          "start": 106.96,
+          "end": 107.86
+        },
+        {
+          "index": 83,
+          "text": "es",
+          "start": 107.86,
+          "end": 108.48
+        },
+        {
+          "index": 84,
+          "text": "ist",
+          "start": 108.48,
+          "end": 108.74
+        },
+        {
+          "index": 85,
+          "text": "ja",
+          "start": 108.74,
+          "end": 108.92
+        },
+        {
+          "index": 86,
+          "text": "nicht",
+          "start": 108.92,
+          "end": 109.14
+        },
+        {
+          "index": 87,
+          "text": "schwer,",
+          "start": 109.14,
+          "end": 110.12
+        },
+        {
+          "index": 88,
+          "text": "wir",
+          "start": 110.12,
+          "end": 111.0
+        },
+        {
+          "index": 89,
+          "text": "brauchenlinge",
+          "start": 111.0,
+          "end": 127.56
+        },
+        {
+          "index": 90,
+          "text": "hat",
+          "start": 127.56,
+          "end": 128.76
+        },
+        {
+          "index": 91,
+          "text": "keine",
+          "start": 128.76,
+          "end": 129.3
+        },
+        {
+          "index": 92,
+          "text": "Ringe,",
+          "start": 129.3,
+          "end": 130.68
+        },
+        {
+          "index": 93,
+          "text": "Florian",
+          "start": 130.68,
+          "end": 131.94
+        },
+        {
+          "index": 94,
+          "text": "Masche",
+          "start": 131.94,
+          "end": 132.56
+        },
+        {
+          "index": 95,
+          "text": "braucht",
+          "start": 132.56,
+          "end": 133.78
+        },
+        {
+          "index": 96,
+          "text": "eine",
+          "start": 133.78,
+          "end": 134.26
+        },
+        {
+          "index": 97,
+          "text": "Tasche,",
+          "start": 134.26,
+          "end": 135.94
+        },
+        {
+          "index": 98,
+          "text": "Larissa",
+          "start": 135.94,
+          "end": 136.82
+        },
+        {
+          "index": 99,
+          "text": "Nur",
+          "start": 136.82,
+          "end": 137.5
+        },
+        {
+          "index": 100,
+          "text": "hat",
+          "start": 137.5,
+          "end": 140.12
+        },
+        {
+          "index": 101,
+          "text": "keine",
+          "start": 140.12,
+          "end": 140.64
+        },
+        {
+          "index": 102,
+          "text": "Uhr.",
+          "start": 140.64,
+          "end": 141.66
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Wir suchen hier, wir suchen da, wir finden alles, das ist ja klar, wir lernen sehr schnell, es ist ja nicht schwer, wir brauchen keine Hilfe,",
+      "start": 141.66,
+      "end": 163.62,
+      "words": [
+        {
+          "index": 103,
+          "text": "Wir",
+          "start": 141.66,
+          "end": 142.36
+        },
+        {
+          "index": 104,
+          "text": "suchen",
+          "start": 146.42,
+          "end": 147.02
+        },
+        {
+          "index": 105,
+          "text": "hier,",
+          "start": 147.02,
+          "end": 147.82
+        },
+        {
+          "index": 106,
+          "text": "wir",
+          "start": 147.82,
+          "end": 148.9
+        },
+        {
+          "index": 107,
+          "text": "suchen",
+          "start": 148.9,
+          "end": 149.52
+        },
+        {
+          "index": 108,
+          "text": "da,",
+          "start": 149.52,
+          "end": 150.2
+        },
+        {
+          "index": 109,
+          "text": "wir",
+          "start": 150.2,
+          "end": 151.42
+        },
+        {
+          "index": 110,
+          "text": "finden",
+          "start": 151.42,
+          "end": 151.92
+        },
+        {
+          "index": 111,
+          "text": "alles,",
+          "start": 151.92,
+          "end": 153.28
+        },
+        {
+          "index": 112,
+          "text": "das",
+          "start": 153.28,
+          "end": 154.06
+        },
+        {
+          "index": 113,
+          "text": "ist",
+          "start": 154.06,
+          "end": 154.34
+        },
+        {
+          "index": 114,
+          "text": "ja",
+          "start": 154.34,
+          "end": 154.6
+        },
+        {
+          "index": 115,
+          "text": "klar,",
+          "start": 154.6,
+          "end": 155.24
+        },
+        {
+          "index": 116,
+          "text": "wir",
+          "start": 156.26,
+          "end": 156.54
+        },
+        {
+          "index": 117,
+          "text": "lernen",
+          "start": 156.54,
+          "end": 157.04
+        },
+        {
+          "index": 118,
+          "text": "sehr",
+          "start": 157.04,
+          "end": 157.48
+        },
+        {
+          "index": 119,
+          "text": "schnell,",
+          "start": 157.48,
+          "end": 158.42
+        },
+        {
+          "index": 120,
+          "text": "es",
+          "start": 158.42,
+          "end": 159.02
+        },
+        {
+          "index": 121,
+          "text": "ist",
+          "start": 159.02,
+          "end": 159.3
+        },
+        {
+          "index": 122,
+          "text": "ja",
+          "start": 159.3,
+          "end": 159.48
+        },
+        {
+          "index": 123,
+          "text": "nicht",
+          "start": 159.48,
+          "end": 159.66
+        },
+        {
+          "index": 124,
+          "text": "schwer,",
+          "start": 159.66,
+          "end": 160.34
+        },
+        {
+          "index": 125,
+          "text": "wir",
+          "start": 160.34,
+          "end": 161.52
+        },
+        {
+          "index": 126,
+          "text": "brauchen",
+          "start": 161.52,
+          "end": 162.06
+        },
+        {
+          "index": 127,
+          "text": "keine",
+          "start": 162.06,
+          "end": 162.68
+        },
+        {
+          "index": 128,
+          "text": "Hilfe,",
+          "start": 162.68,
+          "end": 163.62
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "nein, nein, nein, danke sehr.",
+      "start": 163.62,
+      "end": 166.36,
+      "words": [
+        {
+          "index": 129,
+          "text": "nein,",
+          "start": 163.62,
+          "end": 164.28
+        },
+        {
+          "index": 130,
+          "text": "nein,",
+          "start": 164.28,
+          "end": 164.88
+        },
+        {
+          "index": 131,
+          "text": "nein,",
+          "start": 164.88,
+          "end": 165.44
+        },
+        {
+          "index": 132,
+          "text": "danke",
+          "start": 165.44,
+          "end": 165.76
+        },
+        {
+          "index": 133,
+          "text": "sehr.",
+          "start": 165.76,
+          "end": 166.36
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Wir suchen hier, wir suchen da, wir finden alles, das ist ja klar, wir lernen sehr schnell, es ist ja nicht schwer, wir brauchen keine Hilfe,",
+      "start": 168.82,
+      "end": 186.36,
+      "words": [
+        {
+          "index": 134,
+          "text": "Wir",
+          "start": 168.82,
+          "end": 169.12
+        },
+        {
+          "index": 135,
+          "text": "suchen",
+          "start": 169.12,
+          "end": 169.74
+        },
+        {
+          "index": 136,
+          "text": "hier,",
+          "start": 169.74,
+          "end": 170.54
+        },
+        {
+          "index": 137,
+          "text": "wir",
+          "start": 170.54,
+          "end": 171.66
+        },
+        {
+          "index": 138,
+          "text": "suchen",
+          "start": 171.66,
+          "end": 172.22
+        },
+        {
+          "index": 139,
+          "text": "da,",
+          "start": 172.22,
+          "end": 172.94
+        },
+        {
+          "index": 140,
+          "text": "wir",
+          "start": 172.94,
+          "end": 174.16
+        },
+        {
+          "index": 141,
+          "text": "finden",
+          "start": 174.16,
+          "end": 174.68
+        },
+        {
+          "index": 142,
+          "text": "alles,",
+          "start": 174.68,
+          "end": 176.12
+        },
+        {
+          "index": 143,
+          "text": "das",
+          "start": 176.12,
+          "end": 176.8
+        },
+        {
+          "index": 144,
+          "text": "ist",
+          "start": 176.8,
+          "end": 177.08
+        },
+        {
+          "index": 145,
+          "text": "ja",
+          "start": 177.08,
+          "end": 177.32
+        },
+        {
+          "index": 146,
+          "text": "klar,",
+          "start": 177.32,
+          "end": 177.92
+        },
+        {
+          "index": 147,
+          "text": "wir",
+          "start": 177.92,
+          "end": 179.22
+        },
+        {
+          "index": 148,
+          "text": "lernen",
+          "start": 179.22,
+          "end": 179.76
+        },
+        {
+          "index": 149,
+          "text": "sehr",
+          "start": 179.76,
+          "end": 180.2
+        },
+        {
+          "index": 150,
+          "text": "schnell,",
+          "start": 180.2,
+          "end": 181.14
+        },
+        {
+          "index": 151,
+          "text": "es",
+          "start": 181.14,
+          "end": 181.76
+        },
+        {
+          "index": 152,
+          "text": "ist",
+          "start": 181.76,
+          "end": 182.0
+        },
+        {
+          "index": 153,
+          "text": "ja",
+          "start": 182.0,
+          "end": 182.18
+        },
+        {
+          "index": 154,
+          "text": "nicht",
+          "start": 182.18,
+          "end": 182.38
+        },
+        {
+          "index": 155,
+          "text": "schwer,",
+          "start": 182.38,
+          "end": 183.0
+        },
+        {
+          "index": 156,
+          "text": "wir",
+          "start": 183.0,
+          "end": 184.26
+        },
+        {
+          "index": 157,
+          "text": "brauchen",
+          "start": 184.26,
+          "end": 184.8
+        },
+        {
+          "index": 158,
+          "text": "keine",
+          "start": 184.8,
+          "end": 185.42
+        },
+        {
+          "index": 159,
+          "text": "Hilfe,",
+          "start": 185.42,
+          "end": 186.36
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "nein, nein, nein, danke sehr.",
+      "start": 186.36,
+      "end": 189.16,
+      "words": [
+        {
+          "index": 160,
+          "text": "nein,",
+          "start": 186.36,
+          "end": 187.06
+        },
+        {
+          "index": 161,
+          "text": "nein,",
+          "start": 187.06,
+          "end": 187.66
+        },
+        {
+          "index": 162,
+          "text": "nein,",
+          "start": 187.66,
+          "end": 188.2
+        },
+        {
+          "index": 163,
+          "text": "danke",
+          "start": 188.2,
+          "end": 188.54
+        },
+        {
+          "index": 164,
+          "text": "sehr.",
+          "start": 188.54,
+          "end": 189.16
+        }
+      ]
+    }
+  ]
+}

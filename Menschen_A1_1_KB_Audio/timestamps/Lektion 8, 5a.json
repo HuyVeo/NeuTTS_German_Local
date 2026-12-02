@@ -1,0 +1,431 @@
+{
+  "id": "Lektion 8, 5a",
+  "audio_file": "Lektion 8, 5a.mp3",
+  "text_file": "Lektion 8, 5a.txt",
+  "duration": 42.97,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134924.1362326,
+  "raw_text": "Wie spät ist es? Es ist halb sechs. Wie spät ist es denn? Es ist viertel vor zehn. Du, Anna, wie spät ist es? Es ist zwanzig nach drei. Vier. Wie spät ist es jetzt? Es ist jetzt fünf vor halb acht. Fünf. Wie spät ist es, Jutta? Es ist fünf nach halb elf.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Wie spät ist es?",
+      "start": 4.4,
+      "end": 7.12,
+      "words": [
+        {
+          "index": 0,
+          "text": "Wie",
+          "start": 4.4,
+          "end": 5.86
+        },
+        {
+          "index": 1,
+          "text": "spät",
+          "start": 5.86,
+          "end": 6.32
+        },
+        {
+          "index": 2,
+          "text": "ist",
+          "start": 6.32,
+          "end": 6.56
+        },
+        {
+          "index": 3,
+          "text": "es?",
+          "start": 6.56,
+          "end": 7.12
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Es ist halb sechs.",
+      "start": 7.12,
+      "end": 9.28,
+      "words": [
+        {
+          "index": 4,
+          "text": "Es",
+          "start": 7.12,
+          "end": 7.92
+        },
+        {
+          "index": 5,
+          "text": "ist",
+          "start": 7.92,
+          "end": 8.18
+        },
+        {
+          "index": 6,
+          "text": "halb",
+          "start": 8.18,
+          "end": 8.56
+        },
+        {
+          "index": 7,
+          "text": "sechs.",
+          "start": 8.56,
+          "end": 9.28
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Wie spät ist es denn?",
+      "start": 11.6,
+      "end": 14.54,
+      "words": [
+        {
+          "index": 8,
+          "text": "Wie",
+          "start": 11.6,
+          "end": 13.06
+        },
+        {
+          "index": 9,
+          "text": "spät",
+          "start": 13.06,
+          "end": 13.52
+        },
+        {
+          "index": 10,
+          "text": "ist",
+          "start": 13.52,
+          "end": 13.74
+        },
+        {
+          "index": 11,
+          "text": "es",
+          "start": 13.74,
+          "end": 13.96
+        },
+        {
+          "index": 12,
+          "text": "denn?",
+          "start": 13.96,
+          "end": 14.54
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Es ist viertel vor zehn.",
+      "start": 14.54,
+      "end": 17.34,
+      "words": [
+        {
+          "index": 13,
+          "text": "Es",
+          "start": 14.54,
+          "end": 15.4
+        },
+        {
+          "index": 14,
+          "text": "ist",
+          "start": 15.4,
+          "end": 15.74
+        },
+        {
+          "index": 15,
+          "text": "viertel",
+          "start": 15.74,
+          "end": 16.34
+        },
+        {
+          "index": 16,
+          "text": "vor",
+          "start": 16.34,
+          "end": 16.58
+        },
+        {
+          "index": 17,
+          "text": "zehn.",
+          "start": 16.58,
+          "end": 17.34
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Du, Anna, wie spät ist es?",
+      "start": 20.4,
+      "end": 23.18,
+      "words": [
+        {
+          "index": 18,
+          "text": "Du,",
+          "start": 20.4,
+          "end": 21.26
+        },
+        {
+          "index": 19,
+          "text": "Anna,",
+          "start": 21.26,
+          "end": 21.76
+        },
+        {
+          "index": 20,
+          "text": "wie",
+          "start": 21.76,
+          "end": 22.18
+        },
+        {
+          "index": 21,
+          "text": "spät",
+          "start": 22.18,
+          "end": 22.5
+        },
+        {
+          "index": 22,
+          "text": "ist",
+          "start": 22.5,
+          "end": 22.68
+        },
+        {
+          "index": 23,
+          "text": "es?",
+          "start": 22.68,
+          "end": 23.18
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Es ist zwanzig nach drei.",
+      "start": 23.18,
+      "end": 25.6,
+      "words": [
+        {
+          "index": 24,
+          "text": "Es",
+          "start": 23.18,
+          "end": 23.94
+        },
+        {
+          "index": 25,
+          "text": "ist",
+          "start": 23.94,
+          "end": 24.2
+        },
+        {
+          "index": 26,
+          "text": "zwanzig",
+          "start": 24.2,
+          "end": 24.76
+        },
+        {
+          "index": 27,
+          "text": "nach",
+          "start": 24.76,
+          "end": 24.96
+        },
+        {
+          "index": 28,
+          "text": "drei.",
+          "start": 24.96,
+          "end": 25.6
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Vier.",
+      "start": 27.02,
+      "end": 27.68,
+      "words": [
+        {
+          "index": 29,
+          "text": "Vier.",
+          "start": 27.02,
+          "end": 27.68
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Wie spät ist es jetzt?",
+      "start": 27.68,
+      "end": 30.54,
+      "words": [
+        {
+          "index": 30,
+          "text": "Wie",
+          "start": 27.68,
+          "end": 29.22
+        },
+        {
+          "index": 31,
+          "text": "spät",
+          "start": 29.22,
+          "end": 29.6
+        },
+        {
+          "index": 32,
+          "text": "ist",
+          "start": 29.6,
+          "end": 29.8
+        },
+        {
+          "index": 33,
+          "text": "es",
+          "start": 29.8,
+          "end": 30.0
+        },
+        {
+          "index": 34,
+          "text": "jetzt?",
+          "start": 30.0,
+          "end": 30.54
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Es ist jetzt fünf vor halb acht.",
+      "start": 30.54,
+      "end": 34.54,
+      "words": [
+        {
+          "index": 35,
+          "text": "Es",
+          "start": 30.54,
+          "end": 31.28
+        },
+        {
+          "index": 36,
+          "text": "ist",
+          "start": 31.28,
+          "end": 31.6
+        },
+        {
+          "index": 37,
+          "text": "jetzt",
+          "start": 31.6,
+          "end": 31.98
+        },
+        {
+          "index": 38,
+          "text": "fünf",
+          "start": 31.98,
+          "end": 32.56
+        },
+        {
+          "index": 39,
+          "text": "vor",
+          "start": 32.56,
+          "end": 33.1
+        },
+        {
+          "index": 40,
+          "text": "halb",
+          "start": 33.1,
+          "end": 33.56
+        },
+        {
+          "index": 41,
+          "text": "acht.",
+          "start": 33.56,
+          "end": 34.54
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Fünf.",
+      "start": 34.54,
+      "end": 36.52,
+      "words": [
+        {
+          "index": 42,
+          "text": "Fünf.",
+          "start": 34.54,
+          "end": 36.52
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Wie spät ist es, Jutta?",
+      "start": 37.5,
+      "end": 39.06,
+      "words": [
+        {
+          "index": 43,
+          "text": "Wie",
+          "start": 37.5,
+          "end": 37.72
+        },
+        {
+          "index": 44,
+          "text": "spät",
+          "start": 37.72,
+          "end": 38.06
+        },
+        {
+          "index": 45,
+          "text": "ist",
+          "start": 38.06,
+          "end": 38.22
+        },
+        {
+          "index": 46,
+          "text": "es,",
+          "start": 38.22,
+          "end": 38.52
+        },
+        {
+          "index": 47,
+          "text": "Jutta?",
+          "start": 38.52,
+          "end": 39.06
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Es ist fünf nach halb elf.",
+      "start": 39.06,
+      "end": 41.84,
+      "words": [
+        {
+          "index": 48,
+          "text": "Es",
+          "start": 39.06,
+          "end": 39.86
+        },
+        {
+          "index": 49,
+          "text": "ist",
+          "start": 39.86,
+          "end": 40.12
+        },
+        {
+          "index": 50,
+          "text": "fünf",
+          "start": 40.12,
+          "end": 40.5
+        },
+        {
+          "index": 51,
+          "text": "nach",
+          "start": 40.5,
+          "end": 40.92
+        },
+        {
+          "index": 52,
+          "text": "halb",
+          "start": 40.92,
+          "end": 41.26
+        },
+        {
+          "index": 53,
+          "text": "elf.",
+          "start": 41.26,
+          "end": 41.84
+        }
+      ]
+    }
+  ]
+}

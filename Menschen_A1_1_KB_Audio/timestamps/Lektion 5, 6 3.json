@@ -1,0 +1,343 @@
+{
+  "id": "Lektion 5, 6 3",
+  "audio_file": "Lektion 5, 6 3.mp3",
+  "text_file": "Lektion 5, 6 3.txt",
+  "duration": 74.19,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134907.1272924,
+  "raw_text": "Das ist eine Seife, richtig? Genau, das ist eine Seife. Und wie schreibt man Seife? Ganz einfach. S, E, I, F, E. Moment, noch einmal bitte. S, E und weiter S, E, I, F, E. Ah ja, sehr nett. Danke. Bitte, gern.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Das ist eine Seife, richtig?",
+      "start": 20.0,
+      "end": 29.96,
+      "words": [
+        {
+          "index": 0,
+          "text": "Das",
+          "start": 20.0,
+          "end": 20.7
+        },
+        {
+          "index": 1,
+          "text": "ist",
+          "start": 27.18,
+          "end": 27.56
+        },
+        {
+          "index": 2,
+          "text": "eine",
+          "start": 27.56,
+          "end": 27.98
+        },
+        {
+          "index": 3,
+          "text": "Seife,",
+          "start": 27.98,
+          "end": 28.86
+        },
+        {
+          "index": 4,
+          "text": "richtig?",
+          "start": 28.86,
+          "end": 29.96
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Genau, das ist eine Seife.",
+      "start": 29.96,
+      "end": 33.18,
+      "words": [
+        {
+          "index": 5,
+          "text": "Genau,",
+          "start": 29.96,
+          "end": 31.42
+        },
+        {
+          "index": 6,
+          "text": "das",
+          "start": 31.42,
+          "end": 32.04
+        },
+        {
+          "index": 7,
+          "text": "ist",
+          "start": 32.04,
+          "end": 32.24
+        },
+        {
+          "index": 8,
+          "text": "eine",
+          "start": 32.24,
+          "end": 32.46
+        },
+        {
+          "index": 9,
+          "text": "Seife.",
+          "start": 32.46,
+          "end": 33.18
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Und wie schreibt man Seife?",
+      "start": 33.18,
+      "end": 35.8,
+      "words": [
+        {
+          "index": 10,
+          "text": "Und",
+          "start": 33.18,
+          "end": 33.7
+        },
+        {
+          "index": 11,
+          "text": "wie",
+          "start": 33.7,
+          "end": 33.98
+        },
+        {
+          "index": 12,
+          "text": "schreibt",
+          "start": 33.98,
+          "end": 34.5
+        },
+        {
+          "index": 13,
+          "text": "man",
+          "start": 34.5,
+          "end": 34.78
+        },
+        {
+          "index": 14,
+          "text": "Seife?",
+          "start": 34.78,
+          "end": 35.8
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Ganz einfach.",
+      "start": 35.8,
+      "end": 37.4,
+      "words": [
+        {
+          "index": 15,
+          "text": "Ganz",
+          "start": 35.8,
+          "end": 36.38
+        },
+        {
+          "index": 16,
+          "text": "einfach.",
+          "start": 36.38,
+          "end": 37.4
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "S, E, I, F, E.",
+      "start": 37.4,
+      "end": 43.28,
+      "words": [
+        {
+          "index": 17,
+          "text": "S,",
+          "start": 37.4,
+          "end": 38.34
+        },
+        {
+          "index": 18,
+          "text": "E,",
+          "start": 38.34,
+          "end": 39.72
+        },
+        {
+          "index": 19,
+          "text": "I,",
+          "start": 39.72,
+          "end": 41.06
+        },
+        {
+          "index": 20,
+          "text": "F,",
+          "start": 41.06,
+          "end": 42.38
+        },
+        {
+          "index": 21,
+          "text": "E.",
+          "start": 42.38,
+          "end": 43.28
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Moment, noch einmal bitte.",
+      "start": 43.28,
+      "end": 47.14,
+      "words": [
+        {
+          "index": 22,
+          "text": "Moment,",
+          "start": 43.28,
+          "end": 45.34
+        },
+        {
+          "index": 23,
+          "text": "noch",
+          "start": 45.34,
+          "end": 46.06
+        },
+        {
+          "index": 24,
+          "text": "einmal",
+          "start": 46.08,
+          "end": 46.38
+        },
+        {
+          "index": 25,
+          "text": "bitte.",
+          "start": 46.38,
+          "end": 47.14
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "S, E und weiter S, E, I, F, E.",
+      "start": 47.14,
+      "end": 57.68,
+      "words": [
+        {
+          "index": 26,
+          "text": "S,",
+          "start": 47.14,
+          "end": 48.24
+        },
+        {
+          "index": 27,
+          "text": "E",
+          "start": 48.24,
+          "end": 48.7
+        },
+        {
+          "index": 28,
+          "text": "und",
+          "start": 48.7,
+          "end": 49.72
+        },
+        {
+          "index": 29,
+          "text": "weiter",
+          "start": 49.72,
+          "end": 50.62
+        },
+        {
+          "index": 30,
+          "text": "S,",
+          "start": 50.62,
+          "end": 51.9
+        },
+        {
+          "index": 31,
+          "text": "E,",
+          "start": 51.9,
+          "end": 53.24
+        },
+        {
+          "index": 32,
+          "text": "I,",
+          "start": 53.24,
+          "end": 54.84
+        },
+        {
+          "index": 33,
+          "text": "F,",
+          "start": 54.84,
+          "end": 56.22
+        },
+        {
+          "index": 34,
+          "text": "E.",
+          "start": 56.22,
+          "end": 57.68
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ah ja, sehr nett.",
+      "start": 57.68,
+      "end": 60.48,
+      "words": [
+        {
+          "index": 35,
+          "text": "Ah",
+          "start": 57.68,
+          "end": 58.3
+        },
+        {
+          "index": 36,
+          "text": "ja,",
+          "start": 58.3,
+          "end": 59.08
+        },
+        {
+          "index": 37,
+          "text": "sehr",
+          "start": 59.08,
+          "end": 59.7
+        },
+        {
+          "index": 38,
+          "text": "nett.",
+          "start": 59.7,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Danke.",
+      "start": 60.48,
+      "end": 61.62,
+      "words": [
+        {
+          "index": 39,
+          "text": "Danke.",
+          "start": 60.48,
+          "end": 61.62
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Bitte, gern.",
+      "start": 61.62,
+      "end": 63.78,
+      "words": [
+        {
+          "index": 40,
+          "text": "Bitte,",
+          "start": 61.62,
+          "end": 62.86
+        },
+        {
+          "index": 41,
+          "text": "gern.",
+          "start": 62.86,
+          "end": 63.78
+        }
+      ]
+    }
+  ]
+}

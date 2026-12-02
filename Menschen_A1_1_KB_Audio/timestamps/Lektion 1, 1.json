@@ -1,0 +1,831 @@
+{
+  "id": "Lektion 1, 1",
+  "audio_file": "Lektion 1, 1.mp3",
+  "text_file": "Lektion 1, 1.txt",
+  "duration": 132.26,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134822.7421844,
+  "raw_text": "Lektion eins. Hallo, ich bin Nicole. Aufgabe eins. Wo wohnt Winfried? Ja, hallo? Wer ist denn da? Hallo, wie geht's? Ich heisse Winfried. Oh, Winfried. Und ich komme aus Österreich. Aha. Ich bin 32. Ja. Nicht verheiratet. Oh. Und ich wohne in... Winfried? Winfried? Wohnt er in Freiburg? Wohnt er in Zürich, in Köln, in Frankfurt, wohnt er in Stuttgart, wohnt er in Hamburg, wo wohnt Winfried, wo wohnt Winfried? Wohnt er in Schwerin? Wohnt er in München, in Bonn, in Berlin? Wohnt er in Bamberg? Wohnt er in Wien? Wo wohnt Winfried, wo wohnt Winfried? Untertitelung des ZDF für funk, 2017",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion eins.",
+      "start": 0.0,
+      "end": 2.12,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.04
+        },
+        {
+          "index": 1,
+          "text": "eins.",
+          "start": 1.04,
+          "end": 2.12
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Hallo, ich bin Nicole.",
+      "start": 2.12,
+      "end": 5.14,
+      "words": [
+        {
+          "index": 2,
+          "text": "Hallo,",
+          "start": 2.12,
+          "end": 3.04
+        },
+        {
+          "index": 3,
+          "text": "ich",
+          "start": 3.04,
+          "end": 3.56
+        },
+        {
+          "index": 4,
+          "text": "bin",
+          "start": 3.56,
+          "end": 3.76
+        },
+        {
+          "index": 5,
+          "text": "Nicole.",
+          "start": 3.76,
+          "end": 5.14
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe eins.",
+      "start": 5.14,
+      "end": 7.8,
+      "words": [
+        {
+          "index": 6,
+          "text": "Aufgabe",
+          "start": 5.14,
+          "end": 6.36
+        },
+        {
+          "index": 7,
+          "text": "eins.",
+          "start": 6.36,
+          "end": 7.8
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Wo wohnt Winfried?",
+      "start": 7.8,
+      "end": 11.36,
+      "words": [
+        {
+          "index": 8,
+          "text": "Wo",
+          "start": 7.8,
+          "end": 8.62
+        },
+        {
+          "index": 9,
+          "text": "wohnt",
+          "start": 8.62,
+          "end": 9.16
+        },
+        {
+          "index": 10,
+          "text": "Winfried?",
+          "start": 9.16,
+          "end": 11.36
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ja, hallo?",
+      "start": 19.16,
+      "end": 20.1,
+      "words": [
+        {
+          "index": 11,
+          "text": "Ja,",
+          "start": 19.16,
+          "end": 19.56
+        },
+        {
+          "index": 12,
+          "text": "hallo?",
+          "start": 19.56,
+          "end": 20.1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Wer ist denn da?",
+      "start": 20.1,
+      "end": 21.54,
+      "words": [
+        {
+          "index": 13,
+          "text": "Wer",
+          "start": 20.1,
+          "end": 20.84
+        },
+        {
+          "index": 14,
+          "text": "ist",
+          "start": 20.84,
+          "end": 21.04
+        },
+        {
+          "index": 15,
+          "text": "denn",
+          "start": 21.04,
+          "end": 21.16
+        },
+        {
+          "index": 16,
+          "text": "da?",
+          "start": 21.16,
+          "end": 21.54
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Hallo, wie geht's?",
+      "start": 21.66,
+      "end": 22.86,
+      "words": [
+        {
+          "index": 17,
+          "text": "Hallo,",
+          "start": 21.66,
+          "end": 22.1
+        },
+        {
+          "index": 18,
+          "text": "wie",
+          "start": 22.1,
+          "end": 22.24
+        },
+        {
+          "index": 19,
+          "text": "geht's?",
+          "start": 22.24,
+          "end": 22.86
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ich heisse Winfried.",
+      "start": 22.86,
+      "end": 24.26,
+      "words": [
+        {
+          "index": 20,
+          "text": "Ich",
+          "start": 22.86,
+          "end": 23.18
+        },
+        {
+          "index": 21,
+          "text": "heisse",
+          "start": 23.18,
+          "end": 23.42
+        },
+        {
+          "index": 22,
+          "text": "Winfried.",
+          "start": 23.42,
+          "end": 24.26
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Oh, Winfried.",
+      "start": 24.44,
+      "end": 26.18,
+      "words": [
+        {
+          "index": 23,
+          "text": "Oh,",
+          "start": 24.44,
+          "end": 25.06
+        },
+        {
+          "index": 24,
+          "text": "Winfried.",
+          "start": 25.06,
+          "end": 26.18
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Und ich komme aus Österreich.",
+      "start": 26.32,
+      "end": 28.24,
+      "words": [
+        {
+          "index": 25,
+          "text": "Und",
+          "start": 26.32,
+          "end": 26.48
+        },
+        {
+          "index": 26,
+          "text": "ich",
+          "start": 26.48,
+          "end": 26.62
+        },
+        {
+          "index": 27,
+          "text": "komme",
+          "start": 26.62,
+          "end": 26.88
+        },
+        {
+          "index": 28,
+          "text": "aus",
+          "start": 26.88,
+          "end": 27.24
+        },
+        {
+          "index": 29,
+          "text": "Österreich.",
+          "start": 27.24,
+          "end": 28.24
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Aha.",
+      "start": 28.44,
+      "end": 29.26,
+      "words": [
+        {
+          "index": 30,
+          "text": "Aha.",
+          "start": 28.44,
+          "end": 29.26
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Ich bin 32.",
+      "start": 29.34,
+      "end": 30.96,
+      "words": [
+        {
+          "index": 31,
+          "text": "Ich",
+          "start": 29.34,
+          "end": 29.48
+        },
+        {
+          "index": 32,
+          "text": "bin",
+          "start": 29.48,
+          "end": 29.72
+        },
+        {
+          "index": 33,
+          "text": "32.",
+          "start": 29.72,
+          "end": 30.96
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Ja.",
+      "start": 31.1,
+      "end": 31.64,
+      "words": [
+        {
+          "index": 34,
+          "text": "Ja.",
+          "start": 31.1,
+          "end": 31.64
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Nicht verheiratet.",
+      "start": 31.8,
+      "end": 32.9,
+      "words": [
+        {
+          "index": 35,
+          "text": "Nicht",
+          "start": 31.8,
+          "end": 32.04
+        },
+        {
+          "index": 36,
+          "text": "verheiratet.",
+          "start": 32.04,
+          "end": 32.9
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Oh.",
+      "start": 33.0,
+      "end": 33.7,
+      "words": [
+        {
+          "index": 37,
+          "text": "Oh.",
+          "start": 33.0,
+          "end": 33.7
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Und ich wohne in...",
+      "start": 33.78,
+      "end": 35.02,
+      "words": [
+        {
+          "index": 38,
+          "text": "Und",
+          "start": 33.78,
+          "end": 33.96
+        },
+        {
+          "index": 39,
+          "text": "ich",
+          "start": 33.96,
+          "end": 34.12
+        },
+        {
+          "index": 40,
+          "text": "wohne",
+          "start": 34.12,
+          "end": 34.5
+        },
+        {
+          "index": 41,
+          "text": "in...",
+          "start": 34.5,
+          "end": 35.02
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Winfried?",
+      "start": 35.76,
+      "end": 36.66,
+      "words": [
+        {
+          "index": 42,
+          "text": "Winfried?",
+          "start": 35.76,
+          "end": 36.66
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Winfried?",
+      "start": 36.66,
+      "end": 38.34,
+      "words": [
+        {
+          "index": 43,
+          "text": "Winfried?",
+          "start": 36.66,
+          "end": 38.34
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Wohnt er in Freiburg?",
+      "start": 40.0,
+      "end": 70.02,
+      "words": [
+        {
+          "index": 44,
+          "text": "Wohnt",
+          "start": 40.0,
+          "end": 48.829
+        },
+        {
+          "index": 45,
+          "text": "er",
+          "start": 48.829,
+          "end": 52.361
+        },
+        {
+          "index": 46,
+          "text": "in",
+          "start": 52.361,
+          "end": 55.893
+        },
+        {
+          "index": 47,
+          "text": "Freiburg?",
+          "start": 55.893,
+          "end": 70.02
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Wohnt er in Zürich, in Köln, in Frankfurt, wohnt er in Stuttgart, wohnt er in Hamburg, wo wohnt Winfried, wo wohnt Winfried?",
+      "start": 70.02,
+      "end": 89.66,
+      "words": [
+        {
+          "index": 48,
+          "text": "Wohnt",
+          "start": 70.02,
+          "end": 70.06
+        },
+        {
+          "index": 49,
+          "text": "er",
+          "start": 70.06,
+          "end": 70.1
+        },
+        {
+          "index": 50,
+          "text": "in",
+          "start": 70.1,
+          "end": 70.14
+        },
+        {
+          "index": 51,
+          "text": "Zürich,",
+          "start": 70.14,
+          "end": 70.18
+        },
+        {
+          "index": 52,
+          "text": "in",
+          "start": 70.18,
+          "end": 70.22
+        },
+        {
+          "index": 53,
+          "text": "Köln,",
+          "start": 70.22,
+          "end": 70.26
+        },
+        {
+          "index": 54,
+          "text": "in",
+          "start": 70.26,
+          "end": 70.3
+        },
+        {
+          "index": 55,
+          "text": "Frankfurt,",
+          "start": 70.3,
+          "end": 70.34
+        },
+        {
+          "index": 56,
+          "text": "wohnt",
+          "start": 70.34,
+          "end": 70.38
+        },
+        {
+          "index": 57,
+          "text": "er",
+          "start": 70.38,
+          "end": 70.42
+        },
+        {
+          "index": 58,
+          "text": "in",
+          "start": 70.42,
+          "end": 70.46
+        },
+        {
+          "index": 59,
+          "text": "Stuttgart,",
+          "start": 70.46,
+          "end": 70.5
+        },
+        {
+          "index": 60,
+          "text": "wohnt",
+          "start": 70.5,
+          "end": 70.54
+        },
+        {
+          "index": 61,
+          "text": "er",
+          "start": 70.54,
+          "end": 70.58
+        },
+        {
+          "index": 62,
+          "text": "in",
+          "start": 70.58,
+          "end": 70.62
+        },
+        {
+          "index": 63,
+          "text": "Hamburg,",
+          "start": 70.62,
+          "end": 70.94
+        },
+        {
+          "index": 64,
+          "text": "wo",
+          "start": 73.78,
+          "end": 74.48
+        },
+        {
+          "index": 65,
+          "text": "wohnt",
+          "start": 74.48,
+          "end": 75.04
+        },
+        {
+          "index": 66,
+          "text": "Winfried,",
+          "start": 75.04,
+          "end": 76.5
+        },
+        {
+          "index": 67,
+          "text": "wo",
+          "start": 76.5,
+          "end": 77.2
+        },
+        {
+          "index": 68,
+          "text": "wohnt",
+          "start": 88.12,
+          "end": 88.58
+        },
+        {
+          "index": 69,
+          "text": "Winfried?",
+          "start": 88.58,
+          "end": 89.66
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Wohnt er in Schwerin?",
+      "start": 89.66,
+      "end": 92.1,
+      "words": [
+        {
+          "index": 70,
+          "text": "Wohnt",
+          "start": 89.66,
+          "end": 90.24
+        },
+        {
+          "index": 71,
+          "text": "er",
+          "start": 90.24,
+          "end": 90.48
+        },
+        {
+          "index": 72,
+          "text": "in",
+          "start": 90.48,
+          "end": 90.84
+        },
+        {
+          "index": 73,
+          "text": "Schwerin?",
+          "start": 90.84,
+          "end": 92.1
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Wohnt er in München, in Bonn, in Berlin?",
+      "start": 92.1,
+      "end": 97.56,
+      "words": [
+        {
+          "index": 74,
+          "text": "Wohnt",
+          "start": 92.1,
+          "end": 93.24
+        },
+        {
+          "index": 75,
+          "text": "er",
+          "start": 93.24,
+          "end": 93.5
+        },
+        {
+          "index": 76,
+          "text": "in",
+          "start": 93.5,
+          "end": 93.84
+        },
+        {
+          "index": 77,
+          "text": "München,",
+          "start": 93.84,
+          "end": 94.78
+        },
+        {
+          "index": 78,
+          "text": "in",
+          "start": 94.78,
+          "end": 95.16
+        },
+        {
+          "index": 79,
+          "text": "Bonn,",
+          "start": 95.16,
+          "end": 95.98
+        },
+        {
+          "index": 80,
+          "text": "in",
+          "start": 95.98,
+          "end": 96.12
+        },
+        {
+          "index": 81,
+          "text": "Berlin?",
+          "start": 96.12,
+          "end": 97.56
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Wohnt er in Bamberg?",
+      "start": 97.56,
+      "end": 100.48,
+      "words": [
+        {
+          "index": 82,
+          "text": "Wohnt",
+          "start": 97.56,
+          "end": 98.56
+        },
+        {
+          "index": 83,
+          "text": "er",
+          "start": 98.56,
+          "end": 98.8
+        },
+        {
+          "index": 84,
+          "text": "in",
+          "start": 98.8,
+          "end": 99.16
+        },
+        {
+          "index": 85,
+          "text": "Bamberg?",
+          "start": 99.16,
+          "end": 100.48
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Wohnt er in Wien?",
+      "start": 100.48,
+      "end": 102.74,
+      "words": [
+        {
+          "index": 86,
+          "text": "Wohnt",
+          "start": 100.48,
+          "end": 101.26
+        },
+        {
+          "index": 87,
+          "text": "er",
+          "start": 101.26,
+          "end": 101.48
+        },
+        {
+          "index": 88,
+          "text": "in",
+          "start": 101.48,
+          "end": 101.82
+        },
+        {
+          "index": 89,
+          "text": "Wien?",
+          "start": 101.82,
+          "end": 102.74
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Wo wohnt Winfried, wo wohnt Winfried?",
+      "start": 102.74,
+      "end": 108.44,
+      "words": [
+        {
+          "index": 90,
+          "text": "Wo",
+          "start": 102.74,
+          "end": 103.6
+        },
+        {
+          "index": 91,
+          "text": "wohnt",
+          "start": 103.6,
+          "end": 104.46
+        },
+        {
+          "index": 92,
+          "text": "Winfried,",
+          "start": 104.46,
+          "end": 105.76
+        },
+        {
+          "index": 93,
+          "text": "wo",
+          "start": 105.76,
+          "end": 106.42
+        },
+        {
+          "index": 94,
+          "text": "wohnt",
+          "start": 106.42,
+          "end": 107.08
+        },
+        {
+          "index": 95,
+          "text": "Winfried?",
+          "start": 107.08,
+          "end": 108.44
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Untertitelung des ZDF für funk, 2017",
+      "start": 120.0,
+      "end": 132.26,
+      "words": [
+        {
+          "index": 96,
+          "text": "Untertitelung",
+          "start": 120.0,
+          "end": 121.8
+        },
+        {
+          "index": 97,
+          "text": "des",
+          "start": 132.22,
+          "end": 132.26
+        },
+        {
+          "index": 98,
+          "text": "ZDF",
+          "start": 132.22,
+          "end": 132.26
+        },
+        {
+          "index": 99,
+          "text": "für",
+          "start": 132.22,
+          "end": 132.26
+        },
+        {
+          "index": 100,
+          "text": "funk,",
+          "start": 132.22,
+          "end": 132.26
+        },
+        {
+          "index": 101,
+          "text": "2017",
+          "start": 132.22,
+          "end": 132.26
+        }
+      ]
+    }
+  ]
+}

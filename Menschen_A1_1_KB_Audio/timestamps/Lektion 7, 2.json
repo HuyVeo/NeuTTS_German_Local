@@ -1,0 +1,915 @@
+{
+  "id": "Lektion 7, 2",
+  "audio_file": "Lektion 7, 2.mp3",
+  "text_file": "Lektion 7, 2.txt",
+  "duration": 135.52,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134918.560764,
+  "raw_text": "Lektion sieben Du kannst wirklich toll! Aufgabe zwei Eins Wow, du kannst ja super tanzen! Was? Du kannst super tanzen! Was? Ich versteh dich nicht! Ich finde, du kannst super tanzen! Äh, super tanzen? Ja, welche Farbe haben sie denn, Fabian? Moment, sie sind, sie sind grün und ein bisschen braun. Und grau, oder? Sind sie nicht auch ein bisschen grau? Grau? Ich weiss nicht. Deine Augen sind sehr schön. Oh, kannst du das noch einmal sagen? Du bist sehr schön, Rebecca. Fabian? Fabian! Ich liebe es. Fabian! Du, Rebecca, das schmeckt sehr gut. Wirklich? Weisst du was? Du kannst wirklich toll kochen. So, aha. Hey, Fabian, nein! Ach komm, bitte! Nein!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion sieben Du kannst wirklich toll!",
+      "start": 0.0,
+      "end": 6.24,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.18
+        },
+        {
+          "index": 1,
+          "text": "sieben",
+          "start": 1.18,
+          "end": 2.18
+        },
+        {
+          "index": 2,
+          "text": "Du",
+          "start": 2.18,
+          "end": 3.78
+        },
+        {
+          "index": 3,
+          "text": "kannst",
+          "start": 3.78,
+          "end": 4.22
+        },
+        {
+          "index": 4,
+          "text": "wirklich",
+          "start": 4.22,
+          "end": 4.62
+        },
+        {
+          "index": 5,
+          "text": "toll!",
+          "start": 4.62,
+          "end": 6.24
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Aufgabe zwei Eins Wow, du kannst ja super tanzen!",
+      "start": 6.24,
+      "end": 19.12,
+      "words": [
+        {
+          "index": 6,
+          "text": "Aufgabe",
+          "start": 6.24,
+          "end": 7.42
+        },
+        {
+          "index": 7,
+          "text": "zwei",
+          "start": 7.42,
+          "end": 9.7
+        },
+        {
+          "index": 8,
+          "text": "Eins",
+          "start": 9.7,
+          "end": 11.86
+        },
+        {
+          "index": 9,
+          "text": "Wow,",
+          "start": 15.62,
+          "end": 16.52
+        },
+        {
+          "index": 10,
+          "text": "du",
+          "start": 16.52,
+          "end": 17.44
+        },
+        {
+          "index": 11,
+          "text": "kannst",
+          "start": 17.44,
+          "end": 17.74
+        },
+        {
+          "index": 12,
+          "text": "ja",
+          "start": 17.74,
+          "end": 17.96
+        },
+        {
+          "index": 13,
+          "text": "super",
+          "start": 17.96,
+          "end": 18.34
+        },
+        {
+          "index": 14,
+          "text": "tanzen!",
+          "start": 18.34,
+          "end": 19.12
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Was?",
+      "start": 19.12,
+      "end": 20.28,
+      "words": [
+        {
+          "index": 15,
+          "text": "Was?",
+          "start": 19.12,
+          "end": 20.28
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Du kannst super tanzen!",
+      "start": 20.28,
+      "end": 22.96,
+      "words": [
+        {
+          "index": 16,
+          "text": "Du",
+          "start": 20.28,
+          "end": 21.0
+        },
+        {
+          "index": 17,
+          "text": "kannst",
+          "start": 21.0,
+          "end": 21.38
+        },
+        {
+          "index": 18,
+          "text": "super",
+          "start": 21.38,
+          "end": 21.84
+        },
+        {
+          "index": 19,
+          "text": "tanzen!",
+          "start": 21.84,
+          "end": 22.96
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Was?",
+      "start": 22.96,
+      "end": 24.12,
+      "words": [
+        {
+          "index": 20,
+          "text": "Was?",
+          "start": 22.96,
+          "end": 24.12
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Ich versteh dich nicht!",
+      "start": 24.12,
+      "end": 25.78,
+      "words": [
+        {
+          "index": 21,
+          "text": "Ich",
+          "start": 24.12,
+          "end": 24.52
+        },
+        {
+          "index": 22,
+          "text": "versteh",
+          "start": 24.52,
+          "end": 25.1
+        },
+        {
+          "index": 23,
+          "text": "dich",
+          "start": 25.1,
+          "end": 25.26
+        },
+        {
+          "index": 24,
+          "text": "nicht!",
+          "start": 25.26,
+          "end": 25.78
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ich finde, du kannst super tanzen!",
+      "start": 26.06,
+      "end": 29.48,
+      "words": [
+        {
+          "index": 25,
+          "text": "Ich",
+          "start": 26.06,
+          "end": 26.22
+        },
+        {
+          "index": 26,
+          "text": "finde,",
+          "start": 26.22,
+          "end": 26.94
+        },
+        {
+          "index": 27,
+          "text": "du",
+          "start": 26.94,
+          "end": 27.52
+        },
+        {
+          "index": 28,
+          "text": "kannst",
+          "start": 27.52,
+          "end": 27.86
+        },
+        {
+          "index": 29,
+          "text": "super",
+          "start": 27.86,
+          "end": 28.46
+        },
+        {
+          "index": 30,
+          "text": "tanzen!",
+          "start": 28.46,
+          "end": 29.48
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Äh, super tanzen?",
+      "start": 29.48,
+      "end": 32.16,
+      "words": [
+        {
+          "index": 31,
+          "text": "Äh,",
+          "start": 29.48,
+          "end": 30.76
+        },
+        {
+          "index": 32,
+          "text": "super",
+          "start": 30.76,
+          "end": 31.52
+        },
+        {
+          "index": 33,
+          "text": "tanzen?",
+          "start": 31.52,
+          "end": 32.16
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ja, welche Farbe haben sie denn, Fabian?",
+      "start": 52.72,
+      "end": 55.58,
+      "words": [
+        {
+          "index": 34,
+          "text": "Ja,",
+          "start": 52.72,
+          "end": 53.34
+        },
+        {
+          "index": 35,
+          "text": "welche",
+          "start": 53.34,
+          "end": 53.76
+        },
+        {
+          "index": 36,
+          "text": "Farbe",
+          "start": 53.76,
+          "end": 54.16
+        },
+        {
+          "index": 37,
+          "text": "haben",
+          "start": 54.16,
+          "end": 54.42
+        },
+        {
+          "index": 38,
+          "text": "sie",
+          "start": 54.42,
+          "end": 54.6
+        },
+        {
+          "index": 39,
+          "text": "denn,",
+          "start": 54.6,
+          "end": 54.9
+        },
+        {
+          "index": 40,
+          "text": "Fabian?",
+          "start": 54.9,
+          "end": 55.58
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Moment, sie sind, sie sind grün und ein bisschen braun.",
+      "start": 56.56,
+      "end": 63.36,
+      "words": [
+        {
+          "index": 41,
+          "text": "Moment,",
+          "start": 56.56,
+          "end": 57.74
+        },
+        {
+          "index": 42,
+          "text": "sie",
+          "start": 57.74,
+          "end": 57.94
+        },
+        {
+          "index": 43,
+          "text": "sind,",
+          "start": 57.94,
+          "end": 58.64
+        },
+        {
+          "index": 44,
+          "text": "sie",
+          "start": 58.64,
+          "end": 59.3
+        },
+        {
+          "index": 45,
+          "text": "sind",
+          "start": 59.3,
+          "end": 59.74
+        },
+        {
+          "index": 46,
+          "text": "grün",
+          "start": 59.74,
+          "end": 60.9
+        },
+        {
+          "index": 47,
+          "text": "und",
+          "start": 60.9,
+          "end": 62.22
+        },
+        {
+          "index": 48,
+          "text": "ein",
+          "start": 62.22,
+          "end": 62.46
+        },
+        {
+          "index": 49,
+          "text": "bisschen",
+          "start": 62.46,
+          "end": 62.8
+        },
+        {
+          "index": 50,
+          "text": "braun.",
+          "start": 62.8,
+          "end": 63.36
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Und grau, oder?",
+      "start": 64.2,
+      "end": 65.7,
+      "words": [
+        {
+          "index": 51,
+          "text": "Und",
+          "start": 64.2,
+          "end": 64.44
+        },
+        {
+          "index": 52,
+          "text": "grau,",
+          "start": 64.44,
+          "end": 65.12
+        },
+        {
+          "index": 53,
+          "text": "oder?",
+          "start": 65.12,
+          "end": 65.7
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Sind sie nicht auch ein bisschen grau?",
+      "start": 65.7,
+      "end": 68.2,
+      "words": [
+        {
+          "index": 54,
+          "text": "Sind",
+          "start": 65.7,
+          "end": 66.52
+        },
+        {
+          "index": 55,
+          "text": "sie",
+          "start": 66.52,
+          "end": 66.66
+        },
+        {
+          "index": 56,
+          "text": "nicht",
+          "start": 66.66,
+          "end": 66.8
+        },
+        {
+          "index": 57,
+          "text": "auch",
+          "start": 66.8,
+          "end": 67.0
+        },
+        {
+          "index": 58,
+          "text": "ein",
+          "start": 67.0,
+          "end": 67.2
+        },
+        {
+          "index": 59,
+          "text": "bisschen",
+          "start": 67.2,
+          "end": 67.52
+        },
+        {
+          "index": 60,
+          "text": "grau?",
+          "start": 67.52,
+          "end": 68.2
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Grau?",
+      "start": 68.9,
+      "end": 69.6,
+      "words": [
+        {
+          "index": 61,
+          "text": "Grau?",
+          "start": 68.9,
+          "end": 69.6
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Ich weiss nicht.",
+      "start": 69.6,
+      "end": 71.96,
+      "words": [
+        {
+          "index": 62,
+          "text": "Ich",
+          "start": 69.6,
+          "end": 70.6
+        },
+        {
+          "index": 63,
+          "text": "weiss",
+          "start": 70.6,
+          "end": 70.9
+        },
+        {
+          "index": 64,
+          "text": "nicht.",
+          "start": 70.9,
+          "end": 71.96
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Deine Augen sind sehr schön.",
+      "start": 71.96,
+      "end": 74.24,
+      "words": [
+        {
+          "index": 65,
+          "text": "Deine",
+          "start": 71.96,
+          "end": 72.92
+        },
+        {
+          "index": 66,
+          "text": "Augen",
+          "start": 72.92,
+          "end": 73.18
+        },
+        {
+          "index": 67,
+          "text": "sind",
+          "start": 73.18,
+          "end": 73.44
+        },
+        {
+          "index": 68,
+          "text": "sehr",
+          "start": 73.44,
+          "end": 73.66
+        },
+        {
+          "index": 69,
+          "text": "schön.",
+          "start": 73.66,
+          "end": 74.24
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Oh, kannst du das noch einmal sagen?",
+      "start": 74.9,
+      "end": 78.34,
+      "words": [
+        {
+          "index": 70,
+          "text": "Oh,",
+          "start": 74.9,
+          "end": 75.96
+        },
+        {
+          "index": 71,
+          "text": "kannst",
+          "start": 75.96,
+          "end": 76.74
+        },
+        {
+          "index": 72,
+          "text": "du",
+          "start": 76.74,
+          "end": 76.88
+        },
+        {
+          "index": 73,
+          "text": "das",
+          "start": 76.88,
+          "end": 77.06
+        },
+        {
+          "index": 74,
+          "text": "noch",
+          "start": 77.06,
+          "end": 77.36
+        },
+        {
+          "index": 75,
+          "text": "einmal",
+          "start": 77.36,
+          "end": 77.68
+        },
+        {
+          "index": 76,
+          "text": "sagen?",
+          "start": 77.68,
+          "end": 78.34
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Du bist sehr schön, Rebecca.",
+      "start": 79.3,
+      "end": 81.02,
+      "words": [
+        {
+          "index": 77,
+          "text": "Du",
+          "start": 79.3,
+          "end": 79.5
+        },
+        {
+          "index": 78,
+          "text": "bist",
+          "start": 79.5,
+          "end": 79.8
+        },
+        {
+          "index": 79,
+          "text": "sehr",
+          "start": 79.8,
+          "end": 80.04
+        },
+        {
+          "index": 80,
+          "text": "schön,",
+          "start": 80.04,
+          "end": 80.4
+        },
+        {
+          "index": 81,
+          "text": "Rebecca.",
+          "start": 80.4,
+          "end": 81.02
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Fabian?",
+      "start": 100.0,
+      "end": 100.98,
+      "words": [
+        {
+          "index": 82,
+          "text": "Fabian?",
+          "start": 100.0,
+          "end": 100.98
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Fabian!",
+      "start": 107.4,
+      "end": 108.38,
+      "words": [
+        {
+          "index": 83,
+          "text": "Fabian!",
+          "start": 107.4,
+          "end": 108.38
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Ich liebe es.",
+      "start": 110.22,
+      "end": 114.36,
+      "words": [
+        {
+          "index": 84,
+          "text": "Ich",
+          "start": 110.22,
+          "end": 110.68
+        },
+        {
+          "index": 85,
+          "text": "liebe",
+          "start": 110.68,
+          "end": 111.38
+        },
+        {
+          "index": 86,
+          "text": "es.",
+          "start": 113.76,
+          "end": 114.36
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Fabian!",
+      "start": 114.36,
+      "end": 115.76,
+      "words": [
+        {
+          "index": 87,
+          "text": "Fabian!",
+          "start": 114.36,
+          "end": 115.76
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Du, Rebecca, das schmeckt sehr gut.",
+      "start": 115.76,
+      "end": 118.34,
+      "words": [
+        {
+          "index": 88,
+          "text": "Du,",
+          "start": 115.76,
+          "end": 116.36
+        },
+        {
+          "index": 89,
+          "text": "Rebecca,",
+          "start": 116.36,
+          "end": 116.96
+        },
+        {
+          "index": 90,
+          "text": "das",
+          "start": 116.96,
+          "end": 117.36
+        },
+        {
+          "index": 91,
+          "text": "schmeckt",
+          "start": 117.36,
+          "end": 117.62
+        },
+        {
+          "index": 92,
+          "text": "sehr",
+          "start": 117.62,
+          "end": 117.82
+        },
+        {
+          "index": 93,
+          "text": "gut.",
+          "start": 117.82,
+          "end": 118.34
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Wirklich?",
+      "start": 119.06,
+      "end": 119.92,
+      "words": [
+        {
+          "index": 94,
+          "text": "Wirklich?",
+          "start": 119.06,
+          "end": 119.92
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Weisst du was?",
+      "start": 119.92,
+      "end": 121.14,
+      "words": [
+        {
+          "index": 95,
+          "text": "Weisst",
+          "start": 119.92,
+          "end": 120.56
+        },
+        {
+          "index": 96,
+          "text": "du",
+          "start": 120.56,
+          "end": 120.66
+        },
+        {
+          "index": 97,
+          "text": "was?",
+          "start": 120.66,
+          "end": 121.14
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Du kannst wirklich toll kochen.",
+      "start": 121.14,
+      "end": 123.52,
+      "words": [
+        {
+          "index": 98,
+          "text": "Du",
+          "start": 121.14,
+          "end": 121.94
+        },
+        {
+          "index": 99,
+          "text": "kannst",
+          "start": 121.94,
+          "end": 122.22
+        },
+        {
+          "index": 100,
+          "text": "wirklich",
+          "start": 122.22,
+          "end": 122.54
+        },
+        {
+          "index": 101,
+          "text": "toll",
+          "start": 122.54,
+          "end": 122.9
+        },
+        {
+          "index": 102,
+          "text": "kochen.",
+          "start": 122.9,
+          "end": 123.52
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "So, aha.",
+      "start": 124.34,
+      "end": 126.58,
+      "words": [
+        {
+          "index": 103,
+          "text": "So,",
+          "start": 124.34,
+          "end": 125.22
+        },
+        {
+          "index": 104,
+          "text": "aha.",
+          "start": 125.22,
+          "end": 126.58
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Hey, Fabian, nein!",
+      "start": 126.58,
+      "end": 130.04,
+      "words": [
+        {
+          "index": 105,
+          "text": "Hey,",
+          "start": 126.58,
+          "end": 127.82
+        },
+        {
+          "index": 106,
+          "text": "Fabian,",
+          "start": 127.82,
+          "end": 129.08
+        },
+        {
+          "index": 107,
+          "text": "nein!",
+          "start": 129.08,
+          "end": 130.04
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Ach komm, bitte!",
+      "start": 130.14,
+      "end": 131.34,
+      "words": [
+        {
+          "index": 108,
+          "text": "Ach",
+          "start": 130.14,
+          "end": 130.28
+        },
+        {
+          "index": 109,
+          "text": "komm,",
+          "start": 130.28,
+          "end": 130.8
+        },
+        {
+          "index": 110,
+          "text": "bitte!",
+          "start": 130.8,
+          "end": 131.34
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Nein!",
+      "start": 131.64,
+      "end": 132.3,
+      "words": [
+        {
+          "index": 111,
+          "text": "Nein!",
+          "start": 131.64,
+          "end": 132.3
+        }
+      ]
+    }
+  ]
+}

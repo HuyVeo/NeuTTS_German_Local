@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menschen A1.1 — Shadowing Đồng Bộ Từng Từ</title>
+    <link rel="stylesheet" href="/static/css/shadowing.css">
+</head>
+<body>
+    <div class="app-shell">
+        <!-- Sidebar: Danh sách 62 bài nghe Menschen A1.1 -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="brand">
+                    <span class="brand-dot"></span>
+                    <div>
+                        <div class="brand-title">Menschen A1.1</div>
+                        <div class="brand-sub">Shadowing Studio</div>
+                    </div>
+                </div>
+                <button class="icon-btn mobile-only" id="closeSidebarBtn" title="Đóng danh sách">✕</button>
+            </div>
+
+            <div class="sidebar-search-wrap">
+                <input
+                    type="search"
+                    id="trackSearchInput"
+                    class="sidebar-search"
+                    placeholder="Tìm Lektion hoặc từ khóa..."
+                    autocomplete="off"
+                >
+            </div>
+
+            <div class="track-list" id="trackList">
+                <div class="loading-hint">Đang tải danh sách bài...</div>
+            </div>
+        </aside>
+
+        <!-- Backdrop cho mobile -->
+        <div class="sidebar-backdrop hidden" id="sidebarBackdrop"></div>
+
+        <!-- Vùng luyện Shadowing chính -->
+        <div class="workspace">
+            <!-- Top Minimal Bar -->
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button class="icon-btn" id="toggleSidebarBtn" title="Ẩn/Hiện danh sách bài">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
+                    </button>
+                    <div class="track-heading">
+                        <span class="track-group-pill" id="trackGroupPill">Intro</span>
+                        <h1 class="track-title" id="trackTitle">Đang tải...</h1>
+                        <span class="sync-badge" id="syncBadge" title="Trạng thái đồng bộ timestamp">Whisper Sync</span>
+                    </div>
+                </div>
+
+                <div class="topbar-actions">
+                    <button class="pill-btn active" id="autoScrollBtn" title="Tự động cuộn theo câu đang đọc">
+                        Cuộn tự động
+                    </button>
+                    <button class="pill-btn" id="toggleViBtn" title="Hiện/Ẩn bản dịch tiếng Việt (nếu có)">
+                        Dịch VI
+                    </button>
+                    <button class="pill-btn" id="openEditorBtn" title="Chỉnh sửa văn bản hoặc thêm dịch tiếng Việt">
+                        ✎ Sửa text / Dịch
+                    </button>
+                </div>
+            </header>
+
+            <!-- Vùng hiển thị các thẻ câu giống ảnh mẫu -->
+            <main class="reader-scroll" id="readerScroll">
+                <div class="reader-container">
+                    <div class="transcript-stage" id="transcriptStage">
+                        <!-- Ô vuông viền xanh chạy lần lượt theo âm thanh -->
+                        <div class="word-focus-box" id="wordFocusBox" aria-hidden="true"></div>
+                        <div class="sentences-list" id="sentencesList">
+                            <!-- Các thẻ câu được render bằng JS -->
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Thanh điều khiển phát âm thanh cố định phía dưới -->
+            <footer class="player-bar">
+                <div class="progress-wrap" id="progressWrap" title="Bấm hoặc kéo để tua">
+                    <div class="progress-bg">
+                        <div class="progress-fill" id="progressFill"></div>
+                        <div class="progress-thumb" id="progressThumb"></div>
+                    </div>
+                </div>
+
+                <div class="player-controls">
+                    <div class="player-left">
+                        <button class="ctrl-btn" id="prevSentenceBtn" title="Câu trước (↑)">⏮</button>
+                        <button class="ctrl-btn" id="rewindBtn" title="Tua lùi 3 giây (←)">-3s</button>
+                        <button class="play-btn" id="playPauseBtn" title="Phát / Tạm dừng (Space)">
+                            <svg id="playSvg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"></path>
+                            </svg>
+                            <svg id="pauseSvg" class="hidden" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"></path>
+                            </svg>
+                        </button>
+                        <button class="ctrl-btn" id="forwardBtn" title="Tua tới 3 giây (→)">+3s</button>
+                        <button class="ctrl-btn" id="nextSentenceBtn" title="Câu sau (↓)">⏭</button>
+                    </div>
+
+                    <div class="player-center">
+                        <button class="mode-btn" id="loopSentenceBtn" title="Lặp lại câu đang chọn để nhại theo (Phím L)">
+                            🔁 Lặp câu
+                        </button>
+                        <button class="mode-btn" id="loopTrackBtn" title="Lặp toàn bài">
+                            ↻ Lặp bài
+                        </button>
+                        <div class="speed-group" aria-label="Tốc độ phát">
+                            <button class="speed-btn" data-speed="0.7">0.7x</button>
+                            <button class="speed-btn" data-speed="0.85">0.85x</button>
+                            <button class="speed-btn active" data-speed="1">1x</button>
+                            <button class="speed-btn" data-speed="1.15">1.15x</button>
+                        </div>
+                    </div>
+
+                    <div class="player-right">
+                        <span class="time-readout" id="timeReadout">00:00 / 00:00</span>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Modal chỉnh sửa text / thêm dịch tiếng Việt -->
+    <div class="modal-overlay hidden" id="editorModal">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h2>Chỉnh sửa văn bản & Dịch tiếng Việt</h2>
+                <button class="icon-btn" id="closeEditorBtn">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="editor-section">
+                    <label for="rawTextEditor">Văn bản tiếng Đức (file .txt):</label>
+                    <textarea id="rawTextEditor" rows="5"></textarea>
+                    <div class="editor-actions">
+                        <span class="editor-note">Lưu xong sẽ tự chia lại câu. Chạy <code>align_menschen.py</code> nếu muốn Whisper align lại từng từ.</span>
+                        <button class="primary-btn" id="saveRawTextBtn">Lưu file .txt</button>
+                    </div>
+                </div>
+
+                <div class="editor-section">
+                    <label>Dịch tiếng Việt cho từng câu (hiển thị ngay dưới mỗi câu):</label>
+                    <div class="vi-editor-list" id="viEditorList"></div>
+                    <div class="editor-actions">
+                        <span class="editor-note">Lưu vào thư mục <code>Menschen_A1_1_KB_Audio/vi/</code>.</span>
+                        <button class="primary-btn" id="saveViBtn">Lưu bản dịch VI</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <audio id="audioPlayer" preload="auto"></audio>
+    <script src="/static/js/shadowing.js"></script>
+</body>
+</html>

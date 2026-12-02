@@ -1,0 +1,97 @@
+{
+  "id": "Lektion 6, 2",
+  "audio_file": "Lektion 6, 2.mp3",
+  "text_file": "Lektion 6, 2.txt",
+  "duration": 36.02,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134911.2867415,
+  "raw_text": "Ah, Termine? Neu? Hm, vierzehn Uhr? Nein, oh Mann!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Ah, Termine?",
+      "start": 15.74,
+      "end": 18.58,
+      "words": [
+        {
+          "index": 0,
+          "text": "Ah,",
+          "start": 15.74,
+          "end": 17.14
+        },
+        {
+          "index": 1,
+          "text": "Termine?",
+          "start": 17.14,
+          "end": 18.58
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Neu?",
+      "start": 18.58,
+      "end": 20.0,
+      "words": [
+        {
+          "index": 2,
+          "text": "Neu?",
+          "start": 18.58,
+          "end": 20.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Hm, vierzehn Uhr?",
+      "start": 20.0,
+      "end": 23.2,
+      "words": [
+        {
+          "index": 3,
+          "text": "Hm,",
+          "start": 20.0,
+          "end": 22.04
+        },
+        {
+          "index": 4,
+          "text": "vierzehn",
+          "start": 22.04,
+          "end": 22.58
+        },
+        {
+          "index": 5,
+          "text": "Uhr?",
+          "start": 22.58,
+          "end": 23.2
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Nein, oh Mann!",
+      "start": 23.2,
+      "end": 26.3,
+      "words": [
+        {
+          "index": 6,
+          "text": "Nein,",
+          "start": 23.2,
+          "end": 25.4
+        },
+        {
+          "index": 7,
+          "text": "oh",
+          "start": 25.4,
+          "end": 25.72
+        },
+        {
+          "index": 8,
+          "text": "Mann!",
+          "start": 25.72,
+          "end": 26.3
+        }
+      ]
+    }
+  ]
+}

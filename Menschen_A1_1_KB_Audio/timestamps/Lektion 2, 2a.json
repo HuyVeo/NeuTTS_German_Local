@@ -1,0 +1,185 @@
+{
+  "id": "Lektion 2, 2a",
+  "audio_file": "Lektion 2, 2a.mp3",
+  "text_file": "Lektion 2, 2a.txt",
+  "duration": 18.26,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134882.2822614,
+  "raw_text": "Aufgabe 2a Hallo, ich heisse Barbara Meinhardt. Ich komme aus der Schweiz und lebe in Köln. Ich bin Historikerin und arbeite als Journalistin bei X-Media.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 2a Hallo, ich heisse Barbara Meinhardt.",
+      "start": 0.0,
+      "end": 7.34,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.0
+        },
+        {
+          "index": 1,
+          "text": "2a",
+          "start": 1.0,
+          "end": 2.14
+        },
+        {
+          "index": 2,
+          "text": "Hallo,",
+          "start": 3.8,
+          "end": 4.56
+        },
+        {
+          "index": 3,
+          "text": "ich",
+          "start": 4.56,
+          "end": 5.74
+        },
+        {
+          "index": 4,
+          "text": "heisse",
+          "start": 5.74,
+          "end": 6.0
+        },
+        {
+          "index": 5,
+          "text": "Barbara",
+          "start": 6.0,
+          "end": 6.46
+        },
+        {
+          "index": 6,
+          "text": "Meinhardt.",
+          "start": 6.46,
+          "end": 7.34
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich komme aus der Schweiz und lebe in Köln.",
+      "start": 7.34,
+      "end": 11.48,
+      "words": [
+        {
+          "index": 7,
+          "text": "Ich",
+          "start": 7.34,
+          "end": 8.64
+        },
+        {
+          "index": 8,
+          "text": "komme",
+          "start": 8.64,
+          "end": 8.88
+        },
+        {
+          "index": 9,
+          "text": "aus",
+          "start": 8.88,
+          "end": 9.1
+        },
+        {
+          "index": 10,
+          "text": "der",
+          "start": 9.1,
+          "end": 9.28
+        },
+        {
+          "index": 11,
+          "text": "Schweiz",
+          "start": 9.28,
+          "end": 9.76
+        },
+        {
+          "index": 12,
+          "text": "und",
+          "start": 9.76,
+          "end": 10.26
+        },
+        {
+          "index": 13,
+          "text": "lebe",
+          "start": 10.26,
+          "end": 10.62
+        },
+        {
+          "index": 14,
+          "text": "in",
+          "start": 10.62,
+          "end": 10.76
+        },
+        {
+          "index": 15,
+          "text": "Köln.",
+          "start": 10.76,
+          "end": 11.48
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Ich bin Historikerin und arbeite als Journalistin bei X-Media.",
+      "start": 12.96,
+      "end": 17.98,
+      "words": [
+        {
+          "index": 16,
+          "text": "Ich",
+          "start": 12.96,
+          "end": 13.14
+        },
+        {
+          "index": 17,
+          "text": "bin",
+          "start": 13.14,
+          "end": 13.3
+        },
+        {
+          "index": 18,
+          "text": "Historikerin",
+          "start": 13.3,
+          "end": 14.22
+        },
+        {
+          "index": 19,
+          "text": "und",
+          "start": 14.22,
+          "end": 14.68
+        },
+        {
+          "index": 20,
+          "text": "arbeite",
+          "start": 14.68,
+          "end": 15.26
+        },
+        {
+          "index": 21,
+          "text": "als",
+          "start": 15.26,
+          "end": 15.44
+        },
+        {
+          "index": 22,
+          "text": "Journalistin",
+          "start": 15.44,
+          "end": 16.26
+        },
+        {
+          "index": 23,
+          "text": "bei",
+          "start": 16.26,
+          "end": 16.56
+        },
+        {
+          "index": 24,
+          "text": "X-Media.",
+          "start": 16.56,
+          "end": 17.98
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "Lektion 1, 7",
+  "audio_file": "Lektion 1, 7.mp3",
+  "text_file": "Lektion 1, 7.txt",
+  "duration": 15.8,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134829.762478,
+  "raw_text": "Ja, hallo! Hallo Frau Wachter, wie geht's? Gut, danke. Und wie geht's Ihnen? Auch gut.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Ja, hallo!",
+      "start": 5.46,
+      "end": 6.46,
+      "words": [
+        {
+          "index": 0,
+          "text": "Ja,",
+          "start": 5.46,
+          "end": 5.82
+        },
+        {
+          "index": 1,
+          "text": "hallo!",
+          "start": 5.82,
+          "end": 6.46
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Hallo Frau Wachter, wie geht's?",
+      "start": 6.46,
+      "end": 9.14,
+      "words": [
+        {
+          "index": 2,
+          "text": "Hallo",
+          "start": 6.46,
+          "end": 6.98
+        },
+        {
+          "index": 3,
+          "text": "Frau",
+          "start": 6.98,
+          "end": 7.2
+        },
+        {
+          "index": 4,
+          "text": "Wachter,",
+          "start": 7.2,
+          "end": 7.94
+        },
+        {
+          "index": 5,
+          "text": "wie",
+          "start": 7.94,
+          "end": 8.48
+        },
+        {
+          "index": 6,
+          "text": "geht's?",
+          "start": 8.48,
+          "end": 9.14
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Gut, danke.",
+      "start": 9.44,
+      "end": 10.64,
+      "words": [
+        {
+          "index": 7,
+          "text": "Gut,",
+          "start": 9.44,
+          "end": 10.0
+        },
+        {
+          "index": 8,
+          "text": "danke.",
+          "start": 10.0,
+          "end": 10.64
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Und wie geht's Ihnen?",
+      "start": 10.64,
+      "end": 12.24,
+      "words": [
+        {
+          "index": 9,
+          "text": "Und",
+          "start": 10.64,
+          "end": 11.18
+        },
+        {
+          "index": 10,
+          "text": "wie",
+          "start": 11.18,
+          "end": 11.34
+        },
+        {
+          "index": 11,
+          "text": "geht's",
+          "start": 11.34,
+          "end": 11.7
+        },
+        {
+          "index": 12,
+          "text": "Ihnen?",
+          "start": 11.7,
+          "end": 12.24
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Auch gut.",
+      "start": 12.24,
+      "end": 13.26,
+      "words": [
+        {
+          "index": 13,
+          "text": "Auch",
+          "start": 12.24,
+          "end": 12.76
+        },
+        {
+          "index": 14,
+          "text": "gut.",
+          "start": 12.76,
+          "end": 13.26
+        }
+      ]
+    }
+  ]
+}

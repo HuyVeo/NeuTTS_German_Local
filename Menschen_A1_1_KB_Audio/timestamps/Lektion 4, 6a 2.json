@@ -1,0 +1,159 @@
+{
+  "id": "Lektion 4, 6a 2",
+  "audio_file": "Lektion 4, 6a 2.mp3",
+  "text_file": "Lektion 4, 6a 2.txt",
+  "duration": 16.67,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134901.8046787,
+  "raw_text": "Brauchen Sie Hilfe? Ja, bitte. Wie viel kostet das Bild? Einen Moment, fünfzig Cent. Das ist aber billig!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Brauchen Sie Hilfe?",
+      "start": 0.0,
+      "end": 4.76,
+      "words": [
+        {
+          "index": 0,
+          "text": "Brauchen",
+          "start": 0.0,
+          "end": 1.12
+        },
+        {
+          "index": 1,
+          "text": "Sie",
+          "start": 4.02,
+          "end": 4.16
+        },
+        {
+          "index": 2,
+          "text": "Hilfe?",
+          "start": 4.16,
+          "end": 4.76
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ja, bitte.",
+      "start": 5.32,
+      "end": 6.3,
+      "words": [
+        {
+          "index": 3,
+          "text": "Ja,",
+          "start": 5.32,
+          "end": 5.78
+        },
+        {
+          "index": 4,
+          "text": "bitte.",
+          "start": 5.78,
+          "end": 6.3
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Wie viel kostet das Bild?",
+      "start": 6.3,
+      "end": 8.66,
+      "words": [
+        {
+          "index": 5,
+          "text": "Wie",
+          "start": 6.3,
+          "end": 6.88
+        },
+        {
+          "index": 6,
+          "text": "viel",
+          "start": 6.88,
+          "end": 7.12
+        },
+        {
+          "index": 7,
+          "text": "kostet",
+          "start": 7.12,
+          "end": 7.64
+        },
+        {
+          "index": 8,
+          "text": "das",
+          "start": 7.64,
+          "end": 7.92
+        },
+        {
+          "index": 9,
+          "text": "Bild?",
+          "start": 7.92,
+          "end": 8.66
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Einen Moment, fünfzig Cent.",
+      "start": 9.48,
+      "end": 12.28,
+      "words": [
+        {
+          "index": 10,
+          "text": "Einen",
+          "start": 9.48,
+          "end": 9.74
+        },
+        {
+          "index": 11,
+          "text": "Moment,",
+          "start": 9.74,
+          "end": 10.64
+        },
+        {
+          "index": 12,
+          "text": "fünfzig",
+          "start": 10.64,
+          "end": 11.68
+        },
+        {
+          "index": 13,
+          "text": "Cent.",
+          "start": 11.68,
+          "end": 12.28
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Das ist aber billig!",
+      "start": 12.88,
+      "end": 14.32,
+      "words": [
+        {
+          "index": 14,
+          "text": "Das",
+          "start": 12.88,
+          "end": 13.1
+        },
+        {
+          "index": 15,
+          "text": "ist",
+          "start": 13.1,
+          "end": 13.34
+        },
+        {
+          "index": 16,
+          "text": "aber",
+          "start": 13.34,
+          "end": 13.6
+        },
+        {
+          "index": 17,
+          "text": "billig!",
+          "start": 13.6,
+          "end": 14.32
+        }
+      ]
+    }
+  ]
+}

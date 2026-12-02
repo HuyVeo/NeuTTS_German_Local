@@ -1,0 +1,115 @@
+{
+  "id": "Lektion 4, 5",
+  "audio_file": "Lektion 4, 5.mp3",
+  "text_file": "Lektion 4, 5.txt",
+  "duration": 38.19,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134900.9452326,
+  "raw_text": "Aufgabe 5 Einhundert, zweihundert, dreihundert, dreihundert einundfünfzig, sechshundert einundfünfzig, eintausend, zehntausend, einhunderttausend, achthundertsiebenundneunzigtausend, achthundertachtundneunzigtausend, eine Million.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 5 Einhundert, zweihundert, dreihundert, dreihundert einundfünfzig, sechshundert einundfünfzig, eintausend, zehntausend, einhunderttausend, achthundertsiebenundneunzigtausend, achthundertachtundneunzigtausend, eine Million.",
+      "start": 0.0,
+      "end": 37.38,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.22
+        },
+        {
+          "index": 1,
+          "text": "5",
+          "start": 1.22,
+          "end": 2.46
+        },
+        {
+          "index": 2,
+          "text": "Einhundert,",
+          "start": 2.46,
+          "end": 5.04
+        },
+        {
+          "index": 3,
+          "text": "zweihundert,",
+          "start": 5.04,
+          "end": 7.76
+        },
+        {
+          "index": 4,
+          "text": "dreihundert,",
+          "start": 7.76,
+          "end": 9.24
+        },
+        {
+          "index": 5,
+          "text": "dreihundert",
+          "start": 9.24,
+          "end": 10.94
+        },
+        {
+          "index": 6,
+          "text": "einundfünfzig,",
+          "start": 10.94,
+          "end": 13.24
+        },
+        {
+          "index": 7,
+          "text": "sechshundert",
+          "start": 13.24,
+          "end": 14.34
+        },
+        {
+          "index": 8,
+          "text": "einundfünfzig,",
+          "start": 14.34,
+          "end": 16.64
+        },
+        {
+          "index": 9,
+          "text": "eintausend,",
+          "start": 16.64,
+          "end": 18.18
+        },
+        {
+          "index": 10,
+          "text": "zehntausend,",
+          "start": 19.62,
+          "end": 22.34
+        },
+        {
+          "index": 11,
+          "text": "einhunderttausend,",
+          "start": 22.34,
+          "end": 24.14
+        },
+        {
+          "index": 12,
+          "text": "achthundertsiebenundneunzigtausend,",
+          "start": 26.84,
+          "end": 28.64
+        },
+        {
+          "index": 13,
+          "text": "achthundertachtundneunzigtausend,",
+          "start": 29.84,
+          "end": 31.64
+        },
+        {
+          "index": 14,
+          "text": "eine",
+          "start": 34.46,
+          "end": 36.34
+        },
+        {
+          "index": 15,
+          "text": "Million.",
+          "start": 36.34,
+          "end": 37.38
+        }
+      ]
+    }
+  ]
+}

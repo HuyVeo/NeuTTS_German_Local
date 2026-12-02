@@ -1,0 +1,3007 @@
+{
+  "id": "Lektion 11, 2",
+  "audio_file": "Lektion 11, 2.mp3",
+  "text_file": "Lektion 11, 2.txt",
+  "duration": 132.99,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134873.9737995,
+  "raw_text": "Lektion 11 Was hast du heute gemacht? Aufgabe 2 Niemals nie. Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, Musik Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, Das war's für heute. Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion 11 Was hast du heute gemacht?",
+      "start": 0.0,
+      "end": 4.2,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.12
+        },
+        {
+          "index": 1,
+          "text": "11",
+          "start": 1.12,
+          "end": 1.58
+        },
+        {
+          "index": 2,
+          "text": "Was",
+          "start": 1.58,
+          "end": 2.68
+        },
+        {
+          "index": 3,
+          "text": "hast",
+          "start": 2.68,
+          "end": 2.98
+        },
+        {
+          "index": 4,
+          "text": "du",
+          "start": 2.98,
+          "end": 3.18
+        },
+        {
+          "index": 5,
+          "text": "heute",
+          "start": 3.18,
+          "end": 3.5
+        },
+        {
+          "index": 6,
+          "text": "gemacht?",
+          "start": 3.5,
+          "end": 4.2
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Aufgabe 2 Niemals nie.",
+      "start": 5.32,
+      "end": 20.0,
+      "words": [
+        {
+          "index": 7,
+          "text": "Aufgabe",
+          "start": 5.32,
+          "end": 5.9
+        },
+        {
+          "index": 8,
+          "text": "2",
+          "start": 5.9,
+          "end": 6.28
+        },
+        {
+          "index": 9,
+          "text": "Niemals",
+          "start": 6.28,
+          "end": 15.884
+        },
+        {
+          "index": 10,
+          "text": "nie.",
+          "start": 15.884,
+          "end": 20.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 20.0,
+      "end": 32.8,
+      "words": [
+        {
+          "index": 11,
+          "text": "Oh,",
+          "start": 20.0,
+          "end": 20.7
+        },
+        {
+          "index": 12,
+          "text": "oh,",
+          "start": 20.7,
+          "end": 20.74
+        },
+        {
+          "index": 13,
+          "text": "oh,",
+          "start": 20.74,
+          "end": 21.36
+        },
+        {
+          "index": 14,
+          "text": "oh,",
+          "start": 21.36,
+          "end": 22.98
+        },
+        {
+          "index": 15,
+          "text": "oh,",
+          "start": 22.98,
+          "end": 23.5
+        },
+        {
+          "index": 16,
+          "text": "oh,",
+          "start": 23.5,
+          "end": 23.68
+        },
+        {
+          "index": 17,
+          "text": "oh,",
+          "start": 23.68,
+          "end": 24.5
+        },
+        {
+          "index": 18,
+          "text": "oh,",
+          "start": 24.5,
+          "end": 24.98
+        },
+        {
+          "index": 19,
+          "text": "oh,",
+          "start": 24.98,
+          "end": 25.54
+        },
+        {
+          "index": 20,
+          "text": "oh,",
+          "start": 25.54,
+          "end": 26.02
+        },
+        {
+          "index": 21,
+          "text": "oh,",
+          "start": 26.02,
+          "end": 26.2
+        },
+        {
+          "index": 22,
+          "text": "oh,",
+          "start": 26.2,
+          "end": 26.82
+        },
+        {
+          "index": 23,
+          "text": "oh,",
+          "start": 26.82,
+          "end": 27.02
+        },
+        {
+          "index": 24,
+          "text": "oh,",
+          "start": 27.02,
+          "end": 27.68
+        },
+        {
+          "index": 25,
+          "text": "oh,",
+          "start": 27.68,
+          "end": 28.2
+        },
+        {
+          "index": 26,
+          "text": "oh,",
+          "start": 28.2,
+          "end": 29.0
+        },
+        {
+          "index": 27,
+          "text": "oh,",
+          "start": 29.0,
+          "end": 29.38
+        },
+        {
+          "index": 28,
+          "text": "oh,",
+          "start": 29.38,
+          "end": 29.66
+        },
+        {
+          "index": 29,
+          "text": "oh,",
+          "start": 29.66,
+          "end": 29.7
+        },
+        {
+          "index": 30,
+          "text": "oh,",
+          "start": 29.7,
+          "end": 30.86
+        },
+        {
+          "index": 31,
+          "text": "oh,",
+          "start": 30.86,
+          "end": 31.06
+        },
+        {
+          "index": 32,
+          "text": "oh,",
+          "start": 31.06,
+          "end": 31.1
+        },
+        {
+          "index": 33,
+          "text": "oh,",
+          "start": 31.1,
+          "end": 31.14
+        },
+        {
+          "index": 34,
+          "text": "oh,",
+          "start": 31.14,
+          "end": 32.8
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 32.8,
+      "end": 33.84,
+      "words": [
+        {
+          "index": 35,
+          "text": "oh,",
+          "start": 32.8,
+          "end": 32.92
+        },
+        {
+          "index": 36,
+          "text": "oh,",
+          "start": 32.92,
+          "end": 32.96
+        },
+        {
+          "index": 37,
+          "text": "oh,",
+          "start": 32.96,
+          "end": 33.0
+        },
+        {
+          "index": 38,
+          "text": "oh,",
+          "start": 33.0,
+          "end": 33.04
+        },
+        {
+          "index": 39,
+          "text": "oh,",
+          "start": 33.04,
+          "end": 33.08
+        },
+        {
+          "index": 40,
+          "text": "oh,",
+          "start": 33.08,
+          "end": 33.12
+        },
+        {
+          "index": 41,
+          "text": "oh,",
+          "start": 33.12,
+          "end": 33.16
+        },
+        {
+          "index": 42,
+          "text": "oh,",
+          "start": 33.16,
+          "end": 33.2
+        },
+        {
+          "index": 43,
+          "text": "oh,",
+          "start": 33.2,
+          "end": 33.24
+        },
+        {
+          "index": 44,
+          "text": "oh,",
+          "start": 33.24,
+          "end": 33.28
+        },
+        {
+          "index": 45,
+          "text": "oh,",
+          "start": 33.28,
+          "end": 33.32
+        },
+        {
+          "index": 46,
+          "text": "oh,",
+          "start": 33.32,
+          "end": 33.36
+        },
+        {
+          "index": 47,
+          "text": "oh,",
+          "start": 33.36,
+          "end": 33.4
+        },
+        {
+          "index": 48,
+          "text": "oh,",
+          "start": 33.4,
+          "end": 33.44
+        },
+        {
+          "index": 49,
+          "text": "oh,",
+          "start": 33.44,
+          "end": 33.48
+        },
+        {
+          "index": 50,
+          "text": "oh,",
+          "start": 33.48,
+          "end": 33.52
+        },
+        {
+          "index": 51,
+          "text": "oh,",
+          "start": 33.52,
+          "end": 33.56
+        },
+        {
+          "index": 52,
+          "text": "oh,",
+          "start": 33.56,
+          "end": 33.6
+        },
+        {
+          "index": 53,
+          "text": "oh,",
+          "start": 33.6,
+          "end": 33.64
+        },
+        {
+          "index": 54,
+          "text": "oh,",
+          "start": 33.64,
+          "end": 33.68
+        },
+        {
+          "index": 55,
+          "text": "oh,",
+          "start": 33.68,
+          "end": 33.72
+        },
+        {
+          "index": 56,
+          "text": "oh,",
+          "start": 33.72,
+          "end": 33.76
+        },
+        {
+          "index": 57,
+          "text": "oh,",
+          "start": 33.76,
+          "end": 33.8
+        },
+        {
+          "index": 58,
+          "text": "oh,",
+          "start": 33.8,
+          "end": 33.84
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 33.84,
+      "end": 34.8,
+      "words": [
+        {
+          "index": 59,
+          "text": "oh,",
+          "start": 33.84,
+          "end": 33.88
+        },
+        {
+          "index": 60,
+          "text": "oh,",
+          "start": 33.88,
+          "end": 33.92
+        },
+        {
+          "index": 61,
+          "text": "oh,",
+          "start": 33.92,
+          "end": 33.96
+        },
+        {
+          "index": 62,
+          "text": "oh,",
+          "start": 33.96,
+          "end": 34.0
+        },
+        {
+          "index": 63,
+          "text": "oh,",
+          "start": 34.0,
+          "end": 34.04
+        },
+        {
+          "index": 64,
+          "text": "oh,",
+          "start": 34.04,
+          "end": 34.08
+        },
+        {
+          "index": 65,
+          "text": "oh,",
+          "start": 34.08,
+          "end": 34.12
+        },
+        {
+          "index": 66,
+          "text": "oh,",
+          "start": 34.12,
+          "end": 34.16
+        },
+        {
+          "index": 67,
+          "text": "oh,",
+          "start": 34.16,
+          "end": 34.2
+        },
+        {
+          "index": 68,
+          "text": "oh,",
+          "start": 34.2,
+          "end": 34.24
+        },
+        {
+          "index": 69,
+          "text": "oh,",
+          "start": 34.24,
+          "end": 34.28
+        },
+        {
+          "index": 70,
+          "text": "oh,",
+          "start": 34.28,
+          "end": 34.32
+        },
+        {
+          "index": 71,
+          "text": "oh,",
+          "start": 34.32,
+          "end": 34.36
+        },
+        {
+          "index": 72,
+          "text": "oh,",
+          "start": 34.36,
+          "end": 34.4
+        },
+        {
+          "index": 73,
+          "text": "oh,",
+          "start": 34.4,
+          "end": 34.44
+        },
+        {
+          "index": 74,
+          "text": "oh,",
+          "start": 34.44,
+          "end": 34.48
+        },
+        {
+          "index": 75,
+          "text": "oh,",
+          "start": 34.48,
+          "end": 34.52
+        },
+        {
+          "index": 76,
+          "text": "oh,",
+          "start": 34.52,
+          "end": 34.56
+        },
+        {
+          "index": 77,
+          "text": "oh,",
+          "start": 34.56,
+          "end": 34.6
+        },
+        {
+          "index": 78,
+          "text": "oh,",
+          "start": 34.6,
+          "end": 34.64
+        },
+        {
+          "index": 79,
+          "text": "oh,",
+          "start": 34.64,
+          "end": 34.68
+        },
+        {
+          "index": 80,
+          "text": "oh,",
+          "start": 34.68,
+          "end": 34.72
+        },
+        {
+          "index": 81,
+          "text": "oh,",
+          "start": 34.72,
+          "end": 34.76
+        },
+        {
+          "index": 82,
+          "text": "oh,",
+          "start": 34.76,
+          "end": 34.8
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 34.8,
+      "end": 35.76,
+      "words": [
+        {
+          "index": 83,
+          "text": "oh,",
+          "start": 34.8,
+          "end": 34.84
+        },
+        {
+          "index": 84,
+          "text": "oh,",
+          "start": 34.84,
+          "end": 34.88
+        },
+        {
+          "index": 85,
+          "text": "oh,",
+          "start": 34.88,
+          "end": 34.92
+        },
+        {
+          "index": 86,
+          "text": "oh,",
+          "start": 34.92,
+          "end": 34.96
+        },
+        {
+          "index": 87,
+          "text": "oh,",
+          "start": 34.96,
+          "end": 35.0
+        },
+        {
+          "index": 88,
+          "text": "oh,",
+          "start": 35.0,
+          "end": 35.04
+        },
+        {
+          "index": 89,
+          "text": "oh,",
+          "start": 35.04,
+          "end": 35.08
+        },
+        {
+          "index": 90,
+          "text": "oh,",
+          "start": 35.08,
+          "end": 35.12
+        },
+        {
+          "index": 91,
+          "text": "oh,",
+          "start": 35.12,
+          "end": 35.16
+        },
+        {
+          "index": 92,
+          "text": "oh,",
+          "start": 35.16,
+          "end": 35.2
+        },
+        {
+          "index": 93,
+          "text": "oh,",
+          "start": 35.2,
+          "end": 35.24
+        },
+        {
+          "index": 94,
+          "text": "oh,",
+          "start": 35.24,
+          "end": 35.28
+        },
+        {
+          "index": 95,
+          "text": "oh,",
+          "start": 35.28,
+          "end": 35.32
+        },
+        {
+          "index": 96,
+          "text": "oh,",
+          "start": 35.32,
+          "end": 35.36
+        },
+        {
+          "index": 97,
+          "text": "oh,",
+          "start": 35.36,
+          "end": 35.4
+        },
+        {
+          "index": 98,
+          "text": "oh,",
+          "start": 35.4,
+          "end": 35.44
+        },
+        {
+          "index": 99,
+          "text": "oh,",
+          "start": 35.44,
+          "end": 35.48
+        },
+        {
+          "index": 100,
+          "text": "oh,",
+          "start": 35.48,
+          "end": 35.52
+        },
+        {
+          "index": 101,
+          "text": "oh,",
+          "start": 35.52,
+          "end": 35.56
+        },
+        {
+          "index": 102,
+          "text": "oh,",
+          "start": 35.56,
+          "end": 35.6
+        },
+        {
+          "index": 103,
+          "text": "oh,",
+          "start": 35.6,
+          "end": 35.64
+        },
+        {
+          "index": 104,
+          "text": "oh,",
+          "start": 35.64,
+          "end": 35.68
+        },
+        {
+          "index": 105,
+          "text": "oh,",
+          "start": 35.68,
+          "end": 35.72
+        },
+        {
+          "index": 106,
+          "text": "oh,",
+          "start": 35.72,
+          "end": 35.76
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 35.76,
+      "end": 36.72,
+      "words": [
+        {
+          "index": 107,
+          "text": "oh,",
+          "start": 35.76,
+          "end": 35.8
+        },
+        {
+          "index": 108,
+          "text": "oh,",
+          "start": 35.8,
+          "end": 35.84
+        },
+        {
+          "index": 109,
+          "text": "oh,",
+          "start": 35.84,
+          "end": 35.88
+        },
+        {
+          "index": 110,
+          "text": "oh,",
+          "start": 35.88,
+          "end": 35.92
+        },
+        {
+          "index": 111,
+          "text": "oh,",
+          "start": 35.92,
+          "end": 35.96
+        },
+        {
+          "index": 112,
+          "text": "oh,",
+          "start": 35.96,
+          "end": 36.0
+        },
+        {
+          "index": 113,
+          "text": "oh,",
+          "start": 36.0,
+          "end": 36.04
+        },
+        {
+          "index": 114,
+          "text": "oh,",
+          "start": 36.04,
+          "end": 36.08
+        },
+        {
+          "index": 115,
+          "text": "oh,",
+          "start": 36.08,
+          "end": 36.12
+        },
+        {
+          "index": 116,
+          "text": "oh,",
+          "start": 36.12,
+          "end": 36.16
+        },
+        {
+          "index": 117,
+          "text": "oh,",
+          "start": 36.16,
+          "end": 36.2
+        },
+        {
+          "index": 118,
+          "text": "oh,",
+          "start": 36.2,
+          "end": 36.24
+        },
+        {
+          "index": 119,
+          "text": "oh,",
+          "start": 36.24,
+          "end": 36.28
+        },
+        {
+          "index": 120,
+          "text": "oh,",
+          "start": 36.28,
+          "end": 36.32
+        },
+        {
+          "index": 121,
+          "text": "oh,",
+          "start": 36.32,
+          "end": 36.36
+        },
+        {
+          "index": 122,
+          "text": "oh,",
+          "start": 36.36,
+          "end": 36.4
+        },
+        {
+          "index": 123,
+          "text": "oh,",
+          "start": 36.4,
+          "end": 36.44
+        },
+        {
+          "index": 124,
+          "text": "oh,",
+          "start": 36.44,
+          "end": 36.48
+        },
+        {
+          "index": 125,
+          "text": "oh,",
+          "start": 36.48,
+          "end": 36.52
+        },
+        {
+          "index": 126,
+          "text": "oh,",
+          "start": 36.52,
+          "end": 36.56
+        },
+        {
+          "index": 127,
+          "text": "oh,",
+          "start": 36.56,
+          "end": 36.6
+        },
+        {
+          "index": 128,
+          "text": "oh,",
+          "start": 36.6,
+          "end": 36.64
+        },
+        {
+          "index": 129,
+          "text": "oh,",
+          "start": 36.64,
+          "end": 36.68
+        },
+        {
+          "index": 130,
+          "text": "oh,",
+          "start": 36.68,
+          "end": 36.72
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 36.72,
+      "end": 37.68,
+      "words": [
+        {
+          "index": 131,
+          "text": "oh,",
+          "start": 36.72,
+          "end": 36.76
+        },
+        {
+          "index": 132,
+          "text": "oh,",
+          "start": 36.76,
+          "end": 36.8
+        },
+        {
+          "index": 133,
+          "text": "oh,",
+          "start": 36.8,
+          "end": 36.84
+        },
+        {
+          "index": 134,
+          "text": "oh,",
+          "start": 36.84,
+          "end": 36.88
+        },
+        {
+          "index": 135,
+          "text": "oh,",
+          "start": 36.88,
+          "end": 36.92
+        },
+        {
+          "index": 136,
+          "text": "oh,",
+          "start": 36.92,
+          "end": 36.96
+        },
+        {
+          "index": 137,
+          "text": "oh,",
+          "start": 36.96,
+          "end": 37.0
+        },
+        {
+          "index": 138,
+          "text": "oh,",
+          "start": 37.0,
+          "end": 37.04
+        },
+        {
+          "index": 139,
+          "text": "oh,",
+          "start": 37.04,
+          "end": 37.08
+        },
+        {
+          "index": 140,
+          "text": "oh,",
+          "start": 37.08,
+          "end": 37.12
+        },
+        {
+          "index": 141,
+          "text": "oh,",
+          "start": 37.12,
+          "end": 37.16
+        },
+        {
+          "index": 142,
+          "text": "oh,",
+          "start": 37.16,
+          "end": 37.2
+        },
+        {
+          "index": 143,
+          "text": "oh,",
+          "start": 37.2,
+          "end": 37.24
+        },
+        {
+          "index": 144,
+          "text": "oh,",
+          "start": 37.24,
+          "end": 37.28
+        },
+        {
+          "index": 145,
+          "text": "oh,",
+          "start": 37.28,
+          "end": 37.32
+        },
+        {
+          "index": 146,
+          "text": "oh,",
+          "start": 37.32,
+          "end": 37.36
+        },
+        {
+          "index": 147,
+          "text": "oh,",
+          "start": 37.36,
+          "end": 37.4
+        },
+        {
+          "index": 148,
+          "text": "oh,",
+          "start": 37.4,
+          "end": 37.44
+        },
+        {
+          "index": 149,
+          "text": "oh,",
+          "start": 37.44,
+          "end": 37.48
+        },
+        {
+          "index": 150,
+          "text": "oh,",
+          "start": 37.48,
+          "end": 37.52
+        },
+        {
+          "index": 151,
+          "text": "oh,",
+          "start": 37.52,
+          "end": 37.56
+        },
+        {
+          "index": 152,
+          "text": "oh,",
+          "start": 37.56,
+          "end": 37.6
+        },
+        {
+          "index": 153,
+          "text": "oh,",
+          "start": 37.6,
+          "end": 37.64
+        },
+        {
+          "index": 154,
+          "text": "oh,",
+          "start": 37.64,
+          "end": 37.68
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 37.68,
+      "end": 38.64,
+      "words": [
+        {
+          "index": 155,
+          "text": "oh,",
+          "start": 37.68,
+          "end": 37.72
+        },
+        {
+          "index": 156,
+          "text": "oh,",
+          "start": 37.72,
+          "end": 37.76
+        },
+        {
+          "index": 157,
+          "text": "oh,",
+          "start": 37.76,
+          "end": 37.8
+        },
+        {
+          "index": 158,
+          "text": "oh,",
+          "start": 37.8,
+          "end": 37.84
+        },
+        {
+          "index": 159,
+          "text": "oh,",
+          "start": 37.84,
+          "end": 37.88
+        },
+        {
+          "index": 160,
+          "text": "oh,",
+          "start": 37.88,
+          "end": 37.92
+        },
+        {
+          "index": 161,
+          "text": "oh,",
+          "start": 37.92,
+          "end": 37.96
+        },
+        {
+          "index": 162,
+          "text": "oh,",
+          "start": 37.96,
+          "end": 38.0
+        },
+        {
+          "index": 163,
+          "text": "oh,",
+          "start": 38.0,
+          "end": 38.04
+        },
+        {
+          "index": 164,
+          "text": "oh,",
+          "start": 38.04,
+          "end": 38.08
+        },
+        {
+          "index": 165,
+          "text": "oh,",
+          "start": 38.08,
+          "end": 38.12
+        },
+        {
+          "index": 166,
+          "text": "oh,",
+          "start": 38.12,
+          "end": 38.16
+        },
+        {
+          "index": 167,
+          "text": "oh,",
+          "start": 38.16,
+          "end": 38.2
+        },
+        {
+          "index": 168,
+          "text": "oh,",
+          "start": 38.2,
+          "end": 38.24
+        },
+        {
+          "index": 169,
+          "text": "oh,",
+          "start": 38.24,
+          "end": 38.28
+        },
+        {
+          "index": 170,
+          "text": "oh,",
+          "start": 38.28,
+          "end": 38.32
+        },
+        {
+          "index": 171,
+          "text": "oh,",
+          "start": 38.32,
+          "end": 38.36
+        },
+        {
+          "index": 172,
+          "text": "oh,",
+          "start": 38.36,
+          "end": 38.4
+        },
+        {
+          "index": 173,
+          "text": "oh,",
+          "start": 38.4,
+          "end": 38.44
+        },
+        {
+          "index": 174,
+          "text": "oh,",
+          "start": 38.44,
+          "end": 38.48
+        },
+        {
+          "index": 175,
+          "text": "oh,",
+          "start": 38.48,
+          "end": 38.52
+        },
+        {
+          "index": 176,
+          "text": "oh,",
+          "start": 38.52,
+          "end": 38.56
+        },
+        {
+          "index": 177,
+          "text": "oh,",
+          "start": 38.56,
+          "end": 38.6
+        },
+        {
+          "index": 178,
+          "text": "oh,",
+          "start": 38.6,
+          "end": 38.64
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 38.64,
+      "end": 39.6,
+      "words": [
+        {
+          "index": 179,
+          "text": "oh,",
+          "start": 38.64,
+          "end": 38.68
+        },
+        {
+          "index": 180,
+          "text": "oh,",
+          "start": 38.68,
+          "end": 38.72
+        },
+        {
+          "index": 181,
+          "text": "oh,",
+          "start": 38.72,
+          "end": 38.76
+        },
+        {
+          "index": 182,
+          "text": "oh,",
+          "start": 38.76,
+          "end": 38.8
+        },
+        {
+          "index": 183,
+          "text": "oh,",
+          "start": 38.8,
+          "end": 38.84
+        },
+        {
+          "index": 184,
+          "text": "oh,",
+          "start": 38.84,
+          "end": 38.88
+        },
+        {
+          "index": 185,
+          "text": "oh,",
+          "start": 38.88,
+          "end": 38.92
+        },
+        {
+          "index": 186,
+          "text": "oh,",
+          "start": 38.92,
+          "end": 38.96
+        },
+        {
+          "index": 187,
+          "text": "oh,",
+          "start": 38.96,
+          "end": 39.0
+        },
+        {
+          "index": 188,
+          "text": "oh,",
+          "start": 39.0,
+          "end": 39.04
+        },
+        {
+          "index": 189,
+          "text": "oh,",
+          "start": 39.04,
+          "end": 39.08
+        },
+        {
+          "index": 190,
+          "text": "oh,",
+          "start": 39.08,
+          "end": 39.12
+        },
+        {
+          "index": 191,
+          "text": "oh,",
+          "start": 39.12,
+          "end": 39.16
+        },
+        {
+          "index": 192,
+          "text": "oh,",
+          "start": 39.16,
+          "end": 39.2
+        },
+        {
+          "index": 193,
+          "text": "oh,",
+          "start": 39.2,
+          "end": 39.24
+        },
+        {
+          "index": 194,
+          "text": "oh,",
+          "start": 39.24,
+          "end": 39.28
+        },
+        {
+          "index": 195,
+          "text": "oh,",
+          "start": 39.28,
+          "end": 39.32
+        },
+        {
+          "index": 196,
+          "text": "oh,",
+          "start": 39.32,
+          "end": 39.36
+        },
+        {
+          "index": 197,
+          "text": "oh,",
+          "start": 39.36,
+          "end": 39.4
+        },
+        {
+          "index": 198,
+          "text": "oh,",
+          "start": 39.4,
+          "end": 39.44
+        },
+        {
+          "index": 199,
+          "text": "oh,",
+          "start": 39.44,
+          "end": 39.48
+        },
+        {
+          "index": 200,
+          "text": "oh,",
+          "start": 39.48,
+          "end": 39.52
+        },
+        {
+          "index": 201,
+          "text": "oh,",
+          "start": 39.52,
+          "end": 39.56
+        },
+        {
+          "index": 202,
+          "text": "oh,",
+          "start": 39.56,
+          "end": 39.6
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 39.6,
+      "end": 48.44,
+      "words": [
+        {
+          "index": 203,
+          "text": "oh,",
+          "start": 39.6,
+          "end": 39.64
+        },
+        {
+          "index": 204,
+          "text": "oh,",
+          "start": 39.64,
+          "end": 39.68
+        },
+        {
+          "index": 205,
+          "text": "oh,",
+          "start": 39.68,
+          "end": 39.72
+        },
+        {
+          "index": 206,
+          "text": "oh,",
+          "start": 39.72,
+          "end": 39.76
+        },
+        {
+          "index": 207,
+          "text": "oh,",
+          "start": 39.76,
+          "end": 39.8
+        },
+        {
+          "index": 208,
+          "text": "oh,",
+          "start": 39.8,
+          "end": 39.84
+        },
+        {
+          "index": 209,
+          "text": "oh,",
+          "start": 39.84,
+          "end": 39.88
+        },
+        {
+          "index": 210,
+          "text": "oh,",
+          "start": 39.88,
+          "end": 39.92
+        },
+        {
+          "index": 211,
+          "text": "oh,",
+          "start": 39.92,
+          "end": 39.96
+        },
+        {
+          "index": 212,
+          "text": "oh,",
+          "start": 39.96,
+          "end": 40.0
+        },
+        {
+          "index": 213,
+          "text": "oh,",
+          "start": 40.0,
+          "end": 40.04
+        },
+        {
+          "index": 214,
+          "text": "oh,",
+          "start": 40.04,
+          "end": 40.08
+        },
+        {
+          "index": 215,
+          "text": "oh,",
+          "start": 40.08,
+          "end": 40.12
+        },
+        {
+          "index": 216,
+          "text": "oh,",
+          "start": 40.12,
+          "end": 40.16
+        },
+        {
+          "index": 217,
+          "text": "oh,",
+          "start": 40.16,
+          "end": 40.2
+        },
+        {
+          "index": 218,
+          "text": "oh,",
+          "start": 40.2,
+          "end": 42.62
+        },
+        {
+          "index": 219,
+          "text": "oh,",
+          "start": 42.62,
+          "end": 42.66
+        },
+        {
+          "index": 220,
+          "text": "oh,",
+          "start": 42.66,
+          "end": 42.7
+        },
+        {
+          "index": 221,
+          "text": "oh,",
+          "start": 42.7,
+          "end": 43.26
+        },
+        {
+          "index": 222,
+          "text": "oh,",
+          "start": 43.26,
+          "end": 44.38
+        },
+        {
+          "index": 223,
+          "text": "oh,",
+          "start": 44.38,
+          "end": 46.34
+        },
+        {
+          "index": 224,
+          "text": "oh,",
+          "start": 46.34,
+          "end": 47.36
+        },
+        {
+          "index": 225,
+          "text": "oh,",
+          "start": 47.36,
+          "end": 47.42
+        },
+        {
+          "index": 226,
+          "text": "oh,",
+          "start": 47.42,
+          "end": 48.44
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "oh, oh, oh, oh, oh, oh, Musik Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 48.44,
+      "end": 54.899,
+      "words": [
+        {
+          "index": 227,
+          "text": "oh,",
+          "start": 48.44,
+          "end": 48.48
+        },
+        {
+          "index": 228,
+          "text": "oh,",
+          "start": 48.48,
+          "end": 48.52
+        },
+        {
+          "index": 229,
+          "text": "oh,",
+          "start": 48.52,
+          "end": 48.56
+        },
+        {
+          "index": 230,
+          "text": "oh,",
+          "start": 48.56,
+          "end": 48.6
+        },
+        {
+          "index": 231,
+          "text": "oh,",
+          "start": 48.6,
+          "end": 49.46
+        },
+        {
+          "index": 232,
+          "text": "oh,",
+          "start": 49.46,
+          "end": 49.58
+        },
+        {
+          "index": 233,
+          "text": "Musik",
+          "start": 49.58,
+          "end": 50.262
+        },
+        {
+          "index": 234,
+          "text": "Oh,",
+          "start": 50.262,
+          "end": 50.535
+        },
+        {
+          "index": 235,
+          "text": "oh,",
+          "start": 50.535,
+          "end": 50.808
+        },
+        {
+          "index": 236,
+          "text": "oh,",
+          "start": 50.808,
+          "end": 51.08
+        },
+        {
+          "index": 237,
+          "text": "oh,",
+          "start": 51.08,
+          "end": 51.353
+        },
+        {
+          "index": 238,
+          "text": "oh,",
+          "start": 51.353,
+          "end": 51.626
+        },
+        {
+          "index": 239,
+          "text": "oh,",
+          "start": 51.626,
+          "end": 51.899
+        },
+        {
+          "index": 240,
+          "text": "oh,",
+          "start": 51.899,
+          "end": 52.171
+        },
+        {
+          "index": 241,
+          "text": "oh,",
+          "start": 52.171,
+          "end": 52.444
+        },
+        {
+          "index": 242,
+          "text": "oh,",
+          "start": 52.444,
+          "end": 52.717
+        },
+        {
+          "index": 243,
+          "text": "oh,",
+          "start": 52.717,
+          "end": 52.99
+        },
+        {
+          "index": 244,
+          "text": "oh,",
+          "start": 52.99,
+          "end": 53.263
+        },
+        {
+          "index": 245,
+          "text": "oh,",
+          "start": 53.263,
+          "end": 53.535
+        },
+        {
+          "index": 246,
+          "text": "oh,",
+          "start": 53.535,
+          "end": 53.808
+        },
+        {
+          "index": 247,
+          "text": "oh,",
+          "start": 53.808,
+          "end": 54.081
+        },
+        {
+          "index": 248,
+          "text": "oh,",
+          "start": 54.081,
+          "end": 54.354
+        },
+        {
+          "index": 249,
+          "text": "oh,",
+          "start": 54.354,
+          "end": 54.627
+        },
+        {
+          "index": 250,
+          "text": "oh,",
+          "start": 54.627,
+          "end": 54.899
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 54.899,
+      "end": 61.446,
+      "words": [
+        {
+          "index": 251,
+          "text": "oh,",
+          "start": 54.899,
+          "end": 55.172
+        },
+        {
+          "index": 252,
+          "text": "oh,",
+          "start": 55.172,
+          "end": 55.445
+        },
+        {
+          "index": 253,
+          "text": "oh,",
+          "start": 55.445,
+          "end": 55.718
+        },
+        {
+          "index": 254,
+          "text": "oh,",
+          "start": 55.718,
+          "end": 55.99
+        },
+        {
+          "index": 255,
+          "text": "oh,",
+          "start": 55.99,
+          "end": 56.263
+        },
+        {
+          "index": 256,
+          "text": "oh,",
+          "start": 56.263,
+          "end": 56.536
+        },
+        {
+          "index": 257,
+          "text": "oh,",
+          "start": 56.536,
+          "end": 56.809
+        },
+        {
+          "index": 258,
+          "text": "oh,",
+          "start": 56.809,
+          "end": 57.082
+        },
+        {
+          "index": 259,
+          "text": "oh,",
+          "start": 57.082,
+          "end": 57.354
+        },
+        {
+          "index": 260,
+          "text": "oh,",
+          "start": 57.354,
+          "end": 57.627
+        },
+        {
+          "index": 261,
+          "text": "oh,",
+          "start": 57.627,
+          "end": 57.9
+        },
+        {
+          "index": 262,
+          "text": "oh,",
+          "start": 57.9,
+          "end": 58.173
+        },
+        {
+          "index": 263,
+          "text": "oh,",
+          "start": 58.173,
+          "end": 58.445
+        },
+        {
+          "index": 264,
+          "text": "oh,",
+          "start": 58.445,
+          "end": 58.718
+        },
+        {
+          "index": 265,
+          "text": "oh,",
+          "start": 58.718,
+          "end": 58.991
+        },
+        {
+          "index": 266,
+          "text": "oh,",
+          "start": 58.991,
+          "end": 59.264
+        },
+        {
+          "index": 267,
+          "text": "oh,",
+          "start": 59.264,
+          "end": 59.537
+        },
+        {
+          "index": 268,
+          "text": "oh,",
+          "start": 59.537,
+          "end": 59.809
+        },
+        {
+          "index": 269,
+          "text": "oh,",
+          "start": 59.809,
+          "end": 60.082
+        },
+        {
+          "index": 270,
+          "text": "oh,",
+          "start": 60.082,
+          "end": 60.355
+        },
+        {
+          "index": 271,
+          "text": "oh,",
+          "start": 60.355,
+          "end": 60.628
+        },
+        {
+          "index": 272,
+          "text": "oh,",
+          "start": 60.628,
+          "end": 60.901
+        },
+        {
+          "index": 273,
+          "text": "oh,",
+          "start": 60.901,
+          "end": 61.173
+        },
+        {
+          "index": 274,
+          "text": "oh,",
+          "start": 61.173,
+          "end": 61.446
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 61.446,
+      "end": 67.993,
+      "words": [
+        {
+          "index": 275,
+          "text": "oh,",
+          "start": 61.446,
+          "end": 61.719
+        },
+        {
+          "index": 276,
+          "text": "oh,",
+          "start": 61.719,
+          "end": 61.992
+        },
+        {
+          "index": 277,
+          "text": "oh,",
+          "start": 61.992,
+          "end": 62.264
+        },
+        {
+          "index": 278,
+          "text": "oh,",
+          "start": 62.264,
+          "end": 62.537
+        },
+        {
+          "index": 279,
+          "text": "oh,",
+          "start": 62.537,
+          "end": 62.81
+        },
+        {
+          "index": 280,
+          "text": "oh,",
+          "start": 62.81,
+          "end": 63.083
+        },
+        {
+          "index": 281,
+          "text": "oh,",
+          "start": 63.083,
+          "end": 63.356
+        },
+        {
+          "index": 282,
+          "text": "oh,",
+          "start": 63.356,
+          "end": 63.628
+        },
+        {
+          "index": 283,
+          "text": "oh,",
+          "start": 63.628,
+          "end": 63.901
+        },
+        {
+          "index": 284,
+          "text": "oh,",
+          "start": 63.901,
+          "end": 64.174
+        },
+        {
+          "index": 285,
+          "text": "oh,",
+          "start": 64.174,
+          "end": 64.447
+        },
+        {
+          "index": 286,
+          "text": "oh,",
+          "start": 64.447,
+          "end": 64.72
+        },
+        {
+          "index": 287,
+          "text": "oh,",
+          "start": 64.72,
+          "end": 64.992
+        },
+        {
+          "index": 288,
+          "text": "oh,",
+          "start": 64.992,
+          "end": 65.265
+        },
+        {
+          "index": 289,
+          "text": "oh,",
+          "start": 65.265,
+          "end": 65.538
+        },
+        {
+          "index": 290,
+          "text": "oh,",
+          "start": 65.538,
+          "end": 65.811
+        },
+        {
+          "index": 291,
+          "text": "oh,",
+          "start": 65.811,
+          "end": 66.083
+        },
+        {
+          "index": 292,
+          "text": "oh,",
+          "start": 66.083,
+          "end": 66.356
+        },
+        {
+          "index": 293,
+          "text": "oh,",
+          "start": 66.356,
+          "end": 66.629
+        },
+        {
+          "index": 294,
+          "text": "oh,",
+          "start": 66.629,
+          "end": 66.902
+        },
+        {
+          "index": 295,
+          "text": "oh,",
+          "start": 66.902,
+          "end": 67.175
+        },
+        {
+          "index": 296,
+          "text": "oh,",
+          "start": 67.175,
+          "end": 67.447
+        },
+        {
+          "index": 297,
+          "text": "oh,",
+          "start": 67.447,
+          "end": 67.72
+        },
+        {
+          "index": 298,
+          "text": "oh,",
+          "start": 67.72,
+          "end": 67.993
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 67.993,
+      "end": 74.54,
+      "words": [
+        {
+          "index": 299,
+          "text": "oh,",
+          "start": 67.993,
+          "end": 68.266
+        },
+        {
+          "index": 300,
+          "text": "oh,",
+          "start": 68.266,
+          "end": 68.538
+        },
+        {
+          "index": 301,
+          "text": "oh,",
+          "start": 68.538,
+          "end": 68.811
+        },
+        {
+          "index": 302,
+          "text": "oh,",
+          "start": 68.811,
+          "end": 69.084
+        },
+        {
+          "index": 303,
+          "text": "oh,",
+          "start": 69.084,
+          "end": 69.357
+        },
+        {
+          "index": 304,
+          "text": "oh,",
+          "start": 69.357,
+          "end": 69.63
+        },
+        {
+          "index": 305,
+          "text": "oh,",
+          "start": 69.63,
+          "end": 69.902
+        },
+        {
+          "index": 306,
+          "text": "oh,",
+          "start": 69.902,
+          "end": 70.175
+        },
+        {
+          "index": 307,
+          "text": "oh,",
+          "start": 70.175,
+          "end": 70.448
+        },
+        {
+          "index": 308,
+          "text": "oh,",
+          "start": 70.448,
+          "end": 70.721
+        },
+        {
+          "index": 309,
+          "text": "oh,",
+          "start": 70.721,
+          "end": 70.994
+        },
+        {
+          "index": 310,
+          "text": "oh,",
+          "start": 70.994,
+          "end": 71.266
+        },
+        {
+          "index": 311,
+          "text": "oh,",
+          "start": 71.266,
+          "end": 71.539
+        },
+        {
+          "index": 312,
+          "text": "oh,",
+          "start": 71.539,
+          "end": 71.812
+        },
+        {
+          "index": 313,
+          "text": "oh,",
+          "start": 71.812,
+          "end": 72.085
+        },
+        {
+          "index": 314,
+          "text": "oh,",
+          "start": 72.085,
+          "end": 72.357
+        },
+        {
+          "index": 315,
+          "text": "oh,",
+          "start": 72.357,
+          "end": 72.63
+        },
+        {
+          "index": 316,
+          "text": "oh,",
+          "start": 72.63,
+          "end": 72.903
+        },
+        {
+          "index": 317,
+          "text": "oh,",
+          "start": 72.903,
+          "end": 73.176
+        },
+        {
+          "index": 318,
+          "text": "oh,",
+          "start": 73.176,
+          "end": 73.449
+        },
+        {
+          "index": 319,
+          "text": "oh,",
+          "start": 73.449,
+          "end": 73.721
+        },
+        {
+          "index": 320,
+          "text": "oh,",
+          "start": 73.721,
+          "end": 73.994
+        },
+        {
+          "index": 321,
+          "text": "oh,",
+          "start": 73.994,
+          "end": 74.267
+        },
+        {
+          "index": 322,
+          "text": "oh,",
+          "start": 74.267,
+          "end": 74.54
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 74.54,
+      "end": 81.087,
+      "words": [
+        {
+          "index": 323,
+          "text": "oh,",
+          "start": 74.54,
+          "end": 74.813
+        },
+        {
+          "index": 324,
+          "text": "oh,",
+          "start": 74.813,
+          "end": 75.085
+        },
+        {
+          "index": 325,
+          "text": "oh,",
+          "start": 75.085,
+          "end": 75.358
+        },
+        {
+          "index": 326,
+          "text": "oh,",
+          "start": 75.358,
+          "end": 75.631
+        },
+        {
+          "index": 327,
+          "text": "oh,",
+          "start": 75.631,
+          "end": 75.904
+        },
+        {
+          "index": 328,
+          "text": "oh,",
+          "start": 75.904,
+          "end": 76.176
+        },
+        {
+          "index": 329,
+          "text": "oh,",
+          "start": 76.176,
+          "end": 76.449
+        },
+        {
+          "index": 330,
+          "text": "oh,",
+          "start": 76.449,
+          "end": 76.722
+        },
+        {
+          "index": 331,
+          "text": "oh,",
+          "start": 76.722,
+          "end": 76.995
+        },
+        {
+          "index": 332,
+          "text": "oh,",
+          "start": 76.995,
+          "end": 77.268
+        },
+        {
+          "index": 333,
+          "text": "oh,",
+          "start": 77.268,
+          "end": 77.54
+        },
+        {
+          "index": 334,
+          "text": "oh,",
+          "start": 77.54,
+          "end": 77.813
+        },
+        {
+          "index": 335,
+          "text": "oh,",
+          "start": 77.813,
+          "end": 78.086
+        },
+        {
+          "index": 336,
+          "text": "oh,",
+          "start": 78.086,
+          "end": 78.359
+        },
+        {
+          "index": 337,
+          "text": "oh,",
+          "start": 78.359,
+          "end": 78.631
+        },
+        {
+          "index": 338,
+          "text": "oh,",
+          "start": 78.631,
+          "end": 78.904
+        },
+        {
+          "index": 339,
+          "text": "oh,",
+          "start": 78.904,
+          "end": 79.177
+        },
+        {
+          "index": 340,
+          "text": "oh,",
+          "start": 79.177,
+          "end": 79.45
+        },
+        {
+          "index": 341,
+          "text": "oh,",
+          "start": 79.45,
+          "end": 79.723
+        },
+        {
+          "index": 342,
+          "text": "oh,",
+          "start": 79.723,
+          "end": 79.995
+        },
+        {
+          "index": 343,
+          "text": "oh,",
+          "start": 79.995,
+          "end": 80.268
+        },
+        {
+          "index": 344,
+          "text": "oh,",
+          "start": 80.268,
+          "end": 80.541
+        },
+        {
+          "index": 345,
+          "text": "oh,",
+          "start": 80.541,
+          "end": 80.814
+        },
+        {
+          "index": 346,
+          "text": "oh,",
+          "start": 80.814,
+          "end": 81.087
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 81.087,
+      "end": 87.633,
+      "words": [
+        {
+          "index": 347,
+          "text": "oh,",
+          "start": 81.087,
+          "end": 81.359
+        },
+        {
+          "index": 348,
+          "text": "oh,",
+          "start": 81.359,
+          "end": 81.632
+        },
+        {
+          "index": 349,
+          "text": "oh,",
+          "start": 81.632,
+          "end": 81.905
+        },
+        {
+          "index": 350,
+          "text": "oh,",
+          "start": 81.905,
+          "end": 82.178
+        },
+        {
+          "index": 351,
+          "text": "oh,",
+          "start": 82.178,
+          "end": 82.45
+        },
+        {
+          "index": 352,
+          "text": "oh,",
+          "start": 82.45,
+          "end": 82.723
+        },
+        {
+          "index": 353,
+          "text": "oh,",
+          "start": 82.723,
+          "end": 82.996
+        },
+        {
+          "index": 354,
+          "text": "oh,",
+          "start": 82.996,
+          "end": 83.269
+        },
+        {
+          "index": 355,
+          "text": "oh,",
+          "start": 83.269,
+          "end": 83.542
+        },
+        {
+          "index": 356,
+          "text": "oh,",
+          "start": 83.542,
+          "end": 83.814
+        },
+        {
+          "index": 357,
+          "text": "oh,",
+          "start": 83.814,
+          "end": 84.087
+        },
+        {
+          "index": 358,
+          "text": "oh,",
+          "start": 84.087,
+          "end": 84.36
+        },
+        {
+          "index": 359,
+          "text": "oh,",
+          "start": 84.36,
+          "end": 84.633
+        },
+        {
+          "index": 360,
+          "text": "oh,",
+          "start": 84.633,
+          "end": 84.906
+        },
+        {
+          "index": 361,
+          "text": "oh,",
+          "start": 84.906,
+          "end": 85.178
+        },
+        {
+          "index": 362,
+          "text": "oh,",
+          "start": 85.178,
+          "end": 85.451
+        },
+        {
+          "index": 363,
+          "text": "oh,",
+          "start": 85.451,
+          "end": 85.724
+        },
+        {
+          "index": 364,
+          "text": "oh,",
+          "start": 85.724,
+          "end": 85.997
+        },
+        {
+          "index": 365,
+          "text": "oh,",
+          "start": 85.997,
+          "end": 86.269
+        },
+        {
+          "index": 366,
+          "text": "oh,",
+          "start": 86.269,
+          "end": 86.542
+        },
+        {
+          "index": 367,
+          "text": "oh,",
+          "start": 86.542,
+          "end": 86.815
+        },
+        {
+          "index": 368,
+          "text": "oh,",
+          "start": 86.815,
+          "end": 87.088
+        },
+        {
+          "index": 369,
+          "text": "oh,",
+          "start": 87.088,
+          "end": 87.361
+        },
+        {
+          "index": 370,
+          "text": "oh,",
+          "start": 87.361,
+          "end": 87.633
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 87.633,
+      "end": 94.18,
+      "words": [
+        {
+          "index": 371,
+          "text": "oh,",
+          "start": 87.633,
+          "end": 87.906
+        },
+        {
+          "index": 372,
+          "text": "oh,",
+          "start": 87.906,
+          "end": 88.179
+        },
+        {
+          "index": 373,
+          "text": "oh,",
+          "start": 88.179,
+          "end": 88.452
+        },
+        {
+          "index": 374,
+          "text": "oh,",
+          "start": 88.452,
+          "end": 88.724
+        },
+        {
+          "index": 375,
+          "text": "oh,",
+          "start": 88.724,
+          "end": 88.997
+        },
+        {
+          "index": 376,
+          "text": "oh,",
+          "start": 88.997,
+          "end": 89.27
+        },
+        {
+          "index": 377,
+          "text": "oh,",
+          "start": 89.27,
+          "end": 89.543
+        },
+        {
+          "index": 378,
+          "text": "oh,",
+          "start": 89.543,
+          "end": 89.816
+        },
+        {
+          "index": 379,
+          "text": "oh,",
+          "start": 89.816,
+          "end": 90.088
+        },
+        {
+          "index": 380,
+          "text": "oh,",
+          "start": 90.088,
+          "end": 90.361
+        },
+        {
+          "index": 381,
+          "text": "oh,",
+          "start": 90.361,
+          "end": 90.634
+        },
+        {
+          "index": 382,
+          "text": "oh,",
+          "start": 90.634,
+          "end": 90.907
+        },
+        {
+          "index": 383,
+          "text": "oh,",
+          "start": 90.907,
+          "end": 91.18
+        },
+        {
+          "index": 384,
+          "text": "oh,",
+          "start": 91.18,
+          "end": 91.452
+        },
+        {
+          "index": 385,
+          "text": "oh,",
+          "start": 91.452,
+          "end": 91.725
+        },
+        {
+          "index": 386,
+          "text": "oh,",
+          "start": 91.725,
+          "end": 91.998
+        },
+        {
+          "index": 387,
+          "text": "oh,",
+          "start": 91.998,
+          "end": 92.271
+        },
+        {
+          "index": 388,
+          "text": "oh,",
+          "start": 92.271,
+          "end": 92.543
+        },
+        {
+          "index": 389,
+          "text": "oh,",
+          "start": 92.543,
+          "end": 92.816
+        },
+        {
+          "index": 390,
+          "text": "oh,",
+          "start": 92.816,
+          "end": 93.089
+        },
+        {
+          "index": 391,
+          "text": "oh,",
+          "start": 93.089,
+          "end": 93.362
+        },
+        {
+          "index": 392,
+          "text": "oh,",
+          "start": 93.362,
+          "end": 93.635
+        },
+        {
+          "index": 393,
+          "text": "oh,",
+          "start": 93.635,
+          "end": 93.907
+        },
+        {
+          "index": 394,
+          "text": "oh,",
+          "start": 93.907,
+          "end": 94.18
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 94.18,
+      "end": 100.727,
+      "words": [
+        {
+          "index": 395,
+          "text": "oh,",
+          "start": 94.18,
+          "end": 94.453
+        },
+        {
+          "index": 396,
+          "text": "oh,",
+          "start": 94.453,
+          "end": 94.726
+        },
+        {
+          "index": 397,
+          "text": "oh,",
+          "start": 94.726,
+          "end": 94.999
+        },
+        {
+          "index": 398,
+          "text": "oh,",
+          "start": 94.999,
+          "end": 95.271
+        },
+        {
+          "index": 399,
+          "text": "oh,",
+          "start": 95.271,
+          "end": 95.544
+        },
+        {
+          "index": 400,
+          "text": "oh,",
+          "start": 95.544,
+          "end": 95.817
+        },
+        {
+          "index": 401,
+          "text": "oh,",
+          "start": 95.817,
+          "end": 96.09
+        },
+        {
+          "index": 402,
+          "text": "oh,",
+          "start": 96.09,
+          "end": 96.362
+        },
+        {
+          "index": 403,
+          "text": "oh,",
+          "start": 96.362,
+          "end": 96.635
+        },
+        {
+          "index": 404,
+          "text": "oh,",
+          "start": 96.635,
+          "end": 96.908
+        },
+        {
+          "index": 405,
+          "text": "oh,",
+          "start": 96.908,
+          "end": 97.181
+        },
+        {
+          "index": 406,
+          "text": "oh,",
+          "start": 97.181,
+          "end": 97.454
+        },
+        {
+          "index": 407,
+          "text": "oh,",
+          "start": 97.454,
+          "end": 97.726
+        },
+        {
+          "index": 408,
+          "text": "oh,",
+          "start": 97.726,
+          "end": 97.999
+        },
+        {
+          "index": 409,
+          "text": "oh,",
+          "start": 97.999,
+          "end": 98.272
+        },
+        {
+          "index": 410,
+          "text": "oh,",
+          "start": 98.272,
+          "end": 98.545
+        },
+        {
+          "index": 411,
+          "text": "oh,",
+          "start": 98.545,
+          "end": 98.818
+        },
+        {
+          "index": 412,
+          "text": "oh,",
+          "start": 98.818,
+          "end": 99.09
+        },
+        {
+          "index": 413,
+          "text": "oh,",
+          "start": 99.09,
+          "end": 99.363
+        },
+        {
+          "index": 414,
+          "text": "oh,",
+          "start": 99.363,
+          "end": 99.636
+        },
+        {
+          "index": 415,
+          "text": "oh,",
+          "start": 99.636,
+          "end": 99.909
+        },
+        {
+          "index": 416,
+          "text": "oh,",
+          "start": 99.909,
+          "end": 100.181
+        },
+        {
+          "index": 417,
+          "text": "oh,",
+          "start": 100.181,
+          "end": 100.454
+        },
+        {
+          "index": 418,
+          "text": "oh,",
+          "start": 100.454,
+          "end": 100.727
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "start": 100.727,
+      "end": 107.274,
+      "words": [
+        {
+          "index": 419,
+          "text": "oh,",
+          "start": 100.727,
+          "end": 101.0
+        },
+        {
+          "index": 420,
+          "text": "oh,",
+          "start": 101.0,
+          "end": 101.273
+        },
+        {
+          "index": 421,
+          "text": "oh,",
+          "start": 101.273,
+          "end": 101.545
+        },
+        {
+          "index": 422,
+          "text": "oh,",
+          "start": 101.545,
+          "end": 101.818
+        },
+        {
+          "index": 423,
+          "text": "oh,",
+          "start": 101.818,
+          "end": 102.091
+        },
+        {
+          "index": 424,
+          "text": "oh,",
+          "start": 102.091,
+          "end": 102.364
+        },
+        {
+          "index": 425,
+          "text": "oh,",
+          "start": 102.364,
+          "end": 102.636
+        },
+        {
+          "index": 426,
+          "text": "oh,",
+          "start": 102.636,
+          "end": 102.909
+        },
+        {
+          "index": 427,
+          "text": "oh,",
+          "start": 102.909,
+          "end": 103.182
+        },
+        {
+          "index": 428,
+          "text": "oh,",
+          "start": 103.182,
+          "end": 103.455
+        },
+        {
+          "index": 429,
+          "text": "oh,",
+          "start": 103.455,
+          "end": 103.728
+        },
+        {
+          "index": 430,
+          "text": "oh,",
+          "start": 103.728,
+          "end": 104.0
+        },
+        {
+          "index": 431,
+          "text": "oh,",
+          "start": 104.0,
+          "end": 104.273
+        },
+        {
+          "index": 432,
+          "text": "oh,",
+          "start": 104.273,
+          "end": 104.546
+        },
+        {
+          "index": 433,
+          "text": "oh,",
+          "start": 104.546,
+          "end": 104.819
+        },
+        {
+          "index": 434,
+          "text": "oh,",
+          "start": 104.819,
+          "end": 105.092
+        },
+        {
+          "index": 435,
+          "text": "oh,",
+          "start": 105.092,
+          "end": 105.364
+        },
+        {
+          "index": 436,
+          "text": "oh,",
+          "start": 105.364,
+          "end": 105.637
+        },
+        {
+          "index": 437,
+          "text": "oh,",
+          "start": 105.637,
+          "end": 105.91
+        },
+        {
+          "index": 438,
+          "text": "oh,",
+          "start": 105.91,
+          "end": 106.183
+        },
+        {
+          "index": 439,
+          "text": "oh,",
+          "start": 106.183,
+          "end": 106.455
+        },
+        {
+          "index": 440,
+          "text": "oh,",
+          "start": 106.455,
+          "end": 106.728
+        },
+        {
+          "index": 441,
+          "text": "oh,",
+          "start": 106.728,
+          "end": 107.001
+        },
+        {
+          "index": 442,
+          "text": "oh,",
+          "start": 107.001,
+          "end": 107.274
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, Das war's für heute.",
+      "start": 107.274,
+      "end": 113.9,
+      "words": [
+        {
+          "index": 443,
+          "text": "oh,",
+          "start": 107.274,
+          "end": 107.547
+        },
+        {
+          "index": 444,
+          "text": "oh,",
+          "start": 107.547,
+          "end": 107.819
+        },
+        {
+          "index": 445,
+          "text": "oh,",
+          "start": 107.819,
+          "end": 108.092
+        },
+        {
+          "index": 446,
+          "text": "oh,",
+          "start": 108.092,
+          "end": 108.365
+        },
+        {
+          "index": 447,
+          "text": "oh,",
+          "start": 108.365,
+          "end": 108.638
+        },
+        {
+          "index": 448,
+          "text": "oh,",
+          "start": 108.638,
+          "end": 108.911
+        },
+        {
+          "index": 449,
+          "text": "oh,",
+          "start": 108.911,
+          "end": 109.183
+        },
+        {
+          "index": 450,
+          "text": "oh,",
+          "start": 109.183,
+          "end": 109.456
+        },
+        {
+          "index": 451,
+          "text": "oh,",
+          "start": 109.456,
+          "end": 109.729
+        },
+        {
+          "index": 452,
+          "text": "oh,",
+          "start": 109.729,
+          "end": 110.002
+        },
+        {
+          "index": 453,
+          "text": "oh,",
+          "start": 110.002,
+          "end": 110.274
+        },
+        {
+          "index": 454,
+          "text": "oh,",
+          "start": 110.274,
+          "end": 110.547
+        },
+        {
+          "index": 455,
+          "text": "oh,",
+          "start": 110.547,
+          "end": 110.82
+        },
+        {
+          "index": 456,
+          "text": "Das",
+          "start": 110.82,
+          "end": 111.94
+        },
+        {
+          "index": 457,
+          "text": "war's",
+          "start": 111.94,
+          "end": 113.02
+        },
+        {
+          "index": 458,
+          "text": "für",
+          "start": 113.02,
+          "end": 113.06
+        },
+        {
+          "index": 459,
+          "text": "heute.",
+          "start": 113.06,
+          "end": 113.9
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+      "start": 120.0,
+      "end": 132.99,
+      "words": [
+        {
+          "index": 460,
+          "text": "Vertraue",
+          "start": 120.0,
+          "end": 122.167
+        },
+        {
+          "index": 461,
+          "text": "und",
+          "start": 122.167,
+          "end": 122.979
+        },
+        {
+          "index": 462,
+          "text": "glaube,",
+          "start": 122.979,
+          "end": 124.604
+        },
+        {
+          "index": 463,
+          "text": "es",
+          "start": 124.604,
+          "end": 125.146
+        },
+        {
+          "index": 464,
+          "text": "hilft,",
+          "start": 125.146,
+          "end": 126.5
+        },
+        {
+          "index": 465,
+          "text": "es",
+          "start": 126.5,
+          "end": 127.042
+        },
+        {
+          "index": 466,
+          "text": "heilt",
+          "start": 127.042,
+          "end": 128.396
+        },
+        {
+          "index": 467,
+          "text": "die",
+          "start": 128.396,
+          "end": 129.208
+        },
+        {
+          "index": 468,
+          "text": "göttliche",
+          "start": 129.208,
+          "end": 131.646
+        },
+        {
+          "index": 469,
+          "text": "Kraft!",
+          "start": 131.646,
+          "end": 132.99
+        }
+      ]
+    }
+  ]
+}

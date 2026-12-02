@@ -1,0 +1,171 @@
+{
+  "id": "Lektion 1, 2a",
+  "audio_file": "Lektion 1, 2a.mp3",
+  "text_file": "Lektion 1, 2a.txt",
+  "duration": 46.13,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134824.1647654,
+  "raw_text": "Aufgabe 2a Winfried, pa-dam-pam-pam-pam-pam-pam, Winfried, pa-dam-pam-pam-pam-pam-pam, Winfried, pa-dam-pam-pam-pam-pam-pam-pam. Gabinfried! Hallo, ich heisse Paco. Und wer bist du? Ich heisse Nicole.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 2a Winfried, pa-dam-pam-pam-pam-pam-pam, Winfried, pa-dam-pam-pam-pam-pam-pam, Winfried, pa-dam-pam-pam-pam-pam-pam-pam.",
+      "start": 0.0,
+      "end": 35.697,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 0.88
+        },
+        {
+          "index": 1,
+          "text": "2a",
+          "start": 0.88,
+          "end": 1.88
+        },
+        {
+          "index": 2,
+          "text": "Winfried,",
+          "start": 20.0,
+          "end": 21.443
+        },
+        {
+          "index": 3,
+          "text": "pa-dam-pam-pam-pam-pam-pam,",
+          "start": 21.443,
+          "end": 25.052
+        },
+        {
+          "index": 4,
+          "text": "Winfried,",
+          "start": 25.052,
+          "end": 26.495
+        },
+        {
+          "index": 5,
+          "text": "pa-dam-pam-pam-pam-pam-pam,",
+          "start": 26.495,
+          "end": 30.104
+        },
+        {
+          "index": 6,
+          "text": "Winfried,",
+          "start": 30.104,
+          "end": 31.547
+        },
+        {
+          "index": 7,
+          "text": "pa-dam-pam-pam-pam-pam-pam-pam.",
+          "start": 31.547,
+          "end": 35.697
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Gabinfried!",
+      "start": 35.697,
+      "end": 37.501,
+      "words": [
+        {
+          "index": 8,
+          "text": "Gabinfried!",
+          "start": 35.697,
+          "end": 37.501
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Hallo, ich heisse Paco.",
+      "start": 37.501,
+      "end": 40.749,
+      "words": [
+        {
+          "index": 9,
+          "text": "Hallo,",
+          "start": 37.501,
+          "end": 38.403
+        },
+        {
+          "index": 10,
+          "text": "ich",
+          "start": 38.403,
+          "end": 38.944
+        },
+        {
+          "index": 11,
+          "text": "heisse",
+          "start": 38.944,
+          "end": 40.027
+        },
+        {
+          "index": 12,
+          "text": "Paco.",
+          "start": 40.027,
+          "end": 40.749
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Und wer bist du?",
+      "start": 40.749,
+      "end": 42.914,
+      "words": [
+        {
+          "index": 13,
+          "text": "Und",
+          "start": 40.749,
+          "end": 41.29
+        },
+        {
+          "index": 14,
+          "text": "wer",
+          "start": 41.29,
+          "end": 41.831
+        },
+        {
+          "index": 15,
+          "text": "bist",
+          "start": 41.831,
+          "end": 42.553
+        },
+        {
+          "index": 16,
+          "text": "du?",
+          "start": 42.553,
+          "end": 42.914
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ich heisse Nicole.",
+      "start": 42.914,
+      "end": 45.62,
+      "words": [
+        {
+          "index": 17,
+          "text": "Ich",
+          "start": 42.914,
+          "end": 43.455
+        },
+        {
+          "index": 18,
+          "text": "heisse",
+          "start": 43.455,
+          "end": 44.537
+        },
+        {
+          "index": 19,
+          "text": "Nicole.",
+          "start": 44.537,
+          "end": 45.62
+        }
+      ]
+    }
+  ]
+}

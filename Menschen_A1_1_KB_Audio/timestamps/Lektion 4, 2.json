@@ -1,0 +1,435 @@
+{
+  "id": "Lektion 4, 2",
+  "audio_file": "Lektion 4, 2.mp3",
+  "text_file": "Lektion 4, 2.txt",
+  "duration": 93.7,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134894.467779,
+  "raw_text": "Lektion vier Der Tisch ist schön Aufgabe zwei Na, wie ist das Bett? Möbel Stegmann. Das Bett, der Tisch, die Lampe. mal! Der Tisch ist schön. Naja, der Tisch ist zu gross, findest du nicht? Nein, das finde ich nicht. Der Tisch ist modern. Modern und praktisch. So, so. Hey, Sibylle, das Bett ist nicht schlecht.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion vier Der Tisch ist schön Aufgabe zwei Na, wie ist das Bett?",
+      "start": 0.0,
+      "end": 30.44,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.14
+        },
+        {
+          "index": 1,
+          "text": "vier",
+          "start": 1.14,
+          "end": 1.54
+        },
+        {
+          "index": 2,
+          "text": "Der",
+          "start": 1.54,
+          "end": 2.72
+        },
+        {
+          "index": 3,
+          "text": "Tisch",
+          "start": 2.72,
+          "end": 3.14
+        },
+        {
+          "index": 4,
+          "text": "ist",
+          "start": 3.14,
+          "end": 3.52
+        },
+        {
+          "index": 5,
+          "text": "schön",
+          "start": 3.52,
+          "end": 4.06
+        },
+        {
+          "index": 6,
+          "text": "Aufgabe",
+          "start": 4.06,
+          "end": 5.34
+        },
+        {
+          "index": 7,
+          "text": "zwei",
+          "start": 5.34,
+          "end": 6.48
+        },
+        {
+          "index": 8,
+          "text": "Na,",
+          "start": 20.0,
+          "end": 20.7
+        },
+        {
+          "index": 9,
+          "text": "wie",
+          "start": 28.74,
+          "end": 29.36
+        },
+        {
+          "index": 10,
+          "text": "ist",
+          "start": 29.36,
+          "end": 29.58
+        },
+        {
+          "index": 11,
+          "text": "das",
+          "start": 29.58,
+          "end": 29.8
+        },
+        {
+          "index": 12,
+          "text": "Bett?",
+          "start": 29.8,
+          "end": 30.44
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Möbel Stegmann.",
+      "start": 31.56,
+      "end": 33.04,
+      "words": [
+        {
+          "index": 13,
+          "text": "Möbel",
+          "start": 31.56,
+          "end": 32.02
+        },
+        {
+          "index": 14,
+          "text": "Stegmann.",
+          "start": 32.02,
+          "end": 33.04
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Das Bett, der Tisch, die Lampe.",
+      "start": 33.04,
+      "end": 37.08,
+      "words": [
+        {
+          "index": 15,
+          "text": "Das",
+          "start": 33.04,
+          "end": 33.68
+        },
+        {
+          "index": 16,
+          "text": "Bett,",
+          "start": 33.68,
+          "end": 34.4
+        },
+        {
+          "index": 17,
+          "text": "der",
+          "start": 34.4,
+          "end": 34.92
+        },
+        {
+          "index": 18,
+          "text": "Tisch,",
+          "start": 34.92,
+          "end": 35.76
+        },
+        {
+          "index": 19,
+          "text": "die",
+          "start": 35.76,
+          "end": 36.22
+        },
+        {
+          "index": 20,
+          "text": "Lampe.",
+          "start": 36.22,
+          "end": 37.08
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "mal!",
+      "start": 55.12,
+      "end": 55.84,
+      "words": [
+        {
+          "index": 21,
+          "text": "mal!",
+          "start": 55.12,
+          "end": 55.84
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Der Tisch ist schön.",
+      "start": 55.84,
+      "end": 58.02,
+      "words": [
+        {
+          "index": 22,
+          "text": "Der",
+          "start": 55.84,
+          "end": 56.46
+        },
+        {
+          "index": 23,
+          "text": "Tisch",
+          "start": 56.46,
+          "end": 56.88
+        },
+        {
+          "index": 24,
+          "text": "ist",
+          "start": 56.88,
+          "end": 57.24
+        },
+        {
+          "index": 25,
+          "text": "schön.",
+          "start": 57.24,
+          "end": 58.02
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Naja, der Tisch ist zu gross, findest du nicht?",
+      "start": 58.72,
+      "end": 63.38,
+      "words": [
+        {
+          "index": 26,
+          "text": "Naja,",
+          "start": 58.72,
+          "end": 59.9
+        },
+        {
+          "index": 27,
+          "text": "der",
+          "start": 59.9,
+          "end": 60.68
+        },
+        {
+          "index": 28,
+          "text": "Tisch",
+          "start": 60.68,
+          "end": 60.94
+        },
+        {
+          "index": 29,
+          "text": "ist",
+          "start": 60.94,
+          "end": 61.18
+        },
+        {
+          "index": 30,
+          "text": "zu",
+          "start": 61.18,
+          "end": 61.4
+        },
+        {
+          "index": 31,
+          "text": "gross,",
+          "start": 61.4,
+          "end": 62.06
+        },
+        {
+          "index": 32,
+          "text": "findest",
+          "start": 62.06,
+          "end": 62.76
+        },
+        {
+          "index": 33,
+          "text": "du",
+          "start": 62.76,
+          "end": 62.9
+        },
+        {
+          "index": 34,
+          "text": "nicht?",
+          "start": 62.9,
+          "end": 63.38
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Nein, das finde ich nicht.",
+      "start": 66.38,
+      "end": 68.22,
+      "words": [
+        {
+          "index": 35,
+          "text": "Nein,",
+          "start": 66.38,
+          "end": 66.92
+        },
+        {
+          "index": 36,
+          "text": "das",
+          "start": 66.92,
+          "end": 67.1
+        },
+        {
+          "index": 37,
+          "text": "finde",
+          "start": 67.1,
+          "end": 67.4
+        },
+        {
+          "index": 38,
+          "text": "ich",
+          "start": 67.4,
+          "end": 67.6
+        },
+        {
+          "index": 39,
+          "text": "nicht.",
+          "start": 67.6,
+          "end": 68.22
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Der Tisch ist modern.",
+      "start": 68.22,
+      "end": 70.86,
+      "words": [
+        {
+          "index": 40,
+          "text": "Der",
+          "start": 68.22,
+          "end": 69.42
+        },
+        {
+          "index": 41,
+          "text": "Tisch",
+          "start": 69.42,
+          "end": 69.68
+        },
+        {
+          "index": 42,
+          "text": "ist",
+          "start": 69.68,
+          "end": 69.92
+        },
+        {
+          "index": 43,
+          "text": "modern.",
+          "start": 69.92,
+          "end": 70.86
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Modern und praktisch.",
+      "start": 70.86,
+      "end": 74.08,
+      "words": [
+        {
+          "index": 44,
+          "text": "Modern",
+          "start": 70.86,
+          "end": 72.16
+        },
+        {
+          "index": 45,
+          "text": "und",
+          "start": 72.16,
+          "end": 72.82
+        },
+        {
+          "index": 46,
+          "text": "praktisch.",
+          "start": 72.82,
+          "end": 74.08
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "So, so.",
+      "start": 74.74,
+      "end": 75.88,
+      "words": [
+        {
+          "index": 47,
+          "text": "So,",
+          "start": 74.74,
+          "end": 75.16
+        },
+        {
+          "index": 48,
+          "text": "so.",
+          "start": 75.16,
+          "end": 75.88
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Hey, Sibylle, das Bett ist nicht schlecht.",
+      "start": 78.16,
+      "end": 81.72,
+      "words": [
+        {
+          "index": 49,
+          "text": "Hey,",
+          "start": 78.16,
+          "end": 79.04
+        },
+        {
+          "index": 50,
+          "text": "Sibylle,",
+          "start": 79.04,
+          "end": 79.92
+        },
+        {
+          "index": 51,
+          "text": "das",
+          "start": 79.92,
+          "end": 80.58
+        },
+        {
+          "index": 52,
+          "text": "Bett",
+          "start": 80.58,
+          "end": 80.78
+        },
+        {
+          "index": 53,
+          "text": "ist",
+          "start": 80.78,
+          "end": 80.96
+        },
+        {
+          "index": 54,
+          "text": "nicht",
+          "start": 80.96,
+          "end": 81.12
+        },
+        {
+          "index": 55,
+          "text": "schlecht.",
+          "start": 81.12,
+          "end": 81.72
+        }
+      ]
+    }
+  ]
+}

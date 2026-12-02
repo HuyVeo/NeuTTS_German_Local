@@ -1,0 +1,499 @@
+{
+  "id": "Lektion 8, 2a",
+  "audio_file": "Lektion 8, 2a.mp3",
+  "text_file": "Lektion 8, 2a.txt",
+  "duration": 93.1,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134923.208702,
+  "raw_text": "Lektion acht. Kein Problem, ich habe Zeit. Aufgabe zwei a. So, Ihr Milchkaffee. Vielen Dank. Bitteschön. Hallo Manuel. Gut? Mhm. Ins Schwimmbad. Heute Nachmittag. Naja, warum nicht? Um vier? Ins Kino? Hey, super Idee! Wann denn? Heute Nachmittag um vier? Nein, nein, kein Problem. Ich hab Zeit. Bis dann. Tschüss. Vielen Dank.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion acht.",
+      "start": 0.0,
+      "end": 2.4,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.32
+        },
+        {
+          "index": 1,
+          "text": "acht.",
+          "start": 1.32,
+          "end": 2.4
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Kein Problem, ich habe Zeit.",
+      "start": 2.4,
+      "end": 5.96,
+      "words": [
+        {
+          "index": 2,
+          "text": "Kein",
+          "start": 2.4,
+          "end": 3.24
+        },
+        {
+          "index": 3,
+          "text": "Problem,",
+          "start": 3.24,
+          "end": 4.06
+        },
+        {
+          "index": 4,
+          "text": "ich",
+          "start": 4.06,
+          "end": 4.6
+        },
+        {
+          "index": 5,
+          "text": "habe",
+          "start": 4.6,
+          "end": 4.92
+        },
+        {
+          "index": 6,
+          "text": "Zeit.",
+          "start": 4.92,
+          "end": 5.96
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe zwei a.",
+      "start": 5.96,
+      "end": 8.48,
+      "words": [
+        {
+          "index": 7,
+          "text": "Aufgabe",
+          "start": 5.96,
+          "end": 7.14
+        },
+        {
+          "index": 8,
+          "text": "zwei",
+          "start": 7.14,
+          "end": 8.033
+        },
+        {
+          "index": 9,
+          "text": "a.",
+          "start": 8.033,
+          "end": 8.48
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "So, Ihr Milchkaffee.",
+      "start": 12.76,
+      "end": 14.62,
+      "words": [
+        {
+          "index": 10,
+          "text": "So,",
+          "start": 12.76,
+          "end": 13.36
+        },
+        {
+          "index": 11,
+          "text": "Ihr",
+          "start": 13.36,
+          "end": 13.48
+        },
+        {
+          "index": 12,
+          "text": "Milchkaffee.",
+          "start": 13.48,
+          "end": 14.62
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Vielen Dank.",
+      "start": 14.62,
+      "end": 16.2,
+      "words": [
+        {
+          "index": 13,
+          "text": "Vielen",
+          "start": 14.62,
+          "end": 15.4
+        },
+        {
+          "index": 14,
+          "text": "Dank.",
+          "start": 15.4,
+          "end": 16.2
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Bitteschön.",
+      "start": 16.2,
+      "end": 17.44,
+      "words": [
+        {
+          "index": 15,
+          "text": "Bitteschön.",
+          "start": 16.2,
+          "end": 17.44
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Hallo Manuel.",
+      "start": 17.44,
+      "end": 22.0,
+      "words": [
+        {
+          "index": 16,
+          "text": "Hallo",
+          "start": 17.44,
+          "end": 18.28
+        },
+        {
+          "index": 17,
+          "text": "Manuel.",
+          "start": 20.8,
+          "end": 22.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Gut?",
+      "start": 22.0,
+      "end": 23.3,
+      "words": [
+        {
+          "index": 18,
+          "text": "Gut?",
+          "start": 22.0,
+          "end": 23.3
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Mhm.",
+      "start": 23.3,
+      "end": 25.96,
+      "words": [
+        {
+          "index": 19,
+          "text": "Mhm.",
+          "start": 23.3,
+          "end": 25.96
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ins Schwimmbad.",
+      "start": 25.96,
+      "end": 27.02,
+      "words": [
+        {
+          "index": 20,
+          "text": "Ins",
+          "start": 25.96,
+          "end": 26.2
+        },
+        {
+          "index": 21,
+          "text": "Schwimmbad.",
+          "start": 26.2,
+          "end": 27.02
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Heute Nachmittag.",
+      "start": 27.02,
+      "end": 29.96,
+      "words": [
+        {
+          "index": 22,
+          "text": "Heute",
+          "start": 27.02,
+          "end": 28.34
+        },
+        {
+          "index": 23,
+          "text": "Nachmittag.",
+          "start": 28.34,
+          "end": 29.96
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Naja, warum nicht?",
+      "start": 29.96,
+      "end": 33.46,
+      "words": [
+        {
+          "index": 24,
+          "text": "Naja,",
+          "start": 29.96,
+          "end": 31.66
+        },
+        {
+          "index": 25,
+          "text": "warum",
+          "start": 31.66,
+          "end": 32.22
+        },
+        {
+          "index": 26,
+          "text": "nicht?",
+          "start": 32.22,
+          "end": 33.46
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Um vier?",
+      "start": 33.46,
+      "end": 55.9,
+      "words": [
+        {
+          "index": 27,
+          "text": "Um",
+          "start": 33.46,
+          "end": 40.94
+        },
+        {
+          "index": 28,
+          "text": "vier?",
+          "start": 40.94,
+          "end": 55.9
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Ins Kino?",
+      "start": 57.04,
+      "end": 58.14,
+      "words": [
+        {
+          "index": 29,
+          "text": "Ins",
+          "start": 57.04,
+          "end": 57.3
+        },
+        {
+          "index": 30,
+          "text": "Kino?",
+          "start": 57.3,
+          "end": 58.14
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Hey, super Idee!",
+      "start": 58.14,
+      "end": 60.36,
+      "words": [
+        {
+          "index": 31,
+          "text": "Hey,",
+          "start": 58.14,
+          "end": 59.3
+        },
+        {
+          "index": 32,
+          "text": "super",
+          "start": 59.3,
+          "end": 59.5
+        },
+        {
+          "index": 33,
+          "text": "Idee!",
+          "start": 59.5,
+          "end": 60.36
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Wann denn?",
+      "start": 60.36,
+      "end": 61.46,
+      "words": [
+        {
+          "index": 34,
+          "text": "Wann",
+          "start": 60.36,
+          "end": 60.98
+        },
+        {
+          "index": 35,
+          "text": "denn?",
+          "start": 60.98,
+          "end": 61.46
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Heute Nachmittag um vier?",
+      "start": 63.22,
+      "end": 66.98,
+      "words": [
+        {
+          "index": 36,
+          "text": "Heute",
+          "start": 63.22,
+          "end": 63.74
+        },
+        {
+          "index": 37,
+          "text": "Nachmittag",
+          "start": 63.74,
+          "end": 64.88
+        },
+        {
+          "index": 38,
+          "text": "um",
+          "start": 64.88,
+          "end": 65.64
+        },
+        {
+          "index": 39,
+          "text": "vier?",
+          "start": 65.64,
+          "end": 66.98
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Nein, nein, kein Problem.",
+      "start": 66.98,
+      "end": 69.94,
+      "words": [
+        {
+          "index": 40,
+          "text": "Nein,",
+          "start": 66.98,
+          "end": 68.06
+        },
+        {
+          "index": 41,
+          "text": "nein,",
+          "start": 68.06,
+          "end": 68.84
+        },
+        {
+          "index": 42,
+          "text": "kein",
+          "start": 68.84,
+          "end": 69.06
+        },
+        {
+          "index": 43,
+          "text": "Problem.",
+          "start": 69.06,
+          "end": 69.94
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Ich hab Zeit.",
+      "start": 69.94,
+      "end": 71.74,
+      "words": [
+        {
+          "index": 44,
+          "text": "Ich",
+          "start": 69.94,
+          "end": 70.46
+        },
+        {
+          "index": 45,
+          "text": "hab",
+          "start": 70.46,
+          "end": 70.6
+        },
+        {
+          "index": 46,
+          "text": "Zeit.",
+          "start": 70.6,
+          "end": 71.74
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Bis dann.",
+      "start": 73.66,
+      "end": 74.56,
+      "words": [
+        {
+          "index": 47,
+          "text": "Bis",
+          "start": 73.66,
+          "end": 73.92
+        },
+        {
+          "index": 48,
+          "text": "dann.",
+          "start": 73.92,
+          "end": 74.56
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Tschüss.",
+      "start": 74.56,
+      "end": 75.48,
+      "words": [
+        {
+          "index": 49,
+          "text": "Tschüss.",
+          "start": 74.56,
+          "end": 75.48
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Vielen Dank.",
+      "start": 80.0,
+      "end": 90.34,
+      "words": [
+        {
+          "index": 50,
+          "text": "Vielen",
+          "start": 80.0,
+          "end": 86.204
+        },
+        {
+          "index": 51,
+          "text": "Dank.",
+          "start": 86.204,
+          "end": 90.34
+        }
+      ]
+    }
+  ]
+}

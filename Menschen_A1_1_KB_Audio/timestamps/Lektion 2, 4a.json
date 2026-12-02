@@ -1,0 +1,163 @@
+{
+  "id": "Lektion 2, 4a",
+  "audio_file": "Lektion 2, 4a.mp3",
+  "text_file": "Lektion 2, 4a.txt",
+  "duration": 85.86,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134886.7663577,
+  "raw_text": "Aufgabe 4a Sieben, acht, neun, zehn, elf, zwölf, dreizehn, vierzehn, fünfzehn, sechzehn, siebzehn, achtzehn, neunzehn, zwanzig, dreissig, vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig, einhundert.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 4a Sieben, acht, neun, zehn, elf, zwölf, dreizehn, vierzehn, fünfzehn, sechzehn, siebzehn, achtzehn, neunzehn, zwanzig, dreissig, vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig, einhundert.",
+      "start": 0.0,
+      "end": 83.7,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 0.88
+        },
+        {
+          "index": 1,
+          "text": "4a",
+          "start": 0.88,
+          "end": 1.8
+        },
+        {
+          "index": 2,
+          "text": "Sieben,",
+          "start": 20.0,
+          "end": 20.98
+        },
+        {
+          "index": 3,
+          "text": "acht,",
+          "start": 23.2,
+          "end": 23.9
+        },
+        {
+          "index": 4,
+          "text": "neun,",
+          "start": 26.18,
+          "end": 26.88
+        },
+        {
+          "index": 5,
+          "text": "zehn,",
+          "start": 29.76,
+          "end": 30.82
+        },
+        {
+          "index": 6,
+          "text": "elf,",
+          "start": 30.82,
+          "end": 31.52
+        },
+        {
+          "index": 7,
+          "text": "zwölf,",
+          "start": 34.4,
+          "end": 35.24
+        },
+        {
+          "index": 8,
+          "text": "dreizehn,",
+          "start": 38.0,
+          "end": 39.96
+        },
+        {
+          "index": 9,
+          "text": "vierzehn,",
+          "start": 39.96,
+          "end": 42.66
+        },
+        {
+          "index": 10,
+          "text": "fünfzehn,",
+          "start": 42.66,
+          "end": 43.92
+        },
+        {
+          "index": 11,
+          "text": "sechzehn,",
+          "start": 45.46,
+          "end": 46.72
+        },
+        {
+          "index": 12,
+          "text": "siebzehn,",
+          "start": 48.7,
+          "end": 49.96
+        },
+        {
+          "index": 13,
+          "text": "achtzehn,",
+          "start": 51.7,
+          "end": 52.96
+        },
+        {
+          "index": 14,
+          "text": "neunzehn,",
+          "start": 54.84,
+          "end": 56.1
+        },
+        {
+          "index": 15,
+          "text": "zwanzig,",
+          "start": 58.16,
+          "end": 60.72
+        },
+        {
+          "index": 16,
+          "text": "dreissig,",
+          "start": 60.72,
+          "end": 61.98
+        },
+        {
+          "index": 17,
+          "text": "vierzig,",
+          "start": 63.76,
+          "end": 66.46
+        },
+        {
+          "index": 18,
+          "text": "fünfzig,",
+          "start": 66.46,
+          "end": 68.76
+        },
+        {
+          "index": 19,
+          "text": "sechzig,",
+          "start": 68.76,
+          "end": 69.88
+        },
+        {
+          "index": 20,
+          "text": "siebzig,",
+          "start": 71.68,
+          "end": 74.48
+        },
+        {
+          "index": 21,
+          "text": "achtzig,",
+          "start": 74.48,
+          "end": 75.6
+        },
+        {
+          "index": 22,
+          "text": "neunzig,",
+          "start": 77.76,
+          "end": 78.88
+        },
+        {
+          "index": 23,
+          "text": "einhundert.",
+          "start": 81.66,
+          "end": 83.7
+        }
+      ]
+    }
+  ]
+}

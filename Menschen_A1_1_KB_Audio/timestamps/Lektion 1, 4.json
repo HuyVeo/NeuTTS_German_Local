@@ -1,0 +1,137 @@
+{
+  "id": "Lektion 1, 4",
+  "audio_file": "Lektion 1, 4.mp3",
+  "text_file": "Lektion 1, 4.txt",
+  "duration": 147.25,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134826.7768176,
+  "raw_text": "Aufgabe vier. Eins. Zwei Drei Vier Fünf Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe vier.",
+      "start": 0.0,
+      "end": 2.12,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.2
+        },
+        {
+          "index": 1,
+          "text": "vier.",
+          "start": 1.2,
+          "end": 2.12
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Eins.",
+      "start": 2.12,
+      "end": 4.14,
+      "words": [
+        {
+          "index": 2,
+          "text": "Eins.",
+          "start": 2.12,
+          "end": 4.14
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Zwei Drei Vier Fünf Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+      "start": 20.0,
+      "end": 142.5,
+      "words": [
+        {
+          "index": 3,
+          "text": "Zwei",
+          "start": 20.0,
+          "end": 20.7
+        },
+        {
+          "index": 4,
+          "text": "Drei",
+          "start": 40.0,
+          "end": 40.7
+        },
+        {
+          "index": 5,
+          "text": "Vier",
+          "start": 60.0,
+          "end": 60.7
+        },
+        {
+          "index": 6,
+          "text": "Fünf",
+          "start": 100.0,
+          "end": 100.7
+        },
+        {
+          "index": 7,
+          "text": "Vertraue",
+          "start": 120.0,
+          "end": 121.12
+        },
+        {
+          "index": 8,
+          "text": "und",
+          "start": 132.88,
+          "end": 132.92
+        },
+        {
+          "index": 9,
+          "text": "glaube,",
+          "start": 132.92,
+          "end": 132.96
+        },
+        {
+          "index": 10,
+          "text": "es",
+          "start": 132.96,
+          "end": 133.0
+        },
+        {
+          "index": 11,
+          "text": "hilft,",
+          "start": 133.0,
+          "end": 133.04
+        },
+        {
+          "index": 12,
+          "text": "es",
+          "start": 133.04,
+          "end": 133.08
+        },
+        {
+          "index": 13,
+          "text": "heilt",
+          "start": 133.08,
+          "end": 133.54
+        },
+        {
+          "index": 14,
+          "text": "die",
+          "start": 133.54,
+          "end": 134.92
+        },
+        {
+          "index": 15,
+          "text": "göttliche",
+          "start": 134.92,
+          "end": 136.18
+        },
+        {
+          "index": 16,
+          "text": "Kraft!",
+          "start": 142.22,
+          "end": 142.5
+        }
+      ]
+    }
+  ]
+}

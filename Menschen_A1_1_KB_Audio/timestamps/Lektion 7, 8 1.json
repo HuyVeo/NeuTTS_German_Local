@@ -1,0 +1,99 @@
+{
+  "id": "Lektion 7, 8 1",
+  "audio_file": "Lektion 7, 8 1.mp3",
+  "text_file": "Lektion 7, 8 1.txt",
+  "duration": 54.05,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134919.644103,
+  "raw_text": "Hallo, ich heisse Paulina. Ich höre gern Musik Naja, ich liebe Musik.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Hallo, ich heisse Paulina.",
+      "start": 0.0,
+      "end": 5.14,
+      "words": [
+        {
+          "index": 0,
+          "text": "Hallo,",
+          "start": 0.0,
+          "end": 0.84
+        },
+        {
+          "index": 1,
+          "text": "ich",
+          "start": 3.62,
+          "end": 4.06
+        },
+        {
+          "index": 2,
+          "text": "heisse",
+          "start": 4.06,
+          "end": 4.36
+        },
+        {
+          "index": 3,
+          "text": "Paulina.",
+          "start": 4.36,
+          "end": 5.14
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich höre gern Musik Naja, ich liebe Musik.",
+      "start": 5.14,
+      "end": 44.18,
+      "words": [
+        {
+          "index": 4,
+          "text": "Ich",
+          "start": 5.14,
+          "end": 5.76
+        },
+        {
+          "index": 5,
+          "text": "höre",
+          "start": 5.76,
+          "end": 6.04
+        },
+        {
+          "index": 6,
+          "text": "gern",
+          "start": 6.04,
+          "end": 6.24
+        },
+        {
+          "index": 7,
+          "text": "Musik",
+          "start": 6.24,
+          "end": 6.6
+        },
+        {
+          "index": 8,
+          "text": "Naja,",
+          "start": 41.98,
+          "end": 42.62
+        },
+        {
+          "index": 9,
+          "text": "ich",
+          "start": 42.7,
+          "end": 43.22
+        },
+        {
+          "index": 10,
+          "text": "liebe",
+          "start": 43.22,
+          "end": 43.48
+        },
+        {
+          "index": 11,
+          "text": "Musik.",
+          "start": 43.48,
+          "end": 44.18
+        }
+      ]
+    }
+  ]
+}

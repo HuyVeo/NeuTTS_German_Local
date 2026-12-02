@@ -1,0 +1,2301 @@
+{
+  "id": "Modul 3, 1_2",
+  "audio_file": "Modul 3, 1_2.mp3",
+  "text_file": "Modul 3, 1_2.txt",
+  "duration": 214.36,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134941.8680136,
+  "raw_text": "Modul 3 Ausklang Heute ist der Tag. Tina, ich möchte dich was fragen, Tina, was machst du heute Abend? Der Tag heute ist so schön. Sag, hast du Zeit? Ich möchte dich heute Abend sehen. Wir können essen, können trinken, möchtest du noch ein Glas Wein? Wir können tanzen, können singen, können einfach glücklich sein. Tina, Tina, wie gern ich dich mag, ich weiss es ganz genau, heute, heute ist der Tag Tina, wann kann ich dich heut sehen? Tina, möchtest du spazieren gehen? Du bist wunderschön, hast du heut Zeit? Ich möchte dich so gerne sehen. Wir können essen, können trinken, möchtest du noch ein Glas Wein? Wir können tanzen, können singen, können einfach glücklich sein. Tina, oh Tina, wie gern ich dich mag, ich weiss es ganz genau, heute, du, da, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Modul 3 Ausklang Heute ist der Tag.",
+      "start": 0.0,
+      "end": 6.54,
+      "words": [
+        {
+          "index": 0,
+          "text": "Modul",
+          "start": 0.0,
+          "end": 1.02
+        },
+        {
+          "index": 1,
+          "text": "3",
+          "start": 1.02,
+          "end": 1.4
+        },
+        {
+          "index": 2,
+          "text": "Ausklang",
+          "start": 1.4,
+          "end": 3.18
+        },
+        {
+          "index": 3,
+          "text": "Heute",
+          "start": 3.18,
+          "end": 4.7
+        },
+        {
+          "index": 4,
+          "text": "ist",
+          "start": 4.7,
+          "end": 5.24
+        },
+        {
+          "index": 5,
+          "text": "der",
+          "start": 5.24,
+          "end": 5.8
+        },
+        {
+          "index": 6,
+          "text": "Tag.",
+          "start": 5.8,
+          "end": 6.54
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Tina, ich möchte dich was fragen, Tina, was machst du heute Abend?",
+      "start": 20.0,
+      "end": 45.36,
+      "words": [
+        {
+          "index": 7,
+          "text": "Tina,",
+          "start": 20.0,
+          "end": 22.152
+        },
+        {
+          "index": 8,
+          "text": "ich",
+          "start": 22.152,
+          "end": 23.766
+        },
+        {
+          "index": 9,
+          "text": "möchte",
+          "start": 23.766,
+          "end": 26.993
+        },
+        {
+          "index": 10,
+          "text": "dich",
+          "start": 26.993,
+          "end": 29.145
+        },
+        {
+          "index": 11,
+          "text": "was",
+          "start": 29.145,
+          "end": 30.759
+        },
+        {
+          "index": 12,
+          "text": "fragen,",
+          "start": 30.759,
+          "end": 33.987
+        },
+        {
+          "index": 13,
+          "text": "Tina,",
+          "start": 33.987,
+          "end": 36.138
+        },
+        {
+          "index": 14,
+          "text": "was",
+          "start": 36.138,
+          "end": 37.752
+        },
+        {
+          "index": 15,
+          "text": "machst",
+          "start": 37.752,
+          "end": 40.98
+        },
+        {
+          "index": 16,
+          "text": "du",
+          "start": 40.98,
+          "end": 41.02
+        },
+        {
+          "index": 17,
+          "text": "heute",
+          "start": 43.6,
+          "end": 44.06
+        },
+        {
+          "index": 18,
+          "text": "Abend?",
+          "start": 44.06,
+          "end": 45.36
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Der Tag heute ist so schön.",
+      "start": 45.36,
+      "end": 52.04,
+      "words": [
+        {
+          "index": 19,
+          "text": "Der",
+          "start": 45.36,
+          "end": 47.66
+        },
+        {
+          "index": 20,
+          "text": "Tag",
+          "start": 47.66,
+          "end": 48.18
+        },
+        {
+          "index": 21,
+          "text": "heute",
+          "start": 48.18,
+          "end": 48.58
+        },
+        {
+          "index": 22,
+          "text": "ist",
+          "start": 48.58,
+          "end": 49.08
+        },
+        {
+          "index": 23,
+          "text": "so",
+          "start": 49.08,
+          "end": 49.56
+        },
+        {
+          "index": 24,
+          "text": "schön.",
+          "start": 49.56,
+          "end": 52.04
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Sag, hast du Zeit?",
+      "start": 52.04,
+      "end": 56.16,
+      "words": [
+        {
+          "index": 25,
+          "text": "Sag,",
+          "start": 52.04,
+          "end": 53.7
+        },
+        {
+          "index": 26,
+          "text": "hast",
+          "start": 53.7,
+          "end": 54.12
+        },
+        {
+          "index": 27,
+          "text": "du",
+          "start": 54.12,
+          "end": 54.5
+        },
+        {
+          "index": 28,
+          "text": "Zeit?",
+          "start": 54.5,
+          "end": 56.16
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ich möchte dich heute Abend sehen.",
+      "start": 56.16,
+      "end": 60.82,
+      "words": [
+        {
+          "index": 29,
+          "text": "Ich",
+          "start": 56.16,
+          "end": 57.06
+        },
+        {
+          "index": 30,
+          "text": "möchte",
+          "start": 57.06,
+          "end": 57.52
+        },
+        {
+          "index": 31,
+          "text": "dich",
+          "start": 57.52,
+          "end": 57.94
+        },
+        {
+          "index": 32,
+          "text": "heute",
+          "start": 57.94,
+          "end": 58.28
+        },
+        {
+          "index": 33,
+          "text": "Abend",
+          "start": 58.28,
+          "end": 58.88
+        },
+        {
+          "index": 34,
+          "text": "sehen.",
+          "start": 58.88,
+          "end": 60.82
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Wir können essen, können trinken, möchtest du noch ein Glas Wein?",
+      "start": 60.82,
+      "end": 69.58,
+      "words": [
+        {
+          "index": 35,
+          "text": "Wir",
+          "start": 60.82,
+          "end": 63.44
+        },
+        {
+          "index": 36,
+          "text": "können",
+          "start": 63.44,
+          "end": 63.92
+        },
+        {
+          "index": 37,
+          "text": "essen,",
+          "start": 63.92,
+          "end": 64.74
+        },
+        {
+          "index": 38,
+          "text": "können",
+          "start": 64.74,
+          "end": 65.08
+        },
+        {
+          "index": 39,
+          "text": "trinken,",
+          "start": 65.08,
+          "end": 66.26
+        },
+        {
+          "index": 40,
+          "text": "möchtest",
+          "start": 66.26,
+          "end": 66.98
+        },
+        {
+          "index": 41,
+          "text": "du",
+          "start": 66.98,
+          "end": 67.18
+        },
+        {
+          "index": 42,
+          "text": "noch",
+          "start": 67.18,
+          "end": 67.74
+        },
+        {
+          "index": 43,
+          "text": "ein",
+          "start": 67.74,
+          "end": 68.12
+        },
+        {
+          "index": 44,
+          "text": "Glas",
+          "start": 68.12,
+          "end": 68.56
+        },
+        {
+          "index": 45,
+          "text": "Wein?",
+          "start": 68.56,
+          "end": 69.58
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Wir können tanzen, können singen, können einfach glücklich sein.",
+      "start": 72.54,
+      "end": 79.2,
+      "words": [
+        {
+          "index": 46,
+          "text": "Wir",
+          "start": 72.54,
+          "end": 72.78
+        },
+        {
+          "index": 47,
+          "text": "können",
+          "start": 72.78,
+          "end": 73.32
+        },
+        {
+          "index": 48,
+          "text": "tanzen,",
+          "start": 73.32,
+          "end": 74.1
+        },
+        {
+          "index": 49,
+          "text": "können",
+          "start": 74.1,
+          "end": 74.44
+        },
+        {
+          "index": 50,
+          "text": "singen,",
+          "start": 74.44,
+          "end": 75.56
+        },
+        {
+          "index": 51,
+          "text": "können",
+          "start": 75.56,
+          "end": 75.92
+        },
+        {
+          "index": 52,
+          "text": "einfach",
+          "start": 75.92,
+          "end": 76.88
+        },
+        {
+          "index": 53,
+          "text": "glücklich",
+          "start": 76.88,
+          "end": 77.8
+        },
+        {
+          "index": 54,
+          "text": "sein.",
+          "start": 77.8,
+          "end": 79.2
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Tina, Tina, wie gern ich dich mag, ich weiss es ganz genau, heute, heute ist der Tag Tina, wann kann ich dich heut sehen?",
+      "start": 79.2,
+      "end": 129.24,
+      "words": [
+        {
+          "index": 55,
+          "text": "Tina,",
+          "start": 79.2,
+          "end": 79.9
+        },
+        {
+          "index": 56,
+          "text": "Tina,",
+          "start": 84.34,
+          "end": 86.88
+        },
+        {
+          "index": 57,
+          "text": "wie",
+          "start": 86.88,
+          "end": 87.4
+        },
+        {
+          "index": 58,
+          "text": "gern",
+          "start": 87.4,
+          "end": 87.98
+        },
+        {
+          "index": 59,
+          "text": "ich",
+          "start": 87.98,
+          "end": 88.84
+        },
+        {
+          "index": 60,
+          "text": "dich",
+          "start": 88.84,
+          "end": 89.24
+        },
+        {
+          "index": 61,
+          "text": "mag,",
+          "start": 89.24,
+          "end": 90.94
+        },
+        {
+          "index": 62,
+          "text": "ich",
+          "start": 90.94,
+          "end": 92.0
+        },
+        {
+          "index": 63,
+          "text": "weiss",
+          "start": 92.0,
+          "end": 92.78
+        },
+        {
+          "index": 64,
+          "text": "es",
+          "start": 92.78,
+          "end": 92.98
+        },
+        {
+          "index": 65,
+          "text": "ganz",
+          "start": 92.98,
+          "end": 93.5
+        },
+        {
+          "index": 66,
+          "text": "genau,",
+          "start": 93.5,
+          "end": 95.56
+        },
+        {
+          "index": 67,
+          "text": "heute,",
+          "start": 95.56,
+          "end": 96.4
+        },
+        {
+          "index": 68,
+          "text": "heute",
+          "start": 98.4,
+          "end": 100.1
+        },
+        {
+          "index": 69,
+          "text": "ist",
+          "start": 100.1,
+          "end": 100.68
+        },
+        {
+          "index": 70,
+          "text": "der",
+          "start": 100.7,
+          "end": 101.52
+        },
+        {
+          "index": 71,
+          "text": "Tag",
+          "start": 101.52,
+          "end": 102.94
+        },
+        {
+          "index": 72,
+          "text": "Tina,",
+          "start": 124.74,
+          "end": 126.2
+        },
+        {
+          "index": 73,
+          "text": "wann",
+          "start": 126.2,
+          "end": 127.06
+        },
+        {
+          "index": 74,
+          "text": "kann",
+          "start": 127.06,
+          "end": 127.36
+        },
+        {
+          "index": 75,
+          "text": "ich",
+          "start": 127.36,
+          "end": 127.68
+        },
+        {
+          "index": 76,
+          "text": "dich",
+          "start": 127.68,
+          "end": 127.94
+        },
+        {
+          "index": 77,
+          "text": "heut",
+          "start": 127.94,
+          "end": 128.24
+        },
+        {
+          "index": 78,
+          "text": "sehen?",
+          "start": 128.24,
+          "end": 129.24
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Tina, möchtest du spazieren gehen?",
+      "start": 129.24,
+      "end": 133.72,
+      "words": [
+        {
+          "index": 79,
+          "text": "Tina,",
+          "start": 129.24,
+          "end": 130.94
+        },
+        {
+          "index": 80,
+          "text": "möchtest",
+          "start": 130.94,
+          "end": 131.74
+        },
+        {
+          "index": 81,
+          "text": "du",
+          "start": 131.74,
+          "end": 131.98
+        },
+        {
+          "index": 82,
+          "text": "spazieren",
+          "start": 131.98,
+          "end": 132.86
+        },
+        {
+          "index": 83,
+          "text": "gehen?",
+          "start": 132.86,
+          "end": 133.72
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Du bist wunderschön, hast du heut Zeit?",
+      "start": 136.1,
+      "end": 144.96,
+      "words": [
+        {
+          "index": 84,
+          "text": "Du",
+          "start": 136.1,
+          "end": 136.72
+        },
+        {
+          "index": 85,
+          "text": "bist",
+          "start": 136.72,
+          "end": 137.26
+        },
+        {
+          "index": 86,
+          "text": "wunderschön,",
+          "start": 137.26,
+          "end": 138.94
+        },
+        {
+          "index": 87,
+          "text": "hast",
+          "start": 140.62,
+          "end": 142.18
+        },
+        {
+          "index": 88,
+          "text": "du",
+          "start": 142.18,
+          "end": 142.68
+        },
+        {
+          "index": 89,
+          "text": "heut",
+          "start": 142.68,
+          "end": 143.3
+        },
+        {
+          "index": 90,
+          "text": "Zeit?",
+          "start": 143.3,
+          "end": 144.96
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Ich möchte dich so gerne sehen.",
+      "start": 144.96,
+      "end": 149.38,
+      "words": [
+        {
+          "index": 91,
+          "text": "Ich",
+          "start": 144.96,
+          "end": 145.74
+        },
+        {
+          "index": 92,
+          "text": "möchte",
+          "start": 145.76,
+          "end": 146.24
+        },
+        {
+          "index": 93,
+          "text": "dich",
+          "start": 146.24,
+          "end": 146.6
+        },
+        {
+          "index": 94,
+          "text": "so",
+          "start": 146.6,
+          "end": 146.92
+        },
+        {
+          "index": 95,
+          "text": "gerne",
+          "start": 146.92,
+          "end": 147.48
+        },
+        {
+          "index": 96,
+          "text": "sehen.",
+          "start": 147.48,
+          "end": 149.38
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Wir können essen, können trinken, möchtest du noch ein Glas Wein?",
+      "start": 151.86,
+      "end": 158.48,
+      "words": [
+        {
+          "index": 97,
+          "text": "Wir",
+          "start": 151.86,
+          "end": 152.2
+        },
+        {
+          "index": 98,
+          "text": "können",
+          "start": 152.2,
+          "end": 152.64
+        },
+        {
+          "index": 99,
+          "text": "essen,",
+          "start": 152.64,
+          "end": 153.46
+        },
+        {
+          "index": 100,
+          "text": "können",
+          "start": 153.46,
+          "end": 153.8
+        },
+        {
+          "index": 101,
+          "text": "trinken,",
+          "start": 153.8,
+          "end": 154.96
+        },
+        {
+          "index": 102,
+          "text": "möchtest",
+          "start": 154.96,
+          "end": 155.68
+        },
+        {
+          "index": 103,
+          "text": "du",
+          "start": 155.68,
+          "end": 155.92
+        },
+        {
+          "index": 104,
+          "text": "noch",
+          "start": 155.92,
+          "end": 156.52
+        },
+        {
+          "index": 105,
+          "text": "ein",
+          "start": 156.52,
+          "end": 156.88
+        },
+        {
+          "index": 106,
+          "text": "Glas",
+          "start": 156.88,
+          "end": 157.3
+        },
+        {
+          "index": 107,
+          "text": "Wein?",
+          "start": 157.3,
+          "end": 158.48
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Wir können tanzen, können singen, können einfach glücklich sein.",
+      "start": 160.74,
+      "end": 167.72,
+      "words": [
+        {
+          "index": 108,
+          "text": "Wir",
+          "start": 160.74,
+          "end": 161.52
+        },
+        {
+          "index": 109,
+          "text": "können",
+          "start": 161.52,
+          "end": 162.06
+        },
+        {
+          "index": 110,
+          "text": "tanzen,",
+          "start": 162.06,
+          "end": 162.86
+        },
+        {
+          "index": 111,
+          "text": "können",
+          "start": 162.86,
+          "end": 163.18
+        },
+        {
+          "index": 112,
+          "text": "singen,",
+          "start": 163.18,
+          "end": 164.06
+        },
+        {
+          "index": 113,
+          "text": "können",
+          "start": 164.06,
+          "end": 164.64
+        },
+        {
+          "index": 114,
+          "text": "einfach",
+          "start": 164.64,
+          "end": 165.6
+        },
+        {
+          "index": 115,
+          "text": "glücklich",
+          "start": 165.6,
+          "end": 166.5
+        },
+        {
+          "index": 116,
+          "text": "sein.",
+          "start": 166.5,
+          "end": 167.72
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Tina, oh Tina, wie gern ich dich mag, ich weiss es ganz genau, heute, du, da, um, um, um, um, um, um, um, um,",
+      "start": 171.48,
+      "end": 207.06,
+      "words": [
+        {
+          "index": 117,
+          "text": "Tina,",
+          "start": 171.48,
+          "end": 173.12
+        },
+        {
+          "index": 118,
+          "text": "oh",
+          "start": 173.12,
+          "end": 173.4
+        },
+        {
+          "index": 119,
+          "text": "Tina,",
+          "start": 173.4,
+          "end": 175.32
+        },
+        {
+          "index": 120,
+          "text": "wie",
+          "start": 175.32,
+          "end": 176.1
+        },
+        {
+          "index": 121,
+          "text": "gern",
+          "start": 176.1,
+          "end": 176.72
+        },
+        {
+          "index": 122,
+          "text": "ich",
+          "start": 176.72,
+          "end": 177.56
+        },
+        {
+          "index": 123,
+          "text": "dich",
+          "start": 177.56,
+          "end": 177.96
+        },
+        {
+          "index": 124,
+          "text": "mag,",
+          "start": 177.96,
+          "end": 179.6
+        },
+        {
+          "index": 125,
+          "text": "ich",
+          "start": 179.6,
+          "end": 180.78
+        },
+        {
+          "index": 126,
+          "text": "weiss",
+          "start": 180.78,
+          "end": 181.46
+        },
+        {
+          "index": 127,
+          "text": "es",
+          "start": 181.46,
+          "end": 181.68
+        },
+        {
+          "index": 128,
+          "text": "ganz",
+          "start": 181.68,
+          "end": 182.24
+        },
+        {
+          "index": 129,
+          "text": "genau,",
+          "start": 182.24,
+          "end": 184.38
+        },
+        {
+          "index": 130,
+          "text": "heute,",
+          "start": 184.38,
+          "end": 187.14
+        },
+        {
+          "index": 131,
+          "text": "du,",
+          "start": 187.14,
+          "end": 187.98
+        },
+        {
+          "index": 132,
+          "text": "da,",
+          "start": 201.54,
+          "end": 202.28
+        },
+        {
+          "index": 133,
+          "text": "um,",
+          "start": 202.28,
+          "end": 202.8
+        },
+        {
+          "index": 134,
+          "text": "um,",
+          "start": 202.8,
+          "end": 203.78
+        },
+        {
+          "index": 135,
+          "text": "um,",
+          "start": 203.78,
+          "end": 204.3
+        },
+        {
+          "index": 136,
+          "text": "um,",
+          "start": 204.3,
+          "end": 205.8
+        },
+        {
+          "index": 137,
+          "text": "um,",
+          "start": 205.8,
+          "end": 205.84
+        },
+        {
+          "index": 138,
+          "text": "um,",
+          "start": 205.84,
+          "end": 206.9
+        },
+        {
+          "index": 139,
+          "text": "um,",
+          "start": 206.9,
+          "end": 207.0
+        },
+        {
+          "index": 140,
+          "text": "um,",
+          "start": 207.0,
+          "end": 207.06
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 207.06,
+      "end": 212.1,
+      "words": [
+        {
+          "index": 141,
+          "text": "um,",
+          "start": 207.06,
+          "end": 207.12
+        },
+        {
+          "index": 142,
+          "text": "um,",
+          "start": 207.12,
+          "end": 207.32
+        },
+        {
+          "index": 143,
+          "text": "um,",
+          "start": 207.32,
+          "end": 207.4
+        },
+        {
+          "index": 144,
+          "text": "um,",
+          "start": 207.4,
+          "end": 208.52
+        },
+        {
+          "index": 145,
+          "text": "um,",
+          "start": 208.52,
+          "end": 208.56
+        },
+        {
+          "index": 146,
+          "text": "um,",
+          "start": 208.56,
+          "end": 208.62
+        },
+        {
+          "index": 147,
+          "text": "um,",
+          "start": 208.62,
+          "end": 208.86
+        },
+        {
+          "index": 148,
+          "text": "um,",
+          "start": 208.86,
+          "end": 209.26
+        },
+        {
+          "index": 149,
+          "text": "um,",
+          "start": 209.26,
+          "end": 209.3
+        },
+        {
+          "index": 150,
+          "text": "um,",
+          "start": 209.3,
+          "end": 209.34
+        },
+        {
+          "index": 151,
+          "text": "um,",
+          "start": 209.34,
+          "end": 209.4
+        },
+        {
+          "index": 152,
+          "text": "um,",
+          "start": 209.4,
+          "end": 209.52
+        },
+        {
+          "index": 153,
+          "text": "um,",
+          "start": 209.52,
+          "end": 209.62
+        },
+        {
+          "index": 154,
+          "text": "um,",
+          "start": 209.62,
+          "end": 209.66
+        },
+        {
+          "index": 155,
+          "text": "um,",
+          "start": 209.66,
+          "end": 209.7
+        },
+        {
+          "index": 156,
+          "text": "um,",
+          "start": 209.7,
+          "end": 210.1
+        },
+        {
+          "index": 157,
+          "text": "um,",
+          "start": 210.1,
+          "end": 210.14
+        },
+        {
+          "index": 158,
+          "text": "um,",
+          "start": 210.14,
+          "end": 210.18
+        },
+        {
+          "index": 159,
+          "text": "um,",
+          "start": 210.18,
+          "end": 211.76
+        },
+        {
+          "index": 160,
+          "text": "um,",
+          "start": 211.76,
+          "end": 211.8
+        },
+        {
+          "index": 161,
+          "text": "um,",
+          "start": 211.8,
+          "end": 211.84
+        },
+        {
+          "index": 162,
+          "text": "um,",
+          "start": 211.84,
+          "end": 212.02
+        },
+        {
+          "index": 163,
+          "text": "um,",
+          "start": 212.02,
+          "end": 212.06
+        },
+        {
+          "index": 164,
+          "text": "um,",
+          "start": 212.06,
+          "end": 212.1
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 212.1,
+      "end": 213.74,
+      "words": [
+        {
+          "index": 165,
+          "text": "um,",
+          "start": 212.1,
+          "end": 212.14
+        },
+        {
+          "index": 166,
+          "text": "um,",
+          "start": 212.14,
+          "end": 212.18
+        },
+        {
+          "index": 167,
+          "text": "um,",
+          "start": 212.18,
+          "end": 212.22
+        },
+        {
+          "index": 168,
+          "text": "um,",
+          "start": 212.22,
+          "end": 212.38
+        },
+        {
+          "index": 169,
+          "text": "um,",
+          "start": 212.38,
+          "end": 212.42
+        },
+        {
+          "index": 170,
+          "text": "um,",
+          "start": 212.42,
+          "end": 212.46
+        },
+        {
+          "index": 171,
+          "text": "um,",
+          "start": 212.46,
+          "end": 212.5
+        },
+        {
+          "index": 172,
+          "text": "um,",
+          "start": 212.5,
+          "end": 212.54
+        },
+        {
+          "index": 173,
+          "text": "um,",
+          "start": 212.54,
+          "end": 212.58
+        },
+        {
+          "index": 174,
+          "text": "um,",
+          "start": 212.58,
+          "end": 213.14
+        },
+        {
+          "index": 175,
+          "text": "um,",
+          "start": 213.14,
+          "end": 213.18
+        },
+        {
+          "index": 176,
+          "text": "um,",
+          "start": 213.18,
+          "end": 213.26
+        },
+        {
+          "index": 177,
+          "text": "um,",
+          "start": 213.26,
+          "end": 213.3
+        },
+        {
+          "index": 178,
+          "text": "um,",
+          "start": 213.3,
+          "end": 213.34
+        },
+        {
+          "index": 179,
+          "text": "um,",
+          "start": 213.34,
+          "end": 213.38
+        },
+        {
+          "index": 180,
+          "text": "um,",
+          "start": 213.38,
+          "end": 213.42
+        },
+        {
+          "index": 181,
+          "text": "um,",
+          "start": 213.42,
+          "end": 213.46
+        },
+        {
+          "index": 182,
+          "text": "um,",
+          "start": 213.46,
+          "end": 213.5
+        },
+        {
+          "index": 183,
+          "text": "um,",
+          "start": 213.5,
+          "end": 213.54
+        },
+        {
+          "index": 184,
+          "text": "um,",
+          "start": 213.54,
+          "end": 213.58
+        },
+        {
+          "index": 185,
+          "text": "um,",
+          "start": 213.58,
+          "end": 213.62
+        },
+        {
+          "index": 186,
+          "text": "um,",
+          "start": 213.62,
+          "end": 213.66
+        },
+        {
+          "index": 187,
+          "text": "um,",
+          "start": 213.66,
+          "end": 213.7
+        },
+        {
+          "index": 188,
+          "text": "um,",
+          "start": 213.7,
+          "end": 213.74
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 213.74,
+      "end": 214.36,
+      "words": [
+        {
+          "index": 189,
+          "text": "um,",
+          "start": 213.74,
+          "end": 213.78
+        },
+        {
+          "index": 190,
+          "text": "um,",
+          "start": 213.78,
+          "end": 213.82
+        },
+        {
+          "index": 191,
+          "text": "um,",
+          "start": 213.82,
+          "end": 213.86
+        },
+        {
+          "index": 192,
+          "text": "um,",
+          "start": 213.86,
+          "end": 213.9
+        },
+        {
+          "index": 193,
+          "text": "um,",
+          "start": 213.9,
+          "end": 213.94
+        },
+        {
+          "index": 194,
+          "text": "um,",
+          "start": 213.94,
+          "end": 213.98
+        },
+        {
+          "index": 195,
+          "text": "um,",
+          "start": 213.98,
+          "end": 214.02
+        },
+        {
+          "index": 196,
+          "text": "um,",
+          "start": 214.02,
+          "end": 214.06
+        },
+        {
+          "index": 197,
+          "text": "um,",
+          "start": 214.06,
+          "end": 214.1
+        },
+        {
+          "index": 198,
+          "text": "um,",
+          "start": 214.1,
+          "end": 214.14
+        },
+        {
+          "index": 199,
+          "text": "um,",
+          "start": 214.14,
+          "end": 214.18
+        },
+        {
+          "index": 200,
+          "text": "um,",
+          "start": 214.18,
+          "end": 214.22
+        },
+        {
+          "index": 201,
+          "text": "um,",
+          "start": 214.22,
+          "end": 214.26
+        },
+        {
+          "index": 202,
+          "text": "um,",
+          "start": 214.26,
+          "end": 214.3
+        },
+        {
+          "index": 203,
+          "text": "um,",
+          "start": 214.3,
+          "end": 214.34
+        },
+        {
+          "index": 204,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 205,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 206,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 207,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 208,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 209,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 210,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 211,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 212,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 214.32,
+      "end": 214.36,
+      "words": [
+        {
+          "index": 213,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 214,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 215,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 216,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 217,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 218,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 219,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 220,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 221,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 222,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 223,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 224,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 225,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 226,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 227,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 228,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 229,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 230,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 231,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 232,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 233,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 234,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 235,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 236,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 214.32,
+      "end": 214.36,
+      "words": [
+        {
+          "index": 237,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 238,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 239,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 240,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 241,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 242,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 243,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 244,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 245,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 246,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 247,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 248,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 249,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 250,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 251,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 252,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 253,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 254,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 255,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 256,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 257,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 258,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 259,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 260,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 214.32,
+      "end": 214.36,
+      "words": [
+        {
+          "index": 261,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 262,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 263,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 264,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 265,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 266,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 267,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 268,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 269,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 270,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 271,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 272,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 273,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 274,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 275,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 276,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 277,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 278,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 279,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 280,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 281,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 282,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 283,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 284,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 214.32,
+      "end": 214.36,
+      "words": [
+        {
+          "index": 285,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 286,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 287,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 288,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 289,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 290,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 291,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 292,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 293,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 294,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 295,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 296,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 297,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 298,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 299,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 300,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 301,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 302,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 303,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 304,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 305,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 306,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 307,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 308,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 214.32,
+      "end": 214.36,
+      "words": [
+        {
+          "index": 309,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 310,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 311,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 312,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 313,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 314,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 315,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 316,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 317,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 318,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 319,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 320,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 321,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 322,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 323,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 324,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 325,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 326,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 327,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 328,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 329,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 330,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 331,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 332,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 214.32,
+      "end": 214.36,
+      "words": [
+        {
+          "index": 333,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 334,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 335,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 336,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 337,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 338,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 339,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 340,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 341,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 342,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 343,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 344,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 345,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 346,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 347,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 348,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 349,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        },
+        {
+          "index": 350,
+          "text": "um,",
+          "start": 214.32,
+          "end": 214.36
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1397 @@
+{
+  "id": "Lektion 6, 3_4",
+  "audio_file": "Lektion 6, 3_4.mp3",
+  "text_file": "Lektion 6, 3_4.txt",
+  "duration": 133.28,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134914.803265,
+  "raw_text": "Aufgabe drei und vier Brenner IT-Consulting, guten Tag, hier ist Christian Schmidt. Hallo, Herr Schmidt, hier ist Anne Feser. Ah, hallo Frau Feser. Ich habe eine Frage, Herr Schmidt, wo ist denn der Schlüssel? Der Schlüssel? Ja, der Schrankschlüssel. Ich brauche Stifte und das Briefpapier. Ach, bitte, Frau Faeser, fragen Sie doch Frau Esebeck. Sie hat doch den Schlüssel. Tja, Frau Esebeck ist aber heute in Frankfurt. Und Sie haben den Schlüssel doch auch. Ach ja, richtig. Ah, Moment bitte, Frau Feser. Brenner IT-Consulting, guten Tag, hier ist Christian Schmidt. Was? IT-Consulting? Das ist doch dein Privathandy, oder? Eva! Wo bist du, Schatz? Was machst du? Jetzt nicht, Eva. Ich habe keine Zeit. Christian? Wo bist du denn? Äh, tschüss, Eva. Christian! Rechnungen? Formulare? Ach, Mann! Brenner? Hallo, Chef. Hier ist Christian Schmidt. Ah, Schmidt. Ich suche und suche hier. Sagen Sie mal, wo sind denn die Rechnungen und die Formulare? Die Rechnungen? Tja, Moment, die sind, äh, ach was, vergessen Sie es, Herr Brenner, ich komme, ich komme, bis gleich, auf Wiederhören. Mann, sowas! Das gibt's doch nicht!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe drei und vier Brenner IT-Consulting, guten Tag, hier ist Christian Schmidt.",
+      "start": 0.0,
+      "end": 15.0,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.38
+        },
+        {
+          "index": 1,
+          "text": "drei",
+          "start": 1.38,
+          "end": 1.92
+        },
+        {
+          "index": 2,
+          "text": "und",
+          "start": 1.92,
+          "end": 2.54
+        },
+        {
+          "index": 3,
+          "text": "vier",
+          "start": 2.54,
+          "end": 3.02
+        },
+        {
+          "index": 4,
+          "text": "Brenner",
+          "start": 11.34,
+          "end": 11.72
+        },
+        {
+          "index": 5,
+          "text": "IT-Consulting,",
+          "start": 11.72,
+          "end": 12.84
+        },
+        {
+          "index": 6,
+          "text": "guten",
+          "start": 12.84,
+          "end": 13.02
+        },
+        {
+          "index": 7,
+          "text": "Tag,",
+          "start": 13.02,
+          "end": 13.58
+        },
+        {
+          "index": 8,
+          "text": "hier",
+          "start": 13.58,
+          "end": 13.78
+        },
+        {
+          "index": 9,
+          "text": "ist",
+          "start": 13.78,
+          "end": 13.98
+        },
+        {
+          "index": 10,
+          "text": "Christian",
+          "start": 13.98,
+          "end": 14.44
+        },
+        {
+          "index": 11,
+          "text": "Schmidt.",
+          "start": 14.44,
+          "end": 15.0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Hallo, Herr Schmidt, hier ist Anne Feser.",
+      "start": 15.5,
+      "end": 19.08,
+      "words": [
+        {
+          "index": 12,
+          "text": "Hallo,",
+          "start": 15.5,
+          "end": 16.0
+        },
+        {
+          "index": 13,
+          "text": "Herr",
+          "start": 16.0,
+          "end": 16.14
+        },
+        {
+          "index": 14,
+          "text": "Schmidt,",
+          "start": 16.14,
+          "end": 16.84
+        },
+        {
+          "index": 15,
+          "text": "hier",
+          "start": 16.84,
+          "end": 17.62
+        },
+        {
+          "index": 16,
+          "text": "ist",
+          "start": 17.62,
+          "end": 17.9
+        },
+        {
+          "index": 17,
+          "text": "Anne",
+          "start": 17.9,
+          "end": 18.22
+        },
+        {
+          "index": 18,
+          "text": "Feser.",
+          "start": 18.22,
+          "end": 19.08
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Ah, hallo Frau Feser.",
+      "start": 19.62,
+      "end": 21.62,
+      "words": [
+        {
+          "index": 19,
+          "text": "Ah,",
+          "start": 19.62,
+          "end": 20.4
+        },
+        {
+          "index": 20,
+          "text": "hallo",
+          "start": 20.4,
+          "end": 20.8
+        },
+        {
+          "index": 21,
+          "text": "Frau",
+          "start": 20.8,
+          "end": 21.0
+        },
+        {
+          "index": 22,
+          "text": "Feser.",
+          "start": 21.0,
+          "end": 21.62
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Ich habe eine Frage, Herr Schmidt, wo ist denn der Schlüssel?",
+      "start": 22.12,
+      "end": 26.34,
+      "words": [
+        {
+          "index": 23,
+          "text": "Ich",
+          "start": 22.12,
+          "end": 22.34
+        },
+        {
+          "index": 24,
+          "text": "habe",
+          "start": 22.34,
+          "end": 22.7
+        },
+        {
+          "index": 25,
+          "text": "eine",
+          "start": 22.7,
+          "end": 22.98
+        },
+        {
+          "index": 26,
+          "text": "Frage,",
+          "start": 22.98,
+          "end": 23.58
+        },
+        {
+          "index": 27,
+          "text": "Herr",
+          "start": 23.58,
+          "end": 23.7
+        },
+        {
+          "index": 28,
+          "text": "Schmidt,",
+          "start": 23.7,
+          "end": 24.26
+        },
+        {
+          "index": 29,
+          "text": "wo",
+          "start": 24.26,
+          "end": 25.08
+        },
+        {
+          "index": 30,
+          "text": "ist",
+          "start": 25.08,
+          "end": 25.3
+        },
+        {
+          "index": 31,
+          "text": "denn",
+          "start": 25.3,
+          "end": 25.46
+        },
+        {
+          "index": 32,
+          "text": "der",
+          "start": 25.46,
+          "end": 25.66
+        },
+        {
+          "index": 33,
+          "text": "Schlüssel?",
+          "start": 25.66,
+          "end": 26.34
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Der Schlüssel?",
+      "start": 26.34,
+      "end": 27.62,
+      "words": [
+        {
+          "index": 34,
+          "text": "Der",
+          "start": 26.34,
+          "end": 26.84
+        },
+        {
+          "index": 35,
+          "text": "Schlüssel?",
+          "start": 26.84,
+          "end": 27.62
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Ja, der Schrankschlüssel.",
+      "start": 28.2,
+      "end": 29.9,
+      "words": [
+        {
+          "index": 36,
+          "text": "Ja,",
+          "start": 28.2,
+          "end": 28.6
+        },
+        {
+          "index": 37,
+          "text": "der",
+          "start": 28.6,
+          "end": 28.76
+        },
+        {
+          "index": 38,
+          "text": "Schrankschlüssel.",
+          "start": 28.76,
+          "end": 29.9
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ich brauche Stifte und das Briefpapier.",
+      "start": 29.9,
+      "end": 33.26,
+      "words": [
+        {
+          "index": 39,
+          "text": "Ich",
+          "start": 29.9,
+          "end": 30.56
+        },
+        {
+          "index": 40,
+          "text": "brauche",
+          "start": 30.56,
+          "end": 30.92
+        },
+        {
+          "index": 41,
+          "text": "Stifte",
+          "start": 30.92,
+          "end": 31.56
+        },
+        {
+          "index": 42,
+          "text": "und",
+          "start": 31.56,
+          "end": 31.86
+        },
+        {
+          "index": 43,
+          "text": "das",
+          "start": 31.86,
+          "end": 32.1
+        },
+        {
+          "index": 44,
+          "text": "Briefpapier.",
+          "start": 32.1,
+          "end": 33.26
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ach, bitte, Frau Faeser, fragen Sie doch Frau Esebeck.",
+      "start": 33.94,
+      "end": 37.94,
+      "words": [
+        {
+          "index": 45,
+          "text": "Ach,",
+          "start": 33.94,
+          "end": 34.44
+        },
+        {
+          "index": 46,
+          "text": "bitte,",
+          "start": 34.44,
+          "end": 34.76
+        },
+        {
+          "index": 47,
+          "text": "Frau",
+          "start": 34.76,
+          "end": 34.98
+        },
+        {
+          "index": 48,
+          "text": "Faeser,",
+          "start": 34.98,
+          "end": 35.8
+        },
+        {
+          "index": 49,
+          "text": "fragen",
+          "start": 35.8,
+          "end": 36.34
+        },
+        {
+          "index": 50,
+          "text": "Sie",
+          "start": 36.34,
+          "end": 36.54
+        },
+        {
+          "index": 51,
+          "text": "doch",
+          "start": 36.54,
+          "end": 36.74
+        },
+        {
+          "index": 52,
+          "text": "Frau",
+          "start": 36.74,
+          "end": 37.02
+        },
+        {
+          "index": 53,
+          "text": "Esebeck.",
+          "start": 37.02,
+          "end": 37.94
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Sie hat doch den Schlüssel.",
+      "start": 37.94,
+      "end": 39.64,
+      "words": [
+        {
+          "index": 54,
+          "text": "Sie",
+          "start": 37.94,
+          "end": 38.5
+        },
+        {
+          "index": 55,
+          "text": "hat",
+          "start": 38.5,
+          "end": 38.68
+        },
+        {
+          "index": 56,
+          "text": "doch",
+          "start": 38.68,
+          "end": 38.84
+        },
+        {
+          "index": 57,
+          "text": "den",
+          "start": 38.84,
+          "end": 39.02
+        },
+        {
+          "index": 58,
+          "text": "Schlüssel.",
+          "start": 39.02,
+          "end": 39.64
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Tja, Frau Esebeck ist aber heute in Frankfurt.",
+      "start": 40.38,
+      "end": 43.54,
+      "words": [
+        {
+          "index": 59,
+          "text": "Tja,",
+          "start": 40.38,
+          "end": 40.84
+        },
+        {
+          "index": 60,
+          "text": "Frau",
+          "start": 40.84,
+          "end": 40.98
+        },
+        {
+          "index": 61,
+          "text": "Esebeck",
+          "start": 40.98,
+          "end": 41.7
+        },
+        {
+          "index": 62,
+          "text": "ist",
+          "start": 41.7,
+          "end": 41.84
+        },
+        {
+          "index": 63,
+          "text": "aber",
+          "start": 41.84,
+          "end": 42.1
+        },
+        {
+          "index": 64,
+          "text": "heute",
+          "start": 42.1,
+          "end": 42.42
+        },
+        {
+          "index": 65,
+          "text": "in",
+          "start": 42.42,
+          "end": 42.62
+        },
+        {
+          "index": 66,
+          "text": "Frankfurt.",
+          "start": 42.62,
+          "end": 43.54
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Und Sie haben den Schlüssel doch auch.",
+      "start": 43.62,
+      "end": 45.98,
+      "words": [
+        {
+          "index": 67,
+          "text": "Und",
+          "start": 43.62,
+          "end": 44.18
+        },
+        {
+          "index": 68,
+          "text": "Sie",
+          "start": 44.18,
+          "end": 44.34
+        },
+        {
+          "index": 69,
+          "text": "haben",
+          "start": 44.34,
+          "end": 44.6
+        },
+        {
+          "index": 70,
+          "text": "den",
+          "start": 44.6,
+          "end": 44.78
+        },
+        {
+          "index": 71,
+          "text": "Schlüssel",
+          "start": 44.78,
+          "end": 45.12
+        },
+        {
+          "index": 72,
+          "text": "doch",
+          "start": 45.12,
+          "end": 45.34
+        },
+        {
+          "index": 73,
+          "text": "auch.",
+          "start": 45.34,
+          "end": 45.98
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Ach ja, richtig.",
+      "start": 46.84,
+      "end": 48.96,
+      "words": [
+        {
+          "index": 74,
+          "text": "Ach",
+          "start": 46.84,
+          "end": 47.08
+        },
+        {
+          "index": 75,
+          "text": "ja,",
+          "start": 47.08,
+          "end": 47.64
+        },
+        {
+          "index": 76,
+          "text": "richtig.",
+          "start": 47.64,
+          "end": 48.96
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Ah, Moment bitte, Frau Feser.",
+      "start": 48.96,
+      "end": 52.46,
+      "words": [
+        {
+          "index": 77,
+          "text": "Ah,",
+          "start": 48.96,
+          "end": 50.44
+        },
+        {
+          "index": 78,
+          "text": "Moment",
+          "start": 50.44,
+          "end": 50.86
+        },
+        {
+          "index": 79,
+          "text": "bitte,",
+          "start": 50.86,
+          "end": 51.22
+        },
+        {
+          "index": 80,
+          "text": "Frau",
+          "start": 51.22,
+          "end": 51.32
+        },
+        {
+          "index": 81,
+          "text": "Feser.",
+          "start": 51.32,
+          "end": 52.46
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Brenner IT-Consulting, guten Tag, hier ist Christian Schmidt.",
+      "start": 52.46,
+      "end": 56.04,
+      "words": [
+        {
+          "index": 82,
+          "text": "Brenner",
+          "start": 52.46,
+          "end": 53.12
+        },
+        {
+          "index": 83,
+          "text": "IT-Consulting,",
+          "start": 53.12,
+          "end": 54.16
+        },
+        {
+          "index": 84,
+          "text": "guten",
+          "start": 54.16,
+          "end": 54.32
+        },
+        {
+          "index": 85,
+          "text": "Tag,",
+          "start": 54.32,
+          "end": 54.9
+        },
+        {
+          "index": 86,
+          "text": "hier",
+          "start": 54.9,
+          "end": 55.06
+        },
+        {
+          "index": 87,
+          "text": "ist",
+          "start": 55.06,
+          "end": 55.2
+        },
+        {
+          "index": 88,
+          "text": "Christian",
+          "start": 55.2,
+          "end": 55.58
+        },
+        {
+          "index": 89,
+          "text": "Schmidt.",
+          "start": 55.58,
+          "end": 56.04
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Was?",
+      "start": 56.36,
+      "end": 56.98,
+      "words": [
+        {
+          "index": 90,
+          "text": "Was?",
+          "start": 56.36,
+          "end": 56.98
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "IT-Consulting?",
+      "start": 56.98,
+      "end": 58.82,
+      "words": [
+        {
+          "index": 91,
+          "text": "IT-Consulting?",
+          "start": 56.98,
+          "end": 58.82
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Das ist doch dein Privathandy, oder?",
+      "start": 58.82,
+      "end": 61.24,
+      "words": [
+        {
+          "index": 92,
+          "text": "Das",
+          "start": 58.82,
+          "end": 59.56
+        },
+        {
+          "index": 93,
+          "text": "ist",
+          "start": 59.56,
+          "end": 59.7
+        },
+        {
+          "index": 94,
+          "text": "doch",
+          "start": 59.7,
+          "end": 59.84
+        },
+        {
+          "index": 95,
+          "text": "dein",
+          "start": 59.84,
+          "end": 60.02
+        },
+        {
+          "index": 96,
+          "text": "Privathandy,",
+          "start": 60.02,
+          "end": 60.9
+        },
+        {
+          "index": 97,
+          "text": "oder?",
+          "start": 60.9,
+          "end": 61.24
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Eva!",
+      "start": 62.06,
+      "end": 62.74,
+      "words": [
+        {
+          "index": 98,
+          "text": "Eva!",
+          "start": 62.06,
+          "end": 62.74
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Wo bist du, Schatz?",
+      "start": 62.98,
+      "end": 64.28,
+      "words": [
+        {
+          "index": 99,
+          "text": "Wo",
+          "start": 62.98,
+          "end": 63.14
+        },
+        {
+          "index": 100,
+          "text": "bist",
+          "start": 63.14,
+          "end": 63.42
+        },
+        {
+          "index": 101,
+          "text": "du,",
+          "start": 63.42,
+          "end": 63.7
+        },
+        {
+          "index": 102,
+          "text": "Schatz?",
+          "start": 63.7,
+          "end": 64.28
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Was machst du?",
+      "start": 64.28,
+      "end": 65.44,
+      "words": [
+        {
+          "index": 103,
+          "text": "Was",
+          "start": 64.28,
+          "end": 64.56
+        },
+        {
+          "index": 104,
+          "text": "machst",
+          "start": 64.56,
+          "end": 64.84
+        },
+        {
+          "index": 105,
+          "text": "du?",
+          "start": 64.84,
+          "end": 65.44
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Jetzt nicht, Eva.",
+      "start": 65.44,
+      "end": 66.98,
+      "words": [
+        {
+          "index": 106,
+          "text": "Jetzt",
+          "start": 65.44,
+          "end": 65.98
+        },
+        {
+          "index": 107,
+          "text": "nicht,",
+          "start": 65.98,
+          "end": 66.44
+        },
+        {
+          "index": 108,
+          "text": "Eva.",
+          "start": 66.44,
+          "end": 66.98
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Ich habe keine Zeit.",
+      "start": 66.98,
+      "end": 68.66,
+      "words": [
+        {
+          "index": 109,
+          "text": "Ich",
+          "start": 66.98,
+          "end": 67.52
+        },
+        {
+          "index": 110,
+          "text": "habe",
+          "start": 67.52,
+          "end": 67.7
+        },
+        {
+          "index": 111,
+          "text": "keine",
+          "start": 67.7,
+          "end": 68.0
+        },
+        {
+          "index": 112,
+          "text": "Zeit.",
+          "start": 68.0,
+          "end": 68.66
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Christian?",
+      "start": 69.04,
+      "end": 69.84,
+      "words": [
+        {
+          "index": 113,
+          "text": "Christian?",
+          "start": 69.04,
+          "end": 69.84
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Wo bist du denn?",
+      "start": 69.84,
+      "end": 71.92,
+      "words": [
+        {
+          "index": 114,
+          "text": "Wo",
+          "start": 69.84,
+          "end": 70.52
+        },
+        {
+          "index": 115,
+          "text": "bist",
+          "start": 70.52,
+          "end": 70.78
+        },
+        {
+          "index": 116,
+          "text": "du",
+          "start": 70.78,
+          "end": 70.94
+        },
+        {
+          "index": 117,
+          "text": "denn?",
+          "start": 70.94,
+          "end": 71.92
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Äh, tschüss, Eva.",
+      "start": 71.92,
+      "end": 73.82,
+      "words": [
+        {
+          "index": 118,
+          "text": "Äh,",
+          "start": 71.92,
+          "end": 72.76
+        },
+        {
+          "index": 119,
+          "text": "tschüss,",
+          "start": 72.76,
+          "end": 73.06
+        },
+        {
+          "index": 120,
+          "text": "Eva.",
+          "start": 73.06,
+          "end": 73.82
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Christian!",
+      "start": 73.82,
+      "end": 75.08,
+      "words": [
+        {
+          "index": 121,
+          "text": "Christian!",
+          "start": 73.82,
+          "end": 75.08
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Rechnungen?",
+      "start": 79.44,
+      "end": 80.5,
+      "words": [
+        {
+          "index": 122,
+          "text": "Rechnungen?",
+          "start": 79.44,
+          "end": 80.5
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Formulare?",
+      "start": 80.5,
+      "end": 80.598,
+      "words": [
+        {
+          "index": 123,
+          "text": "Formulare?",
+          "start": 80.5,
+          "end": 80.598
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Ach, Mann!",
+      "start": 80.598,
+      "end": 80.674,
+      "words": [
+        {
+          "index": 124,
+          "text": "Ach,",
+          "start": 80.598,
+          "end": 80.638
+        },
+        {
+          "index": 125,
+          "text": "Mann!",
+          "start": 80.631,
+          "end": 80.674
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "Brenner?",
+      "start": 80.674,
+      "end": 80.75,
+      "words": [
+        {
+          "index": 126,
+          "text": "Brenner?",
+          "start": 80.674,
+          "end": 80.75
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Hallo, Chef.",
+      "start": 80.75,
+      "end": 80.848,
+      "words": [
+        {
+          "index": 127,
+          "text": "Hallo,",
+          "start": 80.75,
+          "end": 80.805
+        },
+        {
+          "index": 128,
+          "text": "Chef.",
+          "start": 80.805,
+          "end": 80.848
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "Hier ist Christian Schmidt.",
+      "start": 80.848,
+      "end": 81.099,
+      "words": [
+        {
+          "index": 129,
+          "text": "Hier",
+          "start": 80.848,
+          "end": 80.892
+        },
+        {
+          "index": 130,
+          "text": "ist",
+          "start": 80.892,
+          "end": 80.932
+        },
+        {
+          "index": 131,
+          "text": "Christian",
+          "start": 80.925,
+          "end": 81.023
+        },
+        {
+          "index": 132,
+          "text": "Schmidt.",
+          "start": 81.023,
+          "end": 81.099
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "Ah, Schmidt.",
+      "start": 81.099,
+      "end": 81.197,
+      "words": [
+        {
+          "index": 133,
+          "text": "Ah,",
+          "start": 81.099,
+          "end": 81.139
+        },
+        {
+          "index": 134,
+          "text": "Schmidt.",
+          "start": 81.121,
+          "end": 81.197
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "Ich suche und suche hier.",
+      "start": 81.197,
+      "end": 81.415,
+      "words": [
+        {
+          "index": 135,
+          "text": "Ich",
+          "start": 81.197,
+          "end": 81.237
+        },
+        {
+          "index": 136,
+          "text": "suche",
+          "start": 81.229,
+          "end": 81.284
+        },
+        {
+          "index": 137,
+          "text": "und",
+          "start": 81.284,
+          "end": 81.324
+        },
+        {
+          "index": 138,
+          "text": "suche",
+          "start": 81.317,
+          "end": 81.371
+        },
+        {
+          "index": 139,
+          "text": "hier.",
+          "start": 81.371,
+          "end": 81.415
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "Sagen Sie mal, wo sind denn die Rechnungen und die Formulare?",
+      "start": 81.415,
+      "end": 107.66,
+      "words": [
+        {
+          "index": 140,
+          "text": "Sagen",
+          "start": 81.415,
+          "end": 81.469
+        },
+        {
+          "index": 141,
+          "text": "Sie",
+          "start": 81.469,
+          "end": 81.509
+        },
+        {
+          "index": 142,
+          "text": "mal,",
+          "start": 81.502,
+          "end": 81.542
+        },
+        {
+          "index": 143,
+          "text": "wo",
+          "start": 81.534,
+          "end": 81.574
+        },
+        {
+          "index": 144,
+          "text": "sind",
+          "start": 81.556,
+          "end": 81.6
+        },
+        {
+          "index": 145,
+          "text": "denn",
+          "start": 81.6,
+          "end": 81.643
+        },
+        {
+          "index": 146,
+          "text": "die",
+          "start": 81.643,
+          "end": 81.683
+        },
+        {
+          "index": 147,
+          "text": "Rechnungen",
+          "start": 81.676,
+          "end": 81.785
+        },
+        {
+          "index": 148,
+          "text": "und",
+          "start": 81.785,
+          "end": 81.825
+        },
+        {
+          "index": 149,
+          "text": "die",
+          "start": 81.817,
+          "end": 81.857
+        },
+        {
+          "index": 150,
+          "text": "Formulare?",
+          "start": 106.74,
+          "end": 107.66
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "Die Rechnungen?",
+      "start": 108.1,
+      "end": 109.2,
+      "words": [
+        {
+          "index": 151,
+          "text": "Die",
+          "start": 108.1,
+          "end": 108.28
+        },
+        {
+          "index": 152,
+          "text": "Rechnungen?",
+          "start": 108.28,
+          "end": 109.2
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "Tja, Moment, die sind, äh, ach was, vergessen Sie es, Herr Brenner, ich komme, ich komme, bis gleich, auf Wiederhören.",
+      "start": 109.2,
+      "end": 123.0,
+      "words": [
+        {
+          "index": 153,
+          "text": "Tja,",
+          "start": 109.2,
+          "end": 110.42
+        },
+        {
+          "index": 154,
+          "text": "Moment,",
+          "start": 110.42,
+          "end": 111.26
+        },
+        {
+          "index": 155,
+          "text": "die",
+          "start": 111.26,
+          "end": 111.86
+        },
+        {
+          "index": 156,
+          "text": "sind,",
+          "start": 111.86,
+          "end": 112.4
+        },
+        {
+          "index": 157,
+          "text": "äh,",
+          "start": 112.4,
+          "end": 113.86
+        },
+        {
+          "index": 158,
+          "text": "ach",
+          "start": 113.86,
+          "end": 115.2
+        },
+        {
+          "index": 159,
+          "text": "was,",
+          "start": 115.2,
+          "end": 115.8
+        },
+        {
+          "index": 160,
+          "text": "vergessen",
+          "start": 115.8,
+          "end": 116.4
+        },
+        {
+          "index": 161,
+          "text": "Sie",
+          "start": 116.4,
+          "end": 116.6
+        },
+        {
+          "index": 162,
+          "text": "es,",
+          "start": 116.6,
+          "end": 116.74
+        },
+        {
+          "index": 163,
+          "text": "Herr",
+          "start": 116.74,
+          "end": 116.82
+        },
+        {
+          "index": 164,
+          "text": "Brenner,",
+          "start": 116.82,
+          "end": 117.36
+        },
+        {
+          "index": 165,
+          "text": "ich",
+          "start": 117.36,
+          "end": 118.2
+        },
+        {
+          "index": 166,
+          "text": "komme,",
+          "start": 118.2,
+          "end": 119.04
+        },
+        {
+          "index": 167,
+          "text": "ich",
+          "start": 119.04,
+          "end": 120.1
+        },
+        {
+          "index": 168,
+          "text": "komme,",
+          "start": 120.1,
+          "end": 120.58
+        },
+        {
+          "index": 169,
+          "text": "bis",
+          "start": 120.58,
+          "end": 120.92
+        },
+        {
+          "index": 170,
+          "text": "gleich,",
+          "start": 120.92,
+          "end": 121.62
+        },
+        {
+          "index": 171,
+          "text": "auf",
+          "start": 121.62,
+          "end": 122.22
+        },
+        {
+          "index": 172,
+          "text": "Wiederhören.",
+          "start": 122.22,
+          "end": 123.0
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "Mann, sowas!",
+      "start": 124.96,
+      "end": 127.28,
+      "words": [
+        {
+          "index": 173,
+          "text": "Mann,",
+          "start": 124.96,
+          "end": 125.88
+        },
+        {
+          "index": 174,
+          "text": "sowas!",
+          "start": 125.88,
+          "end": 127.28
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "Das gibt's doch nicht!",
+      "start": 127.28,
+      "end": 130.14,
+      "words": [
+        {
+          "index": 175,
+          "text": "Das",
+          "start": 127.28,
+          "end": 128.8
+        },
+        {
+          "index": 176,
+          "text": "gibt's",
+          "start": 128.8,
+          "end": 129.38
+        },
+        {
+          "index": 177,
+          "text": "doch",
+          "start": 129.38,
+          "end": 129.58
+        },
+        {
+          "index": 178,
+          "text": "nicht!",
+          "start": 129.58,
+          "end": 130.14
+        }
+      ]
+    }
+  ]
+}

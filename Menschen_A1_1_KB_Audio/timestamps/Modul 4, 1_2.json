@@ -1,0 +1,1257 @@
+{
+  "id": "Modul 4, 1_2",
+  "audio_file": "Modul 4, 1_2.mp3",
+  "text_file": "Modul 4, 1_2.txt",
+  "duration": 159.09,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796134944.8382952,
+  "raw_text": "Die Woche ist mal wieder nicht so toll gewesen, von morgens bis abends nur Arbeit und Stress. Doch jetzt ist Freitag und wir wissen, heut Abend haben wir die Woche schon vergessen, die Woche schon vergessen, die Woche schon vergessen, die Woche schon vergessen. Wir steigen ein, wir fahren ab und dann feiern wir zusammen die ganze Nacht. Wir steigen ein, wir fahren ab, wir hören nicht mehr auf bis morgen früh um acht. Wir steigen ein, wir fahren ab und dann feiern wir zusammen die ganze Nacht. Wir steigen ein, wir fahren ab, wir hören wieder mit und DJ Party Max bringt seine Hits mit. Er nimmt uns alle mit, er lädt uns alle ein und alle sagen Danke Max und steigen wieder ein und steigen wieder ein und steigen wieder ein und steigen ein, wir fliegen ab und dann feiern wir zusammen die ganze Nacht. Wir steigen ein, wir fliegen ab, wir hören nicht mehr auf bis morgen früh um acht. Wir steigen ein, wir fliegen ab und dann feiern wir zusammen die ganze Nacht. Wir steigen ein, wir fliegen ab, wir hören nicht mehr auf bis morgen früh um acht.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Die Woche ist mal wieder nicht so toll gewesen, von morgens bis abends nur Arbeit und Stress.",
+      "start": 23.38,
+      "end": 30.76,
+      "words": [
+        {
+          "index": 0,
+          "text": "Die",
+          "start": 23.38,
+          "end": 23.64
+        },
+        {
+          "index": 1,
+          "text": "Woche",
+          "start": 23.64,
+          "end": 23.98
+        },
+        {
+          "index": 2,
+          "text": "ist",
+          "start": 23.98,
+          "end": 24.36
+        },
+        {
+          "index": 3,
+          "text": "mal",
+          "start": 24.36,
+          "end": 24.62
+        },
+        {
+          "index": 4,
+          "text": "wieder",
+          "start": 24.62,
+          "end": 25.08
+        },
+        {
+          "index": 5,
+          "text": "nicht",
+          "start": 25.08,
+          "end": 25.7
+        },
+        {
+          "index": 6,
+          "text": "so",
+          "start": 25.7,
+          "end": 26.0
+        },
+        {
+          "index": 7,
+          "text": "toll",
+          "start": 26.0,
+          "end": 26.32
+        },
+        {
+          "index": 8,
+          "text": "gewesen,",
+          "start": 26.32,
+          "end": 27.12
+        },
+        {
+          "index": 9,
+          "text": "von",
+          "start": 27.14,
+          "end": 27.44
+        },
+        {
+          "index": 10,
+          "text": "morgens",
+          "start": 27.44,
+          "end": 27.94
+        },
+        {
+          "index": 11,
+          "text": "bis",
+          "start": 27.94,
+          "end": 28.16
+        },
+        {
+          "index": 12,
+          "text": "abends",
+          "start": 28.16,
+          "end": 28.86
+        },
+        {
+          "index": 13,
+          "text": "nur",
+          "start": 28.86,
+          "end": 29.08
+        },
+        {
+          "index": 14,
+          "text": "Arbeit",
+          "start": 29.08,
+          "end": 29.74
+        },
+        {
+          "index": 15,
+          "text": "und",
+          "start": 29.74,
+          "end": 29.98
+        },
+        {
+          "index": 16,
+          "text": "Stress.",
+          "start": 29.98,
+          "end": 30.76
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Doch jetzt ist Freitag und wir wissen, heut Abend haben wir die Woche schon vergessen, die Woche schon vergessen, die Woche schon vergessen, die Woche schon vergessen.",
+      "start": 31.46,
+      "end": 44.18,
+      "words": [
+        {
+          "index": 17,
+          "text": "Doch",
+          "start": 31.46,
+          "end": 31.64
+        },
+        {
+          "index": 18,
+          "text": "jetzt",
+          "start": 31.64,
+          "end": 31.94
+        },
+        {
+          "index": 19,
+          "text": "ist",
+          "start": 31.94,
+          "end": 32.14
+        },
+        {
+          "index": 20,
+          "text": "Freitag",
+          "start": 32.14,
+          "end": 32.84
+        },
+        {
+          "index": 21,
+          "text": "und",
+          "start": 32.84,
+          "end": 33.72
+        },
+        {
+          "index": 22,
+          "text": "wir",
+          "start": 33.72,
+          "end": 33.98
+        },
+        {
+          "index": 23,
+          "text": "wissen,",
+          "start": 33.98,
+          "end": 34.7
+        },
+        {
+          "index": 24,
+          "text": "heut",
+          "start": 34.7,
+          "end": 34.96
+        },
+        {
+          "index": 25,
+          "text": "Abend",
+          "start": 34.96,
+          "end": 35.38
+        },
+        {
+          "index": 26,
+          "text": "haben",
+          "start": 35.38,
+          "end": 35.78
+        },
+        {
+          "index": 27,
+          "text": "wir",
+          "start": 35.78,
+          "end": 36.24
+        },
+        {
+          "index": 28,
+          "text": "die",
+          "start": 36.24,
+          "end": 36.78
+        },
+        {
+          "index": 29,
+          "text": "Woche",
+          "start": 36.78,
+          "end": 37.1
+        },
+        {
+          "index": 30,
+          "text": "schon",
+          "start": 37.1,
+          "end": 37.48
+        },
+        {
+          "index": 31,
+          "text": "vergessen,",
+          "start": 37.48,
+          "end": 38.32
+        },
+        {
+          "index": 32,
+          "text": "die",
+          "start": 38.32,
+          "end": 38.68
+        },
+        {
+          "index": 33,
+          "text": "Woche",
+          "start": 38.68,
+          "end": 39.0
+        },
+        {
+          "index": 34,
+          "text": "schon",
+          "start": 39.0,
+          "end": 39.38
+        },
+        {
+          "index": 35,
+          "text": "vergessen,",
+          "start": 39.38,
+          "end": 40.0
+        },
+        {
+          "index": 36,
+          "text": "die",
+          "start": 40.0,
+          "end": 40.54
+        },
+        {
+          "index": 37,
+          "text": "Woche",
+          "start": 40.54,
+          "end": 40.88
+        },
+        {
+          "index": 38,
+          "text": "schon",
+          "start": 40.88,
+          "end": 41.22
+        },
+        {
+          "index": 39,
+          "text": "vergessen,",
+          "start": 41.22,
+          "end": 41.82
+        },
+        {
+          "index": 40,
+          "text": "die",
+          "start": 42.08,
+          "end": 42.44
+        },
+        {
+          "index": 41,
+          "text": "Woche",
+          "start": 42.44,
+          "end": 42.76
+        },
+        {
+          "index": 42,
+          "text": "schon",
+          "start": 42.76,
+          "end": 43.12
+        },
+        {
+          "index": 43,
+          "text": "vergessen.",
+          "start": 43.12,
+          "end": 44.18
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Wir steigen ein, wir fahren ab und dann feiern wir zusammen die ganze Nacht.",
+      "start": 50.1,
+      "end": 56.96,
+      "words": [
+        {
+          "index": 44,
+          "text": "Wir",
+          "start": 50.1,
+          "end": 50.36
+        },
+        {
+          "index": 45,
+          "text": "steigen",
+          "start": 50.36,
+          "end": 50.86
+        },
+        {
+          "index": 46,
+          "text": "ein,",
+          "start": 50.86,
+          "end": 51.68
+        },
+        {
+          "index": 47,
+          "text": "wir",
+          "start": 51.68,
+          "end": 52.24
+        },
+        {
+          "index": 48,
+          "text": "fahren",
+          "start": 52.24,
+          "end": 52.64
+        },
+        {
+          "index": 49,
+          "text": "ab",
+          "start": 52.64,
+          "end": 53.1
+        },
+        {
+          "index": 50,
+          "text": "und",
+          "start": 53.1,
+          "end": 53.44
+        },
+        {
+          "index": 51,
+          "text": "dann",
+          "start": 53.44,
+          "end": 53.64
+        },
+        {
+          "index": 52,
+          "text": "feiern",
+          "start": 53.64,
+          "end": 54.16
+        },
+        {
+          "index": 53,
+          "text": "wir",
+          "start": 54.16,
+          "end": 54.36
+        },
+        {
+          "index": 54,
+          "text": "zusammen",
+          "start": 54.36,
+          "end": 54.98
+        },
+        {
+          "index": 55,
+          "text": "die",
+          "start": 54.98,
+          "end": 55.56
+        },
+        {
+          "index": 56,
+          "text": "ganze",
+          "start": 55.56,
+          "end": 56.1
+        },
+        {
+          "index": 57,
+          "text": "Nacht.",
+          "start": 56.1,
+          "end": 56.96
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Wir steigen ein, wir fahren ab, wir hören nicht mehr auf bis morgen früh um acht.",
+      "start": 57.64,
+      "end": 64.82,
+      "words": [
+        {
+          "index": 58,
+          "text": "Wir",
+          "start": 57.64,
+          "end": 57.86
+        },
+        {
+          "index": 59,
+          "text": "steigen",
+          "start": 57.86,
+          "end": 58.38
+        },
+        {
+          "index": 60,
+          "text": "ein,",
+          "start": 58.38,
+          "end": 59.1
+        },
+        {
+          "index": 61,
+          "text": "wir",
+          "start": 59.1,
+          "end": 59.74
+        },
+        {
+          "index": 62,
+          "text": "fahren",
+          "start": 59.74,
+          "end": 60.14
+        },
+        {
+          "index": 63,
+          "text": "ab,",
+          "start": 60.14,
+          "end": 60.84
+        },
+        {
+          "index": 64,
+          "text": "wir",
+          "start": 60.84,
+          "end": 61.18
+        },
+        {
+          "index": 65,
+          "text": "hören",
+          "start": 61.18,
+          "end": 61.64
+        },
+        {
+          "index": 66,
+          "text": "nicht",
+          "start": 61.64,
+          "end": 61.9
+        },
+        {
+          "index": 67,
+          "text": "mehr",
+          "start": 61.9,
+          "end": 62.12
+        },
+        {
+          "index": 68,
+          "text": "auf",
+          "start": 62.14,
+          "end": 62.72
+        },
+        {
+          "index": 69,
+          "text": "bis",
+          "start": 62.72,
+          "end": 62.84
+        },
+        {
+          "index": 70,
+          "text": "morgen",
+          "start": 62.84,
+          "end": 63.42
+        },
+        {
+          "index": 71,
+          "text": "früh",
+          "start": 63.42,
+          "end": 63.76
+        },
+        {
+          "index": 72,
+          "text": "um",
+          "start": 63.76,
+          "end": 64.1
+        },
+        {
+          "index": 73,
+          "text": "acht.",
+          "start": 64.1,
+          "end": 64.82
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Wir steigen ein, wir fahren ab und dann feiern wir zusammen die ganze Nacht.",
+      "start": 65.16,
+      "end": 71.96,
+      "words": [
+        {
+          "index": 74,
+          "text": "Wir",
+          "start": 65.16,
+          "end": 65.36
+        },
+        {
+          "index": 75,
+          "text": "steigen",
+          "start": 65.36,
+          "end": 65.86
+        },
+        {
+          "index": 76,
+          "text": "ein,",
+          "start": 65.86,
+          "end": 66.66
+        },
+        {
+          "index": 77,
+          "text": "wir",
+          "start": 66.66,
+          "end": 67.24
+        },
+        {
+          "index": 78,
+          "text": "fahren",
+          "start": 67.24,
+          "end": 67.62
+        },
+        {
+          "index": 79,
+          "text": "ab",
+          "start": 67.62,
+          "end": 68.2
+        },
+        {
+          "index": 80,
+          "text": "und",
+          "start": 68.2,
+          "end": 68.46
+        },
+        {
+          "index": 81,
+          "text": "dann",
+          "start": 68.46,
+          "end": 68.66
+        },
+        {
+          "index": 82,
+          "text": "feiern",
+          "start": 68.66,
+          "end": 69.14
+        },
+        {
+          "index": 83,
+          "text": "wir",
+          "start": 69.14,
+          "end": 69.34
+        },
+        {
+          "index": 84,
+          "text": "zusammen",
+          "start": 69.34,
+          "end": 69.98
+        },
+        {
+          "index": 85,
+          "text": "die",
+          "start": 69.98,
+          "end": 70.56
+        },
+        {
+          "index": 86,
+          "text": "ganze",
+          "start": 70.56,
+          "end": 71.1
+        },
+        {
+          "index": 87,
+          "text": "Nacht.",
+          "start": 71.1,
+          "end": 71.96
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Wir steigen ein, wir fahren ab, wir hören wieder mit und DJ Party Max bringt seine Hits mit.",
+      "start": 72.62,
+      "end": 105.96,
+      "words": [
+        {
+          "index": 88,
+          "text": "Wir",
+          "start": 72.62,
+          "end": 72.88
+        },
+        {
+          "index": 89,
+          "text": "steigen",
+          "start": 72.88,
+          "end": 73.34
+        },
+        {
+          "index": 90,
+          "text": "ein,",
+          "start": 73.34,
+          "end": 74.16
+        },
+        {
+          "index": 91,
+          "text": "wir",
+          "start": 74.16,
+          "end": 74.74
+        },
+        {
+          "index": 92,
+          "text": "fahren",
+          "start": 74.74,
+          "end": 75.14
+        },
+        {
+          "index": 93,
+          "text": "ab,",
+          "start": 75.14,
+          "end": 75.84
+        },
+        {
+          "index": 94,
+          "text": "wir",
+          "start": 75.84,
+          "end": 76.2
+        },
+        {
+          "index": 95,
+          "text": "hören",
+          "start": 76.2,
+          "end": 76.64
+        },
+        {
+          "index": 96,
+          "text": "wieder",
+          "start": 76.64,
+          "end": 76.9
+        },
+        {
+          "index": 97,
+          "text": "mit",
+          "start": 101.4,
+          "end": 101.86
+        },
+        {
+          "index": 98,
+          "text": "und",
+          "start": 102.14,
+          "end": 102.46
+        },
+        {
+          "index": 99,
+          "text": "DJ",
+          "start": 102.46,
+          "end": 102.78
+        },
+        {
+          "index": 100,
+          "text": "Party",
+          "start": 102.78,
+          "end": 103.28
+        },
+        {
+          "index": 101,
+          "text": "Max",
+          "start": 103.28,
+          "end": 103.76
+        },
+        {
+          "index": 102,
+          "text": "bringt",
+          "start": 103.76,
+          "end": 104.78
+        },
+        {
+          "index": 103,
+          "text": "seine",
+          "start": 104.78,
+          "end": 105.18
+        },
+        {
+          "index": 104,
+          "text": "Hits",
+          "start": 105.18,
+          "end": 105.68
+        },
+        {
+          "index": 105,
+          "text": "mit.",
+          "start": 105.68,
+          "end": 105.96
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Er nimmt uns alle mit, er lädt uns alle ein und alle sagen Danke Max und steigen wieder ein und steigen wieder ein und steigen wieder ein und steigen ein,",
+      "start": 106.02,
+      "end": 126.56,
+      "words": [
+        {
+          "index": 106,
+          "text": "Er",
+          "start": 106.02,
+          "end": 106.18
+        },
+        {
+          "index": 107,
+          "text": "nimmt",
+          "start": 106.18,
+          "end": 106.44
+        },
+        {
+          "index": 108,
+          "text": "uns",
+          "start": 106.44,
+          "end": 106.7
+        },
+        {
+          "index": 109,
+          "text": "alle",
+          "start": 106.7,
+          "end": 107.04
+        },
+        {
+          "index": 110,
+          "text": "mit,",
+          "start": 107.04,
+          "end": 107.66
+        },
+        {
+          "index": 111,
+          "text": "er",
+          "start": 107.66,
+          "end": 108.12
+        },
+        {
+          "index": 112,
+          "text": "lädt",
+          "start": 108.12,
+          "end": 108.36
+        },
+        {
+          "index": 113,
+          "text": "uns",
+          "start": 108.36,
+          "end": 108.6
+        },
+        {
+          "index": 114,
+          "text": "alle",
+          "start": 108.6,
+          "end": 108.94
+        },
+        {
+          "index": 115,
+          "text": "ein",
+          "start": 108.94,
+          "end": 109.46
+        },
+        {
+          "index": 116,
+          "text": "und",
+          "start": 109.46,
+          "end": 109.94
+        },
+        {
+          "index": 117,
+          "text": "alle",
+          "start": 109.94,
+          "end": 110.32
+        },
+        {
+          "index": 118,
+          "text": "sagen",
+          "start": 110.32,
+          "end": 110.8
+        },
+        {
+          "index": 119,
+          "text": "Danke",
+          "start": 110.8,
+          "end": 111.18
+        },
+        {
+          "index": 120,
+          "text": "Max",
+          "start": 111.18,
+          "end": 111.6
+        },
+        {
+          "index": 121,
+          "text": "und",
+          "start": 111.6,
+          "end": 111.76
+        },
+        {
+          "index": 122,
+          "text": "steigen",
+          "start": 111.76,
+          "end": 112.24
+        },
+        {
+          "index": 123,
+          "text": "wieder",
+          "start": 112.24,
+          "end": 112.68
+        },
+        {
+          "index": 124,
+          "text": "ein",
+          "start": 112.68,
+          "end": 113.3
+        },
+        {
+          "index": 125,
+          "text": "und",
+          "start": 113.5,
+          "end": 113.66
+        },
+        {
+          "index": 126,
+          "text": "steigen",
+          "start": 113.66,
+          "end": 114.18
+        },
+        {
+          "index": 127,
+          "text": "wieder",
+          "start": 114.18,
+          "end": 114.54
+        },
+        {
+          "index": 128,
+          "text": "ein",
+          "start": 114.54,
+          "end": 115.18
+        },
+        {
+          "index": 129,
+          "text": "und",
+          "start": 115.18,
+          "end": 115.54
+        },
+        {
+          "index": 130,
+          "text": "steigen",
+          "start": 115.54,
+          "end": 116.04
+        },
+        {
+          "index": 131,
+          "text": "wieder",
+          "start": 116.04,
+          "end": 116.38
+        },
+        {
+          "index": 132,
+          "text": "ein",
+          "start": 116.38,
+          "end": 117.04
+        },
+        {
+          "index": 133,
+          "text": "und",
+          "start": 117.04,
+          "end": 117.42
+        },
+        {
+          "index": 134,
+          "text": "steigen",
+          "start": 125.34,
+          "end": 125.84
+        },
+        {
+          "index": 135,
+          "text": "ein,",
+          "start": 125.84,
+          "end": 126.56
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "wir fliegen ab und dann feiern wir zusammen die ganze Nacht.",
+      "start": 126.56,
+      "end": 131.68,
+      "words": [
+        {
+          "index": 136,
+          "text": "wir",
+          "start": 126.56,
+          "end": 127.24
+        },
+        {
+          "index": 137,
+          "text": "fliegen",
+          "start": 127.24,
+          "end": 127.72
+        },
+        {
+          "index": 138,
+          "text": "ab",
+          "start": 127.72,
+          "end": 128.22
+        },
+        {
+          "index": 139,
+          "text": "und",
+          "start": 128.22,
+          "end": 128.46
+        },
+        {
+          "index": 140,
+          "text": "dann",
+          "start": 128.46,
+          "end": 128.66
+        },
+        {
+          "index": 141,
+          "text": "feiern",
+          "start": 128.66,
+          "end": 129.14
+        },
+        {
+          "index": 142,
+          "text": "wir",
+          "start": 129.14,
+          "end": 129.36
+        },
+        {
+          "index": 143,
+          "text": "zusammen",
+          "start": 129.36,
+          "end": 129.98
+        },
+        {
+          "index": 144,
+          "text": "die",
+          "start": 129.98,
+          "end": 130.54
+        },
+        {
+          "index": 145,
+          "text": "ganze",
+          "start": 130.54,
+          "end": 131.1
+        },
+        {
+          "index": 146,
+          "text": "Nacht.",
+          "start": 131.1,
+          "end": 131.68
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Wir steigen ein, wir fliegen ab, wir hören nicht mehr auf bis morgen früh um acht.",
+      "start": 131.68,
+      "end": 139.88,
+      "words": [
+        {
+          "index": 147,
+          "text": "Wir",
+          "start": 131.68,
+          "end": 132.86
+        },
+        {
+          "index": 148,
+          "text": "steigen",
+          "start": 132.86,
+          "end": 133.36
+        },
+        {
+          "index": 149,
+          "text": "ein,",
+          "start": 133.36,
+          "end": 134.34
+        },
+        {
+          "index": 150,
+          "text": "wir",
+          "start": 134.34,
+          "end": 134.74
+        },
+        {
+          "index": 151,
+          "text": "fliegen",
+          "start": 134.74,
+          "end": 135.22
+        },
+        {
+          "index": 152,
+          "text": "ab,",
+          "start": 135.22,
+          "end": 135.84
+        },
+        {
+          "index": 153,
+          "text": "wir",
+          "start": 135.84,
+          "end": 136.18
+        },
+        {
+          "index": 154,
+          "text": "hören",
+          "start": 136.18,
+          "end": 136.62
+        },
+        {
+          "index": 155,
+          "text": "nicht",
+          "start": 136.62,
+          "end": 136.9
+        },
+        {
+          "index": 156,
+          "text": "mehr",
+          "start": 136.9,
+          "end": 137.12
+        },
+        {
+          "index": 157,
+          "text": "auf",
+          "start": 137.12,
+          "end": 137.56
+        },
+        {
+          "index": 158,
+          "text": "bis",
+          "start": 137.56,
+          "end": 137.82
+        },
+        {
+          "index": 159,
+          "text": "morgen",
+          "start": 137.82,
+          "end": 138.4
+        },
+        {
+          "index": 160,
+          "text": "früh",
+          "start": 138.4,
+          "end": 138.78
+        },
+        {
+          "index": 161,
+          "text": "um",
+          "start": 138.78,
+          "end": 139.1
+        },
+        {
+          "index": 162,
+          "text": "acht.",
+          "start": 139.1,
+          "end": 139.88
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Wir steigen ein, wir fliegen ab und dann feiern wir zusammen die ganze Nacht.",
+      "start": 140.14,
+      "end": 146.9,
+      "words": [
+        {
+          "index": 163,
+          "text": "Wir",
+          "start": 140.14,
+          "end": 140.36
+        },
+        {
+          "index": 164,
+          "text": "steigen",
+          "start": 140.36,
+          "end": 140.86
+        },
+        {
+          "index": 165,
+          "text": "ein,",
+          "start": 140.86,
+          "end": 141.66
+        },
+        {
+          "index": 166,
+          "text": "wir",
+          "start": 141.66,
+          "end": 142.24
+        },
+        {
+          "index": 167,
+          "text": "fliegen",
+          "start": 142.24,
+          "end": 142.68
+        },
+        {
+          "index": 168,
+          "text": "ab",
+          "start": 142.68,
+          "end": 143.24
+        },
+        {
+          "index": 169,
+          "text": "und",
+          "start": 143.24,
+          "end": 143.44
+        },
+        {
+          "index": 170,
+          "text": "dann",
+          "start": 143.44,
+          "end": 143.66
+        },
+        {
+          "index": 171,
+          "text": "feiern",
+          "start": 143.66,
+          "end": 144.16
+        },
+        {
+          "index": 172,
+          "text": "wir",
+          "start": 144.16,
+          "end": 144.36
+        },
+        {
+          "index": 173,
+          "text": "zusammen",
+          "start": 144.36,
+          "end": 144.98
+        },
+        {
+          "index": 174,
+          "text": "die",
+          "start": 144.98,
+          "end": 145.58
+        },
+        {
+          "index": 175,
+          "text": "ganze",
+          "start": 145.58,
+          "end": 146.12
+        },
+        {
+          "index": 176,
+          "text": "Nacht.",
+          "start": 146.12,
+          "end": 146.9
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Wir steigen ein, wir fliegen ab, wir hören nicht mehr auf bis morgen früh um acht.",
+      "start": 147.58,
+      "end": 154.9,
+      "words": [
+        {
+          "index": 177,
+          "text": "Wir",
+          "start": 147.58,
+          "end": 147.86
+        },
+        {
+          "index": 178,
+          "text": "steigen",
+          "start": 147.86,
+          "end": 148.36
+        },
+        {
+          "index": 179,
+          "text": "ein,",
+          "start": 148.36,
+          "end": 149.16
+        },
+        {
+          "index": 180,
+          "text": "wir",
+          "start": 149.16,
+          "end": 149.74
+        },
+        {
+          "index": 181,
+          "text": "fliegen",
+          "start": 149.74,
+          "end": 150.18
+        },
+        {
+          "index": 182,
+          "text": "ab,",
+          "start": 150.18,
+          "end": 150.92
+        },
+        {
+          "index": 183,
+          "text": "wir",
+          "start": 150.92,
+          "end": 151.2
+        },
+        {
+          "index": 184,
+          "text": "hören",
+          "start": 151.2,
+          "end": 151.64
+        },
+        {
+          "index": 185,
+          "text": "nicht",
+          "start": 151.64,
+          "end": 151.9
+        },
+        {
+          "index": 186,
+          "text": "mehr",
+          "start": 151.9,
+          "end": 152.12
+        },
+        {
+          "index": 187,
+          "text": "auf",
+          "start": 152.12,
+          "end": 152.62
+        },
+        {
+          "index": 188,
+          "text": "bis",
+          "start": 152.62,
+          "end": 152.84
+        },
+        {
+          "index": 189,
+          "text": "morgen",
+          "start": 152.84,
+          "end": 153.4
+        },
+        {
+          "index": 190,
+          "text": "früh",
+          "start": 153.4,
+          "end": 153.78
+        },
+        {
+          "index": 191,
+          "text": "um",
+          "start": 153.78,
+          "end": 154.1
+        },
+        {
+          "index": 192,
+          "text": "acht.",
+          "start": 154.1,
+          "end": 154.9
+        }
+      ]
+    }
+  ]
+}
