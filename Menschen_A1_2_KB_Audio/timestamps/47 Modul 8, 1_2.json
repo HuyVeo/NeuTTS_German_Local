@@ -1,0 +1,1049 @@
+{
+  "id": "47 Modul 8, 1_2",
+  "audio_file": "47 Modul 8, 1_2.mp3",
+  "text_file": "47 Modul 8, 1_2.txt",
+  "duration": 139.08,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740652.4270983,
+  "raw_text": "Modul 8 Ausklang. Besser oder mehr? Sie hat den teuersten Schmuck, sie wohnt im Luxushaus, sie hat mehr Glück als ich, sie hat sogar nen Chauffeur, ich will so sein wie sie, denn sie hat mehr, mehr, mehr. Solche Sätze machen mich traurig, immer wenn ich so etwas hör, dann denk ich, hast du denn wirklich keine Fantasie, ist besser für dich immer nur mehr Er hat mehr Glück als ich Sein Haus gefällt mir sehr Er hat den tollsten Job Ich möcht so leben wie er Er hat mehr Glück als ich, ich will so sein wie er. Er hat mehr Geld als ich, er ist ein Millionär. Solche Sätze finde ich traurig, immer wenn ich so etwas hör, dann denk ich, hast du denn wirklich keine Fantasie, ist besser wirklich immer nur mehr. Solche Sätze finde ich traurig, immer wenn ich so etwas hör, dann denk ich, hast du denn wirklich keine Fantasie, ist besser wirklich immer nur mehr.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Modul 8 Ausklang.",
+      "start": 0.0,
+      "end": 3.04,
+      "words": [
+        {
+          "index": 0,
+          "text": "Modul",
+          "start": 0.0,
+          "end": 1.04
+        },
+        {
+          "index": 1,
+          "text": "8",
+          "start": 1.04,
+          "end": 1.52
+        },
+        {
+          "index": 2,
+          "text": "Ausklang.",
+          "start": 1.52,
+          "end": 3.04
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Besser oder mehr?",
+      "start": 3.04,
+      "end": 5.58,
+      "words": [
+        {
+          "index": 3,
+          "text": "Besser",
+          "start": 3.04,
+          "end": 4.3
+        },
+        {
+          "index": 4,
+          "text": "oder",
+          "start": 4.3,
+          "end": 4.94
+        },
+        {
+          "index": 5,
+          "text": "mehr?",
+          "start": 4.94,
+          "end": 5.58
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Sie hat den teuersten Schmuck, sie wohnt im Luxushaus, sie hat mehr Glück als ich, sie hat sogar nen Chauffeur, ich will so sein wie sie,",
+      "start": 20.0,
+      "end": 43.26,
+      "words": [
+        {
+          "index": 6,
+          "text": "Sie",
+          "start": 20.0,
+          "end": 22.18
+        },
+        {
+          "index": 7,
+          "text": "hat",
+          "start": 22.18,
+          "end": 22.5
+        },
+        {
+          "index": 8,
+          "text": "den",
+          "start": 22.5,
+          "end": 22.76
+        },
+        {
+          "index": 9,
+          "text": "teuersten",
+          "start": 22.76,
+          "end": 23.74
+        },
+        {
+          "index": 10,
+          "text": "Schmuck,",
+          "start": 23.74,
+          "end": 24.56
+        },
+        {
+          "index": 11,
+          "text": "sie",
+          "start": 24.56,
+          "end": 26.5
+        },
+        {
+          "index": 12,
+          "text": "wohnt",
+          "start": 26.5,
+          "end": 26.94
+        },
+        {
+          "index": 13,
+          "text": "im",
+          "start": 26.94,
+          "end": 27.18
+        },
+        {
+          "index": 14,
+          "text": "Luxushaus,",
+          "start": 27.18,
+          "end": 28.72
+        },
+        {
+          "index": 15,
+          "text": "sie",
+          "start": 28.72,
+          "end": 30.9
+        },
+        {
+          "index": 16,
+          "text": "hat",
+          "start": 30.9,
+          "end": 31.22
+        },
+        {
+          "index": 17,
+          "text": "mehr",
+          "start": 31.22,
+          "end": 31.44
+        },
+        {
+          "index": 18,
+          "text": "Glück",
+          "start": 31.44,
+          "end": 31.82
+        },
+        {
+          "index": 19,
+          "text": "als",
+          "start": 31.82,
+          "end": 32.26
+        },
+        {
+          "index": 20,
+          "text": "ich,",
+          "start": 32.26,
+          "end": 33.16
+        },
+        {
+          "index": 21,
+          "text": "sie",
+          "start": 33.16,
+          "end": 35.24
+        },
+        {
+          "index": 22,
+          "text": "hat",
+          "start": 35.24,
+          "end": 35.54
+        },
+        {
+          "index": 23,
+          "text": "sogar",
+          "start": 35.54,
+          "end": 36.1
+        },
+        {
+          "index": 24,
+          "text": "nen",
+          "start": 36.1,
+          "end": 36.46
+        },
+        {
+          "index": 25,
+          "text": "Chauffeur,",
+          "start": 36.46,
+          "end": 37.54
+        },
+        {
+          "index": 26,
+          "text": "ich",
+          "start": 37.54,
+          "end": 39.64
+        },
+        {
+          "index": 27,
+          "text": "will",
+          "start": 39.64,
+          "end": 39.92
+        },
+        {
+          "index": 28,
+          "text": "so",
+          "start": 39.92,
+          "end": 40.14
+        },
+        {
+          "index": 29,
+          "text": "sein",
+          "start": 40.14,
+          "end": 40.66
+        },
+        {
+          "index": 30,
+          "text": "wie",
+          "start": 40.66,
+          "end": 40.92
+        },
+        {
+          "index": 31,
+          "text": "sie,",
+          "start": 40.92,
+          "end": 43.26
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "denn sie hat mehr, mehr, mehr.",
+      "start": 43.26,
+      "end": 46.18,
+      "words": [
+        {
+          "index": 32,
+          "text": "denn",
+          "start": 43.26,
+          "end": 43.98
+        },
+        {
+          "index": 33,
+          "text": "sie",
+          "start": 43.98,
+          "end": 44.26
+        },
+        {
+          "index": 34,
+          "text": "hat",
+          "start": 44.28,
+          "end": 44.58
+        },
+        {
+          "index": 35,
+          "text": "mehr,",
+          "start": 44.58,
+          "end": 45.12
+        },
+        {
+          "index": 36,
+          "text": "mehr,",
+          "start": 45.12,
+          "end": 45.58
+        },
+        {
+          "index": 37,
+          "text": "mehr.",
+          "start": 45.58,
+          "end": 46.18
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Solche Sätze machen mich traurig, immer wenn ich so etwas hör, dann denk ich, hast du denn wirklich keine Fantasie, ist besser für dich immer nur mehr Er hat mehr Glück als ich Sein Haus gefällt mir sehr Er hat den tollsten Job Ich möcht so leben wie er Er hat mehr Glück als ich,",
+      "start": 47.82,
+      "end": 85.66,
+      "words": [
+        {
+          "index": 38,
+          "text": "Solche",
+          "start": 47.82,
+          "end": 48.34
+        },
+        {
+          "index": 39,
+          "text": "Sätze",
+          "start": 48.34,
+          "end": 48.88
+        },
+        {
+          "index": 40,
+          "text": "machen",
+          "start": 48.88,
+          "end": 49.36
+        },
+        {
+          "index": 41,
+          "text": "mich",
+          "start": 49.36,
+          "end": 49.78
+        },
+        {
+          "index": 42,
+          "text": "traurig,",
+          "start": 49.78,
+          "end": 51.16
+        },
+        {
+          "index": 43,
+          "text": "immer",
+          "start": 51.16,
+          "end": 52.78
+        },
+        {
+          "index": 44,
+          "text": "wenn",
+          "start": 52.78,
+          "end": 53.02
+        },
+        {
+          "index": 45,
+          "text": "ich",
+          "start": 53.02,
+          "end": 53.3
+        },
+        {
+          "index": 46,
+          "text": "so",
+          "start": 53.3,
+          "end": 53.64
+        },
+        {
+          "index": 47,
+          "text": "etwas",
+          "start": 53.64,
+          "end": 54.04
+        },
+        {
+          "index": 48,
+          "text": "hör,",
+          "start": 54.04,
+          "end": 54.98
+        },
+        {
+          "index": 49,
+          "text": "dann",
+          "start": 54.98,
+          "end": 55.5
+        },
+        {
+          "index": 50,
+          "text": "denk",
+          "start": 55.5,
+          "end": 56.06
+        },
+        {
+          "index": 51,
+          "text": "ich,",
+          "start": 56.06,
+          "end": 56.7
+        },
+        {
+          "index": 52,
+          "text": "hast",
+          "start": 56.7,
+          "end": 57.14
+        },
+        {
+          "index": 53,
+          "text": "du",
+          "start": 57.14,
+          "end": 57.4
+        },
+        {
+          "index": 54,
+          "text": "denn",
+          "start": 57.4,
+          "end": 57.66
+        },
+        {
+          "index": 55,
+          "text": "wirklich",
+          "start": 57.66,
+          "end": 58.08
+        },
+        {
+          "index": 56,
+          "text": "keine",
+          "start": 58.08,
+          "end": 58.62
+        },
+        {
+          "index": 57,
+          "text": "Fantasie,",
+          "start": 58.62,
+          "end": 60.44
+        },
+        {
+          "index": 58,
+          "text": "ist",
+          "start": 60.44,
+          "end": 60.94
+        },
+        {
+          "index": 59,
+          "text": "besser",
+          "start": 60.94,
+          "end": 61.42
+        },
+        {
+          "index": 60,
+          "text": "für",
+          "start": 61.42,
+          "end": 61.74
+        },
+        {
+          "index": 61,
+          "text": "dich",
+          "start": 61.74,
+          "end": 62.08
+        },
+        {
+          "index": 62,
+          "text": "immer",
+          "start": 62.08,
+          "end": 62.52
+        },
+        {
+          "index": 63,
+          "text": "nur",
+          "start": 62.52,
+          "end": 62.84
+        },
+        {
+          "index": 64,
+          "text": "mehr",
+          "start": 62.84,
+          "end": 63.38
+        },
+        {
+          "index": 65,
+          "text": "Er",
+          "start": 64.78,
+          "end": 65.9
+        },
+        {
+          "index": 66,
+          "text": "hat",
+          "start": 65.9,
+          "end": 66.2
+        },
+        {
+          "index": 67,
+          "text": "mehr",
+          "start": 66.2,
+          "end": 66.42
+        },
+        {
+          "index": 68,
+          "text": "Glück",
+          "start": 66.42,
+          "end": 66.8
+        },
+        {
+          "index": 69,
+          "text": "als",
+          "start": 66.8,
+          "end": 67.24
+        },
+        {
+          "index": 70,
+          "text": "ich",
+          "start": 67.24,
+          "end": 67.88
+        },
+        {
+          "index": 71,
+          "text": "Sein",
+          "start": 69.2,
+          "end": 70.28
+        },
+        {
+          "index": 72,
+          "text": "Haus",
+          "start": 70.28,
+          "end": 70.54
+        },
+        {
+          "index": 73,
+          "text": "gefällt",
+          "start": 70.54,
+          "end": 71.16
+        },
+        {
+          "index": 74,
+          "text": "mir",
+          "start": 71.16,
+          "end": 71.48
+        },
+        {
+          "index": 75,
+          "text": "sehr",
+          "start": 71.48,
+          "end": 72.04
+        },
+        {
+          "index": 76,
+          "text": "Er",
+          "start": 72.76,
+          "end": 74.58
+        },
+        {
+          "index": 77,
+          "text": "hat",
+          "start": 74.58,
+          "end": 74.94
+        },
+        {
+          "index": 78,
+          "text": "den",
+          "start": 74.94,
+          "end": 75.14
+        },
+        {
+          "index": 79,
+          "text": "tollsten",
+          "start": 75.14,
+          "end": 75.8
+        },
+        {
+          "index": 80,
+          "text": "Job",
+          "start": 75.8,
+          "end": 76.3
+        },
+        {
+          "index": 81,
+          "text": "Ich",
+          "start": 77.0,
+          "end": 78.96
+        },
+        {
+          "index": 82,
+          "text": "möcht",
+          "start": 78.96,
+          "end": 79.28
+        },
+        {
+          "index": 83,
+          "text": "so",
+          "start": 79.28,
+          "end": 79.52
+        },
+        {
+          "index": 84,
+          "text": "leben",
+          "start": 79.52,
+          "end": 79.92
+        },
+        {
+          "index": 85,
+          "text": "wie",
+          "start": 79.92,
+          "end": 80.3
+        },
+        {
+          "index": 86,
+          "text": "er",
+          "start": 80.3,
+          "end": 80.82
+        },
+        {
+          "index": 87,
+          "text": "Er",
+          "start": 81.72,
+          "end": 83.32
+        },
+        {
+          "index": 88,
+          "text": "hat",
+          "start": 83.32,
+          "end": 83.64
+        },
+        {
+          "index": 89,
+          "text": "mehr",
+          "start": 83.64,
+          "end": 83.84
+        },
+        {
+          "index": 90,
+          "text": "Glück",
+          "start": 83.84,
+          "end": 84.22
+        },
+        {
+          "index": 91,
+          "text": "als",
+          "start": 84.22,
+          "end": 84.66
+        },
+        {
+          "index": 92,
+          "text": "ich,",
+          "start": 84.66,
+          "end": 85.66
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "ich will so sein wie er.",
+      "start": 85.66,
+      "end": 90.48,
+      "words": [
+        {
+          "index": 93,
+          "text": "ich",
+          "start": 85.66,
+          "end": 87.68
+        },
+        {
+          "index": 94,
+          "text": "will",
+          "start": 87.68,
+          "end": 87.94
+        },
+        {
+          "index": 95,
+          "text": "so",
+          "start": 87.94,
+          "end": 88.18
+        },
+        {
+          "index": 96,
+          "text": "sein",
+          "start": 88.18,
+          "end": 88.62
+        },
+        {
+          "index": 97,
+          "text": "wie",
+          "start": 88.62,
+          "end": 88.92
+        },
+        {
+          "index": 98,
+          "text": "er.",
+          "start": 88.92,
+          "end": 90.48
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Er hat mehr Geld als ich, er ist ein Millionär.",
+      "start": 90.48,
+      "end": 99.0,
+      "words": [
+        {
+          "index": 99,
+          "text": "Er",
+          "start": 90.48,
+          "end": 92.06
+        },
+        {
+          "index": 100,
+          "text": "hat",
+          "start": 92.06,
+          "end": 92.36
+        },
+        {
+          "index": 101,
+          "text": "mehr",
+          "start": 92.36,
+          "end": 92.56
+        },
+        {
+          "index": 102,
+          "text": "Geld",
+          "start": 92.56,
+          "end": 93.0
+        },
+        {
+          "index": 103,
+          "text": "als",
+          "start": 93.0,
+          "end": 93.4
+        },
+        {
+          "index": 104,
+          "text": "ich,",
+          "start": 93.4,
+          "end": 95.64
+        },
+        {
+          "index": 105,
+          "text": "er",
+          "start": 95.64,
+          "end": 96.42
+        },
+        {
+          "index": 106,
+          "text": "ist",
+          "start": 96.42,
+          "end": 96.76
+        },
+        {
+          "index": 107,
+          "text": "ein",
+          "start": 96.76,
+          "end": 97.06
+        },
+        {
+          "index": 108,
+          "text": "Millionär.",
+          "start": 97.06,
+          "end": 99.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Solche Sätze finde ich traurig, immer wenn ich so etwas hör, dann denk ich, hast du denn wirklich keine Fantasie, ist besser wirklich immer nur mehr.",
+      "start": 99.0,
+      "end": 116.18,
+      "words": [
+        {
+          "index": 109,
+          "text": "Solche",
+          "start": 99.0,
+          "end": 100.7
+        },
+        {
+          "index": 110,
+          "text": "Sätze",
+          "start": 100.7,
+          "end": 101.22
+        },
+        {
+          "index": 111,
+          "text": "finde",
+          "start": 101.22,
+          "end": 101.7
+        },
+        {
+          "index": 112,
+          "text": "ich",
+          "start": 101.7,
+          "end": 102.14
+        },
+        {
+          "index": 113,
+          "text": "traurig,",
+          "start": 102.14,
+          "end": 103.32
+        },
+        {
+          "index": 114,
+          "text": "immer",
+          "start": 103.32,
+          "end": 105.16
+        },
+        {
+          "index": 115,
+          "text": "wenn",
+          "start": 105.16,
+          "end": 105.44
+        },
+        {
+          "index": 116,
+          "text": "ich",
+          "start": 105.44,
+          "end": 105.7
+        },
+        {
+          "index": 117,
+          "text": "so",
+          "start": 105.7,
+          "end": 106.02
+        },
+        {
+          "index": 118,
+          "text": "etwas",
+          "start": 106.02,
+          "end": 106.52
+        },
+        {
+          "index": 119,
+          "text": "hör,",
+          "start": 106.52,
+          "end": 107.32
+        },
+        {
+          "index": 120,
+          "text": "dann",
+          "start": 107.32,
+          "end": 107.84
+        },
+        {
+          "index": 121,
+          "text": "denk",
+          "start": 107.84,
+          "end": 108.4
+        },
+        {
+          "index": 122,
+          "text": "ich,",
+          "start": 108.4,
+          "end": 109.14
+        },
+        {
+          "index": 123,
+          "text": "hast",
+          "start": 109.14,
+          "end": 109.5
+        },
+        {
+          "index": 124,
+          "text": "du",
+          "start": 109.5,
+          "end": 109.78
+        },
+        {
+          "index": 125,
+          "text": "denn",
+          "start": 109.78,
+          "end": 110.04
+        },
+        {
+          "index": 126,
+          "text": "wirklich",
+          "start": 110.04,
+          "end": 110.48
+        },
+        {
+          "index": 127,
+          "text": "keine",
+          "start": 110.48,
+          "end": 111.02
+        },
+        {
+          "index": 128,
+          "text": "Fantasie,",
+          "start": 111.02,
+          "end": 112.78
+        },
+        {
+          "index": 129,
+          "text": "ist",
+          "start": 112.78,
+          "end": 113.3
+        },
+        {
+          "index": 130,
+          "text": "besser",
+          "start": 113.3,
+          "end": 113.8
+        },
+        {
+          "index": 131,
+          "text": "wirklich",
+          "start": 113.8,
+          "end": 114.26
+        },
+        {
+          "index": 132,
+          "text": "immer",
+          "start": 114.26,
+          "end": 114.84
+        },
+        {
+          "index": 133,
+          "text": "nur",
+          "start": 114.84,
+          "end": 115.18
+        },
+        {
+          "index": 134,
+          "text": "mehr.",
+          "start": 115.18,
+          "end": 116.18
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Solche Sätze finde ich traurig, immer wenn ich so etwas hör, dann denk ich, hast du denn wirklich keine Fantasie, ist besser wirklich immer nur mehr.",
+      "start": 116.18,
+      "end": 133.92,
+      "words": [
+        {
+          "index": 135,
+          "text": "Solche",
+          "start": 116.18,
+          "end": 118.18
+        },
+        {
+          "index": 136,
+          "text": "Sätze",
+          "start": 118.18,
+          "end": 118.68
+        },
+        {
+          "index": 137,
+          "text": "finde",
+          "start": 118.68,
+          "end": 119.14
+        },
+        {
+          "index": 138,
+          "text": "ich",
+          "start": 119.14,
+          "end": 119.58
+        },
+        {
+          "index": 139,
+          "text": "traurig,",
+          "start": 119.58,
+          "end": 121.0
+        },
+        {
+          "index": 140,
+          "text": "immer",
+          "start": 121.0,
+          "end": 122.58
+        },
+        {
+          "index": 141,
+          "text": "wenn",
+          "start": 122.58,
+          "end": 122.84
+        },
+        {
+          "index": 142,
+          "text": "ich",
+          "start": 122.84,
+          "end": 123.14
+        },
+        {
+          "index": 143,
+          "text": "so",
+          "start": 123.14,
+          "end": 123.44
+        },
+        {
+          "index": 144,
+          "text": "etwas",
+          "start": 123.44,
+          "end": 123.92
+        },
+        {
+          "index": 145,
+          "text": "hör,",
+          "start": 123.92,
+          "end": 124.74
+        },
+        {
+          "index": 146,
+          "text": "dann",
+          "start": 124.74,
+          "end": 125.32
+        },
+        {
+          "index": 147,
+          "text": "denk",
+          "start": 125.32,
+          "end": 125.9
+        },
+        {
+          "index": 148,
+          "text": "ich,",
+          "start": 125.9,
+          "end": 126.58
+        },
+        {
+          "index": 149,
+          "text": "hast",
+          "start": 126.58,
+          "end": 126.94
+        },
+        {
+          "index": 150,
+          "text": "du",
+          "start": 126.94,
+          "end": 127.22
+        },
+        {
+          "index": 151,
+          "text": "denn",
+          "start": 127.22,
+          "end": 127.5
+        },
+        {
+          "index": 152,
+          "text": "wirklich",
+          "start": 127.5,
+          "end": 127.94
+        },
+        {
+          "index": 153,
+          "text": "keine",
+          "start": 127.94,
+          "end": 128.5
+        },
+        {
+          "index": 154,
+          "text": "Fantasie,",
+          "start": 128.5,
+          "end": 130.24
+        },
+        {
+          "index": 155,
+          "text": "ist",
+          "start": 130.24,
+          "end": 130.74
+        },
+        {
+          "index": 156,
+          "text": "besser",
+          "start": 130.74,
+          "end": 131.26
+        },
+        {
+          "index": 157,
+          "text": "wirklich",
+          "start": 131.26,
+          "end": 131.68
+        },
+        {
+          "index": 158,
+          "text": "immer",
+          "start": 131.68,
+          "end": 132.32
+        },
+        {
+          "index": 159,
+          "text": "nur",
+          "start": 132.32,
+          "end": 132.64
+        },
+        {
+          "index": 160,
+          "text": "mehr.",
+          "start": 132.64,
+          "end": 133.92
+        }
+      ]
+    }
+  ]
+}

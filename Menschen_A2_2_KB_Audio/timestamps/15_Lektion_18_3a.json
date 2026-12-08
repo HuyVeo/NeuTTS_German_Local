@@ -1,0 +1,653 @@
+{
+  "id": "15_Lektion_18_3a",
+  "audio_file": "15_Lektion_18_3a.mp3",
+  "text_file": "15_Lektion_18_3a.txt",
+  "duration": 76.28,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742192.1022615,
+  "raw_text": "Aufgabe 3a A das ein Witz sein? Äh, nein. Haben Sie denn keine Lust auf Eis und Schnee? Im Gegenteil, ich ärgere mich darüber. Ja, aber Wintersport, Skifahren, Schlittschuhlaufen. Nein, danke. Ich interessiere mich nicht für Wintersport. Die meisten Menschen freuen sich aber doch auf einen heissen Tee, auf Glühwein, auf gemütliche Abende zu Hause? Ich nicht. Okay, okay. Und worauf freuen Sie sich? Auf Sonne, auf Wärme, aufs Baden, aufs Windsurfen, auf kurze Hosen, auf Sandalen, auf den Sommer. Ja, darauf freue ich mich. Dankeschön. Bitteschön.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 3a A das ein Witz sein?",
+      "start": 0.0,
+      "end": 21.3,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.02
+        },
+        {
+          "index": 1,
+          "text": "3a",
+          "start": 1.02,
+          "end": 2.14
+        },
+        {
+          "index": 2,
+          "text": "A",
+          "start": 3.3,
+          "end": 3.52
+        },
+        {
+          "index": 3,
+          "text": "das",
+          "start": 20.0,
+          "end": 20.12
+        },
+        {
+          "index": 4,
+          "text": "ein",
+          "start": 20.12,
+          "end": 20.3
+        },
+        {
+          "index": 5,
+          "text": "Witz",
+          "start": 20.3,
+          "end": 20.62
+        },
+        {
+          "index": 6,
+          "text": "sein?",
+          "start": 20.62,
+          "end": 21.3
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Äh, nein.",
+      "start": 21.3,
+      "end": 22.74,
+      "words": [
+        {
+          "index": 7,
+          "text": "Äh,",
+          "start": 21.3,
+          "end": 22.06
+        },
+        {
+          "index": 8,
+          "text": "nein.",
+          "start": 22.06,
+          "end": 22.74
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Haben Sie denn keine Lust auf Eis und Schnee?",
+      "start": 22.74,
+      "end": 25.7,
+      "words": [
+        {
+          "index": 9,
+          "text": "Haben",
+          "start": 22.74,
+          "end": 23.46
+        },
+        {
+          "index": 10,
+          "text": "Sie",
+          "start": 23.46,
+          "end": 23.58
+        },
+        {
+          "index": 11,
+          "text": "denn",
+          "start": 23.58,
+          "end": 23.74
+        },
+        {
+          "index": 12,
+          "text": "keine",
+          "start": 23.74,
+          "end": 24.02
+        },
+        {
+          "index": 13,
+          "text": "Lust",
+          "start": 24.02,
+          "end": 24.32
+        },
+        {
+          "index": 14,
+          "text": "auf",
+          "start": 24.32,
+          "end": 24.54
+        },
+        {
+          "index": 15,
+          "text": "Eis",
+          "start": 24.54,
+          "end": 24.92
+        },
+        {
+          "index": 16,
+          "text": "und",
+          "start": 24.92,
+          "end": 25.16
+        },
+        {
+          "index": 17,
+          "text": "Schnee?",
+          "start": 25.16,
+          "end": 25.7
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Im Gegenteil, ich ärgere mich darüber.",
+      "start": 25.7,
+      "end": 28.72,
+      "words": [
+        {
+          "index": 18,
+          "text": "Im",
+          "start": 25.7,
+          "end": 26.06
+        },
+        {
+          "index": 19,
+          "text": "Gegenteil,",
+          "start": 26.06,
+          "end": 26.9
+        },
+        {
+          "index": 20,
+          "text": "ich",
+          "start": 26.9,
+          "end": 27.34
+        },
+        {
+          "index": 21,
+          "text": "ärgere",
+          "start": 27.34,
+          "end": 27.78
+        },
+        {
+          "index": 22,
+          "text": "mich",
+          "start": 27.78,
+          "end": 28.06
+        },
+        {
+          "index": 23,
+          "text": "darüber.",
+          "start": 28.06,
+          "end": 28.72
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ja, aber Wintersport, Skifahren, Schlittschuhlaufen.",
+      "start": 28.72,
+      "end": 32.74,
+      "words": [
+        {
+          "index": 24,
+          "text": "Ja,",
+          "start": 28.72,
+          "end": 29.12
+        },
+        {
+          "index": 25,
+          "text": "aber",
+          "start": 29.12,
+          "end": 29.26
+        },
+        {
+          "index": 26,
+          "text": "Wintersport,",
+          "start": 29.26,
+          "end": 30.82
+        },
+        {
+          "index": 27,
+          "text": "Skifahren,",
+          "start": 30.82,
+          "end": 31.72
+        },
+        {
+          "index": 28,
+          "text": "Schlittschuhlaufen.",
+          "start": 31.72,
+          "end": 32.74
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Nein, danke.",
+      "start": 32.74,
+      "end": 33.8,
+      "words": [
+        {
+          "index": 29,
+          "text": "Nein,",
+          "start": 32.74,
+          "end": 33.28
+        },
+        {
+          "index": 30,
+          "text": "danke.",
+          "start": 33.28,
+          "end": 33.8
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ich interessiere mich nicht für Wintersport.",
+      "start": 33.8,
+      "end": 37.26,
+      "words": [
+        {
+          "index": 31,
+          "text": "Ich",
+          "start": 33.8,
+          "end": 34.52
+        },
+        {
+          "index": 32,
+          "text": "interessiere",
+          "start": 34.52,
+          "end": 35.34
+        },
+        {
+          "index": 33,
+          "text": "mich",
+          "start": 35.34,
+          "end": 35.56
+        },
+        {
+          "index": 34,
+          "text": "nicht",
+          "start": 35.56,
+          "end": 35.9
+        },
+        {
+          "index": 35,
+          "text": "für",
+          "start": 35.9,
+          "end": 36.32
+        },
+        {
+          "index": 36,
+          "text": "Wintersport.",
+          "start": 36.32,
+          "end": 37.26
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Die meisten Menschen freuen sich aber doch auf einen heissen Tee, auf Glühwein, auf gemütliche Abende zu Hause?",
+      "start": 37.26,
+      "end": 44.28,
+      "words": [
+        {
+          "index": 37,
+          "text": "Die",
+          "start": 37.26,
+          "end": 37.6
+        },
+        {
+          "index": 38,
+          "text": "meisten",
+          "start": 37.6,
+          "end": 38.06
+        },
+        {
+          "index": 39,
+          "text": "Menschen",
+          "start": 38.06,
+          "end": 38.4
+        },
+        {
+          "index": 40,
+          "text": "freuen",
+          "start": 38.4,
+          "end": 38.88
+        },
+        {
+          "index": 41,
+          "text": "sich",
+          "start": 38.88,
+          "end": 39.06
+        },
+        {
+          "index": 42,
+          "text": "aber",
+          "start": 39.06,
+          "end": 39.3
+        },
+        {
+          "index": 43,
+          "text": "doch",
+          "start": 39.3,
+          "end": 39.44
+        },
+        {
+          "index": 44,
+          "text": "auf",
+          "start": 39.44,
+          "end": 39.64
+        },
+        {
+          "index": 45,
+          "text": "einen",
+          "start": 39.64,
+          "end": 39.82
+        },
+        {
+          "index": 46,
+          "text": "heissen",
+          "start": 39.82,
+          "end": 40.22
+        },
+        {
+          "index": 47,
+          "text": "Tee,",
+          "start": 40.22,
+          "end": 40.86
+        },
+        {
+          "index": 48,
+          "text": "auf",
+          "start": 40.86,
+          "end": 41.14
+        },
+        {
+          "index": 49,
+          "text": "Glühwein,",
+          "start": 41.14,
+          "end": 41.94
+        },
+        {
+          "index": 50,
+          "text": "auf",
+          "start": 41.96,
+          "end": 42.42
+        },
+        {
+          "index": 51,
+          "text": "gemütliche",
+          "start": 42.42,
+          "end": 43.1
+        },
+        {
+          "index": 52,
+          "text": "Abende",
+          "start": 43.1,
+          "end": 43.52
+        },
+        {
+          "index": 53,
+          "text": "zu",
+          "start": 43.52,
+          "end": 43.74
+        },
+        {
+          "index": 54,
+          "text": "Hause?",
+          "start": 43.74,
+          "end": 44.28
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ich nicht.",
+      "start": 44.82,
+      "end": 45.86,
+      "words": [
+        {
+          "index": 55,
+          "text": "Ich",
+          "start": 44.82,
+          "end": 45.14
+        },
+        {
+          "index": 56,
+          "text": "nicht.",
+          "start": 45.14,
+          "end": 45.86
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Okay, okay.",
+      "start": 46.24,
+      "end": 47.44,
+      "words": [
+        {
+          "index": 57,
+          "text": "Okay,",
+          "start": 46.24,
+          "end": 46.84
+        },
+        {
+          "index": 58,
+          "text": "okay.",
+          "start": 46.84,
+          "end": 47.44
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Und worauf freuen Sie sich?",
+      "start": 47.44,
+      "end": 49.96,
+      "words": [
+        {
+          "index": 59,
+          "text": "Und",
+          "start": 47.44,
+          "end": 48.3
+        },
+        {
+          "index": 60,
+          "text": "worauf",
+          "start": 48.3,
+          "end": 48.8
+        },
+        {
+          "index": 61,
+          "text": "freuen",
+          "start": 48.8,
+          "end": 49.2
+        },
+        {
+          "index": 62,
+          "text": "Sie",
+          "start": 49.2,
+          "end": 49.46
+        },
+        {
+          "index": 63,
+          "text": "sich?",
+          "start": 49.46,
+          "end": 49.96
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Auf Sonne, auf Wärme, aufs Baden, aufs Windsurfen, auf kurze Hosen, auf Sandalen, auf den Sommer.",
+      "start": 50.34,
+      "end": 61.84,
+      "words": [
+        {
+          "index": 64,
+          "text": "Auf",
+          "start": 50.34,
+          "end": 50.54
+        },
+        {
+          "index": 65,
+          "text": "Sonne,",
+          "start": 50.54,
+          "end": 51.46
+        },
+        {
+          "index": 66,
+          "text": "auf",
+          "start": 51.46,
+          "end": 52.02
+        },
+        {
+          "index": 67,
+          "text": "Wärme,",
+          "start": 52.02,
+          "end": 53.22
+        },
+        {
+          "index": 68,
+          "text": "aufs",
+          "start": 53.22,
+          "end": 53.58
+        },
+        {
+          "index": 69,
+          "text": "Baden,",
+          "start": 53.58,
+          "end": 54.66
+        },
+        {
+          "index": 70,
+          "text": "aufs",
+          "start": 54.66,
+          "end": 54.92
+        },
+        {
+          "index": 71,
+          "text": "Windsurfen,",
+          "start": 54.92,
+          "end": 56.18
+        },
+        {
+          "index": 72,
+          "text": "auf",
+          "start": 56.18,
+          "end": 57.06
+        },
+        {
+          "index": 73,
+          "text": "kurze",
+          "start": 57.06,
+          "end": 57.48
+        },
+        {
+          "index": 74,
+          "text": "Hosen,",
+          "start": 57.48,
+          "end": 58.44
+        },
+        {
+          "index": 75,
+          "text": "auf",
+          "start": 58.44,
+          "end": 58.92
+        },
+        {
+          "index": 76,
+          "text": "Sandalen,",
+          "start": 58.92,
+          "end": 60.12
+        },
+        {
+          "index": 77,
+          "text": "auf",
+          "start": 60.12,
+          "end": 60.62
+        },
+        {
+          "index": 78,
+          "text": "den",
+          "start": 60.62,
+          "end": 60.88
+        },
+        {
+          "index": 79,
+          "text": "Sommer.",
+          "start": 60.88,
+          "end": 61.84
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Ja, darauf freue ich mich.",
+      "start": 61.84,
+      "end": 64.6,
+      "words": [
+        {
+          "index": 80,
+          "text": "Ja,",
+          "start": 61.84,
+          "end": 62.92
+        },
+        {
+          "index": 81,
+          "text": "darauf",
+          "start": 62.92,
+          "end": 63.52
+        },
+        {
+          "index": 82,
+          "text": "freue",
+          "start": 63.52,
+          "end": 63.92
+        },
+        {
+          "index": 83,
+          "text": "ich",
+          "start": 63.92,
+          "end": 64.14
+        },
+        {
+          "index": 84,
+          "text": "mich.",
+          "start": 64.14,
+          "end": 64.6
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Dankeschön.",
+      "start": 65.16,
+      "end": 66.02,
+      "words": [
+        {
+          "index": 85,
+          "text": "Dankeschön.",
+          "start": 65.16,
+          "end": 66.02
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Bitteschön.",
+      "start": 66.62,
+      "end": 67.38,
+      "words": [
+        {
+          "index": 86,
+          "text": "Bitteschön.",
+          "start": 66.62,
+          "end": 67.38
+        }
+      ]
+    }
+  ]
+}

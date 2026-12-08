@@ -1,0 +1,975 @@
+{
+  "id": "17-Lektion6-5_1",
+  "audio_file": "17-Lektion6-5_1.mp3",
+  "text_file": "17-Lektion6-5_1.txt",
+  "duration": 116.87,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741421.93039,
+  "raw_text": "Aufgabe fünf, eins. Hallo Anja, hier ist Tim. Welcher Tim? Na, Tim Rastmann. Genau. Na, wie geht's denn so? Ja, mir auch. Du, ich hab mal eine Frage. Möchtest du vielleicht mitkommen in die Schweiz? Ja, zum Open Air, mal wieder richtig abfeiern. Was hältst du davon? Hast du Lust? Eintrittskarte? Brauchst du keine? Ich hab hier nämlich gleich zwei. Sylvie? Nee, nee, Sylvie kommt nicht mit. Sylvie und ich, ähm, weisst du, da läuft nichts mehr. Hm, schon seit ein paar Wochen. Also was ist, hast du an dem Wochenende Zeit? Das ist vom achten bis zum zehnten Juli. Oh ja, das ist eine gute Idee. Du schläfst hier, dann können wir am Morgen ganz früh losfahren. Okay, das machen wir. Ja, super. Bis dann.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe fünf, eins.",
+      "start": 0.0,
+      "end": 3.34,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.24
+        },
+        {
+          "index": 1,
+          "text": "fünf,",
+          "start": 1.24,
+          "end": 2.18
+        },
+        {
+          "index": 2,
+          "text": "eins.",
+          "start": 2.18,
+          "end": 3.34
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Hallo Anja, hier ist Tim.",
+      "start": 23.12,
+      "end": 27.58,
+      "words": [
+        {
+          "index": 3,
+          "text": "Hallo",
+          "start": 23.12,
+          "end": 23.46
+        },
+        {
+          "index": 4,
+          "text": "Anja,",
+          "start": 23.46,
+          "end": 24.36
+        },
+        {
+          "index": 5,
+          "text": "hier",
+          "start": 24.36,
+          "end": 24.98
+        },
+        {
+          "index": 6,
+          "text": "ist",
+          "start": 24.98,
+          "end": 25.12
+        },
+        {
+          "index": 7,
+          "text": "Tim.",
+          "start": 25.12,
+          "end": 27.58
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Welcher Tim?",
+      "start": 28.92,
+      "end": 30.32,
+      "words": [
+        {
+          "index": 8,
+          "text": "Welcher",
+          "start": 28.92,
+          "end": 29.4
+        },
+        {
+          "index": 9,
+          "text": "Tim?",
+          "start": 29.4,
+          "end": 30.32
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Na, Tim Rastmann.",
+      "start": 30.32,
+      "end": 31.96,
+      "words": [
+        {
+          "index": 10,
+          "text": "Na,",
+          "start": 30.32,
+          "end": 31.0
+        },
+        {
+          "index": 11,
+          "text": "Tim",
+          "start": 31.0,
+          "end": 31.14
+        },
+        {
+          "index": 12,
+          "text": "Rastmann.",
+          "start": 31.14,
+          "end": 31.96
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Genau.",
+      "start": 35.52,
+      "end": 36.5,
+      "words": [
+        {
+          "index": 13,
+          "text": "Genau.",
+          "start": 35.52,
+          "end": 36.5
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Na, wie geht's denn so?",
+      "start": 36.5,
+      "end": 38.14,
+      "words": [
+        {
+          "index": 14,
+          "text": "Na,",
+          "start": 36.5,
+          "end": 37.08
+        },
+        {
+          "index": 15,
+          "text": "wie",
+          "start": 37.08,
+          "end": 37.22
+        },
+        {
+          "index": 16,
+          "text": "geht's",
+          "start": 37.22,
+          "end": 37.48
+        },
+        {
+          "index": 17,
+          "text": "denn",
+          "start": 37.48,
+          "end": 37.64
+        },
+        {
+          "index": 18,
+          "text": "so?",
+          "start": 37.64,
+          "end": 38.14
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ja, mir auch.",
+      "start": 40.58,
+      "end": 41.6,
+      "words": [
+        {
+          "index": 19,
+          "text": "Ja,",
+          "start": 40.58,
+          "end": 40.92
+        },
+        {
+          "index": 20,
+          "text": "mir",
+          "start": 40.92,
+          "end": 41.08
+        },
+        {
+          "index": 21,
+          "text": "auch.",
+          "start": 41.08,
+          "end": 41.6
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Du, ich hab mal eine Frage.",
+      "start": 41.6,
+      "end": 43.7,
+      "words": [
+        {
+          "index": 22,
+          "text": "Du,",
+          "start": 41.6,
+          "end": 42.52
+        },
+        {
+          "index": 23,
+          "text": "ich",
+          "start": 42.52,
+          "end": 42.64
+        },
+        {
+          "index": 24,
+          "text": "hab",
+          "start": 42.64,
+          "end": 42.76
+        },
+        {
+          "index": 25,
+          "text": "mal",
+          "start": 42.76,
+          "end": 42.9
+        },
+        {
+          "index": 26,
+          "text": "eine",
+          "start": 42.9,
+          "end": 43.02
+        },
+        {
+          "index": 27,
+          "text": "Frage.",
+          "start": 43.02,
+          "end": 43.7
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Möchtest du vielleicht mitkommen in die Schweiz?",
+      "start": 43.7,
+      "end": 46.24,
+      "words": [
+        {
+          "index": 28,
+          "text": "Möchtest",
+          "start": 43.7,
+          "end": 44.46
+        },
+        {
+          "index": 29,
+          "text": "du",
+          "start": 44.46,
+          "end": 44.56
+        },
+        {
+          "index": 30,
+          "text": "vielleicht",
+          "start": 44.56,
+          "end": 44.9
+        },
+        {
+          "index": 31,
+          "text": "mitkommen",
+          "start": 44.9,
+          "end": 45.32
+        },
+        {
+          "index": 32,
+          "text": "in",
+          "start": 45.32,
+          "end": 45.48
+        },
+        {
+          "index": 33,
+          "text": "die",
+          "start": 45.48,
+          "end": 45.58
+        },
+        {
+          "index": 34,
+          "text": "Schweiz?",
+          "start": 45.58,
+          "end": 46.24
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ja, zum Open Air, mal wieder richtig abfeiern.",
+      "start": 49.16,
+      "end": 52.62,
+      "words": [
+        {
+          "index": 35,
+          "text": "Ja,",
+          "start": 49.16,
+          "end": 49.52
+        },
+        {
+          "index": 36,
+          "text": "zum",
+          "start": 49.52,
+          "end": 49.76
+        },
+        {
+          "index": 37,
+          "text": "Open",
+          "start": 49.76,
+          "end": 50.06
+        },
+        {
+          "index": 38,
+          "text": "Air,",
+          "start": 50.06,
+          "end": 50.52
+        },
+        {
+          "index": 39,
+          "text": "mal",
+          "start": 50.52,
+          "end": 50.8
+        },
+        {
+          "index": 40,
+          "text": "wieder",
+          "start": 50.8,
+          "end": 51.06
+        },
+        {
+          "index": 41,
+          "text": "richtig",
+          "start": 51.06,
+          "end": 51.42
+        },
+        {
+          "index": 42,
+          "text": "abfeiern.",
+          "start": 51.42,
+          "end": 52.62
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Was hältst du davon?",
+      "start": 52.62,
+      "end": 54.28,
+      "words": [
+        {
+          "index": 43,
+          "text": "Was",
+          "start": 52.62,
+          "end": 53.12
+        },
+        {
+          "index": 44,
+          "text": "hältst",
+          "start": 53.12,
+          "end": 53.46
+        },
+        {
+          "index": 45,
+          "text": "du",
+          "start": 53.46,
+          "end": 53.52
+        },
+        {
+          "index": 46,
+          "text": "davon?",
+          "start": 53.52,
+          "end": 54.28
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Hast du Lust?",
+      "start": 54.28,
+      "end": 55.46,
+      "words": [
+        {
+          "index": 47,
+          "text": "Hast",
+          "start": 54.28,
+          "end": 54.62
+        },
+        {
+          "index": 48,
+          "text": "du",
+          "start": 54.62,
+          "end": 54.76
+        },
+        {
+          "index": 49,
+          "text": "Lust?",
+          "start": 54.76,
+          "end": 55.46
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Eintrittskarte?",
+      "start": 59.68,
+      "end": 60.8,
+      "words": [
+        {
+          "index": 50,
+          "text": "Eintrittskarte?",
+          "start": 59.68,
+          "end": 60.8
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Brauchst du keine?",
+      "start": 60.8,
+      "end": 62.36,
+      "words": [
+        {
+          "index": 51,
+          "text": "Brauchst",
+          "start": 60.8,
+          "end": 61.64
+        },
+        {
+          "index": 52,
+          "text": "du",
+          "start": 61.64,
+          "end": 61.74
+        },
+        {
+          "index": 53,
+          "text": "keine?",
+          "start": 61.74,
+          "end": 62.36
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Ich hab hier nämlich gleich zwei.",
+      "start": 62.36,
+      "end": 64.4,
+      "words": [
+        {
+          "index": 54,
+          "text": "Ich",
+          "start": 62.36,
+          "end": 62.86
+        },
+        {
+          "index": 55,
+          "text": "hab",
+          "start": 62.86,
+          "end": 63.02
+        },
+        {
+          "index": 56,
+          "text": "hier",
+          "start": 63.02,
+          "end": 63.18
+        },
+        {
+          "index": 57,
+          "text": "nämlich",
+          "start": 63.18,
+          "end": 63.46
+        },
+        {
+          "index": 58,
+          "text": "gleich",
+          "start": 63.46,
+          "end": 63.78
+        },
+        {
+          "index": 59,
+          "text": "zwei.",
+          "start": 63.78,
+          "end": 64.4
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Sylvie?",
+      "start": 68.06,
+      "end": 68.96,
+      "words": [
+        {
+          "index": 60,
+          "text": "Sylvie?",
+          "start": 68.06,
+          "end": 68.96
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Nee, nee, Sylvie kommt nicht mit.",
+      "start": 68.96,
+      "end": 72.12,
+      "words": [
+        {
+          "index": 61,
+          "text": "Nee,",
+          "start": 68.96,
+          "end": 69.9
+        },
+        {
+          "index": 62,
+          "text": "nee,",
+          "start": 69.9,
+          "end": 70.48
+        },
+        {
+          "index": 63,
+          "text": "Sylvie",
+          "start": 70.48,
+          "end": 70.86
+        },
+        {
+          "index": 64,
+          "text": "kommt",
+          "start": 70.86,
+          "end": 71.16
+        },
+        {
+          "index": 65,
+          "text": "nicht",
+          "start": 71.16,
+          "end": 71.36
+        },
+        {
+          "index": 66,
+          "text": "mit.",
+          "start": 71.36,
+          "end": 72.12
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Sylvie und ich, ähm, weisst du, da läuft nichts mehr.",
+      "start": 72.12,
+      "end": 77.64,
+      "words": [
+        {
+          "index": 67,
+          "text": "Sylvie",
+          "start": 72.12,
+          "end": 73.08
+        },
+        {
+          "index": 68,
+          "text": "und",
+          "start": 73.08,
+          "end": 73.32
+        },
+        {
+          "index": 69,
+          "text": "ich,",
+          "start": 73.32,
+          "end": 73.78
+        },
+        {
+          "index": 70,
+          "text": "ähm,",
+          "start": 73.78,
+          "end": 74.78
+        },
+        {
+          "index": 71,
+          "text": "weisst",
+          "start": 74.78,
+          "end": 75.32
+        },
+        {
+          "index": 72,
+          "text": "du,",
+          "start": 75.32,
+          "end": 75.78
+        },
+        {
+          "index": 73,
+          "text": "da",
+          "start": 75.78,
+          "end": 76.04
+        },
+        {
+          "index": 74,
+          "text": "läuft",
+          "start": 76.04,
+          "end": 76.32
+        },
+        {
+          "index": 75,
+          "text": "nichts",
+          "start": 76.32,
+          "end": 76.6
+        },
+        {
+          "index": 76,
+          "text": "mehr.",
+          "start": 76.6,
+          "end": 77.64
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Hm, schon seit ein paar Wochen.",
+      "start": 80.16,
+      "end": 83.02,
+      "words": [
+        {
+          "index": 77,
+          "text": "Hm,",
+          "start": 80.16,
+          "end": 80.98
+        },
+        {
+          "index": 78,
+          "text": "schon",
+          "start": 80.98,
+          "end": 81.42
+        },
+        {
+          "index": 79,
+          "text": "seit",
+          "start": 81.42,
+          "end": 81.62
+        },
+        {
+          "index": 80,
+          "text": "ein",
+          "start": 81.62,
+          "end": 81.8
+        },
+        {
+          "index": 81,
+          "text": "paar",
+          "start": 81.8,
+          "end": 81.96
+        },
+        {
+          "index": 82,
+          "text": "Wochen.",
+          "start": 81.96,
+          "end": 83.02
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Also was ist, hast du an dem Wochenende Zeit?",
+      "start": 83.02,
+      "end": 87.0,
+      "words": [
+        {
+          "index": 83,
+          "text": "Also",
+          "start": 83.02,
+          "end": 83.78
+        },
+        {
+          "index": 84,
+          "text": "was",
+          "start": 83.78,
+          "end": 84.02
+        },
+        {
+          "index": 85,
+          "text": "ist,",
+          "start": 84.02,
+          "end": 84.56
+        },
+        {
+          "index": 86,
+          "text": "hast",
+          "start": 84.56,
+          "end": 85.22
+        },
+        {
+          "index": 87,
+          "text": "du",
+          "start": 85.22,
+          "end": 85.34
+        },
+        {
+          "index": 88,
+          "text": "an",
+          "start": 85.34,
+          "end": 85.44
+        },
+        {
+          "index": 89,
+          "text": "dem",
+          "start": 85.44,
+          "end": 85.54
+        },
+        {
+          "index": 90,
+          "text": "Wochenende",
+          "start": 85.54,
+          "end": 86.02
+        },
+        {
+          "index": 91,
+          "text": "Zeit?",
+          "start": 86.02,
+          "end": 87.0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Das ist vom achten bis zum zehnten Juli.",
+      "start": 89.42,
+      "end": 91.9,
+      "words": [
+        {
+          "index": 92,
+          "text": "Das",
+          "start": 89.42,
+          "end": 89.68
+        },
+        {
+          "index": 93,
+          "text": "ist",
+          "start": 89.68,
+          "end": 89.82
+        },
+        {
+          "index": 94,
+          "text": "vom",
+          "start": 89.82,
+          "end": 90.02
+        },
+        {
+          "index": 95,
+          "text": "achten",
+          "start": 90.02,
+          "end": 90.42
+        },
+        {
+          "index": 96,
+          "text": "bis",
+          "start": 90.42,
+          "end": 90.6
+        },
+        {
+          "index": 97,
+          "text": "zum",
+          "start": 90.6,
+          "end": 90.84
+        },
+        {
+          "index": 98,
+          "text": "zehnten",
+          "start": 90.84,
+          "end": 91.2
+        },
+        {
+          "index": 99,
+          "text": "Juli.",
+          "start": 91.2,
+          "end": 91.9
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Oh ja, das ist eine gute Idee.",
+      "start": 95.7,
+      "end": 100.78,
+      "words": [
+        {
+          "index": 100,
+          "text": "Oh",
+          "start": 95.7,
+          "end": 98.44
+        },
+        {
+          "index": 101,
+          "text": "ja,",
+          "start": 98.44,
+          "end": 98.98
+        },
+        {
+          "index": 102,
+          "text": "das",
+          "start": 98.98,
+          "end": 99.38
+        },
+        {
+          "index": 103,
+          "text": "ist",
+          "start": 99.38,
+          "end": 99.52
+        },
+        {
+          "index": 104,
+          "text": "eine",
+          "start": 99.52,
+          "end": 99.7
+        },
+        {
+          "index": 105,
+          "text": "gute",
+          "start": 99.7,
+          "end": 99.98
+        },
+        {
+          "index": 106,
+          "text": "Idee.",
+          "start": 99.98,
+          "end": 100.78
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Du schläfst hier, dann können wir am Morgen ganz früh losfahren.",
+      "start": 100.78,
+      "end": 104.82,
+      "words": [
+        {
+          "index": 107,
+          "text": "Du",
+          "start": 100.78,
+          "end": 101.2
+        },
+        {
+          "index": 108,
+          "text": "schläfst",
+          "start": 101.2,
+          "end": 101.66
+        },
+        {
+          "index": 109,
+          "text": "hier,",
+          "start": 101.66,
+          "end": 102.26
+        },
+        {
+          "index": 110,
+          "text": "dann",
+          "start": 102.26,
+          "end": 102.62
+        },
+        {
+          "index": 111,
+          "text": "können",
+          "start": 102.62,
+          "end": 102.84
+        },
+        {
+          "index": 112,
+          "text": "wir",
+          "start": 102.84,
+          "end": 102.98
+        },
+        {
+          "index": 113,
+          "text": "am",
+          "start": 102.98,
+          "end": 103.16
+        },
+        {
+          "index": 114,
+          "text": "Morgen",
+          "start": 103.16,
+          "end": 103.44
+        },
+        {
+          "index": 115,
+          "text": "ganz",
+          "start": 103.44,
+          "end": 103.78
+        },
+        {
+          "index": 116,
+          "text": "früh",
+          "start": 103.78,
+          "end": 104.04
+        },
+        {
+          "index": 117,
+          "text": "losfahren.",
+          "start": 104.04,
+          "end": 104.82
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Okay, das machen wir.",
+      "start": 107.76,
+      "end": 109.46,
+      "words": [
+        {
+          "index": 118,
+          "text": "Okay,",
+          "start": 107.76,
+          "end": 108.36
+        },
+        {
+          "index": 119,
+          "text": "das",
+          "start": 108.36,
+          "end": 108.58
+        },
+        {
+          "index": 120,
+          "text": "machen",
+          "start": 108.58,
+          "end": 108.86
+        },
+        {
+          "index": 121,
+          "text": "wir.",
+          "start": 108.86,
+          "end": 109.46
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Ja, super.",
+      "start": 109.46,
+      "end": 110.96,
+      "words": [
+        {
+          "index": 122,
+          "text": "Ja,",
+          "start": 109.46,
+          "end": 110.2
+        },
+        {
+          "index": 123,
+          "text": "super.",
+          "start": 110.2,
+          "end": 110.96
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Bis dann.",
+      "start": 110.96,
+      "end": 112.1,
+      "words": [
+        {
+          "index": 124,
+          "text": "Bis",
+          "start": 110.96,
+          "end": 111.56
+        },
+        {
+          "index": 125,
+          "text": "dann.",
+          "start": 111.56,
+          "end": 112.1
+        }
+      ]
+    }
+  ]
+}

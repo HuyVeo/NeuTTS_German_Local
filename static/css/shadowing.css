@@ -58,6 +58,7 @@ html, body {
 }
 
 .sidebar-header {
+    position: relative;
     padding: 18px 16px 12px;
     display: flex;
     align-items: center;
@@ -69,6 +70,51 @@ html, body {
     display: flex;
     align-items: center;
     gap: 10px;
+}
+
+.brand-switcher {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    padding: 6px 8px;
+    margin: -6px -8px;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.brand-switcher:hover {
+    background: rgba(255, 255, 255, 0.7);
+    border-color: var(--border-soft);
+}
+
+.brand-switcher:active {
+    transform: scale(0.99);
+}
+
+.brand-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.brand-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.brand-switch-pill {
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: var(--green-soft);
+    color: #2e7d32;
+    border: 1px solid rgba(67, 160, 71, 0.3);
+    white-space: nowrap;
 }
 
 .brand-dot {
@@ -89,6 +135,68 @@ html, body {
 .brand-sub {
     font-size: 0.75rem;
     color: var(--text-secondary);
+}
+
+.book-menu {
+    position: absolute;
+    top: calc(100% - 4px);
+    left: 12px;
+    right: 12px;
+    background: #fffef9;
+    border: 1px solid var(--border-soft);
+    border-radius: 14px;
+    padding: 6px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+    z-index: 40;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.book-menu-item {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 9px 11px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    cursor: pointer;
+    transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.book-menu-item:hover {
+    background: var(--bg-card-hover);
+}
+
+.book-menu-item.active {
+    background: var(--green-soft);
+    border-color: rgba(67, 160, 71, 0.35);
+}
+
+.book-menu-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.book-menu-sub {
+    font-size: 0.74rem;
+    color: var(--text-secondary);
+}
+
+.book-menu-check {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #2e7d32;
+    opacity: 0;
+}
+
+.book-menu-item.active .book-menu-check {
+    opacity: 1;
 }
 
 .sidebar-search-wrap {

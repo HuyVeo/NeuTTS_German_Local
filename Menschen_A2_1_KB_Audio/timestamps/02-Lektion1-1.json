@@ -1,0 +1,807 @@
+{
+  "id": "02-Lektion1-1",
+  "audio_file": "02-Lektion1-1.mp3",
+  "text_file": "02-Lektion1-1.txt",
+  "duration": 78.08,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741195.1731186,
+  "raw_text": "Lektion 1 Mein Opa war auch schon Bäcker. Aufgabe 1 Ist das richtig so, Opa? Ja, das machst du sogar sehr gut, Franka. Und jetzt die Enden auf die Brezel drücken! Opa! Ja, Paul? Wie viele Brezel können wir aus dem Teig machen? Hm, das sind zwei Kilogramm, also ungefähr dreissig. Mist, ich kann das nicht, das ist zu kompliziert. Aber natürlich, das kannst du auch, Paul. Schau, es ist ganz einfach. Es geht aber nicht. Kannst du mir bitte mal helfen, Opa? Na klar, ich helf dir. Komm, wir machen das zusammen. Juhu, es klappt, das ist ja ganz einfach. Siehst du, und das wiederholen wir jetzt dreissig Mal.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion 1 Mein Opa war auch schon Bäcker.",
+      "start": 0.0,
+      "end": 5.86,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.38
+        },
+        {
+          "index": 1,
+          "text": "1",
+          "start": 1.38,
+          "end": 1.82
+        },
+        {
+          "index": 2,
+          "text": "Mein",
+          "start": 1.82,
+          "end": 3.18
+        },
+        {
+          "index": 3,
+          "text": "Opa",
+          "start": 3.18,
+          "end": 3.74
+        },
+        {
+          "index": 4,
+          "text": "war",
+          "start": 3.74,
+          "end": 4.22
+        },
+        {
+          "index": 5,
+          "text": "auch",
+          "start": 4.22,
+          "end": 4.54
+        },
+        {
+          "index": 6,
+          "text": "schon",
+          "start": 4.54,
+          "end": 4.88
+        },
+        {
+          "index": 7,
+          "text": "Bäcker.",
+          "start": 4.88,
+          "end": 5.86
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Aufgabe 1 Ist das richtig so, Opa?",
+      "start": 5.86,
+      "end": 14.9,
+      "words": [
+        {
+          "index": 8,
+          "text": "Aufgabe",
+          "start": 5.86,
+          "end": 6.94
+        },
+        {
+          "index": 9,
+          "text": "1",
+          "start": 6.94,
+          "end": 7.72
+        },
+        {
+          "index": 10,
+          "text": "Ist",
+          "start": 12.98,
+          "end": 13.28
+        },
+        {
+          "index": 11,
+          "text": "das",
+          "start": 13.28,
+          "end": 13.48
+        },
+        {
+          "index": 12,
+          "text": "richtig",
+          "start": 13.48,
+          "end": 13.86
+        },
+        {
+          "index": 13,
+          "text": "so,",
+          "start": 13.86,
+          "end": 14.26
+        },
+        {
+          "index": 14,
+          "text": "Opa?",
+          "start": 14.26,
+          "end": 14.9
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Ja, das machst du sogar sehr gut, Franka.",
+      "start": 14.9,
+      "end": 19.32,
+      "words": [
+        {
+          "index": 15,
+          "text": "Ja,",
+          "start": 14.9,
+          "end": 16.06
+        },
+        {
+          "index": 16,
+          "text": "das",
+          "start": 16.06,
+          "end": 16.64
+        },
+        {
+          "index": 17,
+          "text": "machst",
+          "start": 16.64,
+          "end": 17.02
+        },
+        {
+          "index": 18,
+          "text": "du",
+          "start": 17.02,
+          "end": 17.22
+        },
+        {
+          "index": 19,
+          "text": "sogar",
+          "start": 17.22,
+          "end": 17.64
+        },
+        {
+          "index": 20,
+          "text": "sehr",
+          "start": 17.64,
+          "end": 18.0
+        },
+        {
+          "index": 21,
+          "text": "gut,",
+          "start": 18.0,
+          "end": 18.58
+        },
+        {
+          "index": 22,
+          "text": "Franka.",
+          "start": 18.58,
+          "end": 19.32
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Und jetzt die Enden auf die Brezel drücken!",
+      "start": 19.32,
+      "end": 23.62,
+      "words": [
+        {
+          "index": 23,
+          "text": "Und",
+          "start": 19.32,
+          "end": 20.06
+        },
+        {
+          "index": 24,
+          "text": "jetzt",
+          "start": 20.06,
+          "end": 20.56
+        },
+        {
+          "index": 25,
+          "text": "die",
+          "start": 20.56,
+          "end": 21.26
+        },
+        {
+          "index": 26,
+          "text": "Enden",
+          "start": 21.26,
+          "end": 21.9
+        },
+        {
+          "index": 27,
+          "text": "auf",
+          "start": 21.92,
+          "end": 22.22
+        },
+        {
+          "index": 28,
+          "text": "die",
+          "start": 22.22,
+          "end": 22.44
+        },
+        {
+          "index": 29,
+          "text": "Brezel",
+          "start": 22.44,
+          "end": 23.02
+        },
+        {
+          "index": 30,
+          "text": "drücken!",
+          "start": 23.02,
+          "end": 23.62
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Opa!",
+      "start": 24.74,
+      "end": 25.7,
+      "words": [
+        {
+          "index": 31,
+          "text": "Opa!",
+          "start": 24.74,
+          "end": 25.7
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Ja, Paul?",
+      "start": 26.08,
+      "end": 27.14,
+      "words": [
+        {
+          "index": 32,
+          "text": "Ja,",
+          "start": 26.08,
+          "end": 26.66
+        },
+        {
+          "index": 33,
+          "text": "Paul?",
+          "start": 26.66,
+          "end": 27.14
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Wie viele Brezel können wir aus dem Teig machen?",
+      "start": 27.76,
+      "end": 30.92,
+      "words": [
+        {
+          "index": 34,
+          "text": "Wie",
+          "start": 27.76,
+          "end": 28.0
+        },
+        {
+          "index": 35,
+          "text": "viele",
+          "start": 28.0,
+          "end": 28.28
+        },
+        {
+          "index": 36,
+          "text": "Brezel",
+          "start": 28.28,
+          "end": 28.82
+        },
+        {
+          "index": 37,
+          "text": "können",
+          "start": 28.82,
+          "end": 29.16
+        },
+        {
+          "index": 38,
+          "text": "wir",
+          "start": 29.16,
+          "end": 29.3
+        },
+        {
+          "index": 39,
+          "text": "aus",
+          "start": 29.3,
+          "end": 29.54
+        },
+        {
+          "index": 40,
+          "text": "dem",
+          "start": 29.54,
+          "end": 29.74
+        },
+        {
+          "index": 41,
+          "text": "Teig",
+          "start": 29.74,
+          "end": 30.12
+        },
+        {
+          "index": 42,
+          "text": "machen?",
+          "start": 30.12,
+          "end": 30.92
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Hm, das sind zwei Kilogramm, also ungefähr dreissig.",
+      "start": 31.78,
+      "end": 39.1,
+      "words": [
+        {
+          "index": 43,
+          "text": "Hm,",
+          "start": 31.78,
+          "end": 32.92
+        },
+        {
+          "index": 44,
+          "text": "das",
+          "start": 32.92,
+          "end": 33.72
+        },
+        {
+          "index": 45,
+          "text": "sind",
+          "start": 33.72,
+          "end": 34.12
+        },
+        {
+          "index": 46,
+          "text": "zwei",
+          "start": 34.12,
+          "end": 34.6
+        },
+        {
+          "index": 47,
+          "text": "Kilogramm,",
+          "start": 34.6,
+          "end": 36.2
+        },
+        {
+          "index": 48,
+          "text": "also",
+          "start": 36.2,
+          "end": 36.86
+        },
+        {
+          "index": 49,
+          "text": "ungefähr",
+          "start": 36.86,
+          "end": 37.94
+        },
+        {
+          "index": 50,
+          "text": "dreissig.",
+          "start": 37.94,
+          "end": 39.1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Mist, ich kann das nicht, das ist zu kompliziert.",
+      "start": 39.94,
+      "end": 43.78,
+      "words": [
+        {
+          "index": 51,
+          "text": "Mist,",
+          "start": 39.94,
+          "end": 40.68
+        },
+        {
+          "index": 52,
+          "text": "ich",
+          "start": 40.68,
+          "end": 41.02
+        },
+        {
+          "index": 53,
+          "text": "kann",
+          "start": 41.02,
+          "end": 41.34
+        },
+        {
+          "index": 54,
+          "text": "das",
+          "start": 41.34,
+          "end": 41.56
+        },
+        {
+          "index": 55,
+          "text": "nicht,",
+          "start": 41.56,
+          "end": 41.92
+        },
+        {
+          "index": 56,
+          "text": "das",
+          "start": 41.92,
+          "end": 42.14
+        },
+        {
+          "index": 57,
+          "text": "ist",
+          "start": 42.14,
+          "end": 42.32
+        },
+        {
+          "index": 58,
+          "text": "zu",
+          "start": 42.32,
+          "end": 42.52
+        },
+        {
+          "index": 59,
+          "text": "kompliziert.",
+          "start": 42.52,
+          "end": 43.78
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Aber natürlich, das kannst du auch, Paul.",
+      "start": 44.12,
+      "end": 46.74,
+      "words": [
+        {
+          "index": 60,
+          "text": "Aber",
+          "start": 44.12,
+          "end": 44.3
+        },
+        {
+          "index": 61,
+          "text": "natürlich,",
+          "start": 44.3,
+          "end": 45.22
+        },
+        {
+          "index": 62,
+          "text": "das",
+          "start": 45.22,
+          "end": 45.44
+        },
+        {
+          "index": 63,
+          "text": "kannst",
+          "start": 45.44,
+          "end": 45.72
+        },
+        {
+          "index": 64,
+          "text": "du",
+          "start": 45.72,
+          "end": 45.88
+        },
+        {
+          "index": 65,
+          "text": "auch,",
+          "start": 45.88,
+          "end": 46.32
+        },
+        {
+          "index": 66,
+          "text": "Paul.",
+          "start": 46.32,
+          "end": 46.74
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Schau, es ist ganz einfach.",
+      "start": 46.74,
+      "end": 48.8,
+      "words": [
+        {
+          "index": 67,
+          "text": "Schau,",
+          "start": 46.74,
+          "end": 47.28
+        },
+        {
+          "index": 68,
+          "text": "es",
+          "start": 47.28,
+          "end": 47.48
+        },
+        {
+          "index": 69,
+          "text": "ist",
+          "start": 47.48,
+          "end": 47.68
+        },
+        {
+          "index": 70,
+          "text": "ganz",
+          "start": 47.68,
+          "end": 48.04
+        },
+        {
+          "index": 71,
+          "text": "einfach.",
+          "start": 48.04,
+          "end": 48.8
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Es geht aber nicht.",
+      "start": 49.06,
+      "end": 50.64,
+      "words": [
+        {
+          "index": 72,
+          "text": "Es",
+          "start": 49.06,
+          "end": 49.32
+        },
+        {
+          "index": 73,
+          "text": "geht",
+          "start": 49.32,
+          "end": 49.6
+        },
+        {
+          "index": 74,
+          "text": "aber",
+          "start": 49.6,
+          "end": 49.86
+        },
+        {
+          "index": 75,
+          "text": "nicht.",
+          "start": 49.86,
+          "end": 50.64
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Kannst du mir bitte mal helfen, Opa?",
+      "start": 50.64,
+      "end": 53.54,
+      "words": [
+        {
+          "index": 76,
+          "text": "Kannst",
+          "start": 50.64,
+          "end": 51.16
+        },
+        {
+          "index": 77,
+          "text": "du",
+          "start": 51.16,
+          "end": 51.26
+        },
+        {
+          "index": 78,
+          "text": "mir",
+          "start": 51.26,
+          "end": 51.48
+        },
+        {
+          "index": 79,
+          "text": "bitte",
+          "start": 51.48,
+          "end": 51.82
+        },
+        {
+          "index": 80,
+          "text": "mal",
+          "start": 51.82,
+          "end": 52.1
+        },
+        {
+          "index": 81,
+          "text": "helfen,",
+          "start": 52.1,
+          "end": 52.84
+        },
+        {
+          "index": 82,
+          "text": "Opa?",
+          "start": 52.84,
+          "end": 53.54
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Na klar, ich helf dir.",
+      "start": 53.98,
+      "end": 57.04,
+      "words": [
+        {
+          "index": 83,
+          "text": "Na",
+          "start": 53.98,
+          "end": 54.24
+        },
+        {
+          "index": 84,
+          "text": "klar,",
+          "start": 54.24,
+          "end": 55.22
+        },
+        {
+          "index": 85,
+          "text": "ich",
+          "start": 55.22,
+          "end": 56.0
+        },
+        {
+          "index": 86,
+          "text": "helf",
+          "start": 56.0,
+          "end": 56.42
+        },
+        {
+          "index": 87,
+          "text": "dir.",
+          "start": 56.42,
+          "end": 57.04
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Komm, wir machen das zusammen.",
+      "start": 57.04,
+      "end": 59.98,
+      "words": [
+        {
+          "index": 88,
+          "text": "Komm,",
+          "start": 57.04,
+          "end": 58.14
+        },
+        {
+          "index": 89,
+          "text": "wir",
+          "start": 58.14,
+          "end": 58.5
+        },
+        {
+          "index": 90,
+          "text": "machen",
+          "start": 58.5,
+          "end": 58.82
+        },
+        {
+          "index": 91,
+          "text": "das",
+          "start": 58.82,
+          "end": 59.14
+        },
+        {
+          "index": 92,
+          "text": "zusammen.",
+          "start": 59.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Juhu, es klappt, das ist ja ganz einfach.",
+      "start": 62.78,
+      "end": 66.66,
+      "words": [
+        {
+          "index": 93,
+          "text": "Juhu,",
+          "start": 62.78,
+          "end": 63.52
+        },
+        {
+          "index": 94,
+          "text": "es",
+          "start": 63.52,
+          "end": 63.82
+        },
+        {
+          "index": 95,
+          "text": "klappt,",
+          "start": 63.82,
+          "end": 64.44
+        },
+        {
+          "index": 96,
+          "text": "das",
+          "start": 64.44,
+          "end": 64.84
+        },
+        {
+          "index": 97,
+          "text": "ist",
+          "start": 64.84,
+          "end": 65.08
+        },
+        {
+          "index": 98,
+          "text": "ja",
+          "start": 65.08,
+          "end": 65.26
+        },
+        {
+          "index": 99,
+          "text": "ganz",
+          "start": 65.26,
+          "end": 65.58
+        },
+        {
+          "index": 100,
+          "text": "einfach.",
+          "start": 65.58,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Siehst du, und das wiederholen wir jetzt dreissig Mal.",
+      "start": 67.08,
+      "end": 72.26,
+      "words": [
+        {
+          "index": 101,
+          "text": "Siehst",
+          "start": 67.08,
+          "end": 67.6
+        },
+        {
+          "index": 102,
+          "text": "du,",
+          "start": 67.6,
+          "end": 68.12
+        },
+        {
+          "index": 103,
+          "text": "und",
+          "start": 68.12,
+          "end": 68.92
+        },
+        {
+          "index": 104,
+          "text": "das",
+          "start": 68.92,
+          "end": 69.32
+        },
+        {
+          "index": 105,
+          "text": "wiederholen",
+          "start": 69.32,
+          "end": 70.06
+        },
+        {
+          "index": 106,
+          "text": "wir",
+          "start": 70.06,
+          "end": 70.2
+        },
+        {
+          "index": 107,
+          "text": "jetzt",
+          "start": 70.2,
+          "end": 70.68
+        },
+        {
+          "index": 108,
+          "text": "dreissig",
+          "start": 70.68,
+          "end": 71.7
+        },
+        {
+          "index": 109,
+          "text": "Mal.",
+          "start": 71.7,
+          "end": 72.26
+        }
+      ]
+    }
+  ]
+}

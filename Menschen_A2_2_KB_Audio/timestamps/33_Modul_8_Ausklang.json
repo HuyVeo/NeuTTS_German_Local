@@ -1,0 +1,1197 @@
+{
+  "id": "33_Modul_8_Ausklang",
+  "audio_file": "33_Modul_8_Ausklang.mp3",
+  "text_file": "33_Modul_8_Ausklang.txt",
+  "duration": 140.23,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742431.536205,
+  "raw_text": "Modul acht, Auskl Hilfe, die man kriegt. Die Sonne, die man fühlt, der Tag, den man beginnt. Ein Spiel, das man verliert, ein Spiel, das man gewinnt. So sieht das Leben aus, so sieht das Leben aus und wir sind mit dabei, wir sind mit dabei. Die Blume, die man riecht, das Brot, das man isst, ein Spass, den man macht, ein Schmerz, den man vergisst, das Bild, das man malt, Musik, die man liebt, ein Tanz, den man tanzt und Küsse, die man gibt. So sieht das Leben aus, so sieht das Leben aus und wir sind mit dabei, wir sind mit dabei. Worte, die man sagt, Liebe, die man schenkt, ein Lied, das man singt, Gedanken, die man denkt, Träume, die man träumt, Fragen, die man stellt, Dinge, die man weiss, Händen, die man hält. So sieht das Leben aus, so sieht das Leben aus, und wir sind mit dabei, wir sind mit dabei. So sieht das Leben aus, so sieht das Leben aus, und wir sind mit dabei, wir sind mit dabei, wir sind mit dabei, wir sind mit dabei.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Modul acht, Auskl Hilfe, die man kriegt.",
+      "start": 0.0,
+      "end": 23.24,
+      "words": [
+        {
+          "index": 0,
+          "text": "Modul",
+          "start": 0.0,
+          "end": 0.92
+        },
+        {
+          "index": 1,
+          "text": "acht,",
+          "start": 0.92,
+          "end": 1.66
+        },
+        {
+          "index": 2,
+          "text": "Auskl",
+          "start": 1.66,
+          "end": 2.44
+        },
+        {
+          "index": 3,
+          "text": "Hilfe,",
+          "start": 21.34,
+          "end": 21.82
+        },
+        {
+          "index": 4,
+          "text": "die",
+          "start": 21.82,
+          "end": 22.3
+        },
+        {
+          "index": 5,
+          "text": "man",
+          "start": 22.3,
+          "end": 22.62
+        },
+        {
+          "index": 6,
+          "text": "kriegt.",
+          "start": 22.62,
+          "end": 23.24
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Die Sonne, die man fühlt, der Tag, den man beginnt.",
+      "start": 23.24,
+      "end": 28.46,
+      "words": [
+        {
+          "index": 7,
+          "text": "Die",
+          "start": 23.24,
+          "end": 23.92
+        },
+        {
+          "index": 8,
+          "text": "Sonne,",
+          "start": 23.92,
+          "end": 24.72
+        },
+        {
+          "index": 9,
+          "text": "die",
+          "start": 24.72,
+          "end": 24.86
+        },
+        {
+          "index": 10,
+          "text": "man",
+          "start": 24.86,
+          "end": 25.16
+        },
+        {
+          "index": 11,
+          "text": "fühlt,",
+          "start": 25.16,
+          "end": 25.9
+        },
+        {
+          "index": 12,
+          "text": "der",
+          "start": 25.9,
+          "end": 26.48
+        },
+        {
+          "index": 13,
+          "text": "Tag,",
+          "start": 26.48,
+          "end": 26.96
+        },
+        {
+          "index": 14,
+          "text": "den",
+          "start": 26.96,
+          "end": 27.2
+        },
+        {
+          "index": 15,
+          "text": "man",
+          "start": 27.2,
+          "end": 27.46
+        },
+        {
+          "index": 16,
+          "text": "beginnt.",
+          "start": 27.46,
+          "end": 28.46
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Ein Spiel, das man verliert, ein Spiel, das man gewinnt.",
+      "start": 28.46,
+      "end": 33.44,
+      "words": [
+        {
+          "index": 17,
+          "text": "Ein",
+          "start": 28.46,
+          "end": 29.1
+        },
+        {
+          "index": 18,
+          "text": "Spiel,",
+          "start": 29.1,
+          "end": 29.54
+        },
+        {
+          "index": 19,
+          "text": "das",
+          "start": 29.54,
+          "end": 29.76
+        },
+        {
+          "index": 20,
+          "text": "man",
+          "start": 29.76,
+          "end": 30.06
+        },
+        {
+          "index": 21,
+          "text": "verliert,",
+          "start": 30.06,
+          "end": 30.96
+        },
+        {
+          "index": 22,
+          "text": "ein",
+          "start": 30.96,
+          "end": 31.66
+        },
+        {
+          "index": 23,
+          "text": "Spiel,",
+          "start": 31.66,
+          "end": 32.14
+        },
+        {
+          "index": 24,
+          "text": "das",
+          "start": 32.14,
+          "end": 32.34
+        },
+        {
+          "index": 25,
+          "text": "man",
+          "start": 32.34,
+          "end": 32.66
+        },
+        {
+          "index": 26,
+          "text": "gewinnt.",
+          "start": 32.66,
+          "end": 33.44
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "So sieht das Leben aus, so sieht das Leben aus und wir sind mit dabei, wir sind mit dabei.",
+      "start": 33.44,
+      "end": 43.68,
+      "words": [
+        {
+          "index": 27,
+          "text": "So",
+          "start": 33.44,
+          "end": 34.58
+        },
+        {
+          "index": 28,
+          "text": "sieht",
+          "start": 34.58,
+          "end": 35.28
+        },
+        {
+          "index": 29,
+          "text": "das",
+          "start": 35.28,
+          "end": 35.58
+        },
+        {
+          "index": 30,
+          "text": "Leben",
+          "start": 35.58,
+          "end": 36.04
+        },
+        {
+          "index": 31,
+          "text": "aus,",
+          "start": 36.04,
+          "end": 36.86
+        },
+        {
+          "index": 32,
+          "text": "so",
+          "start": 36.86,
+          "end": 37.46
+        },
+        {
+          "index": 33,
+          "text": "sieht",
+          "start": 37.46,
+          "end": 37.84
+        },
+        {
+          "index": 34,
+          "text": "das",
+          "start": 37.84,
+          "end": 38.16
+        },
+        {
+          "index": 35,
+          "text": "Leben",
+          "start": 38.16,
+          "end": 38.58
+        },
+        {
+          "index": 36,
+          "text": "aus",
+          "start": 38.58,
+          "end": 39.1
+        },
+        {
+          "index": 37,
+          "text": "und",
+          "start": 39.1,
+          "end": 39.44
+        },
+        {
+          "index": 38,
+          "text": "wir",
+          "start": 39.44,
+          "end": 39.72
+        },
+        {
+          "index": 39,
+          "text": "sind",
+          "start": 39.72,
+          "end": 40.08
+        },
+        {
+          "index": 40,
+          "text": "mit",
+          "start": 40.08,
+          "end": 40.4
+        },
+        {
+          "index": 41,
+          "text": "dabei,",
+          "start": 40.4,
+          "end": 41.26
+        },
+        {
+          "index": 42,
+          "text": "wir",
+          "start": 41.32,
+          "end": 42.3
+        },
+        {
+          "index": 43,
+          "text": "sind",
+          "start": 42.3,
+          "end": 42.66
+        },
+        {
+          "index": 44,
+          "text": "mit",
+          "start": 42.66,
+          "end": 42.98
+        },
+        {
+          "index": 45,
+          "text": "dabei.",
+          "start": 42.98,
+          "end": 43.68
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Die Blume, die man riecht, das Brot, das man isst, ein Spass, den man macht, ein Schmerz, den man vergisst, das Bild, das man malt,",
+      "start": 49.42,
+      "end": 62.08,
+      "words": [
+        {
+          "index": 46,
+          "text": "Die",
+          "start": 49.42,
+          "end": 49.68
+        },
+        {
+          "index": 47,
+          "text": "Blume,",
+          "start": 49.68,
+          "end": 50.5
+        },
+        {
+          "index": 48,
+          "text": "die",
+          "start": 50.5,
+          "end": 50.58
+        },
+        {
+          "index": 49,
+          "text": "man",
+          "start": 50.58,
+          "end": 50.84
+        },
+        {
+          "index": 50,
+          "text": "riecht,",
+          "start": 50.84,
+          "end": 51.6
+        },
+        {
+          "index": 51,
+          "text": "das",
+          "start": 51.6,
+          "end": 52.28
+        },
+        {
+          "index": 52,
+          "text": "Brot,",
+          "start": 52.28,
+          "end": 52.94
+        },
+        {
+          "index": 53,
+          "text": "das",
+          "start": 52.94,
+          "end": 53.3
+        },
+        {
+          "index": 54,
+          "text": "man",
+          "start": 53.3,
+          "end": 53.5
+        },
+        {
+          "index": 55,
+          "text": "isst,",
+          "start": 53.5,
+          "end": 54.12
+        },
+        {
+          "index": 56,
+          "text": "ein",
+          "start": 54.12,
+          "end": 54.84
+        },
+        {
+          "index": 57,
+          "text": "Spass,",
+          "start": 54.84,
+          "end": 55.56
+        },
+        {
+          "index": 58,
+          "text": "den",
+          "start": 55.56,
+          "end": 55.86
+        },
+        {
+          "index": 59,
+          "text": "man",
+          "start": 55.86,
+          "end": 56.16
+        },
+        {
+          "index": 60,
+          "text": "macht,",
+          "start": 56.16,
+          "end": 56.88
+        },
+        {
+          "index": 61,
+          "text": "ein",
+          "start": 56.88,
+          "end": 57.4
+        },
+        {
+          "index": 62,
+          "text": "Schmerz,",
+          "start": 57.4,
+          "end": 57.9
+        },
+        {
+          "index": 63,
+          "text": "den",
+          "start": 57.9,
+          "end": 58.1
+        },
+        {
+          "index": 64,
+          "text": "man",
+          "start": 58.1,
+          "end": 58.38
+        },
+        {
+          "index": 65,
+          "text": "vergisst,",
+          "start": 58.38,
+          "end": 59.16
+        },
+        {
+          "index": 66,
+          "text": "das",
+          "start": 59.16,
+          "end": 60.02
+        },
+        {
+          "index": 67,
+          "text": "Bild,",
+          "start": 60.02,
+          "end": 60.76
+        },
+        {
+          "index": 68,
+          "text": "das",
+          "start": 60.76,
+          "end": 61.02
+        },
+        {
+          "index": 69,
+          "text": "man",
+          "start": 61.02,
+          "end": 61.36
+        },
+        {
+          "index": 70,
+          "text": "malt,",
+          "start": 61.36,
+          "end": 62.08
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Musik, die man liebt, ein Tanz, den man tanzt und Küsse, die man gibt.",
+      "start": 62.08,
+      "end": 69.42,
+      "words": [
+        {
+          "index": 71,
+          "text": "Musik,",
+          "start": 62.08,
+          "end": 63.28
+        },
+        {
+          "index": 72,
+          "text": "die",
+          "start": 63.28,
+          "end": 63.52
+        },
+        {
+          "index": 73,
+          "text": "man",
+          "start": 63.52,
+          "end": 63.74
+        },
+        {
+          "index": 74,
+          "text": "liebt,",
+          "start": 63.74,
+          "end": 64.52
+        },
+        {
+          "index": 75,
+          "text": "ein",
+          "start": 64.52,
+          "end": 65.18
+        },
+        {
+          "index": 76,
+          "text": "Tanz,",
+          "start": 65.2,
+          "end": 66.0
+        },
+        {
+          "index": 77,
+          "text": "den",
+          "start": 66.0,
+          "end": 66.2
+        },
+        {
+          "index": 78,
+          "text": "man",
+          "start": 66.2,
+          "end": 66.52
+        },
+        {
+          "index": 79,
+          "text": "tanzt",
+          "start": 66.52,
+          "end": 67.08
+        },
+        {
+          "index": 80,
+          "text": "und",
+          "start": 67.08,
+          "end": 67.76
+        },
+        {
+          "index": 81,
+          "text": "Küsse,",
+          "start": 67.76,
+          "end": 68.52
+        },
+        {
+          "index": 82,
+          "text": "die",
+          "start": 68.52,
+          "end": 68.64
+        },
+        {
+          "index": 83,
+          "text": "man",
+          "start": 68.64,
+          "end": 68.92
+        },
+        {
+          "index": 84,
+          "text": "gibt.",
+          "start": 68.92,
+          "end": 69.42
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "So sieht das Leben aus, so sieht das Leben aus und wir sind mit dabei, wir sind mit dabei.",
+      "start": 70.42,
+      "end": 79.66,
+      "words": [
+        {
+          "index": 85,
+          "text": "So",
+          "start": 70.42,
+          "end": 70.78
+        },
+        {
+          "index": 86,
+          "text": "sieht",
+          "start": 70.78,
+          "end": 71.42
+        },
+        {
+          "index": 87,
+          "text": "das",
+          "start": 71.42,
+          "end": 71.72
+        },
+        {
+          "index": 88,
+          "text": "Leben",
+          "start": 71.72,
+          "end": 72.18
+        },
+        {
+          "index": 89,
+          "text": "aus,",
+          "start": 72.18,
+          "end": 72.88
+        },
+        {
+          "index": 90,
+          "text": "so",
+          "start": 72.88,
+          "end": 73.6
+        },
+        {
+          "index": 91,
+          "text": "sieht",
+          "start": 73.6,
+          "end": 73.98
+        },
+        {
+          "index": 92,
+          "text": "das",
+          "start": 73.98,
+          "end": 74.3
+        },
+        {
+          "index": 93,
+          "text": "Leben",
+          "start": 74.3,
+          "end": 74.74
+        },
+        {
+          "index": 94,
+          "text": "aus",
+          "start": 74.74,
+          "end": 75.24
+        },
+        {
+          "index": 95,
+          "text": "und",
+          "start": 75.24,
+          "end": 75.56
+        },
+        {
+          "index": 96,
+          "text": "wir",
+          "start": 75.56,
+          "end": 75.86
+        },
+        {
+          "index": 97,
+          "text": "sind",
+          "start": 75.86,
+          "end": 76.22
+        },
+        {
+          "index": 98,
+          "text": "mit",
+          "start": 76.22,
+          "end": 76.56
+        },
+        {
+          "index": 99,
+          "text": "dabei,",
+          "start": 76.56,
+          "end": 77.46
+        },
+        {
+          "index": 100,
+          "text": "wir",
+          "start": 77.46,
+          "end": 78.44
+        },
+        {
+          "index": 101,
+          "text": "sind",
+          "start": 78.44,
+          "end": 78.78
+        },
+        {
+          "index": 102,
+          "text": "mit",
+          "start": 78.78,
+          "end": 79.14
+        },
+        {
+          "index": 103,
+          "text": "dabei.",
+          "start": 79.14,
+          "end": 79.66
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Worte, die man sagt, Liebe, die man schenkt, ein Lied, das man singt, Gedanken, die man denkt, Träume, die man träumt, Fragen, die man stellt,",
+      "start": 79.66,
+      "end": 101.42,
+      "words": [
+        {
+          "index": 104,
+          "text": "Worte,",
+          "start": 79.66,
+          "end": 80.5
+        },
+        {
+          "index": 105,
+          "text": "die",
+          "start": 86.6,
+          "end": 86.72
+        },
+        {
+          "index": 106,
+          "text": "man",
+          "start": 86.72,
+          "end": 87.04
+        },
+        {
+          "index": 107,
+          "text": "sagt,",
+          "start": 87.04,
+          "end": 88.04
+        },
+        {
+          "index": 108,
+          "text": "Liebe,",
+          "start": 88.14,
+          "end": 89.22
+        },
+        {
+          "index": 109,
+          "text": "die",
+          "start": 89.22,
+          "end": 89.34
+        },
+        {
+          "index": 110,
+          "text": "man",
+          "start": 89.34,
+          "end": 89.58
+        },
+        {
+          "index": 111,
+          "text": "schenkt,",
+          "start": 89.58,
+          "end": 90.72
+        },
+        {
+          "index": 112,
+          "text": "ein",
+          "start": 90.72,
+          "end": 91.2
+        },
+        {
+          "index": 113,
+          "text": "Lied,",
+          "start": 91.2,
+          "end": 91.72
+        },
+        {
+          "index": 114,
+          "text": "das",
+          "start": 91.72,
+          "end": 92.02
+        },
+        {
+          "index": 115,
+          "text": "man",
+          "start": 92.02,
+          "end": 92.28
+        },
+        {
+          "index": 116,
+          "text": "singt,",
+          "start": 92.28,
+          "end": 93.3
+        },
+        {
+          "index": 117,
+          "text": "Gedanken,",
+          "start": 93.3,
+          "end": 94.28
+        },
+        {
+          "index": 118,
+          "text": "die",
+          "start": 94.28,
+          "end": 94.52
+        },
+        {
+          "index": 119,
+          "text": "man",
+          "start": 94.52,
+          "end": 94.88
+        },
+        {
+          "index": 120,
+          "text": "denkt,",
+          "start": 94.88,
+          "end": 95.62
+        },
+        {
+          "index": 121,
+          "text": "Träume,",
+          "start": 96.04,
+          "end": 96.98
+        },
+        {
+          "index": 122,
+          "text": "die",
+          "start": 96.98,
+          "end": 97.08
+        },
+        {
+          "index": 123,
+          "text": "man",
+          "start": 97.08,
+          "end": 97.32
+        },
+        {
+          "index": 124,
+          "text": "träumt,",
+          "start": 97.32,
+          "end": 98.56
+        },
+        {
+          "index": 125,
+          "text": "Fragen,",
+          "start": 98.56,
+          "end": 99.5
+        },
+        {
+          "index": 126,
+          "text": "die",
+          "start": 99.5,
+          "end": 99.64
+        },
+        {
+          "index": 127,
+          "text": "man",
+          "start": 99.64,
+          "end": 99.86
+        },
+        {
+          "index": 128,
+          "text": "stellt,",
+          "start": 99.86,
+          "end": 101.42
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Dinge, die man weiss, Händen, die man hält.",
+      "start": 101.42,
+      "end": 105.88,
+      "words": [
+        {
+          "index": 129,
+          "text": "Dinge,",
+          "start": 101.42,
+          "end": 102.08
+        },
+        {
+          "index": 130,
+          "text": "die",
+          "start": 102.08,
+          "end": 102.28
+        },
+        {
+          "index": 131,
+          "text": "man",
+          "start": 102.28,
+          "end": 102.62
+        },
+        {
+          "index": 132,
+          "text": "weiss,",
+          "start": 102.62,
+          "end": 103.56
+        },
+        {
+          "index": 133,
+          "text": "Händen,",
+          "start": 103.98,
+          "end": 104.72
+        },
+        {
+          "index": 134,
+          "text": "die",
+          "start": 104.72,
+          "end": 104.84
+        },
+        {
+          "index": 135,
+          "text": "man",
+          "start": 104.84,
+          "end": 105.16
+        },
+        {
+          "index": 136,
+          "text": "hält.",
+          "start": 105.16,
+          "end": 105.88
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "So sieht das Leben aus, so sieht das Leben aus, und wir sind mit dabei, wir sind mit dabei.",
+      "start": 106.58,
+      "end": 115.9,
+      "words": [
+        {
+          "index": 137,
+          "text": "So",
+          "start": 106.58,
+          "end": 106.96
+        },
+        {
+          "index": 138,
+          "text": "sieht",
+          "start": 106.96,
+          "end": 107.54
+        },
+        {
+          "index": 139,
+          "text": "das",
+          "start": 107.54,
+          "end": 107.86
+        },
+        {
+          "index": 140,
+          "text": "Leben",
+          "start": 107.86,
+          "end": 108.32
+        },
+        {
+          "index": 141,
+          "text": "aus,",
+          "start": 108.32,
+          "end": 109.0
+        },
+        {
+          "index": 142,
+          "text": "so",
+          "start": 109.0,
+          "end": 109.74
+        },
+        {
+          "index": 143,
+          "text": "sieht",
+          "start": 109.74,
+          "end": 110.08
+        },
+        {
+          "index": 144,
+          "text": "das",
+          "start": 110.08,
+          "end": 110.42
+        },
+        {
+          "index": 145,
+          "text": "Leben",
+          "start": 110.42,
+          "end": 110.86
+        },
+        {
+          "index": 146,
+          "text": "aus,",
+          "start": 110.86,
+          "end": 111.38
+        },
+        {
+          "index": 147,
+          "text": "und",
+          "start": 111.38,
+          "end": 111.68
+        },
+        {
+          "index": 148,
+          "text": "wir",
+          "start": 111.68,
+          "end": 111.98
+        },
+        {
+          "index": 149,
+          "text": "sind",
+          "start": 111.98,
+          "end": 112.36
+        },
+        {
+          "index": 150,
+          "text": "mit",
+          "start": 112.36,
+          "end": 112.7
+        },
+        {
+          "index": 151,
+          "text": "dabei,",
+          "start": 112.7,
+          "end": 113.5
+        },
+        {
+          "index": 152,
+          "text": "wir",
+          "start": 113.5,
+          "end": 114.58
+        },
+        {
+          "index": 153,
+          "text": "sind",
+          "start": 114.58,
+          "end": 114.92
+        },
+        {
+          "index": 154,
+          "text": "mit",
+          "start": 114.92,
+          "end": 115.26
+        },
+        {
+          "index": 155,
+          "text": "dabei.",
+          "start": 115.26,
+          "end": 115.9
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "So sieht das Leben aus, so sieht das Leben aus, und wir sind mit dabei, wir sind mit dabei, wir sind mit dabei, wir sind mit dabei.",
+      "start": 116.82,
+      "end": 136.5,
+      "words": [
+        {
+          "index": 156,
+          "text": "So",
+          "start": 116.82,
+          "end": 117.16
+        },
+        {
+          "index": 157,
+          "text": "sieht",
+          "start": 117.16,
+          "end": 117.82
+        },
+        {
+          "index": 158,
+          "text": "das",
+          "start": 117.82,
+          "end": 118.16
+        },
+        {
+          "index": 159,
+          "text": "Leben",
+          "start": 118.16,
+          "end": 118.62
+        },
+        {
+          "index": 160,
+          "text": "aus,",
+          "start": 118.62,
+          "end": 119.5
+        },
+        {
+          "index": 161,
+          "text": "so",
+          "start": 119.5,
+          "end": 120.06
+        },
+        {
+          "index": 162,
+          "text": "sieht",
+          "start": 120.06,
+          "end": 120.42
+        },
+        {
+          "index": 163,
+          "text": "das",
+          "start": 120.42,
+          "end": 120.74
+        },
+        {
+          "index": 164,
+          "text": "Leben",
+          "start": 120.74,
+          "end": 121.18
+        },
+        {
+          "index": 165,
+          "text": "aus,",
+          "start": 121.18,
+          "end": 121.72
+        },
+        {
+          "index": 166,
+          "text": "und",
+          "start": 121.72,
+          "end": 122.02
+        },
+        {
+          "index": 167,
+          "text": "wir",
+          "start": 122.02,
+          "end": 122.3
+        },
+        {
+          "index": 168,
+          "text": "sind",
+          "start": 124.88,
+          "end": 125.22
+        },
+        {
+          "index": 169,
+          "text": "mit",
+          "start": 125.22,
+          "end": 125.6
+        },
+        {
+          "index": 170,
+          "text": "dabei,",
+          "start": 125.6,
+          "end": 126.16
+        },
+        {
+          "index": 171,
+          "text": "wir",
+          "start": 126.16,
+          "end": 127.48
+        },
+        {
+          "index": 172,
+          "text": "sind",
+          "start": 127.48,
+          "end": 127.82
+        },
+        {
+          "index": 173,
+          "text": "mit",
+          "start": 127.82,
+          "end": 128.2
+        },
+        {
+          "index": 174,
+          "text": "dabei,",
+          "start": 128.2,
+          "end": 128.82
+        },
+        {
+          "index": 175,
+          "text": "wir",
+          "start": 128.82,
+          "end": 130.06
+        },
+        {
+          "index": 176,
+          "text": "sind",
+          "start": 130.06,
+          "end": 130.4
+        },
+        {
+          "index": 177,
+          "text": "mit",
+          "start": 130.4,
+          "end": 130.76
+        },
+        {
+          "index": 178,
+          "text": "dabei,",
+          "start": 130.76,
+          "end": 131.34
+        },
+        {
+          "index": 179,
+          "text": "wir",
+          "start": 131.34,
+          "end": 132.64
+        },
+        {
+          "index": 180,
+          "text": "sind",
+          "start": 132.64,
+          "end": 133.34
+        },
+        {
+          "index": 181,
+          "text": "mit",
+          "start": 135.54,
+          "end": 135.92
+        },
+        {
+          "index": 182,
+          "text": "dabei.",
+          "start": 135.92,
+          "end": 136.5
+        }
+      ]
+    }
+  ]
+}

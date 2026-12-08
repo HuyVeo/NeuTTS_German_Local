@@ -1,0 +1,725 @@
+{
+  "id": "11-Lektion4-4_1",
+  "audio_file": "11-Lektion4-4_1.mp3",
+  "text_file": "11-Lektion4-4_1.txt",
+  "duration": 58.78,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741330.77755,
+  "raw_text": "Aufgabe vier, eins. Guten Tag, was darf's sein? Ähm, ich hätte gern einen milden Käse. Einen milden Käse? Tja, da gibt es viele. Möchten Sie lieber einen weichen Käse oder einen harten? Das ist eine gute Frage. Ich weiss leider auch nicht, was er mag. Warten Sie mal, ich frage meinen Mitbewohner schnell. Ach, jetzt habe ich mein Handy vergessen. Na gut, ich glaube, ich nehme einen weichen und einen harten Käse. Geben Sie mir doch bitte je zweihundert Gramm von dem da und von dem da. Das ist eine sehr gute Wahl. Die sind beide super lecker. Aha.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe vier, eins.",
+      "start": 0.0,
+      "end": 3.18,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 0.94
+        },
+        {
+          "index": 1,
+          "text": "vier,",
+          "start": 0.94,
+          "end": 2.02
+        },
+        {
+          "index": 2,
+          "text": "eins.",
+          "start": 2.02,
+          "end": 3.18
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Guten Tag, was darf's sein?",
+      "start": 8.68,
+      "end": 10.94,
+      "words": [
+        {
+          "index": 3,
+          "text": "Guten",
+          "start": 8.68,
+          "end": 8.98
+        },
+        {
+          "index": 4,
+          "text": "Tag,",
+          "start": 8.98,
+          "end": 9.6
+        },
+        {
+          "index": 5,
+          "text": "was",
+          "start": 9.6,
+          "end": 10.06
+        },
+        {
+          "index": 6,
+          "text": "darf's",
+          "start": 10.06,
+          "end": 10.4
+        },
+        {
+          "index": 7,
+          "text": "sein?",
+          "start": 10.4,
+          "end": 10.94
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Ähm, ich hätte gern einen milden Käse.",
+      "start": 11.28,
+      "end": 15.3,
+      "words": [
+        {
+          "index": 8,
+          "text": "Ähm,",
+          "start": 11.28,
+          "end": 12.16
+        },
+        {
+          "index": 9,
+          "text": "ich",
+          "start": 12.16,
+          "end": 12.32
+        },
+        {
+          "index": 10,
+          "text": "hätte",
+          "start": 12.32,
+          "end": 12.52
+        },
+        {
+          "index": 11,
+          "text": "gern",
+          "start": 12.52,
+          "end": 12.92
+        },
+        {
+          "index": 12,
+          "text": "einen",
+          "start": 12.92,
+          "end": 14.04
+        },
+        {
+          "index": 13,
+          "text": "milden",
+          "start": 14.04,
+          "end": 14.58
+        },
+        {
+          "index": 14,
+          "text": "Käse.",
+          "start": 14.58,
+          "end": 15.3
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Einen milden Käse?",
+      "start": 15.66,
+      "end": 17.22,
+      "words": [
+        {
+          "index": 15,
+          "text": "Einen",
+          "start": 15.66,
+          "end": 15.98
+        },
+        {
+          "index": 16,
+          "text": "milden",
+          "start": 15.98,
+          "end": 16.48
+        },
+        {
+          "index": 17,
+          "text": "Käse?",
+          "start": 16.48,
+          "end": 17.22
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Tja, da gibt es viele.",
+      "start": 17.22,
+      "end": 19.16,
+      "words": [
+        {
+          "index": 18,
+          "text": "Tja,",
+          "start": 17.22,
+          "end": 17.98
+        },
+        {
+          "index": 19,
+          "text": "da",
+          "start": 17.98,
+          "end": 18.06
+        },
+        {
+          "index": 20,
+          "text": "gibt",
+          "start": 18.06,
+          "end": 18.22
+        },
+        {
+          "index": 21,
+          "text": "es",
+          "start": 18.22,
+          "end": 18.44
+        },
+        {
+          "index": 22,
+          "text": "viele.",
+          "start": 18.44,
+          "end": 19.16
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Möchten Sie lieber einen weichen Käse oder einen harten?",
+      "start": 19.16,
+      "end": 23.1,
+      "words": [
+        {
+          "index": 23,
+          "text": "Möchten",
+          "start": 19.16,
+          "end": 19.8
+        },
+        {
+          "index": 24,
+          "text": "Sie",
+          "start": 19.8,
+          "end": 19.98
+        },
+        {
+          "index": 25,
+          "text": "lieber",
+          "start": 19.98,
+          "end": 20.3
+        },
+        {
+          "index": 26,
+          "text": "einen",
+          "start": 20.3,
+          "end": 20.62
+        },
+        {
+          "index": 27,
+          "text": "weichen",
+          "start": 20.62,
+          "end": 21.2
+        },
+        {
+          "index": 28,
+          "text": "Käse",
+          "start": 21.2,
+          "end": 21.76
+        },
+        {
+          "index": 29,
+          "text": "oder",
+          "start": 21.76,
+          "end": 22.18
+        },
+        {
+          "index": 30,
+          "text": "einen",
+          "start": 22.18,
+          "end": 22.48
+        },
+        {
+          "index": 31,
+          "text": "harten?",
+          "start": 22.48,
+          "end": 23.1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Das ist eine gute Frage.",
+      "start": 23.46,
+      "end": 25.04,
+      "words": [
+        {
+          "index": 32,
+          "text": "Das",
+          "start": 23.46,
+          "end": 23.72
+        },
+        {
+          "index": 33,
+          "text": "ist",
+          "start": 23.72,
+          "end": 23.86
+        },
+        {
+          "index": 34,
+          "text": "eine",
+          "start": 23.86,
+          "end": 24.06
+        },
+        {
+          "index": 35,
+          "text": "gute",
+          "start": 24.06,
+          "end": 24.3
+        },
+        {
+          "index": 36,
+          "text": "Frage.",
+          "start": 24.3,
+          "end": 25.04
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ich weiss leider auch nicht, was er mag.",
+      "start": 25.04,
+      "end": 27.52,
+      "words": [
+        {
+          "index": 37,
+          "text": "Ich",
+          "start": 25.04,
+          "end": 25.74
+        },
+        {
+          "index": 38,
+          "text": "weiss",
+          "start": 25.74,
+          "end": 26.0
+        },
+        {
+          "index": 39,
+          "text": "leider",
+          "start": 26.0,
+          "end": 26.22
+        },
+        {
+          "index": 40,
+          "text": "auch",
+          "start": 26.22,
+          "end": 26.44
+        },
+        {
+          "index": 41,
+          "text": "nicht,",
+          "start": 26.44,
+          "end": 26.7
+        },
+        {
+          "index": 42,
+          "text": "was",
+          "start": 26.7,
+          "end": 26.84
+        },
+        {
+          "index": 43,
+          "text": "er",
+          "start": 26.84,
+          "end": 27.0
+        },
+        {
+          "index": 44,
+          "text": "mag.",
+          "start": 27.0,
+          "end": 27.52
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Warten Sie mal, ich frage meinen Mitbewohner schnell.",
+      "start": 27.98,
+      "end": 31.12,
+      "words": [
+        {
+          "index": 45,
+          "text": "Warten",
+          "start": 27.98,
+          "end": 28.32
+        },
+        {
+          "index": 46,
+          "text": "Sie",
+          "start": 28.32,
+          "end": 28.52
+        },
+        {
+          "index": 47,
+          "text": "mal,",
+          "start": 28.52,
+          "end": 28.94
+        },
+        {
+          "index": 48,
+          "text": "ich",
+          "start": 28.94,
+          "end": 29.36
+        },
+        {
+          "index": 49,
+          "text": "frage",
+          "start": 29.36,
+          "end": 29.68
+        },
+        {
+          "index": 50,
+          "text": "meinen",
+          "start": 29.68,
+          "end": 29.98
+        },
+        {
+          "index": 51,
+          "text": "Mitbewohner",
+          "start": 29.98,
+          "end": 30.6
+        },
+        {
+          "index": 52,
+          "text": "schnell.",
+          "start": 30.6,
+          "end": 31.12
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ach, jetzt habe ich mein Handy vergessen.",
+      "start": 34.42,
+      "end": 37.2,
+      "words": [
+        {
+          "index": 53,
+          "text": "Ach,",
+          "start": 34.42,
+          "end": 35.18
+        },
+        {
+          "index": 54,
+          "text": "jetzt",
+          "start": 35.18,
+          "end": 35.62
+        },
+        {
+          "index": 55,
+          "text": "habe",
+          "start": 35.62,
+          "end": 35.84
+        },
+        {
+          "index": 56,
+          "text": "ich",
+          "start": 35.84,
+          "end": 35.92
+        },
+        {
+          "index": 57,
+          "text": "mein",
+          "start": 35.92,
+          "end": 36.14
+        },
+        {
+          "index": 58,
+          "text": "Handy",
+          "start": 36.14,
+          "end": 36.46
+        },
+        {
+          "index": 59,
+          "text": "vergessen.",
+          "start": 36.46,
+          "end": 37.2
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Na gut, ich glaube, ich nehme einen weichen und einen harten Käse.",
+      "start": 38.18,
+      "end": 42.92,
+      "words": [
+        {
+          "index": 60,
+          "text": "Na",
+          "start": 38.18,
+          "end": 38.32
+        },
+        {
+          "index": 61,
+          "text": "gut,",
+          "start": 38.32,
+          "end": 38.84
+        },
+        {
+          "index": 62,
+          "text": "ich",
+          "start": 38.84,
+          "end": 39.22
+        },
+        {
+          "index": 63,
+          "text": "glaube,",
+          "start": 39.22,
+          "end": 39.64
+        },
+        {
+          "index": 64,
+          "text": "ich",
+          "start": 39.64,
+          "end": 39.84
+        },
+        {
+          "index": 65,
+          "text": "nehme",
+          "start": 39.84,
+          "end": 40.1
+        },
+        {
+          "index": 66,
+          "text": "einen",
+          "start": 40.1,
+          "end": 40.42
+        },
+        {
+          "index": 67,
+          "text": "weichen",
+          "start": 40.42,
+          "end": 40.94
+        },
+        {
+          "index": 68,
+          "text": "und",
+          "start": 40.94,
+          "end": 41.48
+        },
+        {
+          "index": 69,
+          "text": "einen",
+          "start": 41.48,
+          "end": 41.9
+        },
+        {
+          "index": 70,
+          "text": "harten",
+          "start": 41.9,
+          "end": 42.28
+        },
+        {
+          "index": 71,
+          "text": "Käse.",
+          "start": 42.28,
+          "end": 42.92
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Geben Sie mir doch bitte je zweihundert Gramm von dem da und von dem da.",
+      "start": 43.46,
+      "end": 48.0,
+      "words": [
+        {
+          "index": 72,
+          "text": "Geben",
+          "start": 43.46,
+          "end": 43.7
+        },
+        {
+          "index": 73,
+          "text": "Sie",
+          "start": 43.7,
+          "end": 43.84
+        },
+        {
+          "index": 74,
+          "text": "mir",
+          "start": 43.84,
+          "end": 44.0
+        },
+        {
+          "index": 75,
+          "text": "doch",
+          "start": 44.0,
+          "end": 44.16
+        },
+        {
+          "index": 76,
+          "text": "bitte",
+          "start": 44.16,
+          "end": 44.38
+        },
+        {
+          "index": 77,
+          "text": "je",
+          "start": 44.38,
+          "end": 44.66
+        },
+        {
+          "index": 78,
+          "text": "zweihundert",
+          "start": 44.66,
+          "end": 45.3
+        },
+        {
+          "index": 79,
+          "text": "Gramm",
+          "start": 45.3,
+          "end": 45.66
+        },
+        {
+          "index": 80,
+          "text": "von",
+          "start": 45.66,
+          "end": 45.84
+        },
+        {
+          "index": 81,
+          "text": "dem",
+          "start": 45.84,
+          "end": 46.14
+        },
+        {
+          "index": 82,
+          "text": "da",
+          "start": 46.14,
+          "end": 46.34
+        },
+        {
+          "index": 83,
+          "text": "und",
+          "start": 46.34,
+          "end": 47.12
+        },
+        {
+          "index": 84,
+          "text": "von",
+          "start": 47.12,
+          "end": 47.36
+        },
+        {
+          "index": 85,
+          "text": "dem",
+          "start": 47.36,
+          "end": 47.64
+        },
+        {
+          "index": 86,
+          "text": "da.",
+          "start": 47.64,
+          "end": 48.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Das ist eine sehr gute Wahl.",
+      "start": 48.76,
+      "end": 50.76,
+      "words": [
+        {
+          "index": 87,
+          "text": "Das",
+          "start": 48.76,
+          "end": 48.96
+        },
+        {
+          "index": 88,
+          "text": "ist",
+          "start": 48.96,
+          "end": 49.14
+        },
+        {
+          "index": 89,
+          "text": "eine",
+          "start": 49.14,
+          "end": 49.36
+        },
+        {
+          "index": 90,
+          "text": "sehr",
+          "start": 49.36,
+          "end": 49.7
+        },
+        {
+          "index": 91,
+          "text": "gute",
+          "start": 49.7,
+          "end": 50.12
+        },
+        {
+          "index": 92,
+          "text": "Wahl.",
+          "start": 50.12,
+          "end": 50.76
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Die sind beide super lecker.",
+      "start": 50.76,
+      "end": 52.94,
+      "words": [
+        {
+          "index": 93,
+          "text": "Die",
+          "start": 50.76,
+          "end": 51.22
+        },
+        {
+          "index": 94,
+          "text": "sind",
+          "start": 51.22,
+          "end": 51.42
+        },
+        {
+          "index": 95,
+          "text": "beide",
+          "start": 51.42,
+          "end": 51.72
+        },
+        {
+          "index": 96,
+          "text": "super",
+          "start": 51.72,
+          "end": 52.16
+        },
+        {
+          "index": 97,
+          "text": "lecker.",
+          "start": 52.16,
+          "end": 52.94
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Aha.",
+      "start": 52.94,
+      "end": 53.94,
+      "words": [
+        {
+          "index": 98,
+          "text": "Aha.",
+          "start": 52.94,
+          "end": 53.94
+        }
+      ]
+    }
+  ]
+}

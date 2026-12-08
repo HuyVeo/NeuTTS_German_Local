@@ -1,0 +1,1577 @@
+{
+  "id": "15-Lektion5-2",
+  "audio_file": "15-Lektion5-2.mp3",
+  "text_file": "15-Lektion5-2.txt",
+  "duration": 126.93,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741388.658101,
+  "raw_text": "Lektion fünf. Schaut mal, der schöne Dom. Aufgabe zwei. Schaut mal, der schöne Dom! Hier im Prospekt steht. Der Dom ist 157 Meter, 38 hoch und war bis 1884 das höchste Gebäude der Welt. Er ist eine der grössten Kathedralen im gotischen Baustil und zählt zum UNESCO-Weltkulturerbe. Lasst uns reingehen, ich möchte unbedingt das neue Fenster von Gerhard Richter sehen. Und hinterher können wir noch in das römisch-germanische Museum gehen. Wenn wir Glück haben... Ist das Museum heute geschlossen? Oh Mann, wirklich? Mama, Oma, muss ich da mit? Ich finde Kirchen und Museen stinklangweilig. Können wir nicht was anderes machen? Ich dachte, wir gehen shoppen. Später, mein Schatz. Ich habe extra eine Domführung für uns gebucht. Oh nein, auch das noch. Das glaube ich nicht. Ich habe keine Lust auf eine Führung. Charlotte, ich kann nicht glauben, dass du lieber junge Männer fotografierst, statt berühmte Bauwerke. Na und? Der Typ ist süss. Da, jetzt kommt er auf uns zu. Wahrscheinlich beschwert er sich, weil du ihn einfach fotografierst. Entschuldigen Sie bitte, haben Sie die Führung im Internet gebucht? Ja, ich, aber meine Enkelin will nicht. Doch, natürlich will ich. Ich habe sogar grosse Lust auf eine Führung. Ich habe mich schon informiert. Das ist eine der grössten Kathedralen im UNESCO-Baustil und 1884 Meter hoch. Naja, nicht ganz.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion fünf.",
+      "start": 0.0,
+      "end": 2.16,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.02
+        },
+        {
+          "index": 1,
+          "text": "fünf.",
+          "start": 1.02,
+          "end": 2.16
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Schaut mal, der schöne Dom.",
+      "start": 2.16,
+      "end": 5.54,
+      "words": [
+        {
+          "index": 2,
+          "text": "Schaut",
+          "start": 2.16,
+          "end": 3.06
+        },
+        {
+          "index": 3,
+          "text": "mal,",
+          "start": 3.06,
+          "end": 3.56
+        },
+        {
+          "index": 4,
+          "text": "der",
+          "start": 3.56,
+          "end": 3.84
+        },
+        {
+          "index": 5,
+          "text": "schöne",
+          "start": 3.84,
+          "end": 4.3
+        },
+        {
+          "index": 6,
+          "text": "Dom.",
+          "start": 4.3,
+          "end": 5.54
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe zwei.",
+      "start": 5.54,
+      "end": 7.96,
+      "words": [
+        {
+          "index": 7,
+          "text": "Aufgabe",
+          "start": 5.54,
+          "end": 6.78
+        },
+        {
+          "index": 8,
+          "text": "zwei.",
+          "start": 6.78,
+          "end": 7.96
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Schaut mal, der schöne Dom!",
+      "start": 7.96,
+      "end": 18.18,
+      "words": [
+        {
+          "index": 9,
+          "text": "Schaut",
+          "start": 7.96,
+          "end": 8.8
+        },
+        {
+          "index": 10,
+          "text": "mal,",
+          "start": 15.74,
+          "end": 16.36
+        },
+        {
+          "index": 11,
+          "text": "der",
+          "start": 16.36,
+          "end": 16.68
+        },
+        {
+          "index": 12,
+          "text": "schöne",
+          "start": 16.68,
+          "end": 17.3
+        },
+        {
+          "index": 13,
+          "text": "Dom!",
+          "start": 17.3,
+          "end": 18.18
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Hier im Prospekt steht.",
+      "start": 18.18,
+      "end": 20.7,
+      "words": [
+        {
+          "index": 14,
+          "text": "Hier",
+          "start": 18.18,
+          "end": 18.94
+        },
+        {
+          "index": 15,
+          "text": "im",
+          "start": 18.94,
+          "end": 19.22
+        },
+        {
+          "index": 16,
+          "text": "Prospekt",
+          "start": 19.22,
+          "end": 19.84
+        },
+        {
+          "index": 17,
+          "text": "steht.",
+          "start": 19.84,
+          "end": 20.7
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Der Dom ist 157 Meter, 38 hoch und war bis 1884 das höchste Gebäude der Welt.",
+      "start": 20.7,
+      "end": 31.54,
+      "words": [
+        {
+          "index": 18,
+          "text": "Der",
+          "start": 20.7,
+          "end": 21.26
+        },
+        {
+          "index": 19,
+          "text": "Dom",
+          "start": 21.26,
+          "end": 21.6
+        },
+        {
+          "index": 20,
+          "text": "ist",
+          "start": 21.6,
+          "end": 21.92
+        },
+        {
+          "index": 21,
+          "text": "157",
+          "start": 21.92,
+          "end": 23.66
+        },
+        {
+          "index": 22,
+          "text": "Meter,",
+          "start": 23.66,
+          "end": 24.24
+        },
+        {
+          "index": 23,
+          "text": "38",
+          "start": 24.24,
+          "end": 24.66
+        },
+        {
+          "index": 24,
+          "text": "hoch",
+          "start": 24.66,
+          "end": 25.38
+        },
+        {
+          "index": 25,
+          "text": "und",
+          "start": 25.42,
+          "end": 26.26
+        },
+        {
+          "index": 26,
+          "text": "war",
+          "start": 26.26,
+          "end": 26.74
+        },
+        {
+          "index": 27,
+          "text": "bis",
+          "start": 26.74,
+          "end": 27.06
+        },
+        {
+          "index": 28,
+          "text": "1884",
+          "start": 27.06,
+          "end": 28.8
+        },
+        {
+          "index": 29,
+          "text": "das",
+          "start": 28.8,
+          "end": 29.62
+        },
+        {
+          "index": 30,
+          "text": "höchste",
+          "start": 29.62,
+          "end": 30.28
+        },
+        {
+          "index": 31,
+          "text": "Gebäude",
+          "start": 30.28,
+          "end": 30.82
+        },
+        {
+          "index": 32,
+          "text": "der",
+          "start": 30.82,
+          "end": 31.04
+        },
+        {
+          "index": 33,
+          "text": "Welt.",
+          "start": 31.04,
+          "end": 31.54
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Er ist eine der grössten Kathedralen im gotischen Baustil und zählt zum UNESCO-Weltkulturerbe.",
+      "start": 32.28,
+      "end": 40.16,
+      "words": [
+        {
+          "index": 34,
+          "text": "Er",
+          "start": 32.28,
+          "end": 32.48
+        },
+        {
+          "index": 35,
+          "text": "ist",
+          "start": 32.48,
+          "end": 32.76
+        },
+        {
+          "index": 36,
+          "text": "eine",
+          "start": 32.76,
+          "end": 33.04
+        },
+        {
+          "index": 37,
+          "text": "der",
+          "start": 33.04,
+          "end": 33.24
+        },
+        {
+          "index": 38,
+          "text": "grössten",
+          "start": 33.24,
+          "end": 33.96
+        },
+        {
+          "index": 39,
+          "text": "Kathedralen",
+          "start": 33.96,
+          "end": 34.82
+        },
+        {
+          "index": 40,
+          "text": "im",
+          "start": 34.82,
+          "end": 34.98
+        },
+        {
+          "index": 41,
+          "text": "gotischen",
+          "start": 34.98,
+          "end": 35.58
+        },
+        {
+          "index": 42,
+          "text": "Baustil",
+          "start": 35.58,
+          "end": 36.3
+        },
+        {
+          "index": 43,
+          "text": "und",
+          "start": 36.3,
+          "end": 36.9
+        },
+        {
+          "index": 44,
+          "text": "zählt",
+          "start": 36.9,
+          "end": 37.6
+        },
+        {
+          "index": 45,
+          "text": "zum",
+          "start": 37.6,
+          "end": 37.84
+        },
+        {
+          "index": 46,
+          "text": "UNESCO-Weltkulturerbe.",
+          "start": 37.84,
+          "end": 40.16
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Lasst uns reingehen, ich möchte unbedingt das neue Fenster von Gerhard Richter sehen.",
+      "start": 40.66,
+      "end": 46.12,
+      "words": [
+        {
+          "index": 47,
+          "text": "Lasst",
+          "start": 40.66,
+          "end": 41.02
+        },
+        {
+          "index": 48,
+          "text": "uns",
+          "start": 41.02,
+          "end": 41.2
+        },
+        {
+          "index": 49,
+          "text": "reingehen,",
+          "start": 41.2,
+          "end": 42.02
+        },
+        {
+          "index": 50,
+          "text": "ich",
+          "start": 42.02,
+          "end": 42.58
+        },
+        {
+          "index": 51,
+          "text": "möchte",
+          "start": 42.58,
+          "end": 42.92
+        },
+        {
+          "index": 52,
+          "text": "unbedingt",
+          "start": 42.92,
+          "end": 43.56
+        },
+        {
+          "index": 53,
+          "text": "das",
+          "start": 43.56,
+          "end": 43.88
+        },
+        {
+          "index": 54,
+          "text": "neue",
+          "start": 43.88,
+          "end": 44.12
+        },
+        {
+          "index": 55,
+          "text": "Fenster",
+          "start": 44.12,
+          "end": 44.64
+        },
+        {
+          "index": 56,
+          "text": "von",
+          "start": 44.64,
+          "end": 44.88
+        },
+        {
+          "index": 57,
+          "text": "Gerhard",
+          "start": 44.88,
+          "end": 45.24
+        },
+        {
+          "index": 58,
+          "text": "Richter",
+          "start": 45.24,
+          "end": 45.66
+        },
+        {
+          "index": 59,
+          "text": "sehen.",
+          "start": 45.66,
+          "end": 46.12
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Und hinterher können wir noch in das römisch-germanische Museum gehen.",
+      "start": 46.54,
+      "end": 50.3,
+      "words": [
+        {
+          "index": 60,
+          "text": "Und",
+          "start": 46.54,
+          "end": 46.7
+        },
+        {
+          "index": 61,
+          "text": "hinterher",
+          "start": 46.7,
+          "end": 47.2
+        },
+        {
+          "index": 62,
+          "text": "können",
+          "start": 47.2,
+          "end": 47.5
+        },
+        {
+          "index": 63,
+          "text": "wir",
+          "start": 47.5,
+          "end": 47.72
+        },
+        {
+          "index": 64,
+          "text": "noch",
+          "start": 47.72,
+          "end": 47.9
+        },
+        {
+          "index": 65,
+          "text": "in",
+          "start": 47.9,
+          "end": 48.04
+        },
+        {
+          "index": 66,
+          "text": "das",
+          "start": 48.04,
+          "end": 48.24
+        },
+        {
+          "index": 67,
+          "text": "römisch-germanische",
+          "start": 48.24,
+          "end": 49.34
+        },
+        {
+          "index": 68,
+          "text": "Museum",
+          "start": 49.34,
+          "end": 49.76
+        },
+        {
+          "index": 69,
+          "text": "gehen.",
+          "start": 49.76,
+          "end": 50.3
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Wenn wir Glück haben...",
+      "start": 50.3,
+      "end": 51.8,
+      "words": [
+        {
+          "index": 70,
+          "text": "Wenn",
+          "start": 50.3,
+          "end": 50.82
+        },
+        {
+          "index": 71,
+          "text": "wir",
+          "start": 50.82,
+          "end": 51.04
+        },
+        {
+          "index": 72,
+          "text": "Glück",
+          "start": 51.04,
+          "end": 51.3
+        },
+        {
+          "index": 73,
+          "text": "haben...",
+          "start": 51.3,
+          "end": 51.8
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Ist das Museum heute geschlossen?",
+      "start": 51.82,
+      "end": 53.86,
+      "words": [
+        {
+          "index": 74,
+          "text": "Ist",
+          "start": 51.82,
+          "end": 51.98
+        },
+        {
+          "index": 75,
+          "text": "das",
+          "start": 51.98,
+          "end": 52.18
+        },
+        {
+          "index": 76,
+          "text": "Museum",
+          "start": 52.18,
+          "end": 52.62
+        },
+        {
+          "index": 77,
+          "text": "heute",
+          "start": 52.62,
+          "end": 53.02
+        },
+        {
+          "index": 78,
+          "text": "geschlossen?",
+          "start": 53.02,
+          "end": 53.86
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Oh Mann, wirklich?",
+      "start": 53.86,
+      "end": 55.5,
+      "words": [
+        {
+          "index": 79,
+          "text": "Oh",
+          "start": 53.86,
+          "end": 54.24
+        },
+        {
+          "index": 80,
+          "text": "Mann,",
+          "start": 54.24,
+          "end": 54.7
+        },
+        {
+          "index": 81,
+          "text": "wirklich?",
+          "start": 54.7,
+          "end": 55.5
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Mama, Oma, muss ich da mit?",
+      "start": 55.5,
+      "end": 58.74,
+      "words": [
+        {
+          "index": 82,
+          "text": "Mama,",
+          "start": 55.5,
+          "end": 56.3
+        },
+        {
+          "index": 83,
+          "text": "Oma,",
+          "start": 56.3,
+          "end": 57.0
+        },
+        {
+          "index": 84,
+          "text": "muss",
+          "start": 57.0,
+          "end": 57.58
+        },
+        {
+          "index": 85,
+          "text": "ich",
+          "start": 57.58,
+          "end": 57.78
+        },
+        {
+          "index": 86,
+          "text": "da",
+          "start": 57.78,
+          "end": 58.0
+        },
+        {
+          "index": 87,
+          "text": "mit?",
+          "start": 58.0,
+          "end": 58.74
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Ich finde Kirchen und Museen stinklangweilig.",
+      "start": 59.22,
+      "end": 62.36,
+      "words": [
+        {
+          "index": 88,
+          "text": "Ich",
+          "start": 59.22,
+          "end": 59.3
+        },
+        {
+          "index": 89,
+          "text": "finde",
+          "start": 59.3,
+          "end": 59.52
+        },
+        {
+          "index": 90,
+          "text": "Kirchen",
+          "start": 59.52,
+          "end": 60.02
+        },
+        {
+          "index": 91,
+          "text": "und",
+          "start": 60.02,
+          "end": 60.2
+        },
+        {
+          "index": 92,
+          "text": "Museen",
+          "start": 60.2,
+          "end": 60.7
+        },
+        {
+          "index": 93,
+          "text": "stinklangweilig.",
+          "start": 60.7,
+          "end": 62.36
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Können wir nicht was anderes machen?",
+      "start": 62.36,
+      "end": 64.54,
+      "words": [
+        {
+          "index": 94,
+          "text": "Können",
+          "start": 62.36,
+          "end": 63.0
+        },
+        {
+          "index": 95,
+          "text": "wir",
+          "start": 63.0,
+          "end": 63.1
+        },
+        {
+          "index": 96,
+          "text": "nicht",
+          "start": 63.1,
+          "end": 63.26
+        },
+        {
+          "index": 97,
+          "text": "was",
+          "start": 63.26,
+          "end": 63.44
+        },
+        {
+          "index": 98,
+          "text": "anderes",
+          "start": 63.44,
+          "end": 63.84
+        },
+        {
+          "index": 99,
+          "text": "machen?",
+          "start": 63.84,
+          "end": 64.54
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Ich dachte, wir gehen shoppen.",
+      "start": 64.54,
+      "end": 67.42,
+      "words": [
+        {
+          "index": 100,
+          "text": "Ich",
+          "start": 64.54,
+          "end": 65.2
+        },
+        {
+          "index": 101,
+          "text": "dachte,",
+          "start": 65.2,
+          "end": 66.16
+        },
+        {
+          "index": 102,
+          "text": "wir",
+          "start": 66.16,
+          "end": 66.48
+        },
+        {
+          "index": 103,
+          "text": "gehen",
+          "start": 66.48,
+          "end": 66.76
+        },
+        {
+          "index": 104,
+          "text": "shoppen.",
+          "start": 66.76,
+          "end": 67.42
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Später, mein Schatz.",
+      "start": 67.9,
+      "end": 69.4,
+      "words": [
+        {
+          "index": 105,
+          "text": "Später,",
+          "start": 67.9,
+          "end": 68.54
+        },
+        {
+          "index": 106,
+          "text": "mein",
+          "start": 68.54,
+          "end": 68.7
+        },
+        {
+          "index": 107,
+          "text": "Schatz.",
+          "start": 68.7,
+          "end": 69.4
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Ich habe extra eine Domführung für uns gebucht.",
+      "start": 69.4,
+      "end": 73.02,
+      "words": [
+        {
+          "index": 108,
+          "text": "Ich",
+          "start": 69.4,
+          "end": 69.72
+        },
+        {
+          "index": 109,
+          "text": "habe",
+          "start": 69.72,
+          "end": 69.96
+        },
+        {
+          "index": 110,
+          "text": "extra",
+          "start": 69.96,
+          "end": 70.52
+        },
+        {
+          "index": 111,
+          "text": "eine",
+          "start": 70.52,
+          "end": 70.82
+        },
+        {
+          "index": 112,
+          "text": "Domführung",
+          "start": 70.82,
+          "end": 71.74
+        },
+        {
+          "index": 113,
+          "text": "für",
+          "start": 71.74,
+          "end": 71.96
+        },
+        {
+          "index": 114,
+          "text": "uns",
+          "start": 71.96,
+          "end": 72.24
+        },
+        {
+          "index": 115,
+          "text": "gebucht.",
+          "start": 72.24,
+          "end": 73.02
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Oh nein, auch das noch.",
+      "start": 73.38,
+      "end": 75.92,
+      "words": [
+        {
+          "index": 116,
+          "text": "Oh",
+          "start": 73.38,
+          "end": 73.54
+        },
+        {
+          "index": 117,
+          "text": "nein,",
+          "start": 73.54,
+          "end": 74.54
+        },
+        {
+          "index": 118,
+          "text": "auch",
+          "start": 74.54,
+          "end": 74.94
+        },
+        {
+          "index": 119,
+          "text": "das",
+          "start": 74.94,
+          "end": 75.28
+        },
+        {
+          "index": 120,
+          "text": "noch.",
+          "start": 75.28,
+          "end": 75.92
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Das glaube ich nicht.",
+      "start": 75.92,
+      "end": 77.88,
+      "words": [
+        {
+          "index": 121,
+          "text": "Das",
+          "start": 75.92,
+          "end": 76.7
+        },
+        {
+          "index": 122,
+          "text": "glaube",
+          "start": 76.7,
+          "end": 77.06
+        },
+        {
+          "index": 123,
+          "text": "ich",
+          "start": 77.06,
+          "end": 77.3
+        },
+        {
+          "index": 124,
+          "text": "nicht.",
+          "start": 77.3,
+          "end": 77.88
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Ich habe keine Lust auf eine Führung.",
+      "start": 77.88,
+      "end": 80.68,
+      "words": [
+        {
+          "index": 125,
+          "text": "Ich",
+          "start": 77.88,
+          "end": 78.54
+        },
+        {
+          "index": 126,
+          "text": "habe",
+          "start": 78.54,
+          "end": 78.78
+        },
+        {
+          "index": 127,
+          "text": "keine",
+          "start": 78.78,
+          "end": 79.04
+        },
+        {
+          "index": 128,
+          "text": "Lust",
+          "start": 79.04,
+          "end": 79.32
+        },
+        {
+          "index": 129,
+          "text": "auf",
+          "start": 79.32,
+          "end": 79.62
+        },
+        {
+          "index": 130,
+          "text": "eine",
+          "start": 79.62,
+          "end": 79.86
+        },
+        {
+          "index": 131,
+          "text": "Führung.",
+          "start": 79.86,
+          "end": 80.68
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Charlotte, ich kann nicht glauben, dass du lieber junge Männer fotografierst, statt berühmte Bauwerke.",
+      "start": 82.72,
+      "end": 89.08,
+      "words": [
+        {
+          "index": 132,
+          "text": "Charlotte,",
+          "start": 82.72,
+          "end": 83.68
+        },
+        {
+          "index": 133,
+          "text": "ich",
+          "start": 83.68,
+          "end": 84.16
+        },
+        {
+          "index": 134,
+          "text": "kann",
+          "start": 84.16,
+          "end": 84.4
+        },
+        {
+          "index": 135,
+          "text": "nicht",
+          "start": 84.4,
+          "end": 84.62
+        },
+        {
+          "index": 136,
+          "text": "glauben,",
+          "start": 84.62,
+          "end": 85.06
+        },
+        {
+          "index": 137,
+          "text": "dass",
+          "start": 85.06,
+          "end": 85.18
+        },
+        {
+          "index": 138,
+          "text": "du",
+          "start": 85.18,
+          "end": 85.28
+        },
+        {
+          "index": 139,
+          "text": "lieber",
+          "start": 85.28,
+          "end": 85.52
+        },
+        {
+          "index": 140,
+          "text": "junge",
+          "start": 85.52,
+          "end": 85.82
+        },
+        {
+          "index": 141,
+          "text": "Männer",
+          "start": 85.82,
+          "end": 86.18
+        },
+        {
+          "index": 142,
+          "text": "fotografierst,",
+          "start": 86.18,
+          "end": 87.06
+        },
+        {
+          "index": 143,
+          "text": "statt",
+          "start": 87.34,
+          "end": 87.48
+        },
+        {
+          "index": 144,
+          "text": "berühmte",
+          "start": 87.48,
+          "end": 88.1
+        },
+        {
+          "index": 145,
+          "text": "Bauwerke.",
+          "start": 88.1,
+          "end": 89.08
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Na und?",
+      "start": 89.08,
+      "end": 90.22,
+      "words": [
+        {
+          "index": 146,
+          "text": "Na",
+          "start": 89.08,
+          "end": 89.54
+        },
+        {
+          "index": 147,
+          "text": "und?",
+          "start": 89.54,
+          "end": 90.22
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Der Typ ist süss.",
+      "start": 90.22,
+      "end": 92.12,
+      "words": [
+        {
+          "index": 148,
+          "text": "Der",
+          "start": 90.22,
+          "end": 90.8
+        },
+        {
+          "index": 149,
+          "text": "Typ",
+          "start": 90.8,
+          "end": 91.02
+        },
+        {
+          "index": 150,
+          "text": "ist",
+          "start": 91.02,
+          "end": 91.24
+        },
+        {
+          "index": 151,
+          "text": "süss.",
+          "start": 91.24,
+          "end": 92.12
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Da, jetzt kommt er auf uns zu.",
+      "start": 92.12,
+      "end": 95.08,
+      "words": [
+        {
+          "index": 152,
+          "text": "Da,",
+          "start": 92.12,
+          "end": 92.92
+        },
+        {
+          "index": 153,
+          "text": "jetzt",
+          "start": 92.92,
+          "end": 93.38
+        },
+        {
+          "index": 154,
+          "text": "kommt",
+          "start": 93.38,
+          "end": 93.66
+        },
+        {
+          "index": 155,
+          "text": "er",
+          "start": 93.66,
+          "end": 93.84
+        },
+        {
+          "index": 156,
+          "text": "auf",
+          "start": 93.84,
+          "end": 94.06
+        },
+        {
+          "index": 157,
+          "text": "uns",
+          "start": 94.06,
+          "end": 94.24
+        },
+        {
+          "index": 158,
+          "text": "zu.",
+          "start": 94.24,
+          "end": 95.08
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Wahrscheinlich beschwert er sich, weil du ihn einfach fotografierst.",
+      "start": 95.08,
+      "end": 98.76,
+      "words": [
+        {
+          "index": 159,
+          "text": "Wahrscheinlich",
+          "start": 95.08,
+          "end": 95.8
+        },
+        {
+          "index": 160,
+          "text": "beschwert",
+          "start": 95.96,
+          "end": 96.34
+        },
+        {
+          "index": 161,
+          "text": "er",
+          "start": 96.34,
+          "end": 96.52
+        },
+        {
+          "index": 162,
+          "text": "sich,",
+          "start": 96.52,
+          "end": 96.8
+        },
+        {
+          "index": 163,
+          "text": "weil",
+          "start": 96.8,
+          "end": 96.9
+        },
+        {
+          "index": 164,
+          "text": "du",
+          "start": 96.9,
+          "end": 97.02
+        },
+        {
+          "index": 165,
+          "text": "ihn",
+          "start": 97.02,
+          "end": 97.2
+        },
+        {
+          "index": 166,
+          "text": "einfach",
+          "start": 97.2,
+          "end": 97.58
+        },
+        {
+          "index": 167,
+          "text": "fotografierst.",
+          "start": 97.58,
+          "end": 98.76
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Entschuldigen Sie bitte, haben Sie die Führung im Internet gebucht?",
+      "start": 98.76,
+      "end": 102.8,
+      "words": [
+        {
+          "index": 168,
+          "text": "Entschuldigen",
+          "start": 98.76,
+          "end": 99.7
+        },
+        {
+          "index": 169,
+          "text": "Sie",
+          "start": 99.7,
+          "end": 99.84
+        },
+        {
+          "index": 170,
+          "text": "bitte,",
+          "start": 99.84,
+          "end": 100.3
+        },
+        {
+          "index": 171,
+          "text": "haben",
+          "start": 100.74,
+          "end": 100.84
+        },
+        {
+          "index": 172,
+          "text": "Sie",
+          "start": 100.84,
+          "end": 100.98
+        },
+        {
+          "index": 173,
+          "text": "die",
+          "start": 100.98,
+          "end": 101.1
+        },
+        {
+          "index": 174,
+          "text": "Führung",
+          "start": 101.1,
+          "end": 101.52
+        },
+        {
+          "index": 175,
+          "text": "im",
+          "start": 101.52,
+          "end": 101.7
+        },
+        {
+          "index": 176,
+          "text": "Internet",
+          "start": 101.7,
+          "end": 102.04
+        },
+        {
+          "index": 177,
+          "text": "gebucht?",
+          "start": 102.04,
+          "end": 102.8
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Ja, ich, aber meine Enkelin will nicht.",
+      "start": 102.8,
+      "end": 106.76,
+      "words": [
+        {
+          "index": 178,
+          "text": "Ja,",
+          "start": 102.8,
+          "end": 103.52
+        },
+        {
+          "index": 179,
+          "text": "ich,",
+          "start": 103.52,
+          "end": 104.16
+        },
+        {
+          "index": 180,
+          "text": "aber",
+          "start": 104.2,
+          "end": 104.96
+        },
+        {
+          "index": 181,
+          "text": "meine",
+          "start": 104.96,
+          "end": 105.3
+        },
+        {
+          "index": 182,
+          "text": "Enkelin",
+          "start": 105.3,
+          "end": 105.9
+        },
+        {
+          "index": 183,
+          "text": "will",
+          "start": 105.9,
+          "end": 106.24
+        },
+        {
+          "index": 184,
+          "text": "nicht.",
+          "start": 106.24,
+          "end": 106.76
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Doch, natürlich will ich.",
+      "start": 106.9,
+      "end": 109.0,
+      "words": [
+        {
+          "index": 185,
+          "text": "Doch,",
+          "start": 106.9,
+          "end": 107.66
+        },
+        {
+          "index": 186,
+          "text": "natürlich",
+          "start": 107.66,
+          "end": 108.28
+        },
+        {
+          "index": 187,
+          "text": "will",
+          "start": 108.28,
+          "end": 108.62
+        },
+        {
+          "index": 188,
+          "text": "ich.",
+          "start": 108.62,
+          "end": 109.0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "Ich habe sogar grosse Lust auf eine Führung.",
+      "start": 109.0,
+      "end": 112.04,
+      "words": [
+        {
+          "index": 189,
+          "text": "Ich",
+          "start": 109.0,
+          "end": 109.42
+        },
+        {
+          "index": 190,
+          "text": "habe",
+          "start": 109.42,
+          "end": 109.68
+        },
+        {
+          "index": 191,
+          "text": "sogar",
+          "start": 109.68,
+          "end": 110.0
+        },
+        {
+          "index": 192,
+          "text": "grosse",
+          "start": 110.0,
+          "end": 110.46
+        },
+        {
+          "index": 193,
+          "text": "Lust",
+          "start": 110.46,
+          "end": 110.84
+        },
+        {
+          "index": 194,
+          "text": "auf",
+          "start": 110.84,
+          "end": 111.08
+        },
+        {
+          "index": 195,
+          "text": "eine",
+          "start": 111.08,
+          "end": 111.32
+        },
+        {
+          "index": 196,
+          "text": "Führung.",
+          "start": 111.32,
+          "end": 112.04
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Ich habe mich schon informiert.",
+      "start": 112.74,
+      "end": 114.3,
+      "words": [
+        {
+          "index": 197,
+          "text": "Ich",
+          "start": 112.74,
+          "end": 112.92
+        },
+        {
+          "index": 198,
+          "text": "habe",
+          "start": 112.92,
+          "end": 113.12
+        },
+        {
+          "index": 199,
+          "text": "mich",
+          "start": 113.12,
+          "end": 113.28
+        },
+        {
+          "index": 200,
+          "text": "schon",
+          "start": 113.28,
+          "end": 113.46
+        },
+        {
+          "index": 201,
+          "text": "informiert.",
+          "start": 113.46,
+          "end": 114.3
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "Das ist eine der grössten Kathedralen im UNESCO-Baustil und 1884 Meter hoch.",
+      "start": 114.3,
+      "end": 121.0,
+      "words": [
+        {
+          "index": 202,
+          "text": "Das",
+          "start": 114.3,
+          "end": 114.88
+        },
+        {
+          "index": 203,
+          "text": "ist",
+          "start": 114.88,
+          "end": 115.04
+        },
+        {
+          "index": 204,
+          "text": "eine",
+          "start": 115.04,
+          "end": 115.32
+        },
+        {
+          "index": 205,
+          "text": "der",
+          "start": 115.32,
+          "end": 115.5
+        },
+        {
+          "index": 206,
+          "text": "grössten",
+          "start": 115.5,
+          "end": 116.0
+        },
+        {
+          "index": 207,
+          "text": "Kathedralen",
+          "start": 116.0,
+          "end": 116.76
+        },
+        {
+          "index": 208,
+          "text": "im",
+          "start": 116.76,
+          "end": 116.9
+        },
+        {
+          "index": 209,
+          "text": "UNESCO-Baustil",
+          "start": 116.9,
+          "end": 118.02
+        },
+        {
+          "index": 210,
+          "text": "und",
+          "start": 118.02,
+          "end": 118.62
+        },
+        {
+          "index": 211,
+          "text": "1884",
+          "start": 118.62,
+          "end": 120.08
+        },
+        {
+          "index": 212,
+          "text": "Meter",
+          "start": 120.08,
+          "end": 120.52
+        },
+        {
+          "index": 213,
+          "text": "hoch.",
+          "start": 120.52,
+          "end": 121.0
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "Naja, nicht ganz.",
+      "start": 121.96,
+      "end": 123.34,
+      "words": [
+        {
+          "index": 214,
+          "text": "Naja,",
+          "start": 121.96,
+          "end": 122.44
+        },
+        {
+          "index": 215,
+          "text": "nicht",
+          "start": 122.44,
+          "end": 122.76
+        },
+        {
+          "index": 216,
+          "text": "ganz.",
+          "start": 122.76,
+          "end": 123.34
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,881 @@
+{
+  "id": "09-Modul1-Ausklang",
+  "audio_file": "09-Modul1-Ausklang.mp3",
+  "text_file": "09-Modul1-Ausklang.txt",
+  "duration": 162.38,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741308.867237,
+  "raw_text": "Modul 1, Ausklang! Früher war alles schön. Früher war ich jeden Tag im Garten und hab den Himmel und die Sonne gesehen, früher war alles besser, früher war alles fein. Ich hatte sogar eine Gartenzwergfrau und war nicht so schrecklich allein. Im Keller ist es dunkel, im Keller ist es kalt, hier liegen viele Sachen, die meisten sind sehr alt. Gartenzwergen Berta liegt in dem Puppenhaus, wer hat sie denn dorthin gelegt, das sieht ja komisch aus, hat Berta selbst ne Meinung zu ihrer Situation, natürlich hat sie eine, hör zu, hier kommt sie schon. Früher war alles schön, früher war ich jeden Tag im Gotten und hab die Sonne und den Himmel gesehen, früher war alles besser, früher war alles fein, ich hatte sogar einen Gortenzwergmann und war nicht so schrecklich allein.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Modul 1, Ausklang!",
+      "start": 0.0,
+      "end": 2.68,
+      "words": [
+        {
+          "index": 0,
+          "text": "Modul",
+          "start": 0.0,
+          "end": 0.62
+        },
+        {
+          "index": 1,
+          "text": "1,",
+          "start": 0.62,
+          "end": 1.42
+        },
+        {
+          "index": 2,
+          "text": "Ausklang!",
+          "start": 1.42,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Früher war alles schön.",
+      "start": 43.92,
+      "end": 53.72,
+      "words": [
+        {
+          "index": 3,
+          "text": "Früher",
+          "start": 43.92,
+          "end": 46.26
+        },
+        {
+          "index": 4,
+          "text": "war",
+          "start": 51.12,
+          "end": 52.3
+        },
+        {
+          "index": 5,
+          "text": "alles",
+          "start": 52.3,
+          "end": 52.86
+        },
+        {
+          "index": 6,
+          "text": "schön.",
+          "start": 52.86,
+          "end": 53.72
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Früher war ich jeden Tag im Garten und hab den Himmel und die Sonne gesehen, früher war alles besser, früher war alles fein.",
+      "start": 55.54,
+      "end": 74.06,
+      "words": [
+        {
+          "index": 7,
+          "text": "Früher",
+          "start": 55.54,
+          "end": 56.06
+        },
+        {
+          "index": 8,
+          "text": "war",
+          "start": 56.06,
+          "end": 56.38
+        },
+        {
+          "index": 9,
+          "text": "ich",
+          "start": 56.38,
+          "end": 56.74
+        },
+        {
+          "index": 10,
+          "text": "jeden",
+          "start": 56.74,
+          "end": 57.24
+        },
+        {
+          "index": 11,
+          "text": "Tag",
+          "start": 57.24,
+          "end": 57.66
+        },
+        {
+          "index": 12,
+          "text": "im",
+          "start": 57.66,
+          "end": 58.0
+        },
+        {
+          "index": 13,
+          "text": "Garten",
+          "start": 58.0,
+          "end": 58.68
+        },
+        {
+          "index": 14,
+          "text": "und",
+          "start": 58.68,
+          "end": 59.88
+        },
+        {
+          "index": 15,
+          "text": "hab",
+          "start": 59.88,
+          "end": 60.14
+        },
+        {
+          "index": 16,
+          "text": "den",
+          "start": 60.14,
+          "end": 60.48
+        },
+        {
+          "index": 17,
+          "text": "Himmel",
+          "start": 60.48,
+          "end": 61.08
+        },
+        {
+          "index": 18,
+          "text": "und",
+          "start": 61.08,
+          "end": 61.64
+        },
+        {
+          "index": 19,
+          "text": "die",
+          "start": 61.64,
+          "end": 61.82
+        },
+        {
+          "index": 20,
+          "text": "Sonne",
+          "start": 61.82,
+          "end": 62.38
+        },
+        {
+          "index": 21,
+          "text": "gesehen,",
+          "start": 62.38,
+          "end": 63.76
+        },
+        {
+          "index": 22,
+          "text": "früher",
+          "start": 63.76,
+          "end": 65.86
+        },
+        {
+          "index": 23,
+          "text": "war",
+          "start": 65.86,
+          "end": 67.32
+        },
+        {
+          "index": 24,
+          "text": "alles",
+          "start": 67.32,
+          "end": 67.96
+        },
+        {
+          "index": 25,
+          "text": "besser,",
+          "start": 67.96,
+          "end": 69.6
+        },
+        {
+          "index": 26,
+          "text": "früher",
+          "start": 69.6,
+          "end": 71.1
+        },
+        {
+          "index": 27,
+          "text": "war",
+          "start": 71.1,
+          "end": 72.32
+        },
+        {
+          "index": 28,
+          "text": "alles",
+          "start": 72.32,
+          "end": 72.88
+        },
+        {
+          "index": 29,
+          "text": "fein.",
+          "start": 72.88,
+          "end": 74.06
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Ich hatte sogar eine Gartenzwergfrau und war nicht so schrecklich allein.",
+      "start": 75.22,
+      "end": 83.6,
+      "words": [
+        {
+          "index": 30,
+          "text": "Ich",
+          "start": 75.22,
+          "end": 75.48
+        },
+        {
+          "index": 31,
+          "text": "hatte",
+          "start": 75.48,
+          "end": 75.96
+        },
+        {
+          "index": 32,
+          "text": "sogar",
+          "start": 75.96,
+          "end": 76.94
+        },
+        {
+          "index": 33,
+          "text": "eine",
+          "start": 76.94,
+          "end": 77.88
+        },
+        {
+          "index": 34,
+          "text": "Gartenzwergfrau",
+          "start": 77.88,
+          "end": 79.64
+        },
+        {
+          "index": 35,
+          "text": "und",
+          "start": 79.64,
+          "end": 80.44
+        },
+        {
+          "index": 36,
+          "text": "war",
+          "start": 80.44,
+          "end": 80.8
+        },
+        {
+          "index": 37,
+          "text": "nicht",
+          "start": 80.8,
+          "end": 81.12
+        },
+        {
+          "index": 38,
+          "text": "so",
+          "start": 81.12,
+          "end": 81.64
+        },
+        {
+          "index": 39,
+          "text": "schrecklich",
+          "start": 81.66,
+          "end": 82.42
+        },
+        {
+          "index": 40,
+          "text": "allein.",
+          "start": 82.42,
+          "end": 83.6
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Im Keller ist es dunkel, im Keller ist es kalt, hier liegen viele Sachen, die meisten sind sehr alt.",
+      "start": 90.18,
+      "end": 99.94,
+      "words": [
+        {
+          "index": 41,
+          "text": "Im",
+          "start": 90.18,
+          "end": 90.44
+        },
+        {
+          "index": 42,
+          "text": "Keller",
+          "start": 90.44,
+          "end": 90.96
+        },
+        {
+          "index": 43,
+          "text": "ist",
+          "start": 90.96,
+          "end": 91.38
+        },
+        {
+          "index": 44,
+          "text": "es",
+          "start": 91.38,
+          "end": 91.72
+        },
+        {
+          "index": 45,
+          "text": "dunkel,",
+          "start": 91.72,
+          "end": 92.58
+        },
+        {
+          "index": 46,
+          "text": "im",
+          "start": 92.58,
+          "end": 92.88
+        },
+        {
+          "index": 47,
+          "text": "Keller",
+          "start": 92.88,
+          "end": 93.42
+        },
+        {
+          "index": 48,
+          "text": "ist",
+          "start": 93.42,
+          "end": 93.88
+        },
+        {
+          "index": 49,
+          "text": "es",
+          "start": 93.88,
+          "end": 94.18
+        },
+        {
+          "index": 50,
+          "text": "kalt,",
+          "start": 94.18,
+          "end": 94.86
+        },
+        {
+          "index": 51,
+          "text": "hier",
+          "start": 95.2,
+          "end": 95.4
+        },
+        {
+          "index": 52,
+          "text": "liegen",
+          "start": 95.4,
+          "end": 95.98
+        },
+        {
+          "index": 53,
+          "text": "viele",
+          "start": 95.98,
+          "end": 96.54
+        },
+        {
+          "index": 54,
+          "text": "Sachen,",
+          "start": 96.54,
+          "end": 97.66
+        },
+        {
+          "index": 55,
+          "text": "die",
+          "start": 97.66,
+          "end": 97.98
+        },
+        {
+          "index": 56,
+          "text": "meisten",
+          "start": 97.98,
+          "end": 98.42
+        },
+        {
+          "index": 57,
+          "text": "sind",
+          "start": 98.42,
+          "end": 98.84
+        },
+        {
+          "index": 58,
+          "text": "sehr",
+          "start": 98.84,
+          "end": 99.18
+        },
+        {
+          "index": 59,
+          "text": "alt.",
+          "start": 99.18,
+          "end": 99.94
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Gartenzwergen Berta liegt in dem Puppenhaus, wer hat sie denn dorthin gelegt, das sieht ja komisch aus, hat Berta selbst ne Meinung zu ihrer Situation,",
+      "start": 100.48,
+      "end": 115.08,
+      "words": [
+        {
+          "index": 60,
+          "text": "Gartenzwergen",
+          "start": 100.48,
+          "end": 101.68
+        },
+        {
+          "index": 61,
+          "text": "Berta",
+          "start": 101.68,
+          "end": 102.28
+        },
+        {
+          "index": 62,
+          "text": "liegt",
+          "start": 102.28,
+          "end": 102.94
+        },
+        {
+          "index": 63,
+          "text": "in",
+          "start": 102.94,
+          "end": 103.22
+        },
+        {
+          "index": 64,
+          "text": "dem",
+          "start": 103.22,
+          "end": 103.54
+        },
+        {
+          "index": 65,
+          "text": "Puppenhaus,",
+          "start": 103.54,
+          "end": 104.88
+        },
+        {
+          "index": 66,
+          "text": "wer",
+          "start": 105.3,
+          "end": 105.54
+        },
+        {
+          "index": 67,
+          "text": "hat",
+          "start": 105.54,
+          "end": 105.78
+        },
+        {
+          "index": 68,
+          "text": "sie",
+          "start": 105.78,
+          "end": 106.04
+        },
+        {
+          "index": 69,
+          "text": "denn",
+          "start": 106.04,
+          "end": 106.34
+        },
+        {
+          "index": 70,
+          "text": "dorthin",
+          "start": 106.34,
+          "end": 107.02
+        },
+        {
+          "index": 71,
+          "text": "gelegt,",
+          "start": 107.02,
+          "end": 107.84
+        },
+        {
+          "index": 72,
+          "text": "das",
+          "start": 107.84,
+          "end": 108.02
+        },
+        {
+          "index": 73,
+          "text": "sieht",
+          "start": 108.02,
+          "end": 108.26
+        },
+        {
+          "index": 74,
+          "text": "ja",
+          "start": 108.26,
+          "end": 108.48
+        },
+        {
+          "index": 75,
+          "text": "komisch",
+          "start": 108.48,
+          "end": 109.16
+        },
+        {
+          "index": 76,
+          "text": "aus,",
+          "start": 109.16,
+          "end": 110.0
+        },
+        {
+          "index": 77,
+          "text": "hat",
+          "start": 110.0,
+          "end": 110.46
+        },
+        {
+          "index": 78,
+          "text": "Berta",
+          "start": 110.46,
+          "end": 110.94
+        },
+        {
+          "index": 79,
+          "text": "selbst",
+          "start": 110.94,
+          "end": 111.4
+        },
+        {
+          "index": 80,
+          "text": "ne",
+          "start": 111.4,
+          "end": 111.62
+        },
+        {
+          "index": 81,
+          "text": "Meinung",
+          "start": 111.62,
+          "end": 112.14
+        },
+        {
+          "index": 82,
+          "text": "zu",
+          "start": 112.14,
+          "end": 112.88
+        },
+        {
+          "index": 83,
+          "text": "ihrer",
+          "start": 112.88,
+          "end": 113.5
+        },
+        {
+          "index": 84,
+          "text": "Situation,",
+          "start": 113.5,
+          "end": 115.08
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "natürlich hat sie eine, hör zu, hier kommt sie schon.",
+      "start": 115.08,
+      "end": 120.4,
+      "words": [
+        {
+          "index": 85,
+          "text": "natürlich",
+          "start": 115.08,
+          "end": 115.62
+        },
+        {
+          "index": 86,
+          "text": "hat",
+          "start": 115.62,
+          "end": 116.36
+        },
+        {
+          "index": 87,
+          "text": "sie",
+          "start": 116.36,
+          "end": 116.62
+        },
+        {
+          "index": 88,
+          "text": "eine,",
+          "start": 116.62,
+          "end": 117.68
+        },
+        {
+          "index": 89,
+          "text": "hör",
+          "start": 117.68,
+          "end": 117.88
+        },
+        {
+          "index": 90,
+          "text": "zu,",
+          "start": 117.88,
+          "end": 118.7
+        },
+        {
+          "index": 91,
+          "text": "hier",
+          "start": 118.7,
+          "end": 119.14
+        },
+        {
+          "index": 92,
+          "text": "kommt",
+          "start": 119.14,
+          "end": 119.54
+        },
+        {
+          "index": 93,
+          "text": "sie",
+          "start": 119.54,
+          "end": 119.72
+        },
+        {
+          "index": 94,
+          "text": "schon.",
+          "start": 119.72,
+          "end": 120.4
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Früher war alles schön, früher war ich jeden Tag im Gotten und hab die Sonne und den Himmel gesehen, früher war alles besser, früher war alles fein,",
+      "start": 120.4,
+      "end": 149.88,
+      "words": [
+        {
+          "index": 95,
+          "text": "Früher",
+          "start": 120.4,
+          "end": 122.68
+        },
+        {
+          "index": 96,
+          "text": "war",
+          "start": 122.68,
+          "end": 123.6
+        },
+        {
+          "index": 97,
+          "text": "alles",
+          "start": 128.56,
+          "end": 129.18
+        },
+        {
+          "index": 98,
+          "text": "schön,",
+          "start": 129.18,
+          "end": 130.36
+        },
+        {
+          "index": 99,
+          "text": "früher",
+          "start": 130.36,
+          "end": 132.06
+        },
+        {
+          "index": 100,
+          "text": "war",
+          "start": 132.06,
+          "end": 132.7
+        },
+        {
+          "index": 101,
+          "text": "ich",
+          "start": 132.7,
+          "end": 133.04
+        },
+        {
+          "index": 102,
+          "text": "jeden",
+          "start": 133.04,
+          "end": 133.52
+        },
+        {
+          "index": 103,
+          "text": "Tag",
+          "start": 133.52,
+          "end": 133.98
+        },
+        {
+          "index": 104,
+          "text": "im",
+          "start": 133.98,
+          "end": 134.34
+        },
+        {
+          "index": 105,
+          "text": "Gotten",
+          "start": 134.44,
+          "end": 134.96
+        },
+        {
+          "index": 106,
+          "text": "und",
+          "start": 134.96,
+          "end": 136.12
+        },
+        {
+          "index": 107,
+          "text": "hab",
+          "start": 136.12,
+          "end": 136.42
+        },
+        {
+          "index": 108,
+          "text": "die",
+          "start": 136.42,
+          "end": 136.7
+        },
+        {
+          "index": 109,
+          "text": "Sonne",
+          "start": 136.7,
+          "end": 137.26
+        },
+        {
+          "index": 110,
+          "text": "und",
+          "start": 137.26,
+          "end": 137.9
+        },
+        {
+          "index": 111,
+          "text": "den",
+          "start": 137.9,
+          "end": 138.06
+        },
+        {
+          "index": 112,
+          "text": "Himmel",
+          "start": 138.06,
+          "end": 138.64
+        },
+        {
+          "index": 113,
+          "text": "gesehen,",
+          "start": 138.64,
+          "end": 140.38
+        },
+        {
+          "index": 114,
+          "text": "früher",
+          "start": 140.38,
+          "end": 142.12
+        },
+        {
+          "index": 115,
+          "text": "war",
+          "start": 142.12,
+          "end": 143.56
+        },
+        {
+          "index": 116,
+          "text": "alles",
+          "start": 143.56,
+          "end": 144.26
+        },
+        {
+          "index": 117,
+          "text": "besser,",
+          "start": 144.26,
+          "end": 146.18
+        },
+        {
+          "index": 118,
+          "text": "früher",
+          "start": 146.18,
+          "end": 147.08
+        },
+        {
+          "index": 119,
+          "text": "war",
+          "start": 147.08,
+          "end": 148.54
+        },
+        {
+          "index": 120,
+          "text": "alles",
+          "start": 148.54,
+          "end": 149.12
+        },
+        {
+          "index": 121,
+          "text": "fein,",
+          "start": 149.12,
+          "end": 149.88
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "ich hatte sogar einen Gortenzwergmann und war nicht so schrecklich allein.",
+      "start": 149.88,
+      "end": 159.9,
+      "words": [
+        {
+          "index": 122,
+          "text": "ich",
+          "start": 149.88,
+          "end": 151.76
+        },
+        {
+          "index": 123,
+          "text": "hatte",
+          "start": 151.76,
+          "end": 152.2
+        },
+        {
+          "index": 124,
+          "text": "sogar",
+          "start": 152.2,
+          "end": 153.16
+        },
+        {
+          "index": 125,
+          "text": "einen",
+          "start": 153.16,
+          "end": 154.22
+        },
+        {
+          "index": 126,
+          "text": "Gortenzwergmann",
+          "start": 154.22,
+          "end": 155.8
+        },
+        {
+          "index": 127,
+          "text": "und",
+          "start": 155.8,
+          "end": 156.66
+        },
+        {
+          "index": 128,
+          "text": "war",
+          "start": 156.66,
+          "end": 157.02
+        },
+        {
+          "index": 129,
+          "text": "nicht",
+          "start": 157.02,
+          "end": 157.5
+        },
+        {
+          "index": 130,
+          "text": "so",
+          "start": 157.5,
+          "end": 157.92
+        },
+        {
+          "index": 131,
+          "text": "schrecklich",
+          "start": 157.92,
+          "end": 158.78
+        },
+        {
+          "index": 132,
+          "text": "allein.",
+          "start": 158.78,
+          "end": 159.9
+        }
+      ]
+    }
+  ]
+}

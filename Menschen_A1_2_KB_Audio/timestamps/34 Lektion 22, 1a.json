@@ -1,0 +1,353 @@
+{
+  "id": "34 Lektion 22, 1a",
+  "audio_file": "34 Lektion 22, 1a.mp3",
+  "text_file": "34 Lektion 22, 1a.txt",
+  "duration": 82.13,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740501.9527752,
+  "raw_text": "Lektion 22. Am besten sind seine Schuhe. Aufgabe 1a. Du, Mama, genau, das ist wahnsinnig hässlich. Na super, total cool. Also, tschüss dann, Mama, bis später! Fabi, Fabian, warte! Du gehst doch nicht etwa so auf die Strasse! Na sowas, wohin geht er denn bloss?",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion 22.",
+      "start": 0.0,
+      "end": 2.72,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.44
+        },
+        {
+          "index": 1,
+          "text": "22.",
+          "start": 1.44,
+          "end": 2.72
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Am besten sind seine Schuhe.",
+      "start": 2.72,
+      "end": 5.74,
+      "words": [
+        {
+          "index": 2,
+          "text": "Am",
+          "start": 2.72,
+          "end": 3.7
+        },
+        {
+          "index": 3,
+          "text": "besten",
+          "start": 3.7,
+          "end": 4.18
+        },
+        {
+          "index": 4,
+          "text": "sind",
+          "start": 4.18,
+          "end": 4.56
+        },
+        {
+          "index": 5,
+          "text": "seine",
+          "start": 4.56,
+          "end": 5.02
+        },
+        {
+          "index": 6,
+          "text": "Schuhe.",
+          "start": 5.02,
+          "end": 5.74
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe 1a.",
+      "start": 5.74,
+      "end": 9.24,
+      "words": [
+        {
+          "index": 7,
+          "text": "Aufgabe",
+          "start": 5.74,
+          "end": 7.5
+        },
+        {
+          "index": 8,
+          "text": "1a.",
+          "start": 7.5,
+          "end": 9.24
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Du, Mama, genau, das ist wahnsinnig hässlich.",
+      "start": 24.96,
+      "end": 57.46,
+      "words": [
+        {
+          "index": 9,
+          "text": "Du,",
+          "start": 24.96,
+          "end": 25.54
+        },
+        {
+          "index": 10,
+          "text": "Mama,",
+          "start": 25.54,
+          "end": 26.24
+        },
+        {
+          "index": 11,
+          "text": "genau,",
+          "start": 54.24,
+          "end": 54.94
+        },
+        {
+          "index": 12,
+          "text": "das",
+          "start": 54.94,
+          "end": 55.78
+        },
+        {
+          "index": 13,
+          "text": "ist",
+          "start": 55.78,
+          "end": 56.02
+        },
+        {
+          "index": 14,
+          "text": "wahnsinnig",
+          "start": 56.02,
+          "end": 56.78
+        },
+        {
+          "index": 15,
+          "text": "hässlich.",
+          "start": 56.78,
+          "end": 57.46
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Na super, total cool.",
+      "start": 57.84,
+      "end": 60.24,
+      "words": [
+        {
+          "index": 16,
+          "text": "Na",
+          "start": 57.84,
+          "end": 58.04
+        },
+        {
+          "index": 17,
+          "text": "super,",
+          "start": 58.04,
+          "end": 58.8
+        },
+        {
+          "index": 18,
+          "text": "total",
+          "start": 58.8,
+          "end": 59.34
+        },
+        {
+          "index": 19,
+          "text": "cool.",
+          "start": 59.34,
+          "end": 60.24
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Also, tschüss dann, Mama, bis später!",
+      "start": 60.24,
+      "end": 63.14,
+      "words": [
+        {
+          "index": 20,
+          "text": "Also,",
+          "start": 60.24,
+          "end": 61.18
+        },
+        {
+          "index": 21,
+          "text": "tschüss",
+          "start": 61.18,
+          "end": 61.68
+        },
+        {
+          "index": 22,
+          "text": "dann,",
+          "start": 61.68,
+          "end": 61.92
+        },
+        {
+          "index": 23,
+          "text": "Mama,",
+          "start": 61.92,
+          "end": 62.26
+        },
+        {
+          "index": 24,
+          "text": "bis",
+          "start": 62.26,
+          "end": 62.56
+        },
+        {
+          "index": 25,
+          "text": "später!",
+          "start": 62.56,
+          "end": 63.14
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Fabi, Fabian, warte!",
+      "start": 63.14,
+      "end": 67.28,
+      "words": [
+        {
+          "index": 26,
+          "text": "Fabi,",
+          "start": 63.14,
+          "end": 65.64
+        },
+        {
+          "index": 27,
+          "text": "Fabian,",
+          "start": 65.64,
+          "end": 66.66
+        },
+        {
+          "index": 28,
+          "text": "warte!",
+          "start": 66.66,
+          "end": 67.28
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Du gehst doch nicht etwa so auf die Strasse!",
+      "start": 67.28,
+      "end": 70.46,
+      "words": [
+        {
+          "index": 29,
+          "text": "Du",
+          "start": 67.28,
+          "end": 68.24
+        },
+        {
+          "index": 30,
+          "text": "gehst",
+          "start": 68.24,
+          "end": 68.5
+        },
+        {
+          "index": 31,
+          "text": "doch",
+          "start": 68.5,
+          "end": 68.62
+        },
+        {
+          "index": 32,
+          "text": "nicht",
+          "start": 68.62,
+          "end": 68.76
+        },
+        {
+          "index": 33,
+          "text": "etwa",
+          "start": 68.76,
+          "end": 69.0
+        },
+        {
+          "index": 34,
+          "text": "so",
+          "start": 69.0,
+          "end": 69.22
+        },
+        {
+          "index": 35,
+          "text": "auf",
+          "start": 69.22,
+          "end": 69.52
+        },
+        {
+          "index": 36,
+          "text": "die",
+          "start": 69.52,
+          "end": 69.66
+        },
+        {
+          "index": 37,
+          "text": "Strasse!",
+          "start": 69.66,
+          "end": 70.46
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Na sowas, wohin geht er denn bloss?",
+      "start": 71.68,
+      "end": 75.0,
+      "words": [
+        {
+          "index": 38,
+          "text": "Na",
+          "start": 71.68,
+          "end": 71.88
+        },
+        {
+          "index": 39,
+          "text": "sowas,",
+          "start": 71.88,
+          "end": 72.64
+        },
+        {
+          "index": 40,
+          "text": "wohin",
+          "start": 72.64,
+          "end": 73.88
+        },
+        {
+          "index": 41,
+          "text": "geht",
+          "start": 73.88,
+          "end": 74.12
+        },
+        {
+          "index": 42,
+          "text": "er",
+          "start": 74.12,
+          "end": 74.26
+        },
+        {
+          "index": 43,
+          "text": "denn",
+          "start": 74.26,
+          "end": 74.4
+        },
+        {
+          "index": 44,
+          "text": "bloss?",
+          "start": 74.4,
+          "end": 75.0
+        }
+      ]
+    }
+  ]
+}

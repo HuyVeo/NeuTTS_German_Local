@@ -1,0 +1,1793 @@
+{
+  "id": "19-Modul2-Ausklang",
+  "audio_file": "19-Modul2-Ausklang.mp3",
+  "text_file": "19-Modul2-Ausklang.txt",
+  "duration": 187.19,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741478.577384,
+  "raw_text": "Modul zwei, Ausklang, die superschnelle Stadtrundfahrt. Das ist aber ein ziemlich hässlicher Bus, Kim. Eins, eins, eins, Test! Du, ich glaub, es geht los. Hast du die neue Kamera dabei? Hier, Schatz. Mach doch mal ein schönes Foto von mir. Tschüss! Meine verehrten Damen und Herren, mein Name ist Karolina Barth. Ist das nicht ein wunderbares Wetter heute? Perfekt für eine superschnelle Stadtrundfahrt. Sehen Sie mal da drüben das neue Rathaus. Gebaut im Jahr 1910. Und jetzt fahren wir über die alte Brücke. Sie ist ganz aus Stein und wunderschön. Das ist die superschnelle Stadtrundfahrt, sie dauert insgesamt nur zwei Minuten zehn. Am Ende haben sie eine volle Stunde gespart und alle Sehenswürdigkeiten gesehen. Hier vorne kommt jetzt ein wichtiger Platz. Achtzehnhundert vier ist nämlich Goethe hier gewesen. Sehen Sie mal da drüben, das kleine Restaurant, dort hat er eine heisse Wurst gegessen. Das ist die superschnelle Stadtrundfahrt, sie dauert insgesamt nur zwei Minuten zehn. Am Ende haben sie eine volle Stunde gespart und alle Sehenswürdigkeiten gesehen. Die grosse Kirche rechts, das ist der Dom. Dann ein hübscher kleiner Park und etwas links davon. Ein interessantes Denkmal, ein weltberühmter Mann. Beethoven ist sehr junge Ludwig van. Das ist die superschnelle Stadtrundfahrt, sie dauert insgesamt nur zwei Minuten zehn. Beethoven ist der junge Ludwig van. Minuten zehn, am Ende haben sie eine volle Stunde gespart und alle Sehenswürdigkeiten gesehen. So, meine Damen und Herren, unsere superschnelle Stadtrundfahrt ist nun zu Ende. Ich hoffe, sie hatten Spass. Hast du auch alles fotografiert, Kim? Ja, Schatz.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Modul zwei, Ausklang, die superschnelle Stadtrundfahrt.",
+      "start": 0.0,
+      "end": 6.94,
+      "words": [
+        {
+          "index": 0,
+          "text": "Modul",
+          "start": 0.0,
+          "end": 0.76
+        },
+        {
+          "index": 1,
+          "text": "zwei,",
+          "start": 0.76,
+          "end": 1.84
+        },
+        {
+          "index": 2,
+          "text": "Ausklang,",
+          "start": 1.84,
+          "end": 3.44
+        },
+        {
+          "index": 3,
+          "text": "die",
+          "start": 3.44,
+          "end": 4.5
+        },
+        {
+          "index": 4,
+          "text": "superschnelle",
+          "start": 4.5,
+          "end": 5.6
+        },
+        {
+          "index": 5,
+          "text": "Stadtrundfahrt.",
+          "start": 5.6,
+          "end": 6.94
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Das ist aber ein ziemlich hässlicher Bus, Kim.",
+      "start": 14.36,
+      "end": 16.74,
+      "words": [
+        {
+          "index": 6,
+          "text": "Das",
+          "start": 14.36,
+          "end": 14.58
+        },
+        {
+          "index": 7,
+          "text": "ist",
+          "start": 14.58,
+          "end": 14.72
+        },
+        {
+          "index": 8,
+          "text": "aber",
+          "start": 14.72,
+          "end": 14.9
+        },
+        {
+          "index": 9,
+          "text": "ein",
+          "start": 14.9,
+          "end": 15.06
+        },
+        {
+          "index": 10,
+          "text": "ziemlich",
+          "start": 15.06,
+          "end": 15.46
+        },
+        {
+          "index": 11,
+          "text": "hässlicher",
+          "start": 15.46,
+          "end": 16.02
+        },
+        {
+          "index": 12,
+          "text": "Bus,",
+          "start": 16.02,
+          "end": 16.36
+        },
+        {
+          "index": 13,
+          "text": "Kim.",
+          "start": 16.36,
+          "end": 16.74
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Eins, eins, eins, Test!",
+      "start": 18.1,
+      "end": 20.34,
+      "words": [
+        {
+          "index": 14,
+          "text": "Eins,",
+          "start": 18.1,
+          "end": 18.92
+        },
+        {
+          "index": 15,
+          "text": "eins,",
+          "start": 18.92,
+          "end": 19.4
+        },
+        {
+          "index": 16,
+          "text": "eins,",
+          "start": 19.4,
+          "end": 19.74
+        },
+        {
+          "index": 17,
+          "text": "Test!",
+          "start": 19.74,
+          "end": 20.34
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Du, ich glaub, es geht los.",
+      "start": 20.72,
+      "end": 22.3,
+      "words": [
+        {
+          "index": 18,
+          "text": "Du,",
+          "start": 20.72,
+          "end": 21.02
+        },
+        {
+          "index": 19,
+          "text": "ich",
+          "start": 21.02,
+          "end": 21.16
+        },
+        {
+          "index": 20,
+          "text": "glaub,",
+          "start": 21.16,
+          "end": 21.54
+        },
+        {
+          "index": 21,
+          "text": "es",
+          "start": 21.54,
+          "end": 21.62
+        },
+        {
+          "index": 22,
+          "text": "geht",
+          "start": 21.62,
+          "end": 21.76
+        },
+        {
+          "index": 23,
+          "text": "los.",
+          "start": 21.76,
+          "end": 22.3
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Hast du die neue Kamera dabei?",
+      "start": 22.3,
+      "end": 24.86,
+      "words": [
+        {
+          "index": 24,
+          "text": "Hast",
+          "start": 22.3,
+          "end": 23.48
+        },
+        {
+          "index": 25,
+          "text": "du",
+          "start": 23.48,
+          "end": 23.6
+        },
+        {
+          "index": 26,
+          "text": "die",
+          "start": 23.6,
+          "end": 23.7
+        },
+        {
+          "index": 27,
+          "text": "neue",
+          "start": 23.7,
+          "end": 23.92
+        },
+        {
+          "index": 28,
+          "text": "Kamera",
+          "start": 23.92,
+          "end": 24.28
+        },
+        {
+          "index": 29,
+          "text": "dabei?",
+          "start": 24.28,
+          "end": 24.86
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Hier, Schatz.",
+      "start": 25.42,
+      "end": 26.28,
+      "words": [
+        {
+          "index": 30,
+          "text": "Hier,",
+          "start": 25.42,
+          "end": 25.76
+        },
+        {
+          "index": 31,
+          "text": "Schatz.",
+          "start": 25.76,
+          "end": 26.28
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Mach doch mal ein schönes Foto von mir.",
+      "start": 26.74,
+      "end": 28.72,
+      "words": [
+        {
+          "index": 32,
+          "text": "Mach",
+          "start": 26.74,
+          "end": 26.98
+        },
+        {
+          "index": 33,
+          "text": "doch",
+          "start": 26.98,
+          "end": 27.1
+        },
+        {
+          "index": 34,
+          "text": "mal",
+          "start": 27.1,
+          "end": 27.26
+        },
+        {
+          "index": 35,
+          "text": "ein",
+          "start": 27.26,
+          "end": 27.4
+        },
+        {
+          "index": 36,
+          "text": "schönes",
+          "start": 27.4,
+          "end": 27.76
+        },
+        {
+          "index": 37,
+          "text": "Foto",
+          "start": 27.76,
+          "end": 28.02
+        },
+        {
+          "index": 38,
+          "text": "von",
+          "start": 28.02,
+          "end": 28.24
+        },
+        {
+          "index": 39,
+          "text": "mir.",
+          "start": 28.24,
+          "end": 28.72
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Tschüss!",
+      "start": 29.92,
+      "end": 30.82,
+      "words": [
+        {
+          "index": 40,
+          "text": "Tschüss!",
+          "start": 29.92,
+          "end": 30.82
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Meine verehrten Damen und Herren, mein Name ist Karolina Barth.",
+      "start": 40.0,
+      "end": 46.38,
+      "words": [
+        {
+          "index": 41,
+          "text": "Meine",
+          "start": 40.0,
+          "end": 40.04
+        },
+        {
+          "index": 42,
+          "text": "verehrten",
+          "start": 40.04,
+          "end": 40.34
+        },
+        {
+          "index": 43,
+          "text": "Damen",
+          "start": 40.34,
+          "end": 40.6
+        },
+        {
+          "index": 44,
+          "text": "und",
+          "start": 40.6,
+          "end": 40.86
+        },
+        {
+          "index": 45,
+          "text": "Herren,",
+          "start": 40.86,
+          "end": 41.74
+        },
+        {
+          "index": 46,
+          "text": "mein",
+          "start": 41.74,
+          "end": 44.4
+        },
+        {
+          "index": 47,
+          "text": "Name",
+          "start": 44.4,
+          "end": 44.7
+        },
+        {
+          "index": 48,
+          "text": "ist",
+          "start": 44.7,
+          "end": 45.04
+        },
+        {
+          "index": 49,
+          "text": "Karolina",
+          "start": 45.04,
+          "end": 45.64
+        },
+        {
+          "index": 50,
+          "text": "Barth.",
+          "start": 45.64,
+          "end": 46.38
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ist das nicht ein wunderbares Wetter heute?",
+      "start": 49.68,
+      "end": 52.34,
+      "words": [
+        {
+          "index": 51,
+          "text": "Ist",
+          "start": 49.68,
+          "end": 49.9
+        },
+        {
+          "index": 52,
+          "text": "das",
+          "start": 49.9,
+          "end": 50.08
+        },
+        {
+          "index": 53,
+          "text": "nicht",
+          "start": 50.08,
+          "end": 50.26
+        },
+        {
+          "index": 54,
+          "text": "ein",
+          "start": 50.26,
+          "end": 50.44
+        },
+        {
+          "index": 55,
+          "text": "wunderbares",
+          "start": 50.44,
+          "end": 51.2
+        },
+        {
+          "index": 56,
+          "text": "Wetter",
+          "start": 51.2,
+          "end": 51.56
+        },
+        {
+          "index": 57,
+          "text": "heute?",
+          "start": 51.56,
+          "end": 52.34
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Perfekt für eine superschnelle Stadtrundfahrt.",
+      "start": 54.72,
+      "end": 57.66,
+      "words": [
+        {
+          "index": 58,
+          "text": "Perfekt",
+          "start": 54.72,
+          "end": 55.26
+        },
+        {
+          "index": 59,
+          "text": "für",
+          "start": 55.26,
+          "end": 55.42
+        },
+        {
+          "index": 60,
+          "text": "eine",
+          "start": 55.42,
+          "end": 55.66
+        },
+        {
+          "index": 61,
+          "text": "superschnelle",
+          "start": 55.66,
+          "end": 56.32
+        },
+        {
+          "index": 62,
+          "text": "Stadtrundfahrt.",
+          "start": 56.32,
+          "end": 57.66
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Sehen Sie mal da drüben das neue Rathaus.",
+      "start": 60.3,
+      "end": 64.0,
+      "words": [
+        {
+          "index": 63,
+          "text": "Sehen",
+          "start": 60.3,
+          "end": 60.6
+        },
+        {
+          "index": 64,
+          "text": "Sie",
+          "start": 60.6,
+          "end": 60.72
+        },
+        {
+          "index": 65,
+          "text": "mal",
+          "start": 60.72,
+          "end": 60.9
+        },
+        {
+          "index": 66,
+          "text": "da",
+          "start": 60.9,
+          "end": 61.08
+        },
+        {
+          "index": 67,
+          "text": "drüben",
+          "start": 61.08,
+          "end": 61.52
+        },
+        {
+          "index": 68,
+          "text": "das",
+          "start": 61.52,
+          "end": 61.82
+        },
+        {
+          "index": 69,
+          "text": "neue",
+          "start": 61.82,
+          "end": 62.14
+        },
+        {
+          "index": 70,
+          "text": "Rathaus.",
+          "start": 62.14,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Gebaut im Jahr 1910.",
+      "start": 64.0,
+      "end": 68.4,
+      "words": [
+        {
+          "index": 71,
+          "text": "Gebaut",
+          "start": 64.0,
+          "end": 65.96
+        },
+        {
+          "index": 72,
+          "text": "im",
+          "start": 65.96,
+          "end": 66.18
+        },
+        {
+          "index": 73,
+          "text": "Jahr",
+          "start": 66.18,
+          "end": 66.44
+        },
+        {
+          "index": 74,
+          "text": "1910.",
+          "start": 66.44,
+          "end": 68.4
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Und jetzt fahren wir über die alte Brücke.",
+      "start": 68.4,
+      "end": 74.44,
+      "words": [
+        {
+          "index": 75,
+          "text": "Und",
+          "start": 68.4,
+          "end": 70.94
+        },
+        {
+          "index": 76,
+          "text": "jetzt",
+          "start": 70.94,
+          "end": 71.24
+        },
+        {
+          "index": 77,
+          "text": "fahren",
+          "start": 71.24,
+          "end": 71.62
+        },
+        {
+          "index": 78,
+          "text": "wir",
+          "start": 71.62,
+          "end": 71.82
+        },
+        {
+          "index": 79,
+          "text": "über",
+          "start": 71.82,
+          "end": 72.04
+        },
+        {
+          "index": 80,
+          "text": "die",
+          "start": 72.04,
+          "end": 72.2
+        },
+        {
+          "index": 81,
+          "text": "alte",
+          "start": 72.2,
+          "end": 72.52
+        },
+        {
+          "index": 82,
+          "text": "Brücke.",
+          "start": 72.52,
+          "end": 74.44
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Sie ist ganz aus Stein und wunderschön.",
+      "start": 74.44,
+      "end": 78.68,
+      "words": [
+        {
+          "index": 83,
+          "text": "Sie",
+          "start": 74.44,
+          "end": 76.1
+        },
+        {
+          "index": 84,
+          "text": "ist",
+          "start": 76.1,
+          "end": 76.32
+        },
+        {
+          "index": 85,
+          "text": "ganz",
+          "start": 76.32,
+          "end": 76.62
+        },
+        {
+          "index": 86,
+          "text": "aus",
+          "start": 76.62,
+          "end": 76.88
+        },
+        {
+          "index": 87,
+          "text": "Stein",
+          "start": 76.88,
+          "end": 77.22
+        },
+        {
+          "index": 88,
+          "text": "und",
+          "start": 77.22,
+          "end": 77.58
+        },
+        {
+          "index": 89,
+          "text": "wunderschön.",
+          "start": 77.58,
+          "end": 78.68
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Das ist die superschnelle Stadtrundfahrt, sie dauert insgesamt nur zwei Minuten zehn.",
+      "start": 78.68,
+      "end": 86.22,
+      "words": [
+        {
+          "index": 90,
+          "text": "Das",
+          "start": 78.68,
+          "end": 79.38
+        },
+        {
+          "index": 91,
+          "text": "ist",
+          "start": 81.92,
+          "end": 82.2
+        },
+        {
+          "index": 92,
+          "text": "die",
+          "start": 82.2,
+          "end": 82.36
+        },
+        {
+          "index": 93,
+          "text": "superschnelle",
+          "start": 82.36,
+          "end": 82.94
+        },
+        {
+          "index": 94,
+          "text": "Stadtrundfahrt,",
+          "start": 82.94,
+          "end": 83.88
+        },
+        {
+          "index": 95,
+          "text": "sie",
+          "start": 83.88,
+          "end": 84.04
+        },
+        {
+          "index": 96,
+          "text": "dauert",
+          "start": 84.04,
+          "end": 84.38
+        },
+        {
+          "index": 97,
+          "text": "insgesamt",
+          "start": 84.38,
+          "end": 84.86
+        },
+        {
+          "index": 98,
+          "text": "nur",
+          "start": 84.86,
+          "end": 85.04
+        },
+        {
+          "index": 99,
+          "text": "zwei",
+          "start": 85.04,
+          "end": 85.24
+        },
+        {
+          "index": 100,
+          "text": "Minuten",
+          "start": 85.24,
+          "end": 85.62
+        },
+        {
+          "index": 101,
+          "text": "zehn.",
+          "start": 85.62,
+          "end": 86.22
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Am Ende haben sie eine volle Stunde gespart und alle Sehenswürdigkeiten gesehen.",
+      "start": 86.88,
+      "end": 91.28,
+      "words": [
+        {
+          "index": 102,
+          "text": "Am",
+          "start": 86.88,
+          "end": 87.1
+        },
+        {
+          "index": 103,
+          "text": "Ende",
+          "start": 87.1,
+          "end": 87.32
+        },
+        {
+          "index": 104,
+          "text": "haben",
+          "start": 87.32,
+          "end": 87.56
+        },
+        {
+          "index": 105,
+          "text": "sie",
+          "start": 87.56,
+          "end": 87.7
+        },
+        {
+          "index": 106,
+          "text": "eine",
+          "start": 87.7,
+          "end": 87.98
+        },
+        {
+          "index": 107,
+          "text": "volle",
+          "start": 87.98,
+          "end": 88.32
+        },
+        {
+          "index": 108,
+          "text": "Stunde",
+          "start": 88.32,
+          "end": 88.54
+        },
+        {
+          "index": 109,
+          "text": "gespart",
+          "start": 88.54,
+          "end": 89.14
+        },
+        {
+          "index": 110,
+          "text": "und",
+          "start": 89.14,
+          "end": 89.38
+        },
+        {
+          "index": 111,
+          "text": "alle",
+          "start": 89.38,
+          "end": 89.66
+        },
+        {
+          "index": 112,
+          "text": "Sehenswürdigkeiten",
+          "start": 89.66,
+          "end": 90.68
+        },
+        {
+          "index": 113,
+          "text": "gesehen.",
+          "start": 90.68,
+          "end": 91.28
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Hier vorne kommt jetzt ein wichtiger Platz.",
+      "start": 92.22,
+      "end": 95.18,
+      "words": [
+        {
+          "index": 114,
+          "text": "Hier",
+          "start": 92.22,
+          "end": 92.42
+        },
+        {
+          "index": 115,
+          "text": "vorne",
+          "start": 92.42,
+          "end": 92.76
+        },
+        {
+          "index": 116,
+          "text": "kommt",
+          "start": 92.76,
+          "end": 93.14
+        },
+        {
+          "index": 117,
+          "text": "jetzt",
+          "start": 93.14,
+          "end": 93.44
+        },
+        {
+          "index": 118,
+          "text": "ein",
+          "start": 93.44,
+          "end": 93.74
+        },
+        {
+          "index": 119,
+          "text": "wichtiger",
+          "start": 93.74,
+          "end": 94.22
+        },
+        {
+          "index": 120,
+          "text": "Platz.",
+          "start": 94.22,
+          "end": 95.18
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Achtzehnhundert vier ist nämlich Goethe hier gewesen.",
+      "start": 97.7,
+      "end": 100.36,
+      "words": [
+        {
+          "index": 121,
+          "text": "Achtzehnhundert",
+          "start": 97.7,
+          "end": 98.34
+        },
+        {
+          "index": 122,
+          "text": "vier",
+          "start": 98.34,
+          "end": 98.58
+        },
+        {
+          "index": 123,
+          "text": "ist",
+          "start": 98.58,
+          "end": 98.76
+        },
+        {
+          "index": 124,
+          "text": "nämlich",
+          "start": 98.76,
+          "end": 99.02
+        },
+        {
+          "index": 125,
+          "text": "Goethe",
+          "start": 99.02,
+          "end": 99.4
+        },
+        {
+          "index": 126,
+          "text": "hier",
+          "start": 99.4,
+          "end": 99.62
+        },
+        {
+          "index": 127,
+          "text": "gewesen.",
+          "start": 99.62,
+          "end": 100.36
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Sehen Sie mal da drüben, das kleine Restaurant, dort hat er eine heisse Wurst gegessen.",
+      "start": 103.02,
+      "end": 110.72,
+      "words": [
+        {
+          "index": 128,
+          "text": "Sehen",
+          "start": 103.02,
+          "end": 103.3
+        },
+        {
+          "index": 129,
+          "text": "Sie",
+          "start": 103.3,
+          "end": 103.4
+        },
+        {
+          "index": 130,
+          "text": "mal",
+          "start": 103.4,
+          "end": 103.58
+        },
+        {
+          "index": 131,
+          "text": "da",
+          "start": 103.58,
+          "end": 103.72
+        },
+        {
+          "index": 132,
+          "text": "drüben,",
+          "start": 103.72,
+          "end": 104.26
+        },
+        {
+          "index": 133,
+          "text": "das",
+          "start": 104.26,
+          "end": 104.36
+        },
+        {
+          "index": 134,
+          "text": "kleine",
+          "start": 104.36,
+          "end": 104.66
+        },
+        {
+          "index": 135,
+          "text": "Restaurant,",
+          "start": 104.66,
+          "end": 105.58
+        },
+        {
+          "index": 136,
+          "text": "dort",
+          "start": 105.58,
+          "end": 106.28
+        },
+        {
+          "index": 137,
+          "text": "hat",
+          "start": 108.66,
+          "end": 108.92
+        },
+        {
+          "index": 138,
+          "text": "er",
+          "start": 108.92,
+          "end": 109.02
+        },
+        {
+          "index": 139,
+          "text": "eine",
+          "start": 109.02,
+          "end": 109.3
+        },
+        {
+          "index": 140,
+          "text": "heisse",
+          "start": 109.3,
+          "end": 109.62
+        },
+        {
+          "index": 141,
+          "text": "Wurst",
+          "start": 109.62,
+          "end": 110.0
+        },
+        {
+          "index": 142,
+          "text": "gegessen.",
+          "start": 110.0,
+          "end": 110.72
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Das ist die superschnelle Stadtrundfahrt, sie dauert insgesamt nur zwei Minuten zehn.",
+      "start": 113.68,
+      "end": 118.2,
+      "words": [
+        {
+          "index": 143,
+          "text": "Das",
+          "start": 113.68,
+          "end": 113.96
+        },
+        {
+          "index": 144,
+          "text": "ist",
+          "start": 113.96,
+          "end": 114.16
+        },
+        {
+          "index": 145,
+          "text": "die",
+          "start": 114.16,
+          "end": 114.36
+        },
+        {
+          "index": 146,
+          "text": "superschnelle",
+          "start": 114.36,
+          "end": 114.94
+        },
+        {
+          "index": 147,
+          "text": "Stadtrundfahrt,",
+          "start": 114.94,
+          "end": 115.88
+        },
+        {
+          "index": 148,
+          "text": "sie",
+          "start": 115.88,
+          "end": 116.02
+        },
+        {
+          "index": 149,
+          "text": "dauert",
+          "start": 116.02,
+          "end": 116.38
+        },
+        {
+          "index": 150,
+          "text": "insgesamt",
+          "start": 116.38,
+          "end": 116.82
+        },
+        {
+          "index": 151,
+          "text": "nur",
+          "start": 116.82,
+          "end": 117.02
+        },
+        {
+          "index": 152,
+          "text": "zwei",
+          "start": 117.02,
+          "end": 117.22
+        },
+        {
+          "index": 153,
+          "text": "Minuten",
+          "start": 117.22,
+          "end": 117.58
+        },
+        {
+          "index": 154,
+          "text": "zehn.",
+          "start": 117.58,
+          "end": 118.2
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Am Ende haben sie eine volle Stunde gespart und alle Sehenswürdigkeiten gesehen.",
+      "start": 118.94,
+      "end": 123.28,
+      "words": [
+        {
+          "index": 155,
+          "text": "Am",
+          "start": 118.94,
+          "end": 119.1
+        },
+        {
+          "index": 156,
+          "text": "Ende",
+          "start": 119.1,
+          "end": 119.32
+        },
+        {
+          "index": 157,
+          "text": "haben",
+          "start": 119.32,
+          "end": 119.54
+        },
+        {
+          "index": 158,
+          "text": "sie",
+          "start": 119.54,
+          "end": 119.7
+        },
+        {
+          "index": 159,
+          "text": "eine",
+          "start": 119.7,
+          "end": 119.98
+        },
+        {
+          "index": 160,
+          "text": "volle",
+          "start": 119.98,
+          "end": 120.32
+        },
+        {
+          "index": 161,
+          "text": "Stunde",
+          "start": 120.32,
+          "end": 120.56
+        },
+        {
+          "index": 162,
+          "text": "gespart",
+          "start": 120.56,
+          "end": 121.16
+        },
+        {
+          "index": 163,
+          "text": "und",
+          "start": 121.16,
+          "end": 121.38
+        },
+        {
+          "index": 164,
+          "text": "alle",
+          "start": 121.38,
+          "end": 121.66
+        },
+        {
+          "index": 165,
+          "text": "Sehenswürdigkeiten",
+          "start": 121.66,
+          "end": 122.68
+        },
+        {
+          "index": 166,
+          "text": "gesehen.",
+          "start": 122.68,
+          "end": 123.28
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Die grosse Kirche rechts, das ist der Dom.",
+      "start": 124.28,
+      "end": 127.04,
+      "words": [
+        {
+          "index": 167,
+          "text": "Die",
+          "start": 124.28,
+          "end": 124.42
+        },
+        {
+          "index": 168,
+          "text": "grosse",
+          "start": 124.42,
+          "end": 124.8
+        },
+        {
+          "index": 169,
+          "text": "Kirche",
+          "start": 124.8,
+          "end": 125.32
+        },
+        {
+          "index": 170,
+          "text": "rechts,",
+          "start": 125.32,
+          "end": 125.94
+        },
+        {
+          "index": 171,
+          "text": "das",
+          "start": 125.94,
+          "end": 126.22
+        },
+        {
+          "index": 172,
+          "text": "ist",
+          "start": 126.22,
+          "end": 126.36
+        },
+        {
+          "index": 173,
+          "text": "der",
+          "start": 126.36,
+          "end": 126.5
+        },
+        {
+          "index": 174,
+          "text": "Dom.",
+          "start": 126.5,
+          "end": 127.04
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Dann ein hübscher kleiner Park und etwas links davon.",
+      "start": 129.24,
+      "end": 132.08,
+      "words": [
+        {
+          "index": 175,
+          "text": "Dann",
+          "start": 129.24,
+          "end": 129.42
+        },
+        {
+          "index": 176,
+          "text": "ein",
+          "start": 129.42,
+          "end": 129.6
+        },
+        {
+          "index": 177,
+          "text": "hübscher",
+          "start": 129.6,
+          "end": 129.96
+        },
+        {
+          "index": 178,
+          "text": "kleiner",
+          "start": 129.96,
+          "end": 130.2
+        },
+        {
+          "index": 179,
+          "text": "Park",
+          "start": 130.2,
+          "end": 130.58
+        },
+        {
+          "index": 180,
+          "text": "und",
+          "start": 130.58,
+          "end": 130.72
+        },
+        {
+          "index": 181,
+          "text": "etwas",
+          "start": 130.72,
+          "end": 131.0
+        },
+        {
+          "index": 182,
+          "text": "links",
+          "start": 131.0,
+          "end": 131.3
+        },
+        {
+          "index": 183,
+          "text": "davon.",
+          "start": 131.3,
+          "end": 132.08
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Ein interessantes Denkmal, ein weltberühmter Mann.",
+      "start": 134.9,
+      "end": 137.82,
+      "words": [
+        {
+          "index": 184,
+          "text": "Ein",
+          "start": 134.9,
+          "end": 135.1
+        },
+        {
+          "index": 185,
+          "text": "interessantes",
+          "start": 135.1,
+          "end": 135.72
+        },
+        {
+          "index": 186,
+          "text": "Denkmal,",
+          "start": 135.72,
+          "end": 136.26
+        },
+        {
+          "index": 187,
+          "text": "ein",
+          "start": 136.26,
+          "end": 136.38
+        },
+        {
+          "index": 188,
+          "text": "weltberühmter",
+          "start": 136.38,
+          "end": 137.02
+        },
+        {
+          "index": 189,
+          "text": "Mann.",
+          "start": 137.02,
+          "end": 137.82
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Beethoven ist sehr junge Ludwig van.",
+      "start": 140.4,
+      "end": 142.9,
+      "words": [
+        {
+          "index": 190,
+          "text": "Beethoven",
+          "start": 140.4,
+          "end": 140.94
+        },
+        {
+          "index": 191,
+          "text": "ist",
+          "start": 140.94,
+          "end": 141.24
+        },
+        {
+          "index": 192,
+          "text": "sehr",
+          "start": 141.24,
+          "end": 141.54
+        },
+        {
+          "index": 193,
+          "text": "junge",
+          "start": 141.54,
+          "end": 141.78
+        },
+        {
+          "index": 194,
+          "text": "Ludwig",
+          "start": 141.78,
+          "end": 142.3
+        },
+        {
+          "index": 195,
+          "text": "van.",
+          "start": 142.3,
+          "end": 142.9
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Das ist die superschnelle Stadtrundfahrt, sie dauert insgesamt nur zwei Minuten zehn.",
+      "start": 145.62,
+      "end": 149.98,
+      "words": [
+        {
+          "index": 196,
+          "text": "Das",
+          "start": 145.62,
+          "end": 145.94
+        },
+        {
+          "index": 197,
+          "text": "ist",
+          "start": 145.94,
+          "end": 146.2
+        },
+        {
+          "index": 198,
+          "text": "die",
+          "start": 146.2,
+          "end": 146.38
+        },
+        {
+          "index": 199,
+          "text": "superschnelle",
+          "start": 146.38,
+          "end": 146.94
+        },
+        {
+          "index": 200,
+          "text": "Stadtrundfahrt,",
+          "start": 146.94,
+          "end": 147.88
+        },
+        {
+          "index": 201,
+          "text": "sie",
+          "start": 147.88,
+          "end": 148.04
+        },
+        {
+          "index": 202,
+          "text": "dauert",
+          "start": 148.04,
+          "end": 148.38
+        },
+        {
+          "index": 203,
+          "text": "insgesamt",
+          "start": 148.38,
+          "end": 148.82
+        },
+        {
+          "index": 204,
+          "text": "nur",
+          "start": 148.82,
+          "end": 149.02
+        },
+        {
+          "index": 205,
+          "text": "zwei",
+          "start": 149.02,
+          "end": 149.24
+        },
+        {
+          "index": 206,
+          "text": "Minuten",
+          "start": 149.24,
+          "end": 149.58
+        },
+        {
+          "index": 207,
+          "text": "zehn.",
+          "start": 149.58,
+          "end": 149.98
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Beethoven ist der junge Ludwig van.",
+      "start": 149.98,
+      "end": 150.22,
+      "words": [
+        {
+          "index": 208,
+          "text": "Beethoven",
+          "start": 149.98,
+          "end": 150.02
+        },
+        {
+          "index": 209,
+          "text": "ist",
+          "start": 150.02,
+          "end": 150.06
+        },
+        {
+          "index": 210,
+          "text": "der",
+          "start": 150.06,
+          "end": 150.1
+        },
+        {
+          "index": 211,
+          "text": "junge",
+          "start": 150.1,
+          "end": 150.14
+        },
+        {
+          "index": 212,
+          "text": "Ludwig",
+          "start": 150.14,
+          "end": 150.18
+        },
+        {
+          "index": 213,
+          "text": "van.",
+          "start": 150.18,
+          "end": 150.22
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Minuten zehn, am Ende haben sie eine volle Stunde gespart und alle Sehenswürdigkeiten gesehen.",
+      "start": 160.0,
+      "end": 165.96,
+      "words": [
+        {
+          "index": 214,
+          "text": "Minuten",
+          "start": 160.0,
+          "end": 160.18
+        },
+        {
+          "index": 215,
+          "text": "zehn,",
+          "start": 160.18,
+          "end": 160.82
+        },
+        {
+          "index": 216,
+          "text": "am",
+          "start": 160.82,
+          "end": 161.74
+        },
+        {
+          "index": 217,
+          "text": "Ende",
+          "start": 161.74,
+          "end": 161.98
+        },
+        {
+          "index": 218,
+          "text": "haben",
+          "start": 161.98,
+          "end": 162.22
+        },
+        {
+          "index": 219,
+          "text": "sie",
+          "start": 162.22,
+          "end": 162.36
+        },
+        {
+          "index": 220,
+          "text": "eine",
+          "start": 162.36,
+          "end": 162.66
+        },
+        {
+          "index": 221,
+          "text": "volle",
+          "start": 162.66,
+          "end": 162.98
+        },
+        {
+          "index": 222,
+          "text": "Stunde",
+          "start": 162.98,
+          "end": 163.22
+        },
+        {
+          "index": 223,
+          "text": "gespart",
+          "start": 163.22,
+          "end": 163.8
+        },
+        {
+          "index": 224,
+          "text": "und",
+          "start": 163.8,
+          "end": 164.04
+        },
+        {
+          "index": 225,
+          "text": "alle",
+          "start": 164.04,
+          "end": 164.32
+        },
+        {
+          "index": 226,
+          "text": "Sehenswürdigkeiten",
+          "start": 164.32,
+          "end": 165.34
+        },
+        {
+          "index": 227,
+          "text": "gesehen.",
+          "start": 165.34,
+          "end": 165.96
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "So, meine Damen und Herren, unsere superschnelle Stadtrundfahrt ist nun zu Ende.",
+      "start": 172.02,
+      "end": 177.54,
+      "words": [
+        {
+          "index": 228,
+          "text": "So,",
+          "start": 172.02,
+          "end": 172.5
+        },
+        {
+          "index": 229,
+          "text": "meine",
+          "start": 172.5,
+          "end": 172.6
+        },
+        {
+          "index": 230,
+          "text": "Damen",
+          "start": 172.6,
+          "end": 172.92
+        },
+        {
+          "index": 231,
+          "text": "und",
+          "start": 172.92,
+          "end": 173.16
+        },
+        {
+          "index": 232,
+          "text": "Herren,",
+          "start": 173.16,
+          "end": 173.76
+        },
+        {
+          "index": 233,
+          "text": "unsere",
+          "start": 173.76,
+          "end": 174.62
+        },
+        {
+          "index": 234,
+          "text": "superschnelle",
+          "start": 174.62,
+          "end": 175.32
+        },
+        {
+          "index": 235,
+          "text": "Stadtrundfahrt",
+          "start": 175.32,
+          "end": 176.24
+        },
+        {
+          "index": 236,
+          "text": "ist",
+          "start": 176.24,
+          "end": 176.38
+        },
+        {
+          "index": 237,
+          "text": "nun",
+          "start": 176.38,
+          "end": 176.6
+        },
+        {
+          "index": 238,
+          "text": "zu",
+          "start": 176.6,
+          "end": 176.86
+        },
+        {
+          "index": 239,
+          "text": "Ende.",
+          "start": 176.86,
+          "end": 177.54
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Ich hoffe, sie hatten Spass.",
+      "start": 177.54,
+      "end": 179.58,
+      "words": [
+        {
+          "index": 240,
+          "text": "Ich",
+          "start": 177.54,
+          "end": 178.14
+        },
+        {
+          "index": 241,
+          "text": "hoffe,",
+          "start": 178.14,
+          "end": 178.52
+        },
+        {
+          "index": 242,
+          "text": "sie",
+          "start": 178.52,
+          "end": 178.58
+        },
+        {
+          "index": 243,
+          "text": "hatten",
+          "start": 178.58,
+          "end": 178.82
+        },
+        {
+          "index": 244,
+          "text": "Spass.",
+          "start": 178.82,
+          "end": 179.58
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "Hast du auch alles fotografiert, Kim?",
+      "start": 180.3,
+      "end": 182.16,
+      "words": [
+        {
+          "index": 245,
+          "text": "Hast",
+          "start": 180.3,
+          "end": 180.5
+        },
+        {
+          "index": 246,
+          "text": "du",
+          "start": 180.5,
+          "end": 180.62
+        },
+        {
+          "index": 247,
+          "text": "auch",
+          "start": 180.62,
+          "end": 180.76
+        },
+        {
+          "index": 248,
+          "text": "alles",
+          "start": 180.76,
+          "end": 181.02
+        },
+        {
+          "index": 249,
+          "text": "fotografiert,",
+          "start": 181.02,
+          "end": 181.76
+        },
+        {
+          "index": 250,
+          "text": "Kim?",
+          "start": 181.76,
+          "end": 182.16
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "Ja, Schatz.",
+      "start": 182.4,
+      "end": 183.64,
+      "words": [
+        {
+          "index": 251,
+          "text": "Ja,",
+          "start": 182.4,
+          "end": 182.98
+        },
+        {
+          "index": 252,
+          "text": "Schatz.",
+          "start": 182.98,
+          "end": 183.64
+        }
+      ]
+    }
+  ]
+}

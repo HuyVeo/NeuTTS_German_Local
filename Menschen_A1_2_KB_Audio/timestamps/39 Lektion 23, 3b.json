@@ -1,0 +1,25 @@
+{
+  "id": "39 Lektion 23, 3b",
+  "audio_file": "39 Lektion 23, 3b.mp3",
+  "text_file": "39 Lektion 23, 3b.txt",
+  "duration": 26.25,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740563.8355663,
+  "raw_text": "Zwei.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Zwei.",
+      "start": 0.0,
+      "end": 1.02,
+      "words": [
+        {
+          "index": 0,
+          "text": "Zwei.",
+          "start": 0.0,
+          "end": 1.02
+        }
+      ]
+    }
+  ]
+}

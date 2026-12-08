@@ -1,0 +1,121 @@
+{
+  "id": "28_Lektion_23_1",
+  "audio_file": "28_Lektion_23_1.mp3",
+  "text_file": "28_Lektion_23_1.txt",
+  "duration": 49.74,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742400.9075873,
+  "raw_text": "Lektion dreiundzwanzig Derblick, der zählt, nur jetzt, nur hier, nur in diesem Augenblick bist du bei mir.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion dreiundzwanzig Derblick, der zählt, nur jetzt, nur hier, nur in diesem Augenblick bist du bei mir.",
+      "start": 0.0,
+      "end": 41.0,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 0.98
+        },
+        {
+          "index": 1,
+          "text": "dreiundzwanzig",
+          "start": 0.98,
+          "end": 2.34
+        },
+        {
+          "index": 2,
+          "text": "Derblick,",
+          "start": 2.34,
+          "end": 3.6
+        },
+        {
+          "index": 3,
+          "text": "der",
+          "start": 28.14,
+          "end": 28.44
+        },
+        {
+          "index": 4,
+          "text": "zählt,",
+          "start": 28.44,
+          "end": 29.88
+        },
+        {
+          "index": 5,
+          "text": "nur",
+          "start": 29.88,
+          "end": 30.6
+        },
+        {
+          "index": 6,
+          "text": "jetzt,",
+          "start": 30.6,
+          "end": 31.6
+        },
+        {
+          "index": 7,
+          "text": "nur",
+          "start": 31.6,
+          "end": 34.36
+        },
+        {
+          "index": 8,
+          "text": "hier,",
+          "start": 34.36,
+          "end": 35.4
+        },
+        {
+          "index": 9,
+          "text": "nur",
+          "start": 35.4,
+          "end": 37.82
+        },
+        {
+          "index": 10,
+          "text": "in",
+          "start": 37.82,
+          "end": 38.12
+        },
+        {
+          "index": 11,
+          "text": "diesem",
+          "start": 38.12,
+          "end": 38.46
+        },
+        {
+          "index": 12,
+          "text": "Augenblick",
+          "start": 38.46,
+          "end": 39.2
+        },
+        {
+          "index": 13,
+          "text": "bist",
+          "start": 39.2,
+          "end": 39.7
+        },
+        {
+          "index": 14,
+          "text": "du",
+          "start": 39.7,
+          "end": 39.94
+        },
+        {
+          "index": 15,
+          "text": "bei",
+          "start": 39.94,
+          "end": 40.18
+        },
+        {
+          "index": 16,
+          "text": "mir.",
+          "start": 40.18,
+          "end": 41.0
+        }
+      ]
+    }
+  ]
+}

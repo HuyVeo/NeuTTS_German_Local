@@ -1,0 +1,421 @@
+{
+  "id": "32-Lektion12-5_2",
+  "audio_file": "32-Lektion12-5_2.mp3",
+  "text_file": "32-Lektion12-5_2.txt",
+  "duration": 30.04,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741670.5175846,
+  "raw_text": "Zwei. Ich bin fürs Frühstück zuständig. Unter der Woche frühstücken wir Müsli. Am Wochenende hole ich Brötchen, mache Spiegeleier und decke den Tisch. Ausserdem backe ich den Kuchen, wenn jemand Geburtstag hat. Ich liebe es, wenn wir alle zusammensitzen, dann reden und essen wir oft zwei Stunden lang. Ab und zu gehen meine Frau und ich auch ins Restaurant.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Zwei.",
+      "start": 0.0,
+      "end": 1.36,
+      "words": [
+        {
+          "index": 0,
+          "text": "Zwei.",
+          "start": 0.0,
+          "end": 1.36
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich bin fürs Frühstück zuständig.",
+      "start": 1.36,
+      "end": 4.24,
+      "words": [
+        {
+          "index": 1,
+          "text": "Ich",
+          "start": 1.36,
+          "end": 2.12
+        },
+        {
+          "index": 2,
+          "text": "bin",
+          "start": 2.12,
+          "end": 2.32
+        },
+        {
+          "index": 3,
+          "text": "fürs",
+          "start": 2.32,
+          "end": 2.64
+        },
+        {
+          "index": 4,
+          "text": "Frühstück",
+          "start": 2.64,
+          "end": 3.16
+        },
+        {
+          "index": 5,
+          "text": "zuständig.",
+          "start": 3.16,
+          "end": 4.24
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Unter der Woche frühstücken wir Müsli.",
+      "start": 4.24,
+      "end": 7.48,
+      "words": [
+        {
+          "index": 6,
+          "text": "Unter",
+          "start": 4.24,
+          "end": 5.18
+        },
+        {
+          "index": 7,
+          "text": "der",
+          "start": 5.18,
+          "end": 5.38
+        },
+        {
+          "index": 8,
+          "text": "Woche",
+          "start": 5.38,
+          "end": 5.66
+        },
+        {
+          "index": 9,
+          "text": "frühstücken",
+          "start": 5.66,
+          "end": 6.4
+        },
+        {
+          "index": 10,
+          "text": "wir",
+          "start": 6.4,
+          "end": 6.58
+        },
+        {
+          "index": 11,
+          "text": "Müsli.",
+          "start": 6.58,
+          "end": 7.48
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Am Wochenende hole ich Brötchen, mache Spiegeleier und decke den Tisch.",
+      "start": 7.48,
+      "end": 13.64,
+      "words": [
+        {
+          "index": 12,
+          "text": "Am",
+          "start": 7.48,
+          "end": 8.06
+        },
+        {
+          "index": 13,
+          "text": "Wochenende",
+          "start": 8.06,
+          "end": 8.72
+        },
+        {
+          "index": 14,
+          "text": "hole",
+          "start": 8.72,
+          "end": 9.3
+        },
+        {
+          "index": 15,
+          "text": "ich",
+          "start": 9.3,
+          "end": 9.5
+        },
+        {
+          "index": 16,
+          "text": "Brötchen,",
+          "start": 9.5,
+          "end": 10.56
+        },
+        {
+          "index": 17,
+          "text": "mache",
+          "start": 10.56,
+          "end": 10.84
+        },
+        {
+          "index": 18,
+          "text": "Spiegeleier",
+          "start": 10.84,
+          "end": 11.66
+        },
+        {
+          "index": 19,
+          "text": "und",
+          "start": 11.66,
+          "end": 12.24
+        },
+        {
+          "index": 20,
+          "text": "decke",
+          "start": 12.24,
+          "end": 12.54
+        },
+        {
+          "index": 21,
+          "text": "den",
+          "start": 12.54,
+          "end": 12.72
+        },
+        {
+          "index": 22,
+          "text": "Tisch.",
+          "start": 12.72,
+          "end": 13.64
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ausserdem backe ich den Kuchen, wenn jemand Geburtstag hat.",
+      "start": 13.64,
+      "end": 18.02,
+      "words": [
+        {
+          "index": 23,
+          "text": "Ausserdem",
+          "start": 13.64,
+          "end": 14.62
+        },
+        {
+          "index": 24,
+          "text": "backe",
+          "start": 14.62,
+          "end": 14.98
+        },
+        {
+          "index": 25,
+          "text": "ich",
+          "start": 14.98,
+          "end": 15.12
+        },
+        {
+          "index": 26,
+          "text": "den",
+          "start": 15.12,
+          "end": 15.3
+        },
+        {
+          "index": 27,
+          "text": "Kuchen,",
+          "start": 15.3,
+          "end": 16.02
+        },
+        {
+          "index": 28,
+          "text": "wenn",
+          "start": 16.02,
+          "end": 16.36
+        },
+        {
+          "index": 29,
+          "text": "jemand",
+          "start": 16.36,
+          "end": 16.68
+        },
+        {
+          "index": 30,
+          "text": "Geburtstag",
+          "start": 16.68,
+          "end": 17.32
+        },
+        {
+          "index": 31,
+          "text": "hat.",
+          "start": 17.32,
+          "end": 18.02
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Ich liebe es, wenn wir alle zusammensitzen, dann reden und essen wir oft zwei Stunden lang.",
+      "start": 18.02,
+      "end": 25.26,
+      "words": [
+        {
+          "index": 32,
+          "text": "Ich",
+          "start": 18.02,
+          "end": 18.7
+        },
+        {
+          "index": 33,
+          "text": "liebe",
+          "start": 18.7,
+          "end": 19.08
+        },
+        {
+          "index": 34,
+          "text": "es,",
+          "start": 19.08,
+          "end": 19.54
+        },
+        {
+          "index": 35,
+          "text": "wenn",
+          "start": 19.54,
+          "end": 19.68
+        },
+        {
+          "index": 36,
+          "text": "wir",
+          "start": 19.68,
+          "end": 19.88
+        },
+        {
+          "index": 37,
+          "text": "alle",
+          "start": 19.88,
+          "end": 20.16
+        },
+        {
+          "index": 38,
+          "text": "zusammensitzen,",
+          "start": 20.16,
+          "end": 21.38
+        },
+        {
+          "index": 39,
+          "text": "dann",
+          "start": 21.38,
+          "end": 21.98
+        },
+        {
+          "index": 40,
+          "text": "reden",
+          "start": 22.0,
+          "end": 22.44
+        },
+        {
+          "index": 41,
+          "text": "und",
+          "start": 22.44,
+          "end": 22.88
+        },
+        {
+          "index": 42,
+          "text": "essen",
+          "start": 22.88,
+          "end": 23.26
+        },
+        {
+          "index": 43,
+          "text": "wir",
+          "start": 23.26,
+          "end": 23.5
+        },
+        {
+          "index": 44,
+          "text": "oft",
+          "start": 23.5,
+          "end": 23.86
+        },
+        {
+          "index": 45,
+          "text": "zwei",
+          "start": 23.86,
+          "end": 24.24
+        },
+        {
+          "index": 46,
+          "text": "Stunden",
+          "start": 24.24,
+          "end": 24.72
+        },
+        {
+          "index": 47,
+          "text": "lang.",
+          "start": 24.72,
+          "end": 25.26
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ab und zu gehen meine Frau und ich auch ins Restaurant.",
+      "start": 26.02,
+      "end": 29.7,
+      "words": [
+        {
+          "index": 48,
+          "text": "Ab",
+          "start": 26.02,
+          "end": 26.22
+        },
+        {
+          "index": 49,
+          "text": "und",
+          "start": 26.22,
+          "end": 26.4
+        },
+        {
+          "index": 50,
+          "text": "zu",
+          "start": 26.4,
+          "end": 26.72
+        },
+        {
+          "index": 51,
+          "text": "gehen",
+          "start": 26.72,
+          "end": 27.4
+        },
+        {
+          "index": 52,
+          "text": "meine",
+          "start": 27.4,
+          "end": 27.66
+        },
+        {
+          "index": 53,
+          "text": "Frau",
+          "start": 27.66,
+          "end": 27.94
+        },
+        {
+          "index": 54,
+          "text": "und",
+          "start": 27.94,
+          "end": 28.24
+        },
+        {
+          "index": 55,
+          "text": "ich",
+          "start": 28.24,
+          "end": 28.5
+        },
+        {
+          "index": 56,
+          "text": "auch",
+          "start": 28.5,
+          "end": 28.72
+        },
+        {
+          "index": 57,
+          "text": "ins",
+          "start": 28.72,
+          "end": 28.92
+        },
+        {
+          "index": 58,
+          "text": "Restaurant.",
+          "start": 28.92,
+          "end": 29.7
+        }
+      ]
+    }
+  ]
+}

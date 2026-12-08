@@ -1,0 +1,363 @@
+{
+  "id": "13-Lektion4-4_3",
+  "audio_file": "13-Lektion4-4_3.mp3",
+  "text_file": "13-Lektion4-4_3.txt",
+  "duration": 40.88,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741342.7741673,
+  "raw_text": "Hallo, was darf es sein? Ich hätte gern einen mageren Schinken. Gern. Soll's ein roher Schinken sein oder ein gekochter Schinken? Ähm... Hier, sehen Sie mal. Die sind heute beide im Angebot. Tja, dann geben Sie mir doch einfach von beiden je zweihundertfünfzig Gramm und zweihundert Gramm Knoblauchsalami.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Hallo, was darf es sein?",
+      "start": 0.0,
+      "end": 6.02,
+      "words": [
+        {
+          "index": 0,
+          "text": "Hallo,",
+          "start": 0.0,
+          "end": 0.84
+        },
+        {
+          "index": 1,
+          "text": "was",
+          "start": 4.48,
+          "end": 5.18
+        },
+        {
+          "index": 2,
+          "text": "darf",
+          "start": 5.18,
+          "end": 5.38
+        },
+        {
+          "index": 3,
+          "text": "es",
+          "start": 5.38,
+          "end": 5.56
+        },
+        {
+          "index": 4,
+          "text": "sein?",
+          "start": 5.56,
+          "end": 6.02
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich hätte gern einen mageren Schinken.",
+      "start": 6.32,
+      "end": 8.64,
+      "words": [
+        {
+          "index": 5,
+          "text": "Ich",
+          "start": 6.32,
+          "end": 6.52
+        },
+        {
+          "index": 6,
+          "text": "hätte",
+          "start": 6.52,
+          "end": 6.76
+        },
+        {
+          "index": 7,
+          "text": "gern",
+          "start": 6.76,
+          "end": 7.06
+        },
+        {
+          "index": 8,
+          "text": "einen",
+          "start": 7.06,
+          "end": 7.44
+        },
+        {
+          "index": 9,
+          "text": "mageren",
+          "start": 7.44,
+          "end": 8.02
+        },
+        {
+          "index": 10,
+          "text": "Schinken.",
+          "start": 8.02,
+          "end": 8.64
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Gern.",
+      "start": 9.12,
+      "end": 9.76,
+      "words": [
+        {
+          "index": 11,
+          "text": "Gern.",
+          "start": 9.12,
+          "end": 9.76
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Soll's ein roher Schinken sein oder ein gekochter Schinken?",
+      "start": 9.76,
+      "end": 14.28,
+      "words": [
+        {
+          "index": 12,
+          "text": "Soll's",
+          "start": 9.76,
+          "end": 10.76
+        },
+        {
+          "index": 13,
+          "text": "ein",
+          "start": 10.76,
+          "end": 11.0
+        },
+        {
+          "index": 14,
+          "text": "roher",
+          "start": 11.0,
+          "end": 11.4
+        },
+        {
+          "index": 15,
+          "text": "Schinken",
+          "start": 11.4,
+          "end": 11.86
+        },
+        {
+          "index": 16,
+          "text": "sein",
+          "start": 11.86,
+          "end": 12.16
+        },
+        {
+          "index": 17,
+          "text": "oder",
+          "start": 12.16,
+          "end": 12.7
+        },
+        {
+          "index": 18,
+          "text": "ein",
+          "start": 12.7,
+          "end": 12.98
+        },
+        {
+          "index": 19,
+          "text": "gekochter",
+          "start": 12.98,
+          "end": 13.58
+        },
+        {
+          "index": 20,
+          "text": "Schinken?",
+          "start": 13.58,
+          "end": 14.28
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ähm...",
+      "start": 14.8,
+      "end": 15.48,
+      "words": [
+        {
+          "index": 21,
+          "text": "Ähm...",
+          "start": 14.8,
+          "end": 15.48
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Hier, sehen Sie mal.",
+      "start": 15.82,
+      "end": 17.38,
+      "words": [
+        {
+          "index": 22,
+          "text": "Hier,",
+          "start": 15.82,
+          "end": 16.34
+        },
+        {
+          "index": 23,
+          "text": "sehen",
+          "start": 16.34,
+          "end": 16.48
+        },
+        {
+          "index": 24,
+          "text": "Sie",
+          "start": 16.48,
+          "end": 16.62
+        },
+        {
+          "index": 25,
+          "text": "mal.",
+          "start": 16.62,
+          "end": 17.38
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Die sind heute beide im Angebot.",
+      "start": 17.38,
+      "end": 19.98,
+      "words": [
+        {
+          "index": 26,
+          "text": "Die",
+          "start": 17.38,
+          "end": 17.98
+        },
+        {
+          "index": 27,
+          "text": "sind",
+          "start": 17.98,
+          "end": 18.2
+        },
+        {
+          "index": 28,
+          "text": "heute",
+          "start": 18.2,
+          "end": 18.48
+        },
+        {
+          "index": 29,
+          "text": "beide",
+          "start": 18.48,
+          "end": 18.88
+        },
+        {
+          "index": 30,
+          "text": "im",
+          "start": 18.88,
+          "end": 19.16
+        },
+        {
+          "index": 31,
+          "text": "Angebot.",
+          "start": 19.16,
+          "end": 19.98
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Tja, dann geben Sie mir doch einfach von beiden je zweihundertfünfzig Gramm und zweihundert Gramm Knoblauchsalami.",
+      "start": 20.4,
+      "end": 29.42,
+      "words": [
+        {
+          "index": 32,
+          "text": "Tja,",
+          "start": 20.4,
+          "end": 21.4
+        },
+        {
+          "index": 33,
+          "text": "dann",
+          "start": 21.4,
+          "end": 21.92
+        },
+        {
+          "index": 34,
+          "text": "geben",
+          "start": 21.92,
+          "end": 22.22
+        },
+        {
+          "index": 35,
+          "text": "Sie",
+          "start": 22.22,
+          "end": 22.38
+        },
+        {
+          "index": 36,
+          "text": "mir",
+          "start": 22.38,
+          "end": 22.52
+        },
+        {
+          "index": 37,
+          "text": "doch",
+          "start": 22.52,
+          "end": 22.66
+        },
+        {
+          "index": 38,
+          "text": "einfach",
+          "start": 22.66,
+          "end": 23.12
+        },
+        {
+          "index": 39,
+          "text": "von",
+          "start": 23.12,
+          "end": 23.44
+        },
+        {
+          "index": 40,
+          "text": "beiden",
+          "start": 23.44,
+          "end": 23.86
+        },
+        {
+          "index": 41,
+          "text": "je",
+          "start": 23.86,
+          "end": 24.18
+        },
+        {
+          "index": 42,
+          "text": "zweihundertfünfzig",
+          "start": 24.18,
+          "end": 25.32
+        },
+        {
+          "index": 43,
+          "text": "Gramm",
+          "start": 25.32,
+          "end": 25.7
+        },
+        {
+          "index": 44,
+          "text": "und",
+          "start": 25.7,
+          "end": 27.18
+        },
+        {
+          "index": 45,
+          "text": "zweihundert",
+          "start": 27.18,
+          "end": 27.88
+        },
+        {
+          "index": 46,
+          "text": "Gramm",
+          "start": 27.88,
+          "end": 28.36
+        },
+        {
+          "index": 47,
+          "text": "Knoblauchsalami.",
+          "start": 28.36,
+          "end": 29.42
+        }
+      ]
+    }
+  ]
+}

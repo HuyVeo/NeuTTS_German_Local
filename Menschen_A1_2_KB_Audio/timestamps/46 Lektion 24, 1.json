@@ -1,0 +1,2861 @@
+{
+  "id": "46 Lektion 24, 1",
+  "audio_file": "46 Lektion 24, 1.mp3",
+  "text_file": "46 Lektion 24, 1.txt",
+  "duration": 133.51,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740624.5792844,
+  "raw_text": "Lektion vierundzwanzig. Ich würde am liebsten jeden Tag feiern. Aufgabe eins. Ja, hallo, hier ist Alisa. Hey, Mick! Du, warte mal kurz. So, jetzt. Na, was läuft so? Was läuft? Hast du meine E-Mail nicht bekommen? Nö, ich war noch nicht online. Was ist denn? Gestern war doch der 15. Oktober. Der fünfzehnte Oktober? Na und? Weisst du's denn nicht mehr? Fünfzehnte Oktober. Na, Isabellas Abschlussprüfung. Oh mein Gott, ja, natürlich. Wie war's denn? Hat sie ihr Examen bestanden? Ja, mit einer Zwei. Wow! Ist das nicht toll? Ja, super! Du, das müssen wir unbedingt feiern. Ja, wir machen heute Abend eine Überraschungsparty für Isabella, bei mir zu Hause. Heute Abend? Du kommst doch, oder? Nein, das geht leider nicht. Was? Warum denn nicht? Ich habe schon eine Einladung für heute Abend. Ach, das ist aber schade. Ja, finde ich auch. Ich würde so gern mitfeiern. Kannst du nicht danach noch kommen? Wir feiern sicher bis spät in die Nacht. Danach? Ach komm doch, wir würden uns alle so freuen. Okay, ich versuch's. Super, also dann, bis später. Bis später, tschüss! Um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion vierundzwanzig.",
+      "start": 0.0,
+      "end": 2.78,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.36
+        },
+        {
+          "index": 1,
+          "text": "vierundzwanzig.",
+          "start": 1.36,
+          "end": 2.78
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich würde am liebsten jeden Tag feiern.",
+      "start": 2.78,
+      "end": 6.08,
+      "words": [
+        {
+          "index": 2,
+          "text": "Ich",
+          "start": 2.78,
+          "end": 3.48
+        },
+        {
+          "index": 3,
+          "text": "würde",
+          "start": 3.48,
+          "end": 3.78
+        },
+        {
+          "index": 4,
+          "text": "am",
+          "start": 3.78,
+          "end": 4.0
+        },
+        {
+          "index": 5,
+          "text": "liebsten",
+          "start": 4.0,
+          "end": 4.46
+        },
+        {
+          "index": 6,
+          "text": "jeden",
+          "start": 4.46,
+          "end": 4.8
+        },
+        {
+          "index": 7,
+          "text": "Tag",
+          "start": 4.8,
+          "end": 5.14
+        },
+        {
+          "index": 8,
+          "text": "feiern.",
+          "start": 5.14,
+          "end": 6.08
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe eins.",
+      "start": 6.08,
+      "end": 8.04,
+      "words": [
+        {
+          "index": 9,
+          "text": "Aufgabe",
+          "start": 6.08,
+          "end": 7.34
+        },
+        {
+          "index": 10,
+          "text": "eins.",
+          "start": 7.34,
+          "end": 8.04
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Ja, hallo, hier ist Alisa.",
+      "start": 18.66,
+      "end": 20.64,
+      "words": [
+        {
+          "index": 11,
+          "text": "Ja,",
+          "start": 18.66,
+          "end": 19.06
+        },
+        {
+          "index": 12,
+          "text": "hallo,",
+          "start": 19.06,
+          "end": 19.46
+        },
+        {
+          "index": 13,
+          "text": "hier",
+          "start": 19.46,
+          "end": 19.7
+        },
+        {
+          "index": 14,
+          "text": "ist",
+          "start": 19.7,
+          "end": 19.84
+        },
+        {
+          "index": 15,
+          "text": "Alisa.",
+          "start": 19.84,
+          "end": 20.64
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Hey, Mick!",
+      "start": 20.64,
+      "end": 22.36,
+      "words": [
+        {
+          "index": 16,
+          "text": "Hey,",
+          "start": 20.64,
+          "end": 21.5
+        },
+        {
+          "index": 17,
+          "text": "Mick!",
+          "start": 21.5,
+          "end": 22.36
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Du, warte mal kurz.",
+      "start": 22.36,
+      "end": 25.26,
+      "words": [
+        {
+          "index": 18,
+          "text": "Du,",
+          "start": 22.36,
+          "end": 23.3
+        },
+        {
+          "index": 19,
+          "text": "warte",
+          "start": 23.3,
+          "end": 23.88
+        },
+        {
+          "index": 20,
+          "text": "mal",
+          "start": 23.88,
+          "end": 24.08
+        },
+        {
+          "index": 21,
+          "text": "kurz.",
+          "start": 24.08,
+          "end": 25.26
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "So, jetzt.",
+      "start": 25.26,
+      "end": 28.72,
+      "words": [
+        {
+          "index": 22,
+          "text": "So,",
+          "start": 25.26,
+          "end": 27.72
+        },
+        {
+          "index": 23,
+          "text": "jetzt.",
+          "start": 27.72,
+          "end": 28.72
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Na, was läuft so?",
+      "start": 28.72,
+      "end": 31.36,
+      "words": [
+        {
+          "index": 24,
+          "text": "Na,",
+          "start": 28.72,
+          "end": 29.84
+        },
+        {
+          "index": 25,
+          "text": "was",
+          "start": 29.84,
+          "end": 30.5
+        },
+        {
+          "index": 26,
+          "text": "läuft",
+          "start": 30.5,
+          "end": 30.88
+        },
+        {
+          "index": 27,
+          "text": "so?",
+          "start": 30.88,
+          "end": 31.36
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Was läuft?",
+      "start": 31.64,
+      "end": 32.52,
+      "words": [
+        {
+          "index": 28,
+          "text": "Was",
+          "start": 31.64,
+          "end": 31.86
+        },
+        {
+          "index": 29,
+          "text": "läuft?",
+          "start": 31.86,
+          "end": 32.52
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Hast du meine E-Mail nicht bekommen?",
+      "start": 32.52,
+      "end": 34.58,
+      "words": [
+        {
+          "index": 30,
+          "text": "Hast",
+          "start": 32.52,
+          "end": 33.1
+        },
+        {
+          "index": 31,
+          "text": "du",
+          "start": 33.1,
+          "end": 33.24
+        },
+        {
+          "index": 32,
+          "text": "meine",
+          "start": 33.24,
+          "end": 33.42
+        },
+        {
+          "index": 33,
+          "text": "E-Mail",
+          "start": 33.42,
+          "end": 33.8
+        },
+        {
+          "index": 34,
+          "text": "nicht",
+          "start": 33.8,
+          "end": 34.0
+        },
+        {
+          "index": 35,
+          "text": "bekommen?",
+          "start": 34.0,
+          "end": 34.58
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Nö, ich war noch nicht online.",
+      "start": 35.02,
+      "end": 37.84,
+      "words": [
+        {
+          "index": 36,
+          "text": "Nö,",
+          "start": 35.02,
+          "end": 35.68
+        },
+        {
+          "index": 37,
+          "text": "ich",
+          "start": 35.68,
+          "end": 36.38
+        },
+        {
+          "index": 38,
+          "text": "war",
+          "start": 36.38,
+          "end": 36.58
+        },
+        {
+          "index": 39,
+          "text": "noch",
+          "start": 36.58,
+          "end": 36.76
+        },
+        {
+          "index": 40,
+          "text": "nicht",
+          "start": 36.76,
+          "end": 37.0
+        },
+        {
+          "index": 41,
+          "text": "online.",
+          "start": 37.0,
+          "end": 37.84
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Was ist denn?",
+      "start": 37.84,
+      "end": 39.16,
+      "words": [
+        {
+          "index": 42,
+          "text": "Was",
+          "start": 37.84,
+          "end": 38.48
+        },
+        {
+          "index": 43,
+          "text": "ist",
+          "start": 38.48,
+          "end": 38.68
+        },
+        {
+          "index": 44,
+          "text": "denn?",
+          "start": 38.68,
+          "end": 39.16
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Gestern war doch der 15.",
+      "start": 39.82,
+      "end": 41.48,
+      "words": [
+        {
+          "index": 45,
+          "text": "Gestern",
+          "start": 39.82,
+          "end": 40.24
+        },
+        {
+          "index": 46,
+          "text": "war",
+          "start": 40.24,
+          "end": 40.42
+        },
+        {
+          "index": 47,
+          "text": "doch",
+          "start": 40.42,
+          "end": 40.62
+        },
+        {
+          "index": 48,
+          "text": "der",
+          "start": 40.62,
+          "end": 40.8
+        },
+        {
+          "index": 49,
+          "text": "15.",
+          "start": 40.8,
+          "end": 41.48
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Oktober.",
+      "start": 41.48,
+      "end": 42.18,
+      "words": [
+        {
+          "index": 50,
+          "text": "Oktober.",
+          "start": 41.48,
+          "end": 42.18
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Der fünfzehnte Oktober?",
+      "start": 42.28,
+      "end": 44.46,
+      "words": [
+        {
+          "index": 51,
+          "text": "Der",
+          "start": 42.28,
+          "end": 42.44
+        },
+        {
+          "index": 52,
+          "text": "fünfzehnte",
+          "start": 42.44,
+          "end": 43.16
+        },
+        {
+          "index": 53,
+          "text": "Oktober?",
+          "start": 43.16,
+          "end": 44.46
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Na und?",
+      "start": 44.46,
+      "end": 45.48,
+      "words": [
+        {
+          "index": 54,
+          "text": "Na",
+          "start": 44.46,
+          "end": 44.88
+        },
+        {
+          "index": 55,
+          "text": "und?",
+          "start": 44.88,
+          "end": 45.48
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Weisst du's denn nicht mehr?",
+      "start": 45.84,
+      "end": 47.32,
+      "words": [
+        {
+          "index": 56,
+          "text": "Weisst",
+          "start": 45.84,
+          "end": 46.24
+        },
+        {
+          "index": 57,
+          "text": "du's",
+          "start": 46.24,
+          "end": 46.46
+        },
+        {
+          "index": 58,
+          "text": "denn",
+          "start": 46.46,
+          "end": 46.6
+        },
+        {
+          "index": 59,
+          "text": "nicht",
+          "start": 46.6,
+          "end": 46.78
+        },
+        {
+          "index": 60,
+          "text": "mehr?",
+          "start": 46.78,
+          "end": 47.32
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Fünfzehnte Oktober.",
+      "start": 47.32,
+      "end": 49.22,
+      "words": [
+        {
+          "index": 61,
+          "text": "Fünfzehnte",
+          "start": 47.32,
+          "end": 48.48
+        },
+        {
+          "index": 62,
+          "text": "Oktober.",
+          "start": 48.48,
+          "end": 49.22
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Na, Isabellas Abschlussprüfung.",
+      "start": 49.22,
+      "end": 52.9,
+      "words": [
+        {
+          "index": 63,
+          "text": "Na,",
+          "start": 49.22,
+          "end": 50.58
+        },
+        {
+          "index": 64,
+          "text": "Isabellas",
+          "start": 50.58,
+          "end": 51.76
+        },
+        {
+          "index": 65,
+          "text": "Abschlussprüfung.",
+          "start": 51.76,
+          "end": 52.9
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Oh mein Gott, ja, natürlich.",
+      "start": 53.14,
+      "end": 56.68,
+      "words": [
+        {
+          "index": 66,
+          "text": "Oh",
+          "start": 53.14,
+          "end": 53.44
+        },
+        {
+          "index": 67,
+          "text": "mein",
+          "start": 53.44,
+          "end": 53.78
+        },
+        {
+          "index": 68,
+          "text": "Gott,",
+          "start": 53.78,
+          "end": 54.82
+        },
+        {
+          "index": 69,
+          "text": "ja,",
+          "start": 54.82,
+          "end": 55.62
+        },
+        {
+          "index": 70,
+          "text": "natürlich.",
+          "start": 55.62,
+          "end": 56.68
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Wie war's denn?",
+      "start": 56.68,
+      "end": 58.9,
+      "words": [
+        {
+          "index": 71,
+          "text": "Wie",
+          "start": 56.68,
+          "end": 57.52
+        },
+        {
+          "index": 72,
+          "text": "war's",
+          "start": 57.52,
+          "end": 57.92
+        },
+        {
+          "index": 73,
+          "text": "denn?",
+          "start": 57.92,
+          "end": 58.9
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Hat sie ihr Examen bestanden?",
+      "start": 58.9,
+      "end": 60.9,
+      "words": [
+        {
+          "index": 74,
+          "text": "Hat",
+          "start": 58.9,
+          "end": 59.26
+        },
+        {
+          "index": 75,
+          "text": "sie",
+          "start": 59.26,
+          "end": 59.44
+        },
+        {
+          "index": 76,
+          "text": "ihr",
+          "start": 59.44,
+          "end": 59.6
+        },
+        {
+          "index": 77,
+          "text": "Examen",
+          "start": 59.6,
+          "end": 60.1
+        },
+        {
+          "index": 78,
+          "text": "bestanden?",
+          "start": 60.1,
+          "end": 60.9
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Ja, mit einer Zwei.",
+      "start": 61.28,
+      "end": 63.34,
+      "words": [
+        {
+          "index": 79,
+          "text": "Ja,",
+          "start": 61.28,
+          "end": 61.94
+        },
+        {
+          "index": 80,
+          "text": "mit",
+          "start": 61.94,
+          "end": 62.38
+        },
+        {
+          "index": 81,
+          "text": "einer",
+          "start": 62.38,
+          "end": 62.64
+        },
+        {
+          "index": 82,
+          "text": "Zwei.",
+          "start": 62.64,
+          "end": 63.34
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Wow!",
+      "start": 63.44,
+      "end": 64.3,
+      "words": [
+        {
+          "index": 83,
+          "text": "Wow!",
+          "start": 63.44,
+          "end": 64.3
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Ist das nicht toll?",
+      "start": 64.42,
+      "end": 65.54,
+      "words": [
+        {
+          "index": 84,
+          "text": "Ist",
+          "start": 64.42,
+          "end": 64.62
+        },
+        {
+          "index": 85,
+          "text": "das",
+          "start": 64.62,
+          "end": 64.86
+        },
+        {
+          "index": 86,
+          "text": "nicht",
+          "start": 64.86,
+          "end": 65.04
+        },
+        {
+          "index": 87,
+          "text": "toll?",
+          "start": 65.04,
+          "end": 65.54
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Ja, super!",
+      "start": 65.76,
+      "end": 66.84,
+      "words": [
+        {
+          "index": 88,
+          "text": "Ja,",
+          "start": 65.76,
+          "end": 66.26
+        },
+        {
+          "index": 89,
+          "text": "super!",
+          "start": 66.26,
+          "end": 66.84
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Du, das müssen wir unbedingt feiern.",
+      "start": 66.98,
+      "end": 69.9,
+      "words": [
+        {
+          "index": 90,
+          "text": "Du,",
+          "start": 66.98,
+          "end": 67.74
+        },
+        {
+          "index": 91,
+          "text": "das",
+          "start": 67.74,
+          "end": 68.24
+        },
+        {
+          "index": 92,
+          "text": "müssen",
+          "start": 68.24,
+          "end": 68.48
+        },
+        {
+          "index": 93,
+          "text": "wir",
+          "start": 68.48,
+          "end": 68.64
+        },
+        {
+          "index": 94,
+          "text": "unbedingt",
+          "start": 68.64,
+          "end": 69.1
+        },
+        {
+          "index": 95,
+          "text": "feiern.",
+          "start": 69.1,
+          "end": 69.9
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Ja, wir machen heute Abend eine Überraschungsparty für Isabella, bei mir zu Hause.",
+      "start": 69.9,
+      "end": 76.36,
+      "words": [
+        {
+          "index": 96,
+          "text": "Ja,",
+          "start": 69.9,
+          "end": 71.02
+        },
+        {
+          "index": 97,
+          "text": "wir",
+          "start": 71.02,
+          "end": 71.5
+        },
+        {
+          "index": 98,
+          "text": "machen",
+          "start": 71.5,
+          "end": 71.84
+        },
+        {
+          "index": 99,
+          "text": "heute",
+          "start": 71.84,
+          "end": 72.12
+        },
+        {
+          "index": 100,
+          "text": "Abend",
+          "start": 72.12,
+          "end": 72.48
+        },
+        {
+          "index": 101,
+          "text": "eine",
+          "start": 72.48,
+          "end": 72.8
+        },
+        {
+          "index": 102,
+          "text": "Überraschungsparty",
+          "start": 72.8,
+          "end": 73.8
+        },
+        {
+          "index": 103,
+          "text": "für",
+          "start": 73.8,
+          "end": 73.98
+        },
+        {
+          "index": 104,
+          "text": "Isabella,",
+          "start": 73.98,
+          "end": 74.68
+        },
+        {
+          "index": 105,
+          "text": "bei",
+          "start": 74.68,
+          "end": 75.12
+        },
+        {
+          "index": 106,
+          "text": "mir",
+          "start": 75.12,
+          "end": 75.34
+        },
+        {
+          "index": 107,
+          "text": "zu",
+          "start": 75.34,
+          "end": 75.52
+        },
+        {
+          "index": 108,
+          "text": "Hause.",
+          "start": 75.52,
+          "end": 76.36
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Heute Abend?",
+      "start": 76.36,
+      "end": 78.36,
+      "words": [
+        {
+          "index": 109,
+          "text": "Heute",
+          "start": 76.36,
+          "end": 77.14
+        },
+        {
+          "index": 110,
+          "text": "Abend?",
+          "start": 77.14,
+          "end": 78.36
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "Du kommst doch, oder?",
+      "start": 78.36,
+      "end": 80.94,
+      "words": [
+        {
+          "index": 111,
+          "text": "Du",
+          "start": 78.36,
+          "end": 79.7
+        },
+        {
+          "index": 112,
+          "text": "kommst",
+          "start": 79.7,
+          "end": 80.04
+        },
+        {
+          "index": 113,
+          "text": "doch,",
+          "start": 80.04,
+          "end": 80.4
+        },
+        {
+          "index": 114,
+          "text": "oder?",
+          "start": 80.4,
+          "end": 80.94
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Nein, das geht leider nicht.",
+      "start": 80.94,
+      "end": 84.36,
+      "words": [
+        {
+          "index": 115,
+          "text": "Nein,",
+          "start": 80.94,
+          "end": 82.44
+        },
+        {
+          "index": 116,
+          "text": "das",
+          "start": 82.44,
+          "end": 82.84
+        },
+        {
+          "index": 117,
+          "text": "geht",
+          "start": 82.84,
+          "end": 83.12
+        },
+        {
+          "index": 118,
+          "text": "leider",
+          "start": 83.12,
+          "end": 83.44
+        },
+        {
+          "index": 119,
+          "text": "nicht.",
+          "start": 83.44,
+          "end": 84.36
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "Was?",
+      "start": 84.36,
+      "end": 85.62,
+      "words": [
+        {
+          "index": 120,
+          "text": "Was?",
+          "start": 84.36,
+          "end": 85.62
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "Warum denn nicht?",
+      "start": 85.62,
+      "end": 87.48,
+      "words": [
+        {
+          "index": 121,
+          "text": "Warum",
+          "start": 85.62,
+          "end": 86.46
+        },
+        {
+          "index": 122,
+          "text": "denn",
+          "start": 86.46,
+          "end": 86.7
+        },
+        {
+          "index": 123,
+          "text": "nicht?",
+          "start": 86.7,
+          "end": 87.48
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "Ich habe schon eine Einladung für heute Abend.",
+      "start": 87.48,
+      "end": 91.18,
+      "words": [
+        {
+          "index": 124,
+          "text": "Ich",
+          "start": 87.48,
+          "end": 88.1
+        },
+        {
+          "index": 125,
+          "text": "habe",
+          "start": 88.1,
+          "end": 88.38
+        },
+        {
+          "index": 126,
+          "text": "schon",
+          "start": 88.38,
+          "end": 88.64
+        },
+        {
+          "index": 127,
+          "text": "eine",
+          "start": 88.64,
+          "end": 89.02
+        },
+        {
+          "index": 128,
+          "text": "Einladung",
+          "start": 89.02,
+          "end": 89.76
+        },
+        {
+          "index": 129,
+          "text": "für",
+          "start": 89.84,
+          "end": 89.96
+        },
+        {
+          "index": 130,
+          "text": "heute",
+          "start": 89.96,
+          "end": 90.26
+        },
+        {
+          "index": 131,
+          "text": "Abend.",
+          "start": 90.26,
+          "end": 91.18
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "Ach, das ist aber schade.",
+      "start": 91.18,
+      "end": 94.0,
+      "words": [
+        {
+          "index": 132,
+          "text": "Ach,",
+          "start": 91.18,
+          "end": 92.24
+        },
+        {
+          "index": 133,
+          "text": "das",
+          "start": 92.24,
+          "end": 92.76
+        },
+        {
+          "index": 134,
+          "text": "ist",
+          "start": 92.76,
+          "end": 92.94
+        },
+        {
+          "index": 135,
+          "text": "aber",
+          "start": 92.94,
+          "end": 93.16
+        },
+        {
+          "index": 136,
+          "text": "schade.",
+          "start": 93.16,
+          "end": 94.0
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "Ja, finde ich auch.",
+      "start": 94.0,
+      "end": 95.66,
+      "words": [
+        {
+          "index": 137,
+          "text": "Ja,",
+          "start": 94.0,
+          "end": 94.68
+        },
+        {
+          "index": 138,
+          "text": "finde",
+          "start": 94.68,
+          "end": 94.9
+        },
+        {
+          "index": 139,
+          "text": "ich",
+          "start": 94.9,
+          "end": 95.06
+        },
+        {
+          "index": 140,
+          "text": "auch.",
+          "start": 95.06,
+          "end": 95.66
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "Ich würde so gern mitfeiern.",
+      "start": 95.66,
+      "end": 98.2,
+      "words": [
+        {
+          "index": 141,
+          "text": "Ich",
+          "start": 95.66,
+          "end": 96.3
+        },
+        {
+          "index": 142,
+          "text": "würde",
+          "start": 96.3,
+          "end": 96.52
+        },
+        {
+          "index": 143,
+          "text": "so",
+          "start": 96.52,
+          "end": 96.82
+        },
+        {
+          "index": 144,
+          "text": "gern",
+          "start": 96.82,
+          "end": 97.28
+        },
+        {
+          "index": 145,
+          "text": "mitfeiern.",
+          "start": 97.28,
+          "end": 98.2
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "Kannst du nicht danach noch kommen?",
+      "start": 98.58,
+      "end": 100.2,
+      "words": [
+        {
+          "index": 146,
+          "text": "Kannst",
+          "start": 98.58,
+          "end": 98.92
+        },
+        {
+          "index": 147,
+          "text": "du",
+          "start": 98.92,
+          "end": 99.0
+        },
+        {
+          "index": 148,
+          "text": "nicht",
+          "start": 99.0,
+          "end": 99.14
+        },
+        {
+          "index": 149,
+          "text": "danach",
+          "start": 99.14,
+          "end": 99.4
+        },
+        {
+          "index": 150,
+          "text": "noch",
+          "start": 99.4,
+          "end": 99.68
+        },
+        {
+          "index": 151,
+          "text": "kommen?",
+          "start": 99.68,
+          "end": 100.2
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "Wir feiern sicher bis spät in die Nacht.",
+      "start": 100.2,
+      "end": 102.78,
+      "words": [
+        {
+          "index": 152,
+          "text": "Wir",
+          "start": 100.2,
+          "end": 101.0
+        },
+        {
+          "index": 153,
+          "text": "feiern",
+          "start": 101.0,
+          "end": 101.34
+        },
+        {
+          "index": 154,
+          "text": "sicher",
+          "start": 101.34,
+          "end": 101.62
+        },
+        {
+          "index": 155,
+          "text": "bis",
+          "start": 101.62,
+          "end": 101.84
+        },
+        {
+          "index": 156,
+          "text": "spät",
+          "start": 101.84,
+          "end": 102.16
+        },
+        {
+          "index": 157,
+          "text": "in",
+          "start": 102.16,
+          "end": 102.28
+        },
+        {
+          "index": 158,
+          "text": "die",
+          "start": 102.28,
+          "end": 102.38
+        },
+        {
+          "index": 159,
+          "text": "Nacht.",
+          "start": 102.38,
+          "end": 102.78
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "Danach?",
+      "start": 103.04,
+      "end": 103.88,
+      "words": [
+        {
+          "index": 160,
+          "text": "Danach?",
+          "start": 103.04,
+          "end": 103.88
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "Ach komm doch, wir würden uns alle so freuen.",
+      "start": 104.58,
+      "end": 108.0,
+      "words": [
+        {
+          "index": 161,
+          "text": "Ach",
+          "start": 104.58,
+          "end": 104.8
+        },
+        {
+          "index": 162,
+          "text": "komm",
+          "start": 104.8,
+          "end": 105.08
+        },
+        {
+          "index": 163,
+          "text": "doch,",
+          "start": 105.08,
+          "end": 105.76
+        },
+        {
+          "index": 164,
+          "text": "wir",
+          "start": 105.76,
+          "end": 106.44
+        },
+        {
+          "index": 165,
+          "text": "würden",
+          "start": 106.44,
+          "end": 106.7
+        },
+        {
+          "index": 166,
+          "text": "uns",
+          "start": 106.7,
+          "end": 106.88
+        },
+        {
+          "index": 167,
+          "text": "alle",
+          "start": 106.88,
+          "end": 107.1
+        },
+        {
+          "index": 168,
+          "text": "so",
+          "start": 107.1,
+          "end": 107.38
+        },
+        {
+          "index": 169,
+          "text": "freuen.",
+          "start": 107.38,
+          "end": 108.0
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "text": "Okay, ich versuch's.",
+      "start": 108.7,
+      "end": 110.66,
+      "words": [
+        {
+          "index": 170,
+          "text": "Okay,",
+          "start": 108.7,
+          "end": 109.42
+        },
+        {
+          "index": 171,
+          "text": "ich",
+          "start": 109.42,
+          "end": 109.94
+        },
+        {
+          "index": 172,
+          "text": "versuch's.",
+          "start": 109.94,
+          "end": 110.66
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "text": "Super, also dann, bis später.",
+      "start": 110.84,
+      "end": 113.56,
+      "words": [
+        {
+          "index": 173,
+          "text": "Super,",
+          "start": 110.84,
+          "end": 111.54
+        },
+        {
+          "index": 174,
+          "text": "also",
+          "start": 111.54,
+          "end": 112.06
+        },
+        {
+          "index": 175,
+          "text": "dann,",
+          "start": 112.06,
+          "end": 112.62
+        },
+        {
+          "index": 176,
+          "text": "bis",
+          "start": 112.62,
+          "end": 112.94
+        },
+        {
+          "index": 177,
+          "text": "später.",
+          "start": 112.94,
+          "end": 113.56
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "text": "Bis später, tschüss!",
+      "start": 113.96,
+      "end": 115.96,
+      "words": [
+        {
+          "index": 178,
+          "text": "Bis",
+          "start": 113.96,
+          "end": 114.16
+        },
+        {
+          "index": 179,
+          "text": "später,",
+          "start": 114.16,
+          "end": 115.2
+        },
+        {
+          "index": 180,
+          "text": "tschüss!",
+          "start": 115.2,
+          "end": 115.96
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "Um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 120.0,
+      "end": 127.86,
+      "words": [
+        {
+          "index": 181,
+          "text": "Um,",
+          "start": 120.0,
+          "end": 120.52
+        },
+        {
+          "index": 182,
+          "text": "um,",
+          "start": 120.52,
+          "end": 120.58
+        },
+        {
+          "index": 183,
+          "text": "um,",
+          "start": 120.58,
+          "end": 121.64
+        },
+        {
+          "index": 184,
+          "text": "um,",
+          "start": 121.64,
+          "end": 122.16
+        },
+        {
+          "index": 185,
+          "text": "um,",
+          "start": 122.16,
+          "end": 123.18
+        },
+        {
+          "index": 186,
+          "text": "um,",
+          "start": 123.18,
+          "end": 123.4
+        },
+        {
+          "index": 187,
+          "text": "um,",
+          "start": 123.4,
+          "end": 124.58
+        },
+        {
+          "index": 188,
+          "text": "um,",
+          "start": 124.58,
+          "end": 124.82
+        },
+        {
+          "index": 189,
+          "text": "um,",
+          "start": 124.82,
+          "end": 125.18
+        },
+        {
+          "index": 190,
+          "text": "um,",
+          "start": 125.18,
+          "end": 125.48
+        },
+        {
+          "index": 191,
+          "text": "um,",
+          "start": 125.48,
+          "end": 126.22
+        },
+        {
+          "index": 192,
+          "text": "um,",
+          "start": 126.22,
+          "end": 126.26
+        },
+        {
+          "index": 193,
+          "text": "um,",
+          "start": 126.26,
+          "end": 126.3
+        },
+        {
+          "index": 194,
+          "text": "um,",
+          "start": 126.3,
+          "end": 126.5
+        },
+        {
+          "index": 195,
+          "text": "um,",
+          "start": 126.5,
+          "end": 126.58
+        },
+        {
+          "index": 196,
+          "text": "um,",
+          "start": 126.58,
+          "end": 127.12
+        },
+        {
+          "index": 197,
+          "text": "um,",
+          "start": 127.12,
+          "end": 127.42
+        },
+        {
+          "index": 198,
+          "text": "um,",
+          "start": 127.42,
+          "end": 127.46
+        },
+        {
+          "index": 199,
+          "text": "um,",
+          "start": 127.46,
+          "end": 127.52
+        },
+        {
+          "index": 200,
+          "text": "um,",
+          "start": 127.52,
+          "end": 127.56
+        },
+        {
+          "index": 201,
+          "text": "um,",
+          "start": 127.56,
+          "end": 127.6
+        },
+        {
+          "index": 202,
+          "text": "um,",
+          "start": 127.6,
+          "end": 127.78
+        },
+        {
+          "index": 203,
+          "text": "um,",
+          "start": 127.78,
+          "end": 127.82
+        },
+        {
+          "index": 204,
+          "text": "um,",
+          "start": 127.82,
+          "end": 127.86
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 127.86,
+      "end": 129.5,
+      "words": [
+        {
+          "index": 205,
+          "text": "um,",
+          "start": 127.86,
+          "end": 127.96
+        },
+        {
+          "index": 206,
+          "text": "um,",
+          "start": 127.96,
+          "end": 128.18
+        },
+        {
+          "index": 207,
+          "text": "um,",
+          "start": 128.18,
+          "end": 128.26
+        },
+        {
+          "index": 208,
+          "text": "um,",
+          "start": 128.26,
+          "end": 128.3
+        },
+        {
+          "index": 209,
+          "text": "um,",
+          "start": 128.3,
+          "end": 128.34
+        },
+        {
+          "index": 210,
+          "text": "um,",
+          "start": 128.34,
+          "end": 128.5
+        },
+        {
+          "index": 211,
+          "text": "um,",
+          "start": 128.5,
+          "end": 128.54
+        },
+        {
+          "index": 212,
+          "text": "um,",
+          "start": 128.54,
+          "end": 128.86
+        },
+        {
+          "index": 213,
+          "text": "um,",
+          "start": 128.86,
+          "end": 128.9
+        },
+        {
+          "index": 214,
+          "text": "um,",
+          "start": 128.9,
+          "end": 128.94
+        },
+        {
+          "index": 215,
+          "text": "um,",
+          "start": 128.94,
+          "end": 128.98
+        },
+        {
+          "index": 216,
+          "text": "um,",
+          "start": 128.98,
+          "end": 129.02
+        },
+        {
+          "index": 217,
+          "text": "um,",
+          "start": 129.02,
+          "end": 129.06
+        },
+        {
+          "index": 218,
+          "text": "um,",
+          "start": 129.06,
+          "end": 129.1
+        },
+        {
+          "index": 219,
+          "text": "um,",
+          "start": 129.1,
+          "end": 129.14
+        },
+        {
+          "index": 220,
+          "text": "um,",
+          "start": 129.14,
+          "end": 129.18
+        },
+        {
+          "index": 221,
+          "text": "um,",
+          "start": 129.18,
+          "end": 129.22
+        },
+        {
+          "index": 222,
+          "text": "um,",
+          "start": 129.22,
+          "end": 129.26
+        },
+        {
+          "index": 223,
+          "text": "um,",
+          "start": 129.26,
+          "end": 129.3
+        },
+        {
+          "index": 224,
+          "text": "um,",
+          "start": 129.3,
+          "end": 129.34
+        },
+        {
+          "index": 225,
+          "text": "um,",
+          "start": 129.34,
+          "end": 129.38
+        },
+        {
+          "index": 226,
+          "text": "um,",
+          "start": 129.38,
+          "end": 129.42
+        },
+        {
+          "index": 227,
+          "text": "um,",
+          "start": 129.42,
+          "end": 129.46
+        },
+        {
+          "index": 228,
+          "text": "um,",
+          "start": 129.46,
+          "end": 129.5
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 129.5,
+      "end": 130.46,
+      "words": [
+        {
+          "index": 229,
+          "text": "um,",
+          "start": 129.5,
+          "end": 129.54
+        },
+        {
+          "index": 230,
+          "text": "um,",
+          "start": 129.54,
+          "end": 129.58
+        },
+        {
+          "index": 231,
+          "text": "um,",
+          "start": 129.58,
+          "end": 129.62
+        },
+        {
+          "index": 232,
+          "text": "um,",
+          "start": 129.62,
+          "end": 129.66
+        },
+        {
+          "index": 233,
+          "text": "um,",
+          "start": 129.66,
+          "end": 129.7
+        },
+        {
+          "index": 234,
+          "text": "um,",
+          "start": 129.7,
+          "end": 129.74
+        },
+        {
+          "index": 235,
+          "text": "um,",
+          "start": 129.74,
+          "end": 129.78
+        },
+        {
+          "index": 236,
+          "text": "um,",
+          "start": 129.78,
+          "end": 129.82
+        },
+        {
+          "index": 237,
+          "text": "um,",
+          "start": 129.82,
+          "end": 129.86
+        },
+        {
+          "index": 238,
+          "text": "um,",
+          "start": 129.86,
+          "end": 129.9
+        },
+        {
+          "index": 239,
+          "text": "um,",
+          "start": 129.9,
+          "end": 129.94
+        },
+        {
+          "index": 240,
+          "text": "um,",
+          "start": 129.94,
+          "end": 129.98
+        },
+        {
+          "index": 241,
+          "text": "um,",
+          "start": 129.98,
+          "end": 130.02
+        },
+        {
+          "index": 242,
+          "text": "um,",
+          "start": 130.02,
+          "end": 130.06
+        },
+        {
+          "index": 243,
+          "text": "um,",
+          "start": 130.06,
+          "end": 130.1
+        },
+        {
+          "index": 244,
+          "text": "um,",
+          "start": 130.1,
+          "end": 130.14
+        },
+        {
+          "index": 245,
+          "text": "um,",
+          "start": 130.14,
+          "end": 130.18
+        },
+        {
+          "index": 246,
+          "text": "um,",
+          "start": 130.18,
+          "end": 130.22
+        },
+        {
+          "index": 247,
+          "text": "um,",
+          "start": 130.22,
+          "end": 130.26
+        },
+        {
+          "index": 248,
+          "text": "um,",
+          "start": 130.26,
+          "end": 130.3
+        },
+        {
+          "index": 249,
+          "text": "um,",
+          "start": 130.3,
+          "end": 130.34
+        },
+        {
+          "index": 250,
+          "text": "um,",
+          "start": 130.34,
+          "end": 130.38
+        },
+        {
+          "index": 251,
+          "text": "um,",
+          "start": 130.38,
+          "end": 130.42
+        },
+        {
+          "index": 252,
+          "text": "um,",
+          "start": 130.42,
+          "end": 130.46
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 130.46,
+      "end": 131.42,
+      "words": [
+        {
+          "index": 253,
+          "text": "um,",
+          "start": 130.46,
+          "end": 130.5
+        },
+        {
+          "index": 254,
+          "text": "um,",
+          "start": 130.5,
+          "end": 130.54
+        },
+        {
+          "index": 255,
+          "text": "um,",
+          "start": 130.54,
+          "end": 130.58
+        },
+        {
+          "index": 256,
+          "text": "um,",
+          "start": 130.58,
+          "end": 130.62
+        },
+        {
+          "index": 257,
+          "text": "um,",
+          "start": 130.62,
+          "end": 130.66
+        },
+        {
+          "index": 258,
+          "text": "um,",
+          "start": 130.66,
+          "end": 130.7
+        },
+        {
+          "index": 259,
+          "text": "um,",
+          "start": 130.7,
+          "end": 130.74
+        },
+        {
+          "index": 260,
+          "text": "um,",
+          "start": 130.74,
+          "end": 130.78
+        },
+        {
+          "index": 261,
+          "text": "um,",
+          "start": 130.78,
+          "end": 130.82
+        },
+        {
+          "index": 262,
+          "text": "um,",
+          "start": 130.82,
+          "end": 130.86
+        },
+        {
+          "index": 263,
+          "text": "um,",
+          "start": 130.86,
+          "end": 130.9
+        },
+        {
+          "index": 264,
+          "text": "um,",
+          "start": 130.9,
+          "end": 130.94
+        },
+        {
+          "index": 265,
+          "text": "um,",
+          "start": 130.94,
+          "end": 130.98
+        },
+        {
+          "index": 266,
+          "text": "um,",
+          "start": 130.98,
+          "end": 131.02
+        },
+        {
+          "index": 267,
+          "text": "um,",
+          "start": 131.02,
+          "end": 131.06
+        },
+        {
+          "index": 268,
+          "text": "um,",
+          "start": 131.06,
+          "end": 131.1
+        },
+        {
+          "index": 269,
+          "text": "um,",
+          "start": 131.1,
+          "end": 131.14
+        },
+        {
+          "index": 270,
+          "text": "um,",
+          "start": 131.14,
+          "end": 131.18
+        },
+        {
+          "index": 271,
+          "text": "um,",
+          "start": 131.18,
+          "end": 131.22
+        },
+        {
+          "index": 272,
+          "text": "um,",
+          "start": 131.22,
+          "end": 131.26
+        },
+        {
+          "index": 273,
+          "text": "um,",
+          "start": 131.26,
+          "end": 131.3
+        },
+        {
+          "index": 274,
+          "text": "um,",
+          "start": 131.3,
+          "end": 131.34
+        },
+        {
+          "index": 275,
+          "text": "um,",
+          "start": 131.34,
+          "end": 131.38
+        },
+        {
+          "index": 276,
+          "text": "um,",
+          "start": 131.38,
+          "end": 131.42
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 131.42,
+      "end": 132.38,
+      "words": [
+        {
+          "index": 277,
+          "text": "um,",
+          "start": 131.42,
+          "end": 131.46
+        },
+        {
+          "index": 278,
+          "text": "um,",
+          "start": 131.46,
+          "end": 131.5
+        },
+        {
+          "index": 279,
+          "text": "um,",
+          "start": 131.5,
+          "end": 131.54
+        },
+        {
+          "index": 280,
+          "text": "um,",
+          "start": 131.54,
+          "end": 131.58
+        },
+        {
+          "index": 281,
+          "text": "um,",
+          "start": 131.58,
+          "end": 131.62
+        },
+        {
+          "index": 282,
+          "text": "um,",
+          "start": 131.62,
+          "end": 131.66
+        },
+        {
+          "index": 283,
+          "text": "um,",
+          "start": 131.66,
+          "end": 131.7
+        },
+        {
+          "index": 284,
+          "text": "um,",
+          "start": 131.7,
+          "end": 131.74
+        },
+        {
+          "index": 285,
+          "text": "um,",
+          "start": 131.74,
+          "end": 131.78
+        },
+        {
+          "index": 286,
+          "text": "um,",
+          "start": 131.78,
+          "end": 131.82
+        },
+        {
+          "index": 287,
+          "text": "um,",
+          "start": 131.82,
+          "end": 131.86
+        },
+        {
+          "index": 288,
+          "text": "um,",
+          "start": 131.86,
+          "end": 131.9
+        },
+        {
+          "index": 289,
+          "text": "um,",
+          "start": 131.9,
+          "end": 131.94
+        },
+        {
+          "index": 290,
+          "text": "um,",
+          "start": 131.94,
+          "end": 131.98
+        },
+        {
+          "index": 291,
+          "text": "um,",
+          "start": 131.98,
+          "end": 132.02
+        },
+        {
+          "index": 292,
+          "text": "um,",
+          "start": 132.02,
+          "end": 132.06
+        },
+        {
+          "index": 293,
+          "text": "um,",
+          "start": 132.06,
+          "end": 132.1
+        },
+        {
+          "index": 294,
+          "text": "um,",
+          "start": 132.1,
+          "end": 132.14
+        },
+        {
+          "index": 295,
+          "text": "um,",
+          "start": 132.14,
+          "end": 132.18
+        },
+        {
+          "index": 296,
+          "text": "um,",
+          "start": 132.18,
+          "end": 132.22
+        },
+        {
+          "index": 297,
+          "text": "um,",
+          "start": 132.22,
+          "end": 132.26
+        },
+        {
+          "index": 298,
+          "text": "um,",
+          "start": 132.26,
+          "end": 132.3
+        },
+        {
+          "index": 299,
+          "text": "um,",
+          "start": 132.3,
+          "end": 132.34
+        },
+        {
+          "index": 300,
+          "text": "um,",
+          "start": 132.34,
+          "end": 132.38
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 132.38,
+      "end": 133.34,
+      "words": [
+        {
+          "index": 301,
+          "text": "um,",
+          "start": 132.38,
+          "end": 132.42
+        },
+        {
+          "index": 302,
+          "text": "um,",
+          "start": 132.42,
+          "end": 132.46
+        },
+        {
+          "index": 303,
+          "text": "um,",
+          "start": 132.46,
+          "end": 132.5
+        },
+        {
+          "index": 304,
+          "text": "um,",
+          "start": 132.5,
+          "end": 132.54
+        },
+        {
+          "index": 305,
+          "text": "um,",
+          "start": 132.54,
+          "end": 132.58
+        },
+        {
+          "index": 306,
+          "text": "um,",
+          "start": 132.58,
+          "end": 132.62
+        },
+        {
+          "index": 307,
+          "text": "um,",
+          "start": 132.62,
+          "end": 132.66
+        },
+        {
+          "index": 308,
+          "text": "um,",
+          "start": 132.66,
+          "end": 132.7
+        },
+        {
+          "index": 309,
+          "text": "um,",
+          "start": 132.7,
+          "end": 132.74
+        },
+        {
+          "index": 310,
+          "text": "um,",
+          "start": 132.74,
+          "end": 132.78
+        },
+        {
+          "index": 311,
+          "text": "um,",
+          "start": 132.78,
+          "end": 132.82
+        },
+        {
+          "index": 312,
+          "text": "um,",
+          "start": 132.82,
+          "end": 132.86
+        },
+        {
+          "index": 313,
+          "text": "um,",
+          "start": 132.86,
+          "end": 132.9
+        },
+        {
+          "index": 314,
+          "text": "um,",
+          "start": 132.9,
+          "end": 132.94
+        },
+        {
+          "index": 315,
+          "text": "um,",
+          "start": 132.94,
+          "end": 132.98
+        },
+        {
+          "index": 316,
+          "text": "um,",
+          "start": 132.98,
+          "end": 133.02
+        },
+        {
+          "index": 317,
+          "text": "um,",
+          "start": 133.02,
+          "end": 133.06
+        },
+        {
+          "index": 318,
+          "text": "um,",
+          "start": 133.06,
+          "end": 133.1
+        },
+        {
+          "index": 319,
+          "text": "um,",
+          "start": 133.1,
+          "end": 133.14
+        },
+        {
+          "index": 320,
+          "text": "um,",
+          "start": 133.14,
+          "end": 133.18
+        },
+        {
+          "index": 321,
+          "text": "um,",
+          "start": 133.18,
+          "end": 133.22
+        },
+        {
+          "index": 322,
+          "text": "um,",
+          "start": 133.22,
+          "end": 133.26
+        },
+        {
+          "index": 323,
+          "text": "um,",
+          "start": 133.26,
+          "end": 133.3
+        },
+        {
+          "index": 324,
+          "text": "um,",
+          "start": 133.3,
+          "end": 133.34
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 133.34,
+      "end": 133.51,
+      "words": [
+        {
+          "index": 325,
+          "text": "um,",
+          "start": 133.34,
+          "end": 133.38
+        },
+        {
+          "index": 326,
+          "text": "um,",
+          "start": 133.38,
+          "end": 133.42
+        },
+        {
+          "index": 327,
+          "text": "um,",
+          "start": 133.42,
+          "end": 133.46
+        },
+        {
+          "index": 328,
+          "text": "um,",
+          "start": 133.46,
+          "end": 133.5
+        },
+        {
+          "index": 329,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 330,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 331,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 332,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 333,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 334,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 335,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 336,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 337,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 338,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 339,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 340,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 341,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 342,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 343,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 344,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 345,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 346,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 347,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 348,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 133.47,
+      "end": 133.51,
+      "words": [
+        {
+          "index": 349,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 350,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 351,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 352,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 353,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 354,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 355,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 356,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 357,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 358,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 359,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 360,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 361,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 362,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 363,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 364,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 365,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 366,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 367,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 368,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 369,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 370,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 371,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 372,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "text": "um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um, um,",
+      "start": 133.47,
+      "end": 133.51,
+      "words": [
+        {
+          "index": 373,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 374,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 375,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 376,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 377,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 378,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 379,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 380,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 381,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 382,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 383,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 384,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 385,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 386,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 387,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 388,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 389,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 390,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 391,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 392,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 393,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 394,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 395,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 396,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "text": "um, um, um, um, um, um,",
+      "start": 133.47,
+      "end": 133.51,
+      "words": [
+        {
+          "index": 397,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 398,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 399,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 400,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 401,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        },
+        {
+          "index": 402,
+          "text": "um,",
+          "start": 133.47,
+          "end": 133.51
+        }
+      ]
+    }
+  ]
+}

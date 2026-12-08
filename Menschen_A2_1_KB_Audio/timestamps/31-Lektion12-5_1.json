@@ -1,0 +1,355 @@
+{
+  "id": "31-Lektion12-5_1",
+  "audio_file": "31-Lektion12-5_1.mp3",
+  "text_file": "31-Lektion12-5_1.txt",
+  "duration": 28.63,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741664.4765754,
+  "raw_text": "Ich koche gern. Unter der Woche gibt es oft Gemüse, Nudeln oder Suppe, und wenn es schnell gehen muss, auch mal Pizza. Im Sommer, wenn es warm ist, essen wir meist Salat. Am Wochenende brate ich oft Fleisch und Fisch, vor allem wenn Gäste kommen, dann probiere ich oft neue Rezepte aus.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Ich koche gern.",
+      "start": 0.0,
+      "end": 6.08,
+      "words": [
+        {
+          "index": 0,
+          "text": "Ich",
+          "start": 0.0,
+          "end": 2.44
+        },
+        {
+          "index": 1,
+          "text": "koche",
+          "start": 2.44,
+          "end": 5.2
+        },
+        {
+          "index": 2,
+          "text": "gern.",
+          "start": 5.2,
+          "end": 6.08
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Unter der Woche gibt es oft Gemüse, Nudeln oder Suppe, und wenn es schnell gehen muss, auch mal Pizza.",
+      "start": 6.08,
+      "end": 14.24,
+      "words": [
+        {
+          "index": 3,
+          "text": "Unter",
+          "start": 6.08,
+          "end": 6.82
+        },
+        {
+          "index": 4,
+          "text": "der",
+          "start": 6.82,
+          "end": 7.04
+        },
+        {
+          "index": 5,
+          "text": "Woche",
+          "start": 7.04,
+          "end": 7.36
+        },
+        {
+          "index": 6,
+          "text": "gibt",
+          "start": 7.36,
+          "end": 7.74
+        },
+        {
+          "index": 7,
+          "text": "es",
+          "start": 7.74,
+          "end": 7.92
+        },
+        {
+          "index": 8,
+          "text": "oft",
+          "start": 7.92,
+          "end": 8.22
+        },
+        {
+          "index": 9,
+          "text": "Gemüse,",
+          "start": 8.22,
+          "end": 9.3
+        },
+        {
+          "index": 10,
+          "text": "Nudeln",
+          "start": 9.3,
+          "end": 9.96
+        },
+        {
+          "index": 11,
+          "text": "oder",
+          "start": 9.96,
+          "end": 10.36
+        },
+        {
+          "index": 12,
+          "text": "Suppe,",
+          "start": 10.36,
+          "end": 10.88
+        },
+        {
+          "index": 13,
+          "text": "und",
+          "start": 10.88,
+          "end": 11.66
+        },
+        {
+          "index": 14,
+          "text": "wenn",
+          "start": 11.66,
+          "end": 11.8
+        },
+        {
+          "index": 15,
+          "text": "es",
+          "start": 11.8,
+          "end": 11.96
+        },
+        {
+          "index": 16,
+          "text": "schnell",
+          "start": 11.96,
+          "end": 12.24
+        },
+        {
+          "index": 17,
+          "text": "gehen",
+          "start": 12.24,
+          "end": 12.5
+        },
+        {
+          "index": 18,
+          "text": "muss,",
+          "start": 12.5,
+          "end": 13.0
+        },
+        {
+          "index": 19,
+          "text": "auch",
+          "start": 13.0,
+          "end": 13.32
+        },
+        {
+          "index": 20,
+          "text": "mal",
+          "start": 13.32,
+          "end": 13.54
+        },
+        {
+          "index": 21,
+          "text": "Pizza.",
+          "start": 13.54,
+          "end": 14.24
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Im Sommer, wenn es warm ist, essen wir meist Salat.",
+      "start": 14.84,
+      "end": 18.4,
+      "words": [
+        {
+          "index": 22,
+          "text": "Im",
+          "start": 14.84,
+          "end": 15.02
+        },
+        {
+          "index": 23,
+          "text": "Sommer,",
+          "start": 15.02,
+          "end": 15.5
+        },
+        {
+          "index": 24,
+          "text": "wenn",
+          "start": 15.5,
+          "end": 15.64
+        },
+        {
+          "index": 25,
+          "text": "es",
+          "start": 15.64,
+          "end": 15.8
+        },
+        {
+          "index": 26,
+          "text": "warm",
+          "start": 15.8,
+          "end": 16.14
+        },
+        {
+          "index": 27,
+          "text": "ist,",
+          "start": 16.14,
+          "end": 16.86
+        },
+        {
+          "index": 28,
+          "text": "essen",
+          "start": 16.86,
+          "end": 17.16
+        },
+        {
+          "index": 29,
+          "text": "wir",
+          "start": 17.16,
+          "end": 17.32
+        },
+        {
+          "index": 30,
+          "text": "meist",
+          "start": 17.32,
+          "end": 17.62
+        },
+        {
+          "index": 31,
+          "text": "Salat.",
+          "start": 17.62,
+          "end": 18.4
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Am Wochenende brate ich oft Fleisch und Fisch, vor allem wenn Gäste kommen, dann probiere ich oft neue Rezepte aus.",
+      "start": 18.4,
+      "end": 27.88,
+      "words": [
+        {
+          "index": 32,
+          "text": "Am",
+          "start": 18.4,
+          "end": 19.44
+        },
+        {
+          "index": 33,
+          "text": "Wochenende",
+          "start": 19.44,
+          "end": 20.04
+        },
+        {
+          "index": 34,
+          "text": "brate",
+          "start": 20.04,
+          "end": 20.84
+        },
+        {
+          "index": 35,
+          "text": "ich",
+          "start": 20.84,
+          "end": 21.04
+        },
+        {
+          "index": 36,
+          "text": "oft",
+          "start": 21.04,
+          "end": 21.36
+        },
+        {
+          "index": 37,
+          "text": "Fleisch",
+          "start": 21.36,
+          "end": 21.82
+        },
+        {
+          "index": 38,
+          "text": "und",
+          "start": 21.82,
+          "end": 22.12
+        },
+        {
+          "index": 39,
+          "text": "Fisch,",
+          "start": 22.12,
+          "end": 22.68
+        },
+        {
+          "index": 40,
+          "text": "vor",
+          "start": 22.68,
+          "end": 23.46
+        },
+        {
+          "index": 41,
+          "text": "allem",
+          "start": 23.46,
+          "end": 23.64
+        },
+        {
+          "index": 42,
+          "text": "wenn",
+          "start": 23.64,
+          "end": 23.84
+        },
+        {
+          "index": 43,
+          "text": "Gäste",
+          "start": 23.84,
+          "end": 24.2
+        },
+        {
+          "index": 44,
+          "text": "kommen,",
+          "start": 24.2,
+          "end": 24.86
+        },
+        {
+          "index": 45,
+          "text": "dann",
+          "start": 24.86,
+          "end": 25.32
+        },
+        {
+          "index": 46,
+          "text": "probiere",
+          "start": 25.32,
+          "end": 25.92
+        },
+        {
+          "index": 47,
+          "text": "ich",
+          "start": 25.92,
+          "end": 26.12
+        },
+        {
+          "index": 48,
+          "text": "oft",
+          "start": 26.12,
+          "end": 26.42
+        },
+        {
+          "index": 49,
+          "text": "neue",
+          "start": 26.42,
+          "end": 26.78
+        },
+        {
+          "index": 50,
+          "text": "Rezepte",
+          "start": 26.78,
+          "end": 27.4
+        },
+        {
+          "index": 51,
+          "text": "aus.",
+          "start": 27.4,
+          "end": 27.88
+        }
+      ]
+    }
+  ]
+}

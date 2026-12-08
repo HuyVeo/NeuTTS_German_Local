@@ -1,0 +1,847 @@
+{
+  "id": "14-Lektion4-8",
+  "audio_file": "14-Lektion4-8.mp3",
+  "text_file": "14-Lektion4-8.txt",
+  "duration": 85.71,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741358.4786549,
+  "raw_text": "Aufgabe 8 Ihr habt ja keine genauen Angaben gemacht. Keine genauen Angaben? Quatsch! Hier, seht euch mal eure Einkaufsliste an. Was ist eine normale Milch, hä? Es gibt Vollmilch, es gibt fettarme Milch, es gibt Magermilch, aber es gibt keine normale Milch. Doch, für mich ist Vollmilch normal. Ach ja? Und woher soll ich das wissen, lieber Bruno? Ich wohne seit gestern Abend hier, seit genau, Moment, seit genau achtzehn Stunden. Das stimmt, Otto. Aber warum hast du uns denn nicht angerufen und gefragt? Tut mir ja so leid, Jochen, ich hab mein Handy vergessen. Ach komm, Otto, kann man mit dir kein kleines Spässchen machen? Otto, willst du etwa kein Frühstück? Leider hat er keine guten Nerven.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 8 Ihr habt ja keine genauen Angaben gemacht.",
+      "start": 0.0,
+      "end": 22.4,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.06
+        },
+        {
+          "index": 1,
+          "text": "8",
+          "start": 1.06,
+          "end": 1.68
+        },
+        {
+          "index": 2,
+          "text": "Ihr",
+          "start": 20.0,
+          "end": 20.12
+        },
+        {
+          "index": 3,
+          "text": "habt",
+          "start": 20.12,
+          "end": 20.3
+        },
+        {
+          "index": 4,
+          "text": "ja",
+          "start": 20.3,
+          "end": 20.42
+        },
+        {
+          "index": 5,
+          "text": "keine",
+          "start": 20.42,
+          "end": 20.78
+        },
+        {
+          "index": 6,
+          "text": "genauen",
+          "start": 20.78,
+          "end": 21.24
+        },
+        {
+          "index": 7,
+          "text": "Angaben",
+          "start": 21.24,
+          "end": 21.76
+        },
+        {
+          "index": 8,
+          "text": "gemacht.",
+          "start": 21.76,
+          "end": 22.4
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Keine genauen Angaben?",
+      "start": 22.68,
+      "end": 24.46,
+      "words": [
+        {
+          "index": 9,
+          "text": "Keine",
+          "start": 22.68,
+          "end": 23.14
+        },
+        {
+          "index": 10,
+          "text": "genauen",
+          "start": 23.14,
+          "end": 23.56
+        },
+        {
+          "index": 11,
+          "text": "Angaben?",
+          "start": 23.56,
+          "end": 24.46
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Quatsch!",
+      "start": 24.46,
+      "end": 25.4,
+      "words": [
+        {
+          "index": 12,
+          "text": "Quatsch!",
+          "start": 24.46,
+          "end": 25.4
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Hier, seht euch mal eure Einkaufsliste an.",
+      "start": 27.14,
+      "end": 29.96,
+      "words": [
+        {
+          "index": 13,
+          "text": "Hier,",
+          "start": 27.14,
+          "end": 27.78
+        },
+        {
+          "index": 14,
+          "text": "seht",
+          "start": 27.78,
+          "end": 28.1
+        },
+        {
+          "index": 15,
+          "text": "euch",
+          "start": 28.1,
+          "end": 28.24
+        },
+        {
+          "index": 16,
+          "text": "mal",
+          "start": 28.24,
+          "end": 28.44
+        },
+        {
+          "index": 17,
+          "text": "eure",
+          "start": 28.44,
+          "end": 28.72
+        },
+        {
+          "index": 18,
+          "text": "Einkaufsliste",
+          "start": 28.72,
+          "end": 29.62
+        },
+        {
+          "index": 19,
+          "text": "an.",
+          "start": 29.62,
+          "end": 29.96
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Was ist eine normale Milch, hä?",
+      "start": 29.96,
+      "end": 32.16,
+      "words": [
+        {
+          "index": 20,
+          "text": "Was",
+          "start": 29.96,
+          "end": 30.48
+        },
+        {
+          "index": 21,
+          "text": "ist",
+          "start": 30.48,
+          "end": 30.68
+        },
+        {
+          "index": 22,
+          "text": "eine",
+          "start": 30.68,
+          "end": 30.9
+        },
+        {
+          "index": 23,
+          "text": "normale",
+          "start": 30.9,
+          "end": 31.4
+        },
+        {
+          "index": 24,
+          "text": "Milch,",
+          "start": 31.4,
+          "end": 31.88
+        },
+        {
+          "index": 25,
+          "text": "hä?",
+          "start": 31.88,
+          "end": 32.16
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Es gibt Vollmilch, es gibt fettarme Milch, es gibt Magermilch, aber es gibt keine normale Milch.",
+      "start": 32.66,
+      "end": 38.66,
+      "words": [
+        {
+          "index": 26,
+          "text": "Es",
+          "start": 32.66,
+          "end": 32.8
+        },
+        {
+          "index": 27,
+          "text": "gibt",
+          "start": 32.8,
+          "end": 32.94
+        },
+        {
+          "index": 28,
+          "text": "Vollmilch,",
+          "start": 32.94,
+          "end": 33.88
+        },
+        {
+          "index": 29,
+          "text": "es",
+          "start": 33.88,
+          "end": 34.08
+        },
+        {
+          "index": 30,
+          "text": "gibt",
+          "start": 34.08,
+          "end": 34.22
+        },
+        {
+          "index": 31,
+          "text": "fettarme",
+          "start": 34.22,
+          "end": 34.84
+        },
+        {
+          "index": 32,
+          "text": "Milch,",
+          "start": 34.84,
+          "end": 35.3
+        },
+        {
+          "index": 33,
+          "text": "es",
+          "start": 35.3,
+          "end": 35.42
+        },
+        {
+          "index": 34,
+          "text": "gibt",
+          "start": 35.42,
+          "end": 35.58
+        },
+        {
+          "index": 35,
+          "text": "Magermilch,",
+          "start": 35.58,
+          "end": 36.46
+        },
+        {
+          "index": 36,
+          "text": "aber",
+          "start": 36.46,
+          "end": 36.76
+        },
+        {
+          "index": 37,
+          "text": "es",
+          "start": 36.76,
+          "end": 36.9
+        },
+        {
+          "index": 38,
+          "text": "gibt",
+          "start": 36.9,
+          "end": 37.08
+        },
+        {
+          "index": 39,
+          "text": "keine",
+          "start": 37.08,
+          "end": 37.48
+        },
+        {
+          "index": 40,
+          "text": "normale",
+          "start": 37.48,
+          "end": 38.0
+        },
+        {
+          "index": 41,
+          "text": "Milch.",
+          "start": 38.0,
+          "end": 38.66
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Doch, für mich ist Vollmilch normal.",
+      "start": 39.1,
+      "end": 42.12,
+      "words": [
+        {
+          "index": 42,
+          "text": "Doch,",
+          "start": 39.1,
+          "end": 39.88
+        },
+        {
+          "index": 43,
+          "text": "für",
+          "start": 39.88,
+          "end": 40.14
+        },
+        {
+          "index": 44,
+          "text": "mich",
+          "start": 40.14,
+          "end": 40.4
+        },
+        {
+          "index": 45,
+          "text": "ist",
+          "start": 40.4,
+          "end": 40.68
+        },
+        {
+          "index": 46,
+          "text": "Vollmilch",
+          "start": 40.68,
+          "end": 41.38
+        },
+        {
+          "index": 47,
+          "text": "normal.",
+          "start": 41.38,
+          "end": 42.12
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ach ja?",
+      "start": 42.52,
+      "end": 43.26,
+      "words": [
+        {
+          "index": 48,
+          "text": "Ach",
+          "start": 42.52,
+          "end": 42.7
+        },
+        {
+          "index": 49,
+          "text": "ja?",
+          "start": 42.7,
+          "end": 43.26
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Und woher soll ich das wissen, lieber Bruno?",
+      "start": 43.26,
+      "end": 46.28,
+      "words": [
+        {
+          "index": 50,
+          "text": "Und",
+          "start": 43.26,
+          "end": 43.8
+        },
+        {
+          "index": 51,
+          "text": "woher",
+          "start": 43.8,
+          "end": 44.12
+        },
+        {
+          "index": 52,
+          "text": "soll",
+          "start": 44.12,
+          "end": 44.34
+        },
+        {
+          "index": 53,
+          "text": "ich",
+          "start": 44.34,
+          "end": 44.62
+        },
+        {
+          "index": 54,
+          "text": "das",
+          "start": 44.62,
+          "end": 44.88
+        },
+        {
+          "index": 55,
+          "text": "wissen,",
+          "start": 44.88,
+          "end": 45.34
+        },
+        {
+          "index": 56,
+          "text": "lieber",
+          "start": 45.34,
+          "end": 45.54
+        },
+        {
+          "index": 57,
+          "text": "Bruno?",
+          "start": 45.54,
+          "end": 46.28
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ich wohne seit gestern Abend hier, seit genau, Moment, seit genau achtzehn Stunden.",
+      "start": 46.28,
+      "end": 54.14,
+      "words": [
+        {
+          "index": 58,
+          "text": "Ich",
+          "start": 46.28,
+          "end": 46.74
+        },
+        {
+          "index": 59,
+          "text": "wohne",
+          "start": 46.74,
+          "end": 47.1
+        },
+        {
+          "index": 60,
+          "text": "seit",
+          "start": 47.1,
+          "end": 47.34
+        },
+        {
+          "index": 61,
+          "text": "gestern",
+          "start": 47.34,
+          "end": 47.8
+        },
+        {
+          "index": 62,
+          "text": "Abend",
+          "start": 47.8,
+          "end": 48.14
+        },
+        {
+          "index": 63,
+          "text": "hier,",
+          "start": 48.14,
+          "end": 48.74
+        },
+        {
+          "index": 64,
+          "text": "seit",
+          "start": 48.74,
+          "end": 49.32
+        },
+        {
+          "index": 65,
+          "text": "genau,",
+          "start": 49.32,
+          "end": 50.24
+        },
+        {
+          "index": 66,
+          "text": "Moment,",
+          "start": 50.24,
+          "end": 51.82
+        },
+        {
+          "index": 67,
+          "text": "seit",
+          "start": 51.82,
+          "end": 52.32
+        },
+        {
+          "index": 68,
+          "text": "genau",
+          "start": 52.32,
+          "end": 52.78
+        },
+        {
+          "index": 69,
+          "text": "achtzehn",
+          "start": 52.78,
+          "end": 53.46
+        },
+        {
+          "index": 70,
+          "text": "Stunden.",
+          "start": 53.46,
+          "end": 54.14
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Das stimmt, Otto.",
+      "start": 54.56,
+      "end": 55.96,
+      "words": [
+        {
+          "index": 71,
+          "text": "Das",
+          "start": 54.56,
+          "end": 54.84
+        },
+        {
+          "index": 72,
+          "text": "stimmt,",
+          "start": 54.84,
+          "end": 55.38
+        },
+        {
+          "index": 73,
+          "text": "Otto.",
+          "start": 55.38,
+          "end": 55.96
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Aber warum hast du uns denn nicht angerufen und gefragt?",
+      "start": 55.96,
+      "end": 59.96,
+      "words": [
+        {
+          "index": 74,
+          "text": "Aber",
+          "start": 55.96,
+          "end": 56.42
+        },
+        {
+          "index": 75,
+          "text": "warum",
+          "start": 56.42,
+          "end": 57.02
+        },
+        {
+          "index": 76,
+          "text": "hast",
+          "start": 57.02,
+          "end": 57.38
+        },
+        {
+          "index": 77,
+          "text": "du",
+          "start": 57.38,
+          "end": 57.56
+        },
+        {
+          "index": 78,
+          "text": "uns",
+          "start": 57.56,
+          "end": 57.76
+        },
+        {
+          "index": 79,
+          "text": "denn",
+          "start": 57.76,
+          "end": 57.94
+        },
+        {
+          "index": 80,
+          "text": "nicht",
+          "start": 57.94,
+          "end": 58.16
+        },
+        {
+          "index": 81,
+          "text": "angerufen",
+          "start": 58.16,
+          "end": 58.86
+        },
+        {
+          "index": 82,
+          "text": "und",
+          "start": 58.86,
+          "end": 59.12
+        },
+        {
+          "index": 83,
+          "text": "gefragt?",
+          "start": 59.12,
+          "end": 59.96
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Tut mir ja so leid, Jochen, ich hab mein Handy vergessen.",
+      "start": 60.46,
+      "end": 64.18,
+      "words": [
+        {
+          "index": 84,
+          "text": "Tut",
+          "start": 60.46,
+          "end": 60.68
+        },
+        {
+          "index": 85,
+          "text": "mir",
+          "start": 60.68,
+          "end": 60.86
+        },
+        {
+          "index": 86,
+          "text": "ja",
+          "start": 60.86,
+          "end": 61.06
+        },
+        {
+          "index": 87,
+          "text": "so",
+          "start": 61.06,
+          "end": 61.42
+        },
+        {
+          "index": 88,
+          "text": "leid,",
+          "start": 61.42,
+          "end": 61.96
+        },
+        {
+          "index": 89,
+          "text": "Jochen,",
+          "start": 61.96,
+          "end": 62.42
+        },
+        {
+          "index": 90,
+          "text": "ich",
+          "start": 62.42,
+          "end": 62.74
+        },
+        {
+          "index": 91,
+          "text": "hab",
+          "start": 62.74,
+          "end": 62.88
+        },
+        {
+          "index": 92,
+          "text": "mein",
+          "start": 62.88,
+          "end": 63.1
+        },
+        {
+          "index": 93,
+          "text": "Handy",
+          "start": 63.1,
+          "end": 63.4
+        },
+        {
+          "index": 94,
+          "text": "vergessen.",
+          "start": 63.4,
+          "end": 64.18
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Ach komm, Otto, kann man mit dir kein kleines Spässchen machen?",
+      "start": 67.76,
+      "end": 73.12,
+      "words": [
+        {
+          "index": 95,
+          "text": "Ach",
+          "start": 67.76,
+          "end": 68.1
+        },
+        {
+          "index": 96,
+          "text": "komm,",
+          "start": 68.1,
+          "end": 69.2
+        },
+        {
+          "index": 97,
+          "text": "Otto,",
+          "start": 69.2,
+          "end": 70.2
+        },
+        {
+          "index": 98,
+          "text": "kann",
+          "start": 70.2,
+          "end": 70.62
+        },
+        {
+          "index": 99,
+          "text": "man",
+          "start": 70.62,
+          "end": 70.78
+        },
+        {
+          "index": 100,
+          "text": "mit",
+          "start": 70.78,
+          "end": 70.96
+        },
+        {
+          "index": 101,
+          "text": "dir",
+          "start": 70.96,
+          "end": 71.08
+        },
+        {
+          "index": 102,
+          "text": "kein",
+          "start": 71.08,
+          "end": 71.42
+        },
+        {
+          "index": 103,
+          "text": "kleines",
+          "start": 71.42,
+          "end": 71.92
+        },
+        {
+          "index": 104,
+          "text": "Spässchen",
+          "start": 71.92,
+          "end": 72.52
+        },
+        {
+          "index": 105,
+          "text": "machen?",
+          "start": 72.52,
+          "end": 73.12
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Otto, willst du etwa kein Frühstück?",
+      "start": 73.64,
+      "end": 76.56,
+      "words": [
+        {
+          "index": 106,
+          "text": "Otto,",
+          "start": 73.64,
+          "end": 74.5
+        },
+        {
+          "index": 107,
+          "text": "willst",
+          "start": 74.5,
+          "end": 75.0
+        },
+        {
+          "index": 108,
+          "text": "du",
+          "start": 75.0,
+          "end": 75.18
+        },
+        {
+          "index": 109,
+          "text": "etwa",
+          "start": 75.18,
+          "end": 75.46
+        },
+        {
+          "index": 110,
+          "text": "kein",
+          "start": 75.46,
+          "end": 75.8
+        },
+        {
+          "index": 111,
+          "text": "Frühstück?",
+          "start": 75.8,
+          "end": 76.56
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Leider hat er keine guten Nerven.",
+      "start": 77.28,
+      "end": 79.88,
+      "words": [
+        {
+          "index": 112,
+          "text": "Leider",
+          "start": 77.28,
+          "end": 77.68
+        },
+        {
+          "index": 113,
+          "text": "hat",
+          "start": 77.68,
+          "end": 77.98
+        },
+        {
+          "index": 114,
+          "text": "er",
+          "start": 77.98,
+          "end": 78.08
+        },
+        {
+          "index": 115,
+          "text": "keine",
+          "start": 78.08,
+          "end": 78.48
+        },
+        {
+          "index": 116,
+          "text": "guten",
+          "start": 78.48,
+          "end": 78.96
+        },
+        {
+          "index": 117,
+          "text": "Nerven.",
+          "start": 78.96,
+          "end": 79.88
+        }
+      ]
+    }
+  ]
+}

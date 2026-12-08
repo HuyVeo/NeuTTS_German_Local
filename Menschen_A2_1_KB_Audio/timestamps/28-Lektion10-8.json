@@ -1,0 +1,461 @@
+{
+  "id": "28-Lektion10-8",
+  "audio_file": "28-Lektion10-8.mp3",
+  "text_file": "28-Lektion10-8.txt",
+  "duration": 37.43,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741634.374814,
+  "raw_text": "Hat es geschmeckt? Wunderbar. Verzeihen Sie, aber Sie haben meine Pommes frites vergessen. Sie haben doch gar keine bestellt. Ich weiss doch, dass ich Pommes bestellt habe. Ausserdem war das Fleisch nicht durch. Haben Sie nicht Medium gesagt? Sicher nicht. Ich gebe es an die Küche weiter. Moment, wir wollen gleich zahlen, die Rechnung bitte. Zusammen oder getrennt? Getrennt.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Hat es geschmeckt?",
+      "start": 0.0,
+      "end": 6.12,
+      "words": [
+        {
+          "index": 0,
+          "text": "Hat",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "index": 1,
+          "text": "es",
+          "start": 0.64,
+          "end": 1.34
+        },
+        {
+          "index": 2,
+          "text": "geschmeckt?",
+          "start": 5.3,
+          "end": 6.12
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Wunderbar.",
+      "start": 6.68,
+      "end": 7.52,
+      "words": [
+        {
+          "index": 3,
+          "text": "Wunderbar.",
+          "start": 6.68,
+          "end": 7.52
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Verzeihen Sie, aber Sie haben meine Pommes frites vergessen.",
+      "start": 7.96,
+      "end": 11.52,
+      "words": [
+        {
+          "index": 4,
+          "text": "Verzeihen",
+          "start": 7.96,
+          "end": 8.56
+        },
+        {
+          "index": 5,
+          "text": "Sie,",
+          "start": 8.56,
+          "end": 8.96
+        },
+        {
+          "index": 6,
+          "text": "aber",
+          "start": 8.96,
+          "end": 9.32
+        },
+        {
+          "index": 7,
+          "text": "Sie",
+          "start": 9.32,
+          "end": 9.5
+        },
+        {
+          "index": 8,
+          "text": "haben",
+          "start": 9.5,
+          "end": 9.82
+        },
+        {
+          "index": 9,
+          "text": "meine",
+          "start": 9.82,
+          "end": 10.1
+        },
+        {
+          "index": 10,
+          "text": "Pommes",
+          "start": 10.1,
+          "end": 10.46
+        },
+        {
+          "index": 11,
+          "text": "frites",
+          "start": 10.46,
+          "end": 10.74
+        },
+        {
+          "index": 12,
+          "text": "vergessen.",
+          "start": 10.74,
+          "end": 11.52
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Sie haben doch gar keine bestellt.",
+      "start": 11.96,
+      "end": 13.66,
+      "words": [
+        {
+          "index": 13,
+          "text": "Sie",
+          "start": 11.96,
+          "end": 12.16
+        },
+        {
+          "index": 14,
+          "text": "haben",
+          "start": 12.16,
+          "end": 12.36
+        },
+        {
+          "index": 15,
+          "text": "doch",
+          "start": 12.36,
+          "end": 12.52
+        },
+        {
+          "index": 16,
+          "text": "gar",
+          "start": 12.52,
+          "end": 12.7
+        },
+        {
+          "index": 17,
+          "text": "keine",
+          "start": 12.7,
+          "end": 13.0
+        },
+        {
+          "index": 18,
+          "text": "bestellt.",
+          "start": 13.0,
+          "end": 13.66
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ich weiss doch, dass ich Pommes bestellt habe.",
+      "start": 14.02,
+      "end": 16.84,
+      "words": [
+        {
+          "index": 19,
+          "text": "Ich",
+          "start": 14.02,
+          "end": 14.3
+        },
+        {
+          "index": 20,
+          "text": "weiss",
+          "start": 14.3,
+          "end": 14.72
+        },
+        {
+          "index": 21,
+          "text": "doch,",
+          "start": 14.72,
+          "end": 15.0
+        },
+        {
+          "index": 22,
+          "text": "dass",
+          "start": 15.0,
+          "end": 15.12
+        },
+        {
+          "index": 23,
+          "text": "ich",
+          "start": 15.12,
+          "end": 15.3
+        },
+        {
+          "index": 24,
+          "text": "Pommes",
+          "start": 15.3,
+          "end": 15.64
+        },
+        {
+          "index": 25,
+          "text": "bestellt",
+          "start": 15.64,
+          "end": 16.18
+        },
+        {
+          "index": 26,
+          "text": "habe.",
+          "start": 16.18,
+          "end": 16.84
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Ausserdem war das Fleisch nicht durch.",
+      "start": 16.84,
+      "end": 19.84,
+      "words": [
+        {
+          "index": 27,
+          "text": "Ausserdem",
+          "start": 16.84,
+          "end": 17.72
+        },
+        {
+          "index": 28,
+          "text": "war",
+          "start": 17.72,
+          "end": 18.14
+        },
+        {
+          "index": 29,
+          "text": "das",
+          "start": 18.14,
+          "end": 18.4
+        },
+        {
+          "index": 30,
+          "text": "Fleisch",
+          "start": 18.4,
+          "end": 18.88
+        },
+        {
+          "index": 31,
+          "text": "nicht",
+          "start": 18.88,
+          "end": 19.18
+        },
+        {
+          "index": 32,
+          "text": "durch.",
+          "start": 19.18,
+          "end": 19.84
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Haben Sie nicht Medium gesagt?",
+      "start": 20.5,
+      "end": 22.94,
+      "words": [
+        {
+          "index": 33,
+          "text": "Haben",
+          "start": 20.5,
+          "end": 20.82
+        },
+        {
+          "index": 34,
+          "text": "Sie",
+          "start": 20.82,
+          "end": 21.06
+        },
+        {
+          "index": 35,
+          "text": "nicht",
+          "start": 21.06,
+          "end": 21.44
+        },
+        {
+          "index": 36,
+          "text": "Medium",
+          "start": 21.44,
+          "end": 22.02
+        },
+        {
+          "index": 37,
+          "text": "gesagt?",
+          "start": 22.02,
+          "end": 22.94
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Sicher nicht.",
+      "start": 23.32,
+      "end": 24.28,
+      "words": [
+        {
+          "index": 38,
+          "text": "Sicher",
+          "start": 23.32,
+          "end": 23.66
+        },
+        {
+          "index": 39,
+          "text": "nicht.",
+          "start": 23.66,
+          "end": 24.28
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ich gebe es an die Küche weiter.",
+      "start": 24.84,
+      "end": 26.76,
+      "words": [
+        {
+          "index": 40,
+          "text": "Ich",
+          "start": 24.84,
+          "end": 25.02
+        },
+        {
+          "index": 41,
+          "text": "gebe",
+          "start": 25.02,
+          "end": 25.3
+        },
+        {
+          "index": 42,
+          "text": "es",
+          "start": 25.3,
+          "end": 25.52
+        },
+        {
+          "index": 43,
+          "text": "an",
+          "start": 25.52,
+          "end": 25.68
+        },
+        {
+          "index": 44,
+          "text": "die",
+          "start": 25.68,
+          "end": 25.82
+        },
+        {
+          "index": 45,
+          "text": "Küche",
+          "start": 25.82,
+          "end": 26.12
+        },
+        {
+          "index": 46,
+          "text": "weiter.",
+          "start": 26.12,
+          "end": 26.76
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Moment, wir wollen gleich zahlen, die Rechnung bitte.",
+      "start": 27.68,
+      "end": 30.56,
+      "words": [
+        {
+          "index": 47,
+          "text": "Moment,",
+          "start": 27.68,
+          "end": 28.3
+        },
+        {
+          "index": 48,
+          "text": "wir",
+          "start": 28.3,
+          "end": 28.62
+        },
+        {
+          "index": 49,
+          "text": "wollen",
+          "start": 28.62,
+          "end": 28.86
+        },
+        {
+          "index": 50,
+          "text": "gleich",
+          "start": 28.86,
+          "end": 29.14
+        },
+        {
+          "index": 51,
+          "text": "zahlen,",
+          "start": 29.14,
+          "end": 29.62
+        },
+        {
+          "index": 52,
+          "text": "die",
+          "start": 29.62,
+          "end": 29.72
+        },
+        {
+          "index": 53,
+          "text": "Rechnung",
+          "start": 29.72,
+          "end": 30.08
+        },
+        {
+          "index": 54,
+          "text": "bitte.",
+          "start": 30.08,
+          "end": 30.56
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Zusammen oder getrennt?",
+      "start": 31.06,
+      "end": 33.08,
+      "words": [
+        {
+          "index": 55,
+          "text": "Zusammen",
+          "start": 31.06,
+          "end": 31.48
+        },
+        {
+          "index": 56,
+          "text": "oder",
+          "start": 31.48,
+          "end": 32.32
+        },
+        {
+          "index": 57,
+          "text": "getrennt?",
+          "start": 32.32,
+          "end": 33.08
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Getrennt.",
+      "start": 33.54,
+      "end": 34.32,
+      "words": [
+        {
+          "index": 58,
+          "text": "Getrennt.",
+          "start": 33.54,
+          "end": 34.32
+        }
+      ]
+    }
+  ]
+}

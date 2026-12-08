@@ -1,0 +1,411 @@
+{
+  "id": "12-Lektion4-4_2",
+  "audio_file": "12-Lektion4-4_2.mp3",
+  "text_file": "12-Lektion4-4_2.txt",
+  "duration": 48.3,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741337.6677983,
+  "raw_text": "Zwei. Drei Liter normale Milch. Hallo, Entschuldigung, haben Sie denn keine normale Milch? Normale Milch? Was meinen Sie mit normal? Meinen Sie Vollmilch mit 3,5 % Fett? Oder fettarme Milch mit 1,5 % Fett? Oder Magermilch mit 0,5 % Fett? Keine Ahnung. Ähm, wissen Sie was? Ich nehme einfach zwei von jeder.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Zwei.",
+      "start": 0.0,
+      "end": 0.86,
+      "words": [
+        {
+          "index": 0,
+          "text": "Zwei.",
+          "start": 0.0,
+          "end": 0.86
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Drei Liter normale Milch.",
+      "start": 6.62,
+      "end": 8.98,
+      "words": [
+        {
+          "index": 1,
+          "text": "Drei",
+          "start": 6.62,
+          "end": 7.02
+        },
+        {
+          "index": 2,
+          "text": "Liter",
+          "start": 7.02,
+          "end": 7.38
+        },
+        {
+          "index": 3,
+          "text": "normale",
+          "start": 7.38,
+          "end": 8.12
+        },
+        {
+          "index": 4,
+          "text": "Milch.",
+          "start": 8.12,
+          "end": 8.98
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Hallo, Entschuldigung, haben Sie denn keine normale Milch?",
+      "start": 11.36,
+      "end": 17.76,
+      "words": [
+        {
+          "index": 5,
+          "text": "Hallo,",
+          "start": 11.36,
+          "end": 13.16
+        },
+        {
+          "index": 6,
+          "text": "Entschuldigung,",
+          "start": 13.16,
+          "end": 14.76
+        },
+        {
+          "index": 7,
+          "text": "haben",
+          "start": 14.76,
+          "end": 15.86
+        },
+        {
+          "index": 8,
+          "text": "Sie",
+          "start": 15.86,
+          "end": 16.02
+        },
+        {
+          "index": 9,
+          "text": "denn",
+          "start": 16.02,
+          "end": 16.18
+        },
+        {
+          "index": 10,
+          "text": "keine",
+          "start": 16.18,
+          "end": 16.56
+        },
+        {
+          "index": 11,
+          "text": "normale",
+          "start": 16.56,
+          "end": 17.1
+        },
+        {
+          "index": 12,
+          "text": "Milch?",
+          "start": 17.1,
+          "end": 17.76
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Normale Milch?",
+      "start": 19.22,
+      "end": 20.32,
+      "words": [
+        {
+          "index": 13,
+          "text": "Normale",
+          "start": 19.22,
+          "end": 19.78
+        },
+        {
+          "index": 14,
+          "text": "Milch?",
+          "start": 19.78,
+          "end": 20.32
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Was meinen Sie mit normal?",
+      "start": 20.32,
+      "end": 22.44,
+      "words": [
+        {
+          "index": 15,
+          "text": "Was",
+          "start": 20.32,
+          "end": 20.92
+        },
+        {
+          "index": 16,
+          "text": "meinen",
+          "start": 20.92,
+          "end": 21.24
+        },
+        {
+          "index": 17,
+          "text": "Sie",
+          "start": 21.24,
+          "end": 21.42
+        },
+        {
+          "index": 18,
+          "text": "mit",
+          "start": 21.42,
+          "end": 21.68
+        },
+        {
+          "index": 19,
+          "text": "normal?",
+          "start": 21.68,
+          "end": 22.44
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Meinen Sie Vollmilch mit 3,5 % Fett?",
+      "start": 22.44,
+      "end": 26.48,
+      "words": [
+        {
+          "index": 20,
+          "text": "Meinen",
+          "start": 22.44,
+          "end": 23.38
+        },
+        {
+          "index": 21,
+          "text": "Sie",
+          "start": 23.38,
+          "end": 23.58
+        },
+        {
+          "index": 22,
+          "text": "Vollmilch",
+          "start": 23.58,
+          "end": 24.34
+        },
+        {
+          "index": 23,
+          "text": "mit",
+          "start": 24.34,
+          "end": 24.58
+        },
+        {
+          "index": 24,
+          "text": "3,5",
+          "start": 24.58,
+          "end": 25.58
+        },
+        {
+          "index": 25,
+          "text": "%",
+          "start": 25.58,
+          "end": 25.86
+        },
+        {
+          "index": 26,
+          "text": "Fett?",
+          "start": 25.86,
+          "end": 26.48
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Oder fettarme Milch mit 1,5 % Fett?",
+      "start": 26.48,
+      "end": 30.5,
+      "words": [
+        {
+          "index": 27,
+          "text": "Oder",
+          "start": 26.48,
+          "end": 27.68
+        },
+        {
+          "index": 28,
+          "text": "fettarme",
+          "start": 27.68,
+          "end": 28.32
+        },
+        {
+          "index": 29,
+          "text": "Milch",
+          "start": 28.32,
+          "end": 28.66
+        },
+        {
+          "index": 30,
+          "text": "mit",
+          "start": 28.66,
+          "end": 28.84
+        },
+        {
+          "index": 31,
+          "text": "1,5",
+          "start": 28.84,
+          "end": 29.6
+        },
+        {
+          "index": 32,
+          "text": "%",
+          "start": 29.6,
+          "end": 29.98
+        },
+        {
+          "index": 33,
+          "text": "Fett?",
+          "start": 29.98,
+          "end": 30.5
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Oder Magermilch mit 0,5 % Fett?",
+      "start": 30.5,
+      "end": 33.84,
+      "words": [
+        {
+          "index": 34,
+          "text": "Oder",
+          "start": 30.5,
+          "end": 31.52
+        },
+        {
+          "index": 35,
+          "text": "Magermilch",
+          "start": 31.52,
+          "end": 32.2
+        },
+        {
+          "index": 36,
+          "text": "mit",
+          "start": 32.2,
+          "end": 32.4
+        },
+        {
+          "index": 37,
+          "text": "0,5",
+          "start": 32.4,
+          "end": 33.04
+        },
+        {
+          "index": 38,
+          "text": "%",
+          "start": 33.04,
+          "end": 33.46
+        },
+        {
+          "index": 39,
+          "text": "Fett?",
+          "start": 33.46,
+          "end": 33.84
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Keine Ahnung.",
+      "start": 34.32,
+      "end": 35.62,
+      "words": [
+        {
+          "index": 40,
+          "text": "Keine",
+          "start": 34.32,
+          "end": 34.7
+        },
+        {
+          "index": 41,
+          "text": "Ahnung.",
+          "start": 34.7,
+          "end": 35.62
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ähm, wissen Sie was?",
+      "start": 35.62,
+      "end": 38.06,
+      "words": [
+        {
+          "index": 42,
+          "text": "Ähm,",
+          "start": 35.62,
+          "end": 37.08
+        },
+        {
+          "index": 43,
+          "text": "wissen",
+          "start": 37.08,
+          "end": 37.46
+        },
+        {
+          "index": 44,
+          "text": "Sie",
+          "start": 37.46,
+          "end": 37.6
+        },
+        {
+          "index": 45,
+          "text": "was?",
+          "start": 37.6,
+          "end": 38.06
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Ich nehme einfach zwei von jeder.",
+      "start": 38.06,
+      "end": 40.38,
+      "words": [
+        {
+          "index": 46,
+          "text": "Ich",
+          "start": 38.06,
+          "end": 38.56
+        },
+        {
+          "index": 47,
+          "text": "nehme",
+          "start": 38.56,
+          "end": 38.8
+        },
+        {
+          "index": 48,
+          "text": "einfach",
+          "start": 38.8,
+          "end": 39.22
+        },
+        {
+          "index": 49,
+          "text": "zwei",
+          "start": 39.22,
+          "end": 39.5
+        },
+        {
+          "index": 50,
+          "text": "von",
+          "start": 39.5,
+          "end": 39.84
+        },
+        {
+          "index": 51,
+          "text": "jeder.",
+          "start": 39.84,
+          "end": 40.38
+        }
+      ]
+    }
+  ]
+}

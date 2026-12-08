@@ -1,0 +1,1369 @@
+{
+  "id": "03-Lektion1-3b",
+  "audio_file": "03-Lektion1-3b.mp3",
+  "text_file": "03-Lektion1-3b.txt",
+  "duration": 124.13,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741216.549277,
+  "raw_text": "Aufgabe 3b Und wer ist das? Das sind meine Eltern vor ihrer Bäckerei. Das bin ich. Das ist meine Schwester Lilly. Und das da war unser Opa. Aber du bist doch unser Opa. Ja, ich bin euer Opa. Aber das auf dem Foto, das war mein Opa, versteht ihr? Ich habe auch einen Opa gehabt, und der war auch schon Bäcker. Mein Opa hat seine Bäckerei dann seinem Schwiegersohn übergeben, meinem Vater. Muss ich auch mal Bäcker werden? Nur wenn du willst. Lieber nicht, sonst muss ich so früh aufstehen, und ich bin morgens immer so müde. Dann werde ich Bäckerin, dann bekomme ich immer alle Brezeln kostenlos. Und wer ist der Mann mit dem dicken Bauch? Der sieht lustig aus. Das ist Onkel Willi. Ist das unser Onkel? Nein, Paul, unser Onkel heisst doch nicht Willi. Franka hat recht, Willi war mein Onkel. Unser Onkel heisst Albert, aber dein Onkel Willi sieht viel lustiger aus als unser Onkel Albert. Ja, er war auch lustig. Er hat viel Quatsch gemacht. Was denn? Erzähl mal! Onkel Willi hat ... Moment, die Brezeln sind fertig. Ich erzähle euch die Geschichte später.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 3b Und wer ist das?",
+      "start": 0.0,
+      "end": 8.0,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.14
+        },
+        {
+          "index": 1,
+          "text": "3b",
+          "start": 1.14,
+          "end": 2.34
+        },
+        {
+          "index": 2,
+          "text": "Und",
+          "start": 5.96,
+          "end": 6.8
+        },
+        {
+          "index": 3,
+          "text": "wer",
+          "start": 6.8,
+          "end": 7.0
+        },
+        {
+          "index": 4,
+          "text": "ist",
+          "start": 7.0,
+          "end": 7.22
+        },
+        {
+          "index": 5,
+          "text": "das?",
+          "start": 7.22,
+          "end": 8.0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Das sind meine Eltern vor ihrer Bäckerei.",
+      "start": 8.7,
+      "end": 12.12,
+      "words": [
+        {
+          "index": 6,
+          "text": "Das",
+          "start": 8.7,
+          "end": 9.02
+        },
+        {
+          "index": 7,
+          "text": "sind",
+          "start": 9.02,
+          "end": 9.56
+        },
+        {
+          "index": 8,
+          "text": "meine",
+          "start": 9.56,
+          "end": 10.02
+        },
+        {
+          "index": 9,
+          "text": "Eltern",
+          "start": 10.02,
+          "end": 10.58
+        },
+        {
+          "index": 10,
+          "text": "vor",
+          "start": 10.58,
+          "end": 10.9
+        },
+        {
+          "index": 11,
+          "text": "ihrer",
+          "start": 10.9,
+          "end": 11.24
+        },
+        {
+          "index": 12,
+          "text": "Bäckerei.",
+          "start": 11.24,
+          "end": 12.12
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Das bin ich.",
+      "start": 12.98,
+      "end": 14.64,
+      "words": [
+        {
+          "index": 13,
+          "text": "Das",
+          "start": 12.98,
+          "end": 13.34
+        },
+        {
+          "index": 14,
+          "text": "bin",
+          "start": 13.34,
+          "end": 13.76
+        },
+        {
+          "index": 15,
+          "text": "ich.",
+          "start": 13.76,
+          "end": 14.64
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Das ist meine Schwester Lilly.",
+      "start": 15.5,
+      "end": 17.94,
+      "words": [
+        {
+          "index": 16,
+          "text": "Das",
+          "start": 15.5,
+          "end": 15.9
+        },
+        {
+          "index": 17,
+          "text": "ist",
+          "start": 15.9,
+          "end": 16.26
+        },
+        {
+          "index": 18,
+          "text": "meine",
+          "start": 16.26,
+          "end": 16.56
+        },
+        {
+          "index": 19,
+          "text": "Schwester",
+          "start": 16.56,
+          "end": 17.16
+        },
+        {
+          "index": 20,
+          "text": "Lilly.",
+          "start": 17.16,
+          "end": 17.94
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Und das da war unser Opa.",
+      "start": 19.12,
+      "end": 22.26,
+      "words": [
+        {
+          "index": 21,
+          "text": "Und",
+          "start": 19.12,
+          "end": 19.44
+        },
+        {
+          "index": 22,
+          "text": "das",
+          "start": 19.44,
+          "end": 19.88
+        },
+        {
+          "index": 23,
+          "text": "da",
+          "start": 19.88,
+          "end": 20.18
+        },
+        {
+          "index": 24,
+          "text": "war",
+          "start": 20.18,
+          "end": 20.9
+        },
+        {
+          "index": 25,
+          "text": "unser",
+          "start": 20.9,
+          "end": 21.42
+        },
+        {
+          "index": 26,
+          "text": "Opa.",
+          "start": 21.42,
+          "end": 22.26
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Aber du bist doch unser Opa.",
+      "start": 22.82,
+      "end": 25.3,
+      "words": [
+        {
+          "index": 27,
+          "text": "Aber",
+          "start": 22.82,
+          "end": 23.1
+        },
+        {
+          "index": 28,
+          "text": "du",
+          "start": 23.1,
+          "end": 23.52
+        },
+        {
+          "index": 29,
+          "text": "bist",
+          "start": 23.52,
+          "end": 23.96
+        },
+        {
+          "index": 30,
+          "text": "doch",
+          "start": 23.96,
+          "end": 24.18
+        },
+        {
+          "index": 31,
+          "text": "unser",
+          "start": 24.18,
+          "end": 24.54
+        },
+        {
+          "index": 32,
+          "text": "Opa.",
+          "start": 24.54,
+          "end": 25.3
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ja, ich bin euer Opa.",
+      "start": 25.32,
+      "end": 29.6,
+      "words": [
+        {
+          "index": 33,
+          "text": "Ja,",
+          "start": 25.32,
+          "end": 27.3
+        },
+        {
+          "index": 34,
+          "text": "ich",
+          "start": 27.3,
+          "end": 27.98
+        },
+        {
+          "index": 35,
+          "text": "bin",
+          "start": 27.98,
+          "end": 28.3
+        },
+        {
+          "index": 36,
+          "text": "euer",
+          "start": 28.3,
+          "end": 28.82
+        },
+        {
+          "index": 37,
+          "text": "Opa.",
+          "start": 28.82,
+          "end": 29.6
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Aber das auf dem Foto, das war mein Opa, versteht ihr?",
+      "start": 29.6,
+      "end": 36.1,
+      "words": [
+        {
+          "index": 38,
+          "text": "Aber",
+          "start": 29.6,
+          "end": 30.56
+        },
+        {
+          "index": 39,
+          "text": "das",
+          "start": 30.56,
+          "end": 30.98
+        },
+        {
+          "index": 40,
+          "text": "auf",
+          "start": 30.98,
+          "end": 31.26
+        },
+        {
+          "index": 41,
+          "text": "dem",
+          "start": 31.26,
+          "end": 31.5
+        },
+        {
+          "index": 42,
+          "text": "Foto,",
+          "start": 31.5,
+          "end": 32.28
+        },
+        {
+          "index": 43,
+          "text": "das",
+          "start": 32.28,
+          "end": 32.92
+        },
+        {
+          "index": 44,
+          "text": "war",
+          "start": 32.92,
+          "end": 33.24
+        },
+        {
+          "index": 45,
+          "text": "mein",
+          "start": 33.24,
+          "end": 34.0
+        },
+        {
+          "index": 46,
+          "text": "Opa,",
+          "start": 34.0,
+          "end": 34.8
+        },
+        {
+          "index": 47,
+          "text": "versteht",
+          "start": 34.8,
+          "end": 35.76
+        },
+        {
+          "index": 48,
+          "text": "ihr?",
+          "start": 35.76,
+          "end": 36.1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ich habe auch einen Opa gehabt, und der war auch schon Bäcker.",
+      "start": 36.6,
+      "end": 42.08,
+      "words": [
+        {
+          "index": 49,
+          "text": "Ich",
+          "start": 36.6,
+          "end": 36.82
+        },
+        {
+          "index": 50,
+          "text": "habe",
+          "start": 36.82,
+          "end": 37.1
+        },
+        {
+          "index": 51,
+          "text": "auch",
+          "start": 37.1,
+          "end": 37.5
+        },
+        {
+          "index": 52,
+          "text": "einen",
+          "start": 37.5,
+          "end": 37.86
+        },
+        {
+          "index": 53,
+          "text": "Opa",
+          "start": 37.86,
+          "end": 38.28
+        },
+        {
+          "index": 54,
+          "text": "gehabt,",
+          "start": 38.28,
+          "end": 39.02
+        },
+        {
+          "index": 55,
+          "text": "und",
+          "start": 39.02,
+          "end": 39.66
+        },
+        {
+          "index": 56,
+          "text": "der",
+          "start": 39.66,
+          "end": 39.88
+        },
+        {
+          "index": 57,
+          "text": "war",
+          "start": 39.88,
+          "end": 40.08
+        },
+        {
+          "index": 58,
+          "text": "auch",
+          "start": 40.08,
+          "end": 40.48
+        },
+        {
+          "index": 59,
+          "text": "schon",
+          "start": 40.48,
+          "end": 40.94
+        },
+        {
+          "index": 60,
+          "text": "Bäcker.",
+          "start": 40.94,
+          "end": 42.08
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Mein Opa hat seine Bäckerei dann seinem Schwiegersohn übergeben, meinem Vater.",
+      "start": 42.08,
+      "end": 49.5,
+      "words": [
+        {
+          "index": 61,
+          "text": "Mein",
+          "start": 42.08,
+          "end": 42.9
+        },
+        {
+          "index": 62,
+          "text": "Opa",
+          "start": 42.9,
+          "end": 43.38
+        },
+        {
+          "index": 63,
+          "text": "hat",
+          "start": 43.38,
+          "end": 43.78
+        },
+        {
+          "index": 64,
+          "text": "seine",
+          "start": 43.78,
+          "end": 44.18
+        },
+        {
+          "index": 65,
+          "text": "Bäckerei",
+          "start": 44.18,
+          "end": 44.8
+        },
+        {
+          "index": 66,
+          "text": "dann",
+          "start": 44.8,
+          "end": 45.38
+        },
+        {
+          "index": 67,
+          "text": "seinem",
+          "start": 45.38,
+          "end": 45.82
+        },
+        {
+          "index": 68,
+          "text": "Schwiegersohn",
+          "start": 45.82,
+          "end": 46.62
+        },
+        {
+          "index": 69,
+          "text": "übergeben,",
+          "start": 46.62,
+          "end": 47.76
+        },
+        {
+          "index": 70,
+          "text": "meinem",
+          "start": 47.76,
+          "end": 48.6
+        },
+        {
+          "index": 71,
+          "text": "Vater.",
+          "start": 48.6,
+          "end": 49.5
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Muss ich auch mal Bäcker werden?",
+      "start": 50.36,
+      "end": 52.68,
+      "words": [
+        {
+          "index": 72,
+          "text": "Muss",
+          "start": 50.36,
+          "end": 50.58
+        },
+        {
+          "index": 73,
+          "text": "ich",
+          "start": 50.58,
+          "end": 50.78
+        },
+        {
+          "index": 74,
+          "text": "auch",
+          "start": 50.78,
+          "end": 51.08
+        },
+        {
+          "index": 75,
+          "text": "mal",
+          "start": 51.08,
+          "end": 51.34
+        },
+        {
+          "index": 76,
+          "text": "Bäcker",
+          "start": 51.34,
+          "end": 51.76
+        },
+        {
+          "index": 77,
+          "text": "werden?",
+          "start": 51.76,
+          "end": 52.68
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Nur wenn du willst.",
+      "start": 53.34,
+      "end": 55.44,
+      "words": [
+        {
+          "index": 78,
+          "text": "Nur",
+          "start": 53.34,
+          "end": 53.76
+        },
+        {
+          "index": 79,
+          "text": "wenn",
+          "start": 53.76,
+          "end": 54.14
+        },
+        {
+          "index": 80,
+          "text": "du",
+          "start": 54.14,
+          "end": 54.44
+        },
+        {
+          "index": 81,
+          "text": "willst.",
+          "start": 54.44,
+          "end": 55.44
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Lieber nicht, sonst muss ich so früh aufstehen, und ich bin morgens immer so müde.",
+      "start": 55.92,
+      "end": 61.8,
+      "words": [
+        {
+          "index": 82,
+          "text": "Lieber",
+          "start": 55.92,
+          "end": 56.26
+        },
+        {
+          "index": 83,
+          "text": "nicht,",
+          "start": 56.26,
+          "end": 56.8
+        },
+        {
+          "index": 84,
+          "text": "sonst",
+          "start": 56.8,
+          "end": 57.1
+        },
+        {
+          "index": 85,
+          "text": "muss",
+          "start": 57.1,
+          "end": 57.42
+        },
+        {
+          "index": 86,
+          "text": "ich",
+          "start": 57.42,
+          "end": 57.62
+        },
+        {
+          "index": 87,
+          "text": "so",
+          "start": 57.62,
+          "end": 57.82
+        },
+        {
+          "index": 88,
+          "text": "früh",
+          "start": 57.82,
+          "end": 58.08
+        },
+        {
+          "index": 89,
+          "text": "aufstehen,",
+          "start": 58.08,
+          "end": 59.0
+        },
+        {
+          "index": 90,
+          "text": "und",
+          "start": 59.0,
+          "end": 59.56
+        },
+        {
+          "index": 91,
+          "text": "ich",
+          "start": 59.56,
+          "end": 59.68
+        },
+        {
+          "index": 92,
+          "text": "bin",
+          "start": 59.68,
+          "end": 59.84
+        },
+        {
+          "index": 93,
+          "text": "morgens",
+          "start": 59.84,
+          "end": 60.36
+        },
+        {
+          "index": 94,
+          "text": "immer",
+          "start": 60.36,
+          "end": 60.68
+        },
+        {
+          "index": 95,
+          "text": "so",
+          "start": 60.68,
+          "end": 60.92
+        },
+        {
+          "index": 96,
+          "text": "müde.",
+          "start": 60.92,
+          "end": 61.8
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Dann werde ich Bäckerin, dann bekomme ich immer alle Brezeln kostenlos.",
+      "start": 62.16,
+      "end": 66.98,
+      "words": [
+        {
+          "index": 97,
+          "text": "Dann",
+          "start": 62.16,
+          "end": 62.3
+        },
+        {
+          "index": 98,
+          "text": "werde",
+          "start": 62.3,
+          "end": 62.6
+        },
+        {
+          "index": 99,
+          "text": "ich",
+          "start": 62.6,
+          "end": 62.98
+        },
+        {
+          "index": 100,
+          "text": "Bäckerin,",
+          "start": 62.98,
+          "end": 63.94
+        },
+        {
+          "index": 101,
+          "text": "dann",
+          "start": 63.94,
+          "end": 64.34
+        },
+        {
+          "index": 102,
+          "text": "bekomme",
+          "start": 64.34,
+          "end": 64.78
+        },
+        {
+          "index": 103,
+          "text": "ich",
+          "start": 64.78,
+          "end": 64.94
+        },
+        {
+          "index": 104,
+          "text": "immer",
+          "start": 64.94,
+          "end": 65.16
+        },
+        {
+          "index": 105,
+          "text": "alle",
+          "start": 65.16,
+          "end": 65.5
+        },
+        {
+          "index": 106,
+          "text": "Brezeln",
+          "start": 65.5,
+          "end": 66.0
+        },
+        {
+          "index": 107,
+          "text": "kostenlos.",
+          "start": 66.0,
+          "end": 66.98
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Und wer ist der Mann mit dem dicken Bauch?",
+      "start": 68.14,
+      "end": 70.9,
+      "words": [
+        {
+          "index": 108,
+          "text": "Und",
+          "start": 68.14,
+          "end": 68.34
+        },
+        {
+          "index": 109,
+          "text": "wer",
+          "start": 68.34,
+          "end": 68.5
+        },
+        {
+          "index": 110,
+          "text": "ist",
+          "start": 68.5,
+          "end": 68.66
+        },
+        {
+          "index": 111,
+          "text": "der",
+          "start": 68.66,
+          "end": 68.84
+        },
+        {
+          "index": 112,
+          "text": "Mann",
+          "start": 68.84,
+          "end": 69.08
+        },
+        {
+          "index": 113,
+          "text": "mit",
+          "start": 69.08,
+          "end": 69.3
+        },
+        {
+          "index": 114,
+          "text": "dem",
+          "start": 69.3,
+          "end": 69.5
+        },
+        {
+          "index": 115,
+          "text": "dicken",
+          "start": 69.5,
+          "end": 69.88
+        },
+        {
+          "index": 116,
+          "text": "Bauch?",
+          "start": 69.88,
+          "end": 70.9
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Der sieht lustig aus.",
+      "start": 70.9,
+      "end": 73.12,
+      "words": [
+        {
+          "index": 117,
+          "text": "Der",
+          "start": 70.9,
+          "end": 71.32
+        },
+        {
+          "index": 118,
+          "text": "sieht",
+          "start": 71.32,
+          "end": 71.64
+        },
+        {
+          "index": 119,
+          "text": "lustig",
+          "start": 71.64,
+          "end": 72.38
+        },
+        {
+          "index": 120,
+          "text": "aus.",
+          "start": 72.38,
+          "end": 73.12
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Das ist Onkel Willi.",
+      "start": 73.58,
+      "end": 75.58,
+      "words": [
+        {
+          "index": 121,
+          "text": "Das",
+          "start": 73.58,
+          "end": 73.9
+        },
+        {
+          "index": 122,
+          "text": "ist",
+          "start": 73.9,
+          "end": 74.24
+        },
+        {
+          "index": 123,
+          "text": "Onkel",
+          "start": 74.24,
+          "end": 74.84
+        },
+        {
+          "index": 124,
+          "text": "Willi.",
+          "start": 74.84,
+          "end": 75.58
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Ist das unser Onkel?",
+      "start": 75.58,
+      "end": 77.54,
+      "words": [
+        {
+          "index": 125,
+          "text": "Ist",
+          "start": 75.58,
+          "end": 76.08
+        },
+        {
+          "index": 126,
+          "text": "das",
+          "start": 76.08,
+          "end": 76.34
+        },
+        {
+          "index": 127,
+          "text": "unser",
+          "start": 76.34,
+          "end": 76.78
+        },
+        {
+          "index": 128,
+          "text": "Onkel?",
+          "start": 76.78,
+          "end": 77.54
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Nein, Paul, unser Onkel heisst doch nicht Willi.",
+      "start": 77.54,
+      "end": 80.4,
+      "words": [
+        {
+          "index": 129,
+          "text": "Nein,",
+          "start": 77.54,
+          "end": 78.14
+        },
+        {
+          "index": 130,
+          "text": "Paul,",
+          "start": 78.14,
+          "end": 78.52
+        },
+        {
+          "index": 131,
+          "text": "unser",
+          "start": 78.52,
+          "end": 78.76
+        },
+        {
+          "index": 132,
+          "text": "Onkel",
+          "start": 78.76,
+          "end": 79.04
+        },
+        {
+          "index": 133,
+          "text": "heisst",
+          "start": 79.04,
+          "end": 79.28
+        },
+        {
+          "index": 134,
+          "text": "doch",
+          "start": 79.28,
+          "end": 79.44
+        },
+        {
+          "index": 135,
+          "text": "nicht",
+          "start": 79.44,
+          "end": 79.62
+        },
+        {
+          "index": 136,
+          "text": "Willi.",
+          "start": 79.62,
+          "end": 80.4
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Franka hat recht, Willi war mein Onkel.",
+      "start": 81.0,
+      "end": 85.36,
+      "words": [
+        {
+          "index": 137,
+          "text": "Franka",
+          "start": 81.0,
+          "end": 81.64
+        },
+        {
+          "index": 138,
+          "text": "hat",
+          "start": 81.64,
+          "end": 81.92
+        },
+        {
+          "index": 139,
+          "text": "recht,",
+          "start": 81.92,
+          "end": 82.6
+        },
+        {
+          "index": 140,
+          "text": "Willi",
+          "start": 82.6,
+          "end": 83.72
+        },
+        {
+          "index": 141,
+          "text": "war",
+          "start": 83.72,
+          "end": 84.14
+        },
+        {
+          "index": 142,
+          "text": "mein",
+          "start": 84.14,
+          "end": 84.62
+        },
+        {
+          "index": 143,
+          "text": "Onkel.",
+          "start": 84.62,
+          "end": 85.36
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Unser Onkel heisst Albert, aber dein Onkel Willi sieht viel lustiger aus als unser Onkel Albert.",
+      "start": 85.8,
+      "end": 93.26,
+      "words": [
+        {
+          "index": 144,
+          "text": "Unser",
+          "start": 85.8,
+          "end": 86.16
+        },
+        {
+          "index": 145,
+          "text": "Onkel",
+          "start": 86.16,
+          "end": 86.5
+        },
+        {
+          "index": 146,
+          "text": "heisst",
+          "start": 86.5,
+          "end": 86.8
+        },
+        {
+          "index": 147,
+          "text": "Albert,",
+          "start": 86.8,
+          "end": 87.72
+        },
+        {
+          "index": 148,
+          "text": "aber",
+          "start": 87.72,
+          "end": 88.28
+        },
+        {
+          "index": 149,
+          "text": "dein",
+          "start": 88.28,
+          "end": 88.66
+        },
+        {
+          "index": 150,
+          "text": "Onkel",
+          "start": 88.66,
+          "end": 89.1
+        },
+        {
+          "index": 151,
+          "text": "Willi",
+          "start": 89.1,
+          "end": 89.52
+        },
+        {
+          "index": 152,
+          "text": "sieht",
+          "start": 89.52,
+          "end": 89.8
+        },
+        {
+          "index": 153,
+          "text": "viel",
+          "start": 89.8,
+          "end": 90.08
+        },
+        {
+          "index": 154,
+          "text": "lustiger",
+          "start": 90.08,
+          "end": 90.54
+        },
+        {
+          "index": 155,
+          "text": "aus",
+          "start": 90.54,
+          "end": 90.78
+        },
+        {
+          "index": 156,
+          "text": "als",
+          "start": 90.78,
+          "end": 91.3
+        },
+        {
+          "index": 157,
+          "text": "unser",
+          "start": 91.3,
+          "end": 91.76
+        },
+        {
+          "index": 158,
+          "text": "Onkel",
+          "start": 91.76,
+          "end": 92.18
+        },
+        {
+          "index": 159,
+          "text": "Albert.",
+          "start": 92.18,
+          "end": 93.26
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Ja, er war auch lustig.",
+      "start": 93.6,
+      "end": 96.18,
+      "words": [
+        {
+          "index": 160,
+          "text": "Ja,",
+          "start": 93.6,
+          "end": 94.08
+        },
+        {
+          "index": 161,
+          "text": "er",
+          "start": 94.08,
+          "end": 94.7
+        },
+        {
+          "index": 162,
+          "text": "war",
+          "start": 94.7,
+          "end": 95.0
+        },
+        {
+          "index": 163,
+          "text": "auch",
+          "start": 95.0,
+          "end": 95.3
+        },
+        {
+          "index": 164,
+          "text": "lustig.",
+          "start": 95.3,
+          "end": 96.18
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Er hat viel Quatsch gemacht.",
+      "start": 96.18,
+      "end": 98.54,
+      "words": [
+        {
+          "index": 165,
+          "text": "Er",
+          "start": 96.18,
+          "end": 96.86
+        },
+        {
+          "index": 166,
+          "text": "hat",
+          "start": 96.86,
+          "end": 97.06
+        },
+        {
+          "index": 167,
+          "text": "viel",
+          "start": 97.06,
+          "end": 97.38
+        },
+        {
+          "index": 168,
+          "text": "Quatsch",
+          "start": 97.38,
+          "end": 97.94
+        },
+        {
+          "index": 169,
+          "text": "gemacht.",
+          "start": 97.94,
+          "end": 98.54
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Was denn?",
+      "start": 98.76,
+      "end": 99.48,
+      "words": [
+        {
+          "index": 170,
+          "text": "Was",
+          "start": 98.76,
+          "end": 99.08
+        },
+        {
+          "index": 171,
+          "text": "denn?",
+          "start": 99.08,
+          "end": 99.48
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Erzähl mal!",
+      "start": 99.48,
+      "end": 100.46,
+      "words": [
+        {
+          "index": 172,
+          "text": "Erzähl",
+          "start": 99.48,
+          "end": 99.96
+        },
+        {
+          "index": 173,
+          "text": "mal!",
+          "start": 99.96,
+          "end": 100.46
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Onkel Willi hat ...",
+      "start": 100.46,
+      "end": 102.78,
+      "words": [
+        {
+          "index": 174,
+          "text": "Onkel",
+          "start": 100.46,
+          "end": 101.4
+        },
+        {
+          "index": 175,
+          "text": "Willi",
+          "start": 101.4,
+          "end": 102.0
+        },
+        {
+          "index": 176,
+          "text": "hat",
+          "start": 102.0,
+          "end": 102.36
+        },
+        {
+          "index": 177,
+          "text": "...",
+          "start": 102.36,
+          "end": 102.78
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Moment, die Brezeln sind fertig.",
+      "start": 102.78,
+      "end": 108.28,
+      "words": [
+        {
+          "index": 178,
+          "text": "Moment,",
+          "start": 102.78,
+          "end": 103.76
+        },
+        {
+          "index": 179,
+          "text": "die",
+          "start": 105.8,
+          "end": 106.52
+        },
+        {
+          "index": 180,
+          "text": "Brezeln",
+          "start": 106.52,
+          "end": 107.22
+        },
+        {
+          "index": 181,
+          "text": "sind",
+          "start": 107.22,
+          "end": 107.52
+        },
+        {
+          "index": 182,
+          "text": "fertig.",
+          "start": 107.52,
+          "end": 108.28
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Ich erzähle euch die Geschichte später.",
+      "start": 108.28,
+      "end": 112.78,
+      "words": [
+        {
+          "index": 183,
+          "text": "Ich",
+          "start": 108.28,
+          "end": 110.14
+        },
+        {
+          "index": 184,
+          "text": "erzähle",
+          "start": 110.14,
+          "end": 110.78
+        },
+        {
+          "index": 185,
+          "text": "euch",
+          "start": 110.78,
+          "end": 111.02
+        },
+        {
+          "index": 186,
+          "text": "die",
+          "start": 111.02,
+          "end": 111.24
+        },
+        {
+          "index": 187,
+          "text": "Geschichte",
+          "start": 111.24,
+          "end": 111.78
+        },
+        {
+          "index": 188,
+          "text": "später.",
+          "start": 111.78,
+          "end": 112.78
+        }
+      ]
+    }
+  ]
+}

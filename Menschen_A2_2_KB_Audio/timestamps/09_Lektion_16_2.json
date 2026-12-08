@@ -1,0 +1,889 @@
+{
+  "id": "09_Lektion_16_2",
+  "audio_file": "09_Lektion_16_2.mp3",
+  "text_file": "09_Lektion_16_2.txt",
+  "duration": 74.34,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742123.3331685,
+  "raw_text": "Lektion sechzehn. Darf ich fragen, ob ... Aufgabe zwei. So, Frau Tharlau, Ihr Zimmer ist im ersten Stock. Dann gebe ich Ihnen mal den Zimmerschlüssel. Hoffentlich ist Ihr Zimmer wenigstens sauber. Wie bitte? Meins ist total schmutzig. Überall Haare im Bad. Was? Guten Tag, ein Paket für Hotel Domino. Bitte hier unterschreiben. Ja, hallo? Ja, es tut mir leid. Davon wird das Zimmer auch nicht sauber. Danke. Ich schicke gleich jemanden. Einen kleinen Moment bitte. Nein, keinen kleinen Moment. Hotel Domino? Guten Tag, ich würde gern ein Zimmer reservieren. Hallo, ich rede mit Ihnen! Kann ich endlich meinen Schlüssel haben? Was gibt's denn da zu lachen? Gut, stopp, danke, das war's erst mal.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion sechzehn.",
+      "start": 0.0,
+      "end": 2.42,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.02
+        },
+        {
+          "index": 1,
+          "text": "sechzehn.",
+          "start": 1.02,
+          "end": 2.42
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Darf ich fragen, ob ...",
+      "start": 2.42,
+      "end": 4.96,
+      "words": [
+        {
+          "index": 2,
+          "text": "Darf",
+          "start": 2.42,
+          "end": 3.28
+        },
+        {
+          "index": 3,
+          "text": "ich",
+          "start": 3.28,
+          "end": 3.4
+        },
+        {
+          "index": 4,
+          "text": "fragen,",
+          "start": 3.4,
+          "end": 4.22
+        },
+        {
+          "index": 5,
+          "text": "ob",
+          "start": 4.22,
+          "end": 4.42
+        },
+        {
+          "index": 6,
+          "text": "...",
+          "start": 4.42,
+          "end": 4.96
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe zwei.",
+      "start": 4.96,
+      "end": 7.5,
+      "words": [
+        {
+          "index": 7,
+          "text": "Aufgabe",
+          "start": 4.96,
+          "end": 6.48
+        },
+        {
+          "index": 8,
+          "text": "zwei.",
+          "start": 6.48,
+          "end": 7.5
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "So, Frau Tharlau, Ihr Zimmer ist im ersten Stock.",
+      "start": 12.96,
+      "end": 16.2,
+      "words": [
+        {
+          "index": 9,
+          "text": "So,",
+          "start": 12.96,
+          "end": 13.3
+        },
+        {
+          "index": 10,
+          "text": "Frau",
+          "start": 13.3,
+          "end": 13.46
+        },
+        {
+          "index": 11,
+          "text": "Tharlau,",
+          "start": 13.46,
+          "end": 14.22
+        },
+        {
+          "index": 12,
+          "text": "Ihr",
+          "start": 14.22,
+          "end": 14.68
+        },
+        {
+          "index": 13,
+          "text": "Zimmer",
+          "start": 14.68,
+          "end": 14.94
+        },
+        {
+          "index": 14,
+          "text": "ist",
+          "start": 14.94,
+          "end": 15.16
+        },
+        {
+          "index": 15,
+          "text": "im",
+          "start": 15.16,
+          "end": 15.32
+        },
+        {
+          "index": 16,
+          "text": "ersten",
+          "start": 15.32,
+          "end": 15.64
+        },
+        {
+          "index": 17,
+          "text": "Stock.",
+          "start": 15.64,
+          "end": 16.2
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Dann gebe ich Ihnen mal den Zimmerschlüssel.",
+      "start": 16.2,
+      "end": 18.82,
+      "words": [
+        {
+          "index": 18,
+          "text": "Dann",
+          "start": 16.2,
+          "end": 16.84
+        },
+        {
+          "index": 19,
+          "text": "gebe",
+          "start": 16.84,
+          "end": 17.08
+        },
+        {
+          "index": 20,
+          "text": "ich",
+          "start": 17.08,
+          "end": 17.22
+        },
+        {
+          "index": 21,
+          "text": "Ihnen",
+          "start": 17.22,
+          "end": 17.36
+        },
+        {
+          "index": 22,
+          "text": "mal",
+          "start": 17.36,
+          "end": 17.52
+        },
+        {
+          "index": 23,
+          "text": "den",
+          "start": 17.52,
+          "end": 17.66
+        },
+        {
+          "index": 24,
+          "text": "Zimmerschlüssel.",
+          "start": 17.66,
+          "end": 18.82
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Hoffentlich ist Ihr Zimmer wenigstens sauber.",
+      "start": 20.28,
+      "end": 22.54,
+      "words": [
+        {
+          "index": 25,
+          "text": "Hoffentlich",
+          "start": 20.28,
+          "end": 20.74
+        },
+        {
+          "index": 26,
+          "text": "ist",
+          "start": 20.74,
+          "end": 21.02
+        },
+        {
+          "index": 27,
+          "text": "Ihr",
+          "start": 21.02,
+          "end": 21.24
+        },
+        {
+          "index": 28,
+          "text": "Zimmer",
+          "start": 21.24,
+          "end": 21.56
+        },
+        {
+          "index": 29,
+          "text": "wenigstens",
+          "start": 21.56,
+          "end": 22.06
+        },
+        {
+          "index": 30,
+          "text": "sauber.",
+          "start": 22.06,
+          "end": 22.54
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Wie bitte?",
+      "start": 22.6,
+      "end": 23.32,
+      "words": [
+        {
+          "index": 31,
+          "text": "Wie",
+          "start": 22.6,
+          "end": 22.78
+        },
+        {
+          "index": 32,
+          "text": "bitte?",
+          "start": 22.78,
+          "end": 23.32
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Meins ist total schmutzig.",
+      "start": 23.62,
+      "end": 25.22,
+      "words": [
+        {
+          "index": 33,
+          "text": "Meins",
+          "start": 23.62,
+          "end": 23.92
+        },
+        {
+          "index": 34,
+          "text": "ist",
+          "start": 23.92,
+          "end": 24.08
+        },
+        {
+          "index": 35,
+          "text": "total",
+          "start": 24.08,
+          "end": 24.44
+        },
+        {
+          "index": 36,
+          "text": "schmutzig.",
+          "start": 24.44,
+          "end": 25.22
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Überall Haare im Bad.",
+      "start": 25.22,
+      "end": 26.88,
+      "words": [
+        {
+          "index": 37,
+          "text": "Überall",
+          "start": 25.22,
+          "end": 25.8
+        },
+        {
+          "index": 38,
+          "text": "Haare",
+          "start": 25.8,
+          "end": 26.18
+        },
+        {
+          "index": 39,
+          "text": "im",
+          "start": 26.18,
+          "end": 26.4
+        },
+        {
+          "index": 40,
+          "text": "Bad.",
+          "start": 26.4,
+          "end": 26.88
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Was?",
+      "start": 28.78,
+      "end": 29.48,
+      "words": [
+        {
+          "index": 41,
+          "text": "Was?",
+          "start": 28.78,
+          "end": 29.48
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Guten Tag, ein Paket für Hotel Domino.",
+      "start": 29.98,
+      "end": 32.6,
+      "words": [
+        {
+          "index": 42,
+          "text": "Guten",
+          "start": 29.98,
+          "end": 30.2
+        },
+        {
+          "index": 43,
+          "text": "Tag,",
+          "start": 30.2,
+          "end": 30.76
+        },
+        {
+          "index": 44,
+          "text": "ein",
+          "start": 30.76,
+          "end": 31.06
+        },
+        {
+          "index": 45,
+          "text": "Paket",
+          "start": 31.06,
+          "end": 31.48
+        },
+        {
+          "index": 46,
+          "text": "für",
+          "start": 31.48,
+          "end": 31.66
+        },
+        {
+          "index": 47,
+          "text": "Hotel",
+          "start": 31.66,
+          "end": 31.98
+        },
+        {
+          "index": 48,
+          "text": "Domino.",
+          "start": 31.98,
+          "end": 32.6
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Bitte hier unterschreiben.",
+      "start": 32.6,
+      "end": 33.84,
+      "words": [
+        {
+          "index": 49,
+          "text": "Bitte",
+          "start": 32.6,
+          "end": 32.92
+        },
+        {
+          "index": 50,
+          "text": "hier",
+          "start": 32.92,
+          "end": 33.08
+        },
+        {
+          "index": 51,
+          "text": "unterschreiben.",
+          "start": 33.08,
+          "end": 33.84
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Ja, hallo?",
+      "start": 34.42,
+      "end": 36.5,
+      "words": [
+        {
+          "index": 52,
+          "text": "Ja,",
+          "start": 34.42,
+          "end": 35.32
+        },
+        {
+          "index": 53,
+          "text": "hallo?",
+          "start": 35.32,
+          "end": 36.5
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Ja, es tut mir leid.",
+      "start": 36.5,
+      "end": 39.32,
+      "words": [
+        {
+          "index": 54,
+          "text": "Ja,",
+          "start": 36.5,
+          "end": 38.12
+        },
+        {
+          "index": 55,
+          "text": "es",
+          "start": 38.12,
+          "end": 38.4
+        },
+        {
+          "index": 56,
+          "text": "tut",
+          "start": 38.4,
+          "end": 38.6
+        },
+        {
+          "index": 57,
+          "text": "mir",
+          "start": 38.6,
+          "end": 38.72
+        },
+        {
+          "index": 58,
+          "text": "leid.",
+          "start": 38.72,
+          "end": 39.32
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Davon wird das Zimmer auch nicht sauber.",
+      "start": 39.32,
+      "end": 41.58,
+      "words": [
+        {
+          "index": 59,
+          "text": "Davon",
+          "start": 39.32,
+          "end": 39.96
+        },
+        {
+          "index": 60,
+          "text": "wird",
+          "start": 39.96,
+          "end": 40.12
+        },
+        {
+          "index": 61,
+          "text": "das",
+          "start": 40.12,
+          "end": 40.32
+        },
+        {
+          "index": 62,
+          "text": "Zimmer",
+          "start": 40.32,
+          "end": 40.58
+        },
+        {
+          "index": 63,
+          "text": "auch",
+          "start": 40.58,
+          "end": 40.82
+        },
+        {
+          "index": 64,
+          "text": "nicht",
+          "start": 40.82,
+          "end": 41.02
+        },
+        {
+          "index": 65,
+          "text": "sauber.",
+          "start": 41.02,
+          "end": 41.58
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Danke.",
+      "start": 41.94,
+      "end": 42.68,
+      "words": [
+        {
+          "index": 66,
+          "text": "Danke.",
+          "start": 41.94,
+          "end": 42.68
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Ich schicke gleich jemanden.",
+      "start": 43.88,
+      "end": 46.12,
+      "words": [
+        {
+          "index": 67,
+          "text": "Ich",
+          "start": 43.88,
+          "end": 44.92
+        },
+        {
+          "index": 68,
+          "text": "schicke",
+          "start": 44.92,
+          "end": 45.2
+        },
+        {
+          "index": 69,
+          "text": "gleich",
+          "start": 45.2,
+          "end": 45.44
+        },
+        {
+          "index": 70,
+          "text": "jemanden.",
+          "start": 45.44,
+          "end": 46.12
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Einen kleinen Moment bitte.",
+      "start": 46.66,
+      "end": 48.06,
+      "words": [
+        {
+          "index": 71,
+          "text": "Einen",
+          "start": 46.66,
+          "end": 47.0
+        },
+        {
+          "index": 72,
+          "text": "kleinen",
+          "start": 47.0,
+          "end": 47.3
+        },
+        {
+          "index": 73,
+          "text": "Moment",
+          "start": 47.3,
+          "end": 47.66
+        },
+        {
+          "index": 74,
+          "text": "bitte.",
+          "start": 47.66,
+          "end": 48.06
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Nein, keinen kleinen Moment.",
+      "start": 48.2,
+      "end": 50.28,
+      "words": [
+        {
+          "index": 75,
+          "text": "Nein,",
+          "start": 48.2,
+          "end": 48.68
+        },
+        {
+          "index": 76,
+          "text": "keinen",
+          "start": 48.68,
+          "end": 49.08
+        },
+        {
+          "index": 77,
+          "text": "kleinen",
+          "start": 49.08,
+          "end": 49.58
+        },
+        {
+          "index": 78,
+          "text": "Moment.",
+          "start": 49.58,
+          "end": 50.28
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Hotel Domino?",
+      "start": 50.86,
+      "end": 51.9,
+      "words": [
+        {
+          "index": 79,
+          "text": "Hotel",
+          "start": 50.86,
+          "end": 51.18
+        },
+        {
+          "index": 80,
+          "text": "Domino?",
+          "start": 51.18,
+          "end": 51.9
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Guten Tag, ich würde gern ein Zimmer reservieren.",
+      "start": 52.42,
+      "end": 54.84,
+      "words": [
+        {
+          "index": 81,
+          "text": "Guten",
+          "start": 52.42,
+          "end": 52.64
+        },
+        {
+          "index": 82,
+          "text": "Tag,",
+          "start": 52.64,
+          "end": 53.16
+        },
+        {
+          "index": 83,
+          "text": "ich",
+          "start": 53.16,
+          "end": 53.34
+        },
+        {
+          "index": 84,
+          "text": "würde",
+          "start": 53.34,
+          "end": 53.54
+        },
+        {
+          "index": 85,
+          "text": "gern",
+          "start": 53.54,
+          "end": 53.76
+        },
+        {
+          "index": 86,
+          "text": "ein",
+          "start": 53.76,
+          "end": 53.92
+        },
+        {
+          "index": 87,
+          "text": "Zimmer",
+          "start": 53.92,
+          "end": 54.2
+        },
+        {
+          "index": 88,
+          "text": "reservieren.",
+          "start": 54.2,
+          "end": 54.84
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Hallo, ich rede mit Ihnen!",
+      "start": 54.92,
+      "end": 57.4,
+      "words": [
+        {
+          "index": 89,
+          "text": "Hallo,",
+          "start": 54.92,
+          "end": 55.56
+        },
+        {
+          "index": 90,
+          "text": "ich",
+          "start": 55.56,
+          "end": 55.92
+        },
+        {
+          "index": 91,
+          "text": "rede",
+          "start": 55.92,
+          "end": 56.46
+        },
+        {
+          "index": 92,
+          "text": "mit",
+          "start": 56.46,
+          "end": 56.78
+        },
+        {
+          "index": 93,
+          "text": "Ihnen!",
+          "start": 56.78,
+          "end": 57.4
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Kann ich endlich meinen Schlüssel haben?",
+      "start": 57.5,
+      "end": 59.72,
+      "words": [
+        {
+          "index": 94,
+          "text": "Kann",
+          "start": 57.5,
+          "end": 57.98
+        },
+        {
+          "index": 95,
+          "text": "ich",
+          "start": 57.98,
+          "end": 58.16
+        },
+        {
+          "index": 96,
+          "text": "endlich",
+          "start": 58.16,
+          "end": 58.48
+        },
+        {
+          "index": 97,
+          "text": "meinen",
+          "start": 58.48,
+          "end": 58.76
+        },
+        {
+          "index": 98,
+          "text": "Schlüssel",
+          "start": 58.76,
+          "end": 59.18
+        },
+        {
+          "index": 99,
+          "text": "haben?",
+          "start": 59.18,
+          "end": 59.72
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Was gibt's denn da zu lachen?",
+      "start": 61.34,
+      "end": 62.72,
+      "words": [
+        {
+          "index": 100,
+          "text": "Was",
+          "start": 61.34,
+          "end": 61.56
+        },
+        {
+          "index": 101,
+          "text": "gibt's",
+          "start": 61.56,
+          "end": 61.8
+        },
+        {
+          "index": 102,
+          "text": "denn",
+          "start": 61.8,
+          "end": 61.9
+        },
+        {
+          "index": 103,
+          "text": "da",
+          "start": 61.9,
+          "end": 62.06
+        },
+        {
+          "index": 104,
+          "text": "zu",
+          "start": 62.06,
+          "end": 62.16
+        },
+        {
+          "index": 105,
+          "text": "lachen?",
+          "start": 62.16,
+          "end": 62.72
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Gut, stopp, danke, das war's erst mal.",
+      "start": 63.46,
+      "end": 66.52,
+      "words": [
+        {
+          "index": 106,
+          "text": "Gut,",
+          "start": 63.46,
+          "end": 63.96
+        },
+        {
+          "index": 107,
+          "text": "stopp,",
+          "start": 63.96,
+          "end": 64.56
+        },
+        {
+          "index": 108,
+          "text": "danke,",
+          "start": 64.56,
+          "end": 65.26
+        },
+        {
+          "index": 109,
+          "text": "das",
+          "start": 65.26,
+          "end": 65.6
+        },
+        {
+          "index": 110,
+          "text": "war's",
+          "start": 65.6,
+          "end": 65.88
+        },
+        {
+          "index": 111,
+          "text": "erst",
+          "start": 65.88,
+          "end": 66.06
+        },
+        {
+          "index": 112,
+          "text": "mal.",
+          "start": 66.06,
+          "end": 66.52
+        }
+      ]
+    }
+  ]
+}

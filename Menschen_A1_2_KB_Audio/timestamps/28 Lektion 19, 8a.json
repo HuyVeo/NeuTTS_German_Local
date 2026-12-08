@@ -1,0 +1,445 @@
+{
+  "id": "28 Lektion 19, 8a",
+  "audio_file": "28 Lektion 19, 8a.mp3",
+  "text_file": "28 Lektion 19, 8a.txt",
+  "duration": 53.37,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740443.5982282,
+  "raw_text": "Aufgabe 8a 1 Doch, das ist Walter. Ach was, Walter hatte auch keinen Bart. Was sagst du da? Tss, natürlich hatte er einen Bart. Bad. Wann war das denn? Vor acht Jahren vielleicht? Ach komm, da hatten wir ja schon gar keinen Kontakt mehr. Oh, jetzt hat er uns gesehen, er kommt! Ach du Lebezeit, er ist es wirklich!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 8a 1 Doch, das ist Walter.",
+      "start": 0.0,
+      "end": 10.64,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.26
+        },
+        {
+          "index": 1,
+          "text": "8a",
+          "start": 1.26,
+          "end": 2.54
+        },
+        {
+          "index": 2,
+          "text": "1",
+          "start": 2.54,
+          "end": 3.62
+        },
+        {
+          "index": 3,
+          "text": "Doch,",
+          "start": 7.56,
+          "end": 8.26
+        },
+        {
+          "index": 4,
+          "text": "das",
+          "start": 8.26,
+          "end": 9.26
+        },
+        {
+          "index": 5,
+          "text": "ist",
+          "start": 9.26,
+          "end": 9.72
+        },
+        {
+          "index": 6,
+          "text": "Walter.",
+          "start": 9.72,
+          "end": 10.64
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ach was, Walter hatte auch keinen Bart.",
+      "start": 11.48,
+      "end": 15.1,
+      "words": [
+        {
+          "index": 7,
+          "text": "Ach",
+          "start": 11.48,
+          "end": 11.8
+        },
+        {
+          "index": 8,
+          "text": "was,",
+          "start": 11.8,
+          "end": 12.68
+        },
+        {
+          "index": 9,
+          "text": "Walter",
+          "start": 12.68,
+          "end": 13.58
+        },
+        {
+          "index": 10,
+          "text": "hatte",
+          "start": 13.58,
+          "end": 13.84
+        },
+        {
+          "index": 11,
+          "text": "auch",
+          "start": 13.84,
+          "end": 14.1
+        },
+        {
+          "index": 12,
+          "text": "keinen",
+          "start": 14.1,
+          "end": 14.44
+        },
+        {
+          "index": 13,
+          "text": "Bart.",
+          "start": 14.44,
+          "end": 15.1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Was sagst du da?",
+      "start": 15.54,
+      "end": 17.0,
+      "words": [
+        {
+          "index": 14,
+          "text": "Was",
+          "start": 15.54,
+          "end": 15.78
+        },
+        {
+          "index": 15,
+          "text": "sagst",
+          "start": 15.78,
+          "end": 16.24
+        },
+        {
+          "index": 16,
+          "text": "du",
+          "start": 16.24,
+          "end": 16.38
+        },
+        {
+          "index": 17,
+          "text": "da?",
+          "start": 16.38,
+          "end": 17.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Tss, natürlich hatte er einen Bart.",
+      "start": 17.38,
+      "end": 20.72,
+      "words": [
+        {
+          "index": 18,
+          "text": "Tss,",
+          "start": 17.38,
+          "end": 18.44
+        },
+        {
+          "index": 19,
+          "text": "natürlich",
+          "start": 18.44,
+          "end": 19.14
+        },
+        {
+          "index": 20,
+          "text": "hatte",
+          "start": 19.14,
+          "end": 19.52
+        },
+        {
+          "index": 21,
+          "text": "er",
+          "start": 19.52,
+          "end": 19.76
+        },
+        {
+          "index": 22,
+          "text": "einen",
+          "start": 19.76,
+          "end": 19.98
+        },
+        {
+          "index": 23,
+          "text": "Bart.",
+          "start": 19.98,
+          "end": 20.72
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Bad.",
+      "start": 20.72,
+      "end": 21.14,
+      "words": [
+        {
+          "index": 24,
+          "text": "Bad.",
+          "start": 20.72,
+          "end": 21.14
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Wann war das denn?",
+      "start": 29.72,
+      "end": 32.34,
+      "words": [
+        {
+          "index": 25,
+          "text": "Wann",
+          "start": 29.72,
+          "end": 31.16
+        },
+        {
+          "index": 26,
+          "text": "war",
+          "start": 31.16,
+          "end": 31.42
+        },
+        {
+          "index": 27,
+          "text": "das",
+          "start": 31.42,
+          "end": 31.7
+        },
+        {
+          "index": 28,
+          "text": "denn?",
+          "start": 31.7,
+          "end": 32.34
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Vor acht Jahren vielleicht?",
+      "start": 32.6,
+      "end": 34.3,
+      "words": [
+        {
+          "index": 29,
+          "text": "Vor",
+          "start": 32.6,
+          "end": 32.82
+        },
+        {
+          "index": 30,
+          "text": "acht",
+          "start": 32.82,
+          "end": 33.16
+        },
+        {
+          "index": 31,
+          "text": "Jahren",
+          "start": 33.16,
+          "end": 33.52
+        },
+        {
+          "index": 32,
+          "text": "vielleicht?",
+          "start": 33.52,
+          "end": 34.3
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ach komm, da hatten wir ja schon gar keinen Kontakt mehr.",
+      "start": 34.5,
+      "end": 38.4,
+      "words": [
+        {
+          "index": 33,
+          "text": "Ach",
+          "start": 34.5,
+          "end": 34.78
+        },
+        {
+          "index": 34,
+          "text": "komm,",
+          "start": 34.78,
+          "end": 35.58
+        },
+        {
+          "index": 35,
+          "text": "da",
+          "start": 35.58,
+          "end": 36.14
+        },
+        {
+          "index": 36,
+          "text": "hatten",
+          "start": 36.14,
+          "end": 36.42
+        },
+        {
+          "index": 37,
+          "text": "wir",
+          "start": 36.42,
+          "end": 36.58
+        },
+        {
+          "index": 38,
+          "text": "ja",
+          "start": 36.58,
+          "end": 36.72
+        },
+        {
+          "index": 39,
+          "text": "schon",
+          "start": 36.72,
+          "end": 36.92
+        },
+        {
+          "index": 40,
+          "text": "gar",
+          "start": 36.92,
+          "end": 37.16
+        },
+        {
+          "index": 41,
+          "text": "keinen",
+          "start": 37.16,
+          "end": 37.42
+        },
+        {
+          "index": 42,
+          "text": "Kontakt",
+          "start": 37.42,
+          "end": 37.84
+        },
+        {
+          "index": 43,
+          "text": "mehr.",
+          "start": 37.84,
+          "end": 38.4
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Oh, jetzt hat er uns gesehen, er kommt!",
+      "start": 38.54,
+      "end": 42.18,
+      "words": [
+        {
+          "index": 44,
+          "text": "Oh,",
+          "start": 38.54,
+          "end": 39.26
+        },
+        {
+          "index": 45,
+          "text": "jetzt",
+          "start": 39.26,
+          "end": 39.66
+        },
+        {
+          "index": 46,
+          "text": "hat",
+          "start": 39.66,
+          "end": 39.92
+        },
+        {
+          "index": 47,
+          "text": "er",
+          "start": 39.92,
+          "end": 40.04
+        },
+        {
+          "index": 48,
+          "text": "uns",
+          "start": 40.04,
+          "end": 40.28
+        },
+        {
+          "index": 49,
+          "text": "gesehen,",
+          "start": 40.28,
+          "end": 41.06
+        },
+        {
+          "index": 50,
+          "text": "er",
+          "start": 41.06,
+          "end": 41.4
+        },
+        {
+          "index": 51,
+          "text": "kommt!",
+          "start": 41.4,
+          "end": 42.18
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ach du Lebezeit, er ist es wirklich!",
+      "start": 42.58,
+      "end": 46.3,
+      "words": [
+        {
+          "index": 52,
+          "text": "Ach",
+          "start": 42.58,
+          "end": 42.84
+        },
+        {
+          "index": 53,
+          "text": "du",
+          "start": 42.84,
+          "end": 43.02
+        },
+        {
+          "index": 54,
+          "text": "Lebezeit,",
+          "start": 43.02,
+          "end": 44.44
+        },
+        {
+          "index": 55,
+          "text": "er",
+          "start": 44.44,
+          "end": 45.34
+        },
+        {
+          "index": 56,
+          "text": "ist",
+          "start": 45.34,
+          "end": 45.52
+        },
+        {
+          "index": 57,
+          "text": "es",
+          "start": 45.52,
+          "end": 45.68
+        },
+        {
+          "index": 58,
+          "text": "wirklich!",
+          "start": 45.68,
+          "end": 46.3
+        }
+      ]
+    }
+  ]
+}

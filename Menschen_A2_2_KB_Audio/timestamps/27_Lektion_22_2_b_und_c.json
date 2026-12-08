@@ -1,0 +1,2457 @@
+{
+  "id": "27_Lektion_22_2_b_und_c",
+  "audio_file": "27_Lektion_22_2_b_und_c.mp3",
+  "text_file": "27_Lektion_22_2_b_und_c.txt",
+  "duration": 203.05,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742396.8400638,
+  "raw_text": "Aufgabe 2b und c. gegen ein eigenes Auto und nutzen lieber die Angebote von weit über einhundert professionellen Carsharing-Organisationen. Wir haben einige Leute befragt, warum sie sich für Carsharing und gegen ein eigenes Auto entschieden haben, wie zum Beispiel Carola Böck aus Frankfurt. Ich buche drei bis vier Mal im Monat ein Auto, zum Beispiel wenn ich einen Grosseinkauf mache oder wenn ich meine Freundin besuche. Sie ist vor ein paar Jahren an den Stadtrand gezogen. Seit sie dort wohnt, fahre ich immer mit dem Auto zu ihr. Mit dem Bus kommt man da nämlich nur ganz schlecht hin. Und wenn man den Bus mal verpasst, muss man sehr lange warten, bis der nächste kommt. Weitere gute Gründe für Carsharing hören wir von Ingo Friedrich. Der Ingenieur ist Single und arbeitet in einem Grossunternehmen. Ich hatte ein eigenes Auto, bis ich gemerkt habe, das lohnt sich nicht, hier mitten in der Stadt. Bis man da einen Parkplatz findet, ist man mit den öffentlichen Verkehrsmitteln oder mit dem Fahrrad schon lange am Ziel. Seit ich meinen Wagen verkauft habe, muss ich mich um nichts mehr kümmern. Keine Reparaturen, keine Versicherung, keine Kfz-Steuern. Und wenn ich doch mal ein Auto brauche? Seitdem es Carsharing gibt, ist das gar kein Problem mehr. Einsteigen, losfahren, abstellen, fertig. Einfacher und billiger geht's nicht, oder? Auch Dana Raditsch aus Österreich braucht kein eigenes Auto. Wir haben die selbstständige Unternehmerin in der Nähe des Hauptbahnhofs getroffen, wo sie gerade ein Carsharing-Auto eingeparkt hat. Frau Raditsch nutzt Carsharing hauptsächlich beruflich. Ich bin sehr viel unterwegs, seitdem ich als Firmenberaterin arbeite, vor allem in Österreich und in Deutschland. Die Verkehrsmittel, Bahn, Taxi, Mietwagen oder Carsharing wähle ich je nach Reiseziel. Sie werden lachen, bei schönem Wetter, und wenn mein Ziel nicht zu weit vom Bahnhof entfernt ist, nehme ich im Zug sogar mein Fahrrad mit. So ein Verkehrsmittel-Mix ist nicht teuer, praktisch und auch noch gut für die Umwelt. Ich glaube, es dauert nicht mehr lange, bis die meisten Geschäftsleute so reisen wie ich. Ob es wirklich so kommt, wissen wir noch nicht. Aber die Entwicklung in den letzten Jahren gibt Frau Raditsch recht. In mittleren und grösseren Städten hat Carsharing heute schon einen festen Platz im Verkehrsmittelangebot.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 2b und c.",
+      "start": 0.0,
+      "end": 3.26,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.16
+        },
+        {
+          "index": 1,
+          "text": "2b",
+          "start": 1.16,
+          "end": 2.0
+        },
+        {
+          "index": 2,
+          "text": "und",
+          "start": 2.0,
+          "end": 2.58
+        },
+        {
+          "index": 3,
+          "text": "c.",
+          "start": 2.58,
+          "end": 3.26
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "gegen ein eigenes Auto und nutzen lieber die Angebote von weit über einhundert professionellen Carsharing-Organisationen.",
+      "start": 20.0,
+      "end": 28.8,
+      "words": [
+        {
+          "index": 4,
+          "text": "gegen",
+          "start": 20.0,
+          "end": 20.72
+        },
+        {
+          "index": 5,
+          "text": "ein",
+          "start": 20.72,
+          "end": 21.04
+        },
+        {
+          "index": 6,
+          "text": "eigenes",
+          "start": 21.04,
+          "end": 21.62
+        },
+        {
+          "index": 7,
+          "text": "Auto",
+          "start": 21.62,
+          "end": 21.92
+        },
+        {
+          "index": 8,
+          "text": "und",
+          "start": 21.92,
+          "end": 22.34
+        },
+        {
+          "index": 9,
+          "text": "nutzen",
+          "start": 22.34,
+          "end": 22.78
+        },
+        {
+          "index": 10,
+          "text": "lieber",
+          "start": 22.78,
+          "end": 23.1
+        },
+        {
+          "index": 11,
+          "text": "die",
+          "start": 23.1,
+          "end": 23.28
+        },
+        {
+          "index": 12,
+          "text": "Angebote",
+          "start": 23.28,
+          "end": 23.96
+        },
+        {
+          "index": 13,
+          "text": "von",
+          "start": 23.96,
+          "end": 24.28
+        },
+        {
+          "index": 14,
+          "text": "weit",
+          "start": 24.28,
+          "end": 24.62
+        },
+        {
+          "index": 15,
+          "text": "über",
+          "start": 24.62,
+          "end": 24.9
+        },
+        {
+          "index": 16,
+          "text": "einhundert",
+          "start": 24.9,
+          "end": 25.6
+        },
+        {
+          "index": 17,
+          "text": "professionellen",
+          "start": 25.6,
+          "end": 26.64
+        },
+        {
+          "index": 18,
+          "text": "Carsharing-Organisationen.",
+          "start": 26.64,
+          "end": 28.8
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Wir haben einige Leute befragt, warum sie sich für Carsharing und gegen ein eigenes Auto entschieden haben, wie zum Beispiel Carola Böck aus Frankfurt.",
+      "start": 29.78,
+      "end": 39.84,
+      "words": [
+        {
+          "index": 19,
+          "text": "Wir",
+          "start": 29.78,
+          "end": 30.06
+        },
+        {
+          "index": 20,
+          "text": "haben",
+          "start": 30.06,
+          "end": 30.3
+        },
+        {
+          "index": 21,
+          "text": "einige",
+          "start": 30.3,
+          "end": 30.68
+        },
+        {
+          "index": 22,
+          "text": "Leute",
+          "start": 30.68,
+          "end": 31.02
+        },
+        {
+          "index": 23,
+          "text": "befragt,",
+          "start": 31.02,
+          "end": 31.94
+        },
+        {
+          "index": 24,
+          "text": "warum",
+          "start": 31.94,
+          "end": 32.34
+        },
+        {
+          "index": 25,
+          "text": "sie",
+          "start": 32.34,
+          "end": 32.58
+        },
+        {
+          "index": 26,
+          "text": "sich",
+          "start": 32.58,
+          "end": 32.76
+        },
+        {
+          "index": 27,
+          "text": "für",
+          "start": 32.76,
+          "end": 32.96
+        },
+        {
+          "index": 28,
+          "text": "Carsharing",
+          "start": 32.96,
+          "end": 33.82
+        },
+        {
+          "index": 29,
+          "text": "und",
+          "start": 33.82,
+          "end": 34.26
+        },
+        {
+          "index": 30,
+          "text": "gegen",
+          "start": 34.26,
+          "end": 34.6
+        },
+        {
+          "index": 31,
+          "text": "ein",
+          "start": 34.6,
+          "end": 34.88
+        },
+        {
+          "index": 32,
+          "text": "eigenes",
+          "start": 34.88,
+          "end": 35.38
+        },
+        {
+          "index": 33,
+          "text": "Auto",
+          "start": 35.38,
+          "end": 35.64
+        },
+        {
+          "index": 34,
+          "text": "entschieden",
+          "start": 35.64,
+          "end": 36.0
+        },
+        {
+          "index": 35,
+          "text": "haben,",
+          "start": 36.0,
+          "end": 36.4
+        },
+        {
+          "index": 36,
+          "text": "wie",
+          "start": 36.7,
+          "end": 36.84
+        },
+        {
+          "index": 37,
+          "text": "zum",
+          "start": 36.84,
+          "end": 37.06
+        },
+        {
+          "index": 38,
+          "text": "Beispiel",
+          "start": 37.06,
+          "end": 37.44
+        },
+        {
+          "index": 39,
+          "text": "Carola",
+          "start": 37.44,
+          "end": 38.24
+        },
+        {
+          "index": 40,
+          "text": "Böck",
+          "start": 38.24,
+          "end": 38.62
+        },
+        {
+          "index": 41,
+          "text": "aus",
+          "start": 38.62,
+          "end": 39.06
+        },
+        {
+          "index": 42,
+          "text": "Frankfurt.",
+          "start": 39.06,
+          "end": 39.84
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Ich buche drei bis vier Mal im Monat ein Auto, zum Beispiel wenn ich einen Grosseinkauf mache oder wenn ich meine Freundin besuche.",
+      "start": 41.66,
+      "end": 51.04,
+      "words": [
+        {
+          "index": 43,
+          "text": "Ich",
+          "start": 41.66,
+          "end": 41.88
+        },
+        {
+          "index": 44,
+          "text": "buche",
+          "start": 41.88,
+          "end": 42.22
+        },
+        {
+          "index": 45,
+          "text": "drei",
+          "start": 42.22,
+          "end": 42.54
+        },
+        {
+          "index": 46,
+          "text": "bis",
+          "start": 42.54,
+          "end": 42.8
+        },
+        {
+          "index": 47,
+          "text": "vier",
+          "start": 42.8,
+          "end": 43.2
+        },
+        {
+          "index": 48,
+          "text": "Mal",
+          "start": 43.2,
+          "end": 43.48
+        },
+        {
+          "index": 49,
+          "text": "im",
+          "start": 43.48,
+          "end": 43.76
+        },
+        {
+          "index": 50,
+          "text": "Monat",
+          "start": 43.76,
+          "end": 44.16
+        },
+        {
+          "index": 51,
+          "text": "ein",
+          "start": 44.16,
+          "end": 44.4
+        },
+        {
+          "index": 52,
+          "text": "Auto,",
+          "start": 44.4,
+          "end": 45.08
+        },
+        {
+          "index": 53,
+          "text": "zum",
+          "start": 45.12,
+          "end": 45.5
+        },
+        {
+          "index": 54,
+          "text": "Beispiel",
+          "start": 45.5,
+          "end": 45.9
+        },
+        {
+          "index": 55,
+          "text": "wenn",
+          "start": 45.9,
+          "end": 46.18
+        },
+        {
+          "index": 56,
+          "text": "ich",
+          "start": 46.18,
+          "end": 46.34
+        },
+        {
+          "index": 57,
+          "text": "einen",
+          "start": 46.34,
+          "end": 46.68
+        },
+        {
+          "index": 58,
+          "text": "Grosseinkauf",
+          "start": 46.68,
+          "end": 47.74
+        },
+        {
+          "index": 59,
+          "text": "mache",
+          "start": 47.74,
+          "end": 48.12
+        },
+        {
+          "index": 60,
+          "text": "oder",
+          "start": 48.12,
+          "end": 48.94
+        },
+        {
+          "index": 61,
+          "text": "wenn",
+          "start": 48.94,
+          "end": 49.44
+        },
+        {
+          "index": 62,
+          "text": "ich",
+          "start": 49.44,
+          "end": 49.62
+        },
+        {
+          "index": 63,
+          "text": "meine",
+          "start": 49.62,
+          "end": 49.88
+        },
+        {
+          "index": 64,
+          "text": "Freundin",
+          "start": 49.88,
+          "end": 50.38
+        },
+        {
+          "index": 65,
+          "text": "besuche.",
+          "start": 50.38,
+          "end": 51.04
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Sie ist vor ein paar Jahren an den Stadtrand gezogen.",
+      "start": 51.64,
+      "end": 54.96,
+      "words": [
+        {
+          "index": 66,
+          "text": "Sie",
+          "start": 51.64,
+          "end": 51.82
+        },
+        {
+          "index": 67,
+          "text": "ist",
+          "start": 51.82,
+          "end": 52.06
+        },
+        {
+          "index": 68,
+          "text": "vor",
+          "start": 52.06,
+          "end": 52.28
+        },
+        {
+          "index": 69,
+          "text": "ein",
+          "start": 52.28,
+          "end": 52.48
+        },
+        {
+          "index": 70,
+          "text": "paar",
+          "start": 52.48,
+          "end": 52.6
+        },
+        {
+          "index": 71,
+          "text": "Jahren",
+          "start": 52.6,
+          "end": 53.04
+        },
+        {
+          "index": 72,
+          "text": "an",
+          "start": 53.04,
+          "end": 53.26
+        },
+        {
+          "index": 73,
+          "text": "den",
+          "start": 53.26,
+          "end": 53.4
+        },
+        {
+          "index": 74,
+          "text": "Stadtrand",
+          "start": 53.4,
+          "end": 53.9
+        },
+        {
+          "index": 75,
+          "text": "gezogen.",
+          "start": 53.9,
+          "end": 54.96
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Seit sie dort wohnt, fahre ich immer mit dem Auto zu ihr.",
+      "start": 54.96,
+      "end": 59.16,
+      "words": [
+        {
+          "index": 76,
+          "text": "Seit",
+          "start": 54.96,
+          "end": 55.66
+        },
+        {
+          "index": 77,
+          "text": "sie",
+          "start": 55.66,
+          "end": 55.84
+        },
+        {
+          "index": 78,
+          "text": "dort",
+          "start": 55.84,
+          "end": 56.08
+        },
+        {
+          "index": 79,
+          "text": "wohnt,",
+          "start": 56.08,
+          "end": 56.68
+        },
+        {
+          "index": 80,
+          "text": "fahre",
+          "start": 56.68,
+          "end": 57.16
+        },
+        {
+          "index": 81,
+          "text": "ich",
+          "start": 57.16,
+          "end": 57.34
+        },
+        {
+          "index": 82,
+          "text": "immer",
+          "start": 57.34,
+          "end": 57.68
+        },
+        {
+          "index": 83,
+          "text": "mit",
+          "start": 57.68,
+          "end": 57.9
+        },
+        {
+          "index": 84,
+          "text": "dem",
+          "start": 57.9,
+          "end": 58.1
+        },
+        {
+          "index": 85,
+          "text": "Auto",
+          "start": 58.1,
+          "end": 58.44
+        },
+        {
+          "index": 86,
+          "text": "zu",
+          "start": 58.44,
+          "end": 58.7
+        },
+        {
+          "index": 87,
+          "text": "ihr.",
+          "start": 58.7,
+          "end": 59.16
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Mit dem Bus kommt man da nämlich nur ganz schlecht hin.",
+      "start": 59.92,
+      "end": 63.52,
+      "words": [
+        {
+          "index": 88,
+          "text": "Mit",
+          "start": 59.92,
+          "end": 60.12
+        },
+        {
+          "index": 89,
+          "text": "dem",
+          "start": 60.12,
+          "end": 60.32
+        },
+        {
+          "index": 90,
+          "text": "Bus",
+          "start": 60.32,
+          "end": 60.68
+        },
+        {
+          "index": 91,
+          "text": "kommt",
+          "start": 60.68,
+          "end": 61.06
+        },
+        {
+          "index": 92,
+          "text": "man",
+          "start": 61.06,
+          "end": 61.22
+        },
+        {
+          "index": 93,
+          "text": "da",
+          "start": 61.22,
+          "end": 61.4
+        },
+        {
+          "index": 94,
+          "text": "nämlich",
+          "start": 61.4,
+          "end": 61.66
+        },
+        {
+          "index": 95,
+          "text": "nur",
+          "start": 61.66,
+          "end": 62.0
+        },
+        {
+          "index": 96,
+          "text": "ganz",
+          "start": 62.0,
+          "end": 62.3
+        },
+        {
+          "index": 97,
+          "text": "schlecht",
+          "start": 62.3,
+          "end": 62.72
+        },
+        {
+          "index": 98,
+          "text": "hin.",
+          "start": 62.72,
+          "end": 63.52
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Und wenn man den Bus mal verpasst, muss man sehr lange warten, bis der nächste kommt.",
+      "start": 63.52,
+      "end": 69.94,
+      "words": [
+        {
+          "index": 99,
+          "text": "Und",
+          "start": 63.52,
+          "end": 64.52
+        },
+        {
+          "index": 100,
+          "text": "wenn",
+          "start": 64.52,
+          "end": 64.72
+        },
+        {
+          "index": 101,
+          "text": "man",
+          "start": 64.72,
+          "end": 64.9
+        },
+        {
+          "index": 102,
+          "text": "den",
+          "start": 64.9,
+          "end": 65.1
+        },
+        {
+          "index": 103,
+          "text": "Bus",
+          "start": 65.1,
+          "end": 65.4
+        },
+        {
+          "index": 104,
+          "text": "mal",
+          "start": 65.4,
+          "end": 65.64
+        },
+        {
+          "index": 105,
+          "text": "verpasst,",
+          "start": 65.64,
+          "end": 66.48
+        },
+        {
+          "index": 106,
+          "text": "muss",
+          "start": 66.48,
+          "end": 66.78
+        },
+        {
+          "index": 107,
+          "text": "man",
+          "start": 66.78,
+          "end": 66.98
+        },
+        {
+          "index": 108,
+          "text": "sehr",
+          "start": 66.98,
+          "end": 67.38
+        },
+        {
+          "index": 109,
+          "text": "lange",
+          "start": 67.38,
+          "end": 67.74
+        },
+        {
+          "index": 110,
+          "text": "warten,",
+          "start": 67.74,
+          "end": 68.44
+        },
+        {
+          "index": 111,
+          "text": "bis",
+          "start": 68.44,
+          "end": 68.72
+        },
+        {
+          "index": 112,
+          "text": "der",
+          "start": 68.72,
+          "end": 68.9
+        },
+        {
+          "index": 113,
+          "text": "nächste",
+          "start": 68.9,
+          "end": 69.2
+        },
+        {
+          "index": 114,
+          "text": "kommt.",
+          "start": 69.2,
+          "end": 69.94
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Weitere gute Gründe für Carsharing hören wir von Ingo Friedrich.",
+      "start": 71.02,
+      "end": 75.88,
+      "words": [
+        {
+          "index": 115,
+          "text": "Weitere",
+          "start": 71.02,
+          "end": 71.58
+        },
+        {
+          "index": 116,
+          "text": "gute",
+          "start": 71.58,
+          "end": 71.96
+        },
+        {
+          "index": 117,
+          "text": "Gründe",
+          "start": 71.96,
+          "end": 72.5
+        },
+        {
+          "index": 118,
+          "text": "für",
+          "start": 72.5,
+          "end": 72.86
+        },
+        {
+          "index": 119,
+          "text": "Carsharing",
+          "start": 72.86,
+          "end": 73.6
+        },
+        {
+          "index": 120,
+          "text": "hören",
+          "start": 73.6,
+          "end": 74.18
+        },
+        {
+          "index": 121,
+          "text": "wir",
+          "start": 74.18,
+          "end": 74.38
+        },
+        {
+          "index": 122,
+          "text": "von",
+          "start": 74.38,
+          "end": 74.62
+        },
+        {
+          "index": 123,
+          "text": "Ingo",
+          "start": 74.62,
+          "end": 75.08
+        },
+        {
+          "index": 124,
+          "text": "Friedrich.",
+          "start": 75.08,
+          "end": 75.88
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Der Ingenieur ist Single und arbeitet in einem Grossunternehmen.",
+      "start": 75.88,
+      "end": 80.54,
+      "words": [
+        {
+          "index": 125,
+          "text": "Der",
+          "start": 75.88,
+          "end": 76.4
+        },
+        {
+          "index": 126,
+          "text": "Ingenieur",
+          "start": 76.4,
+          "end": 77.02
+        },
+        {
+          "index": 127,
+          "text": "ist",
+          "start": 77.02,
+          "end": 77.36
+        },
+        {
+          "index": 128,
+          "text": "Single",
+          "start": 77.36,
+          "end": 77.74
+        },
+        {
+          "index": 129,
+          "text": "und",
+          "start": 77.74,
+          "end": 78.28
+        },
+        {
+          "index": 130,
+          "text": "arbeitet",
+          "start": 78.28,
+          "end": 78.8
+        },
+        {
+          "index": 131,
+          "text": "in",
+          "start": 78.8,
+          "end": 79.06
+        },
+        {
+          "index": 132,
+          "text": "einem",
+          "start": 79.06,
+          "end": 79.36
+        },
+        {
+          "index": 133,
+          "text": "Grossunternehmen.",
+          "start": 79.36,
+          "end": 80.54
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Ich hatte ein eigenes Auto, bis ich gemerkt habe, das lohnt sich nicht, hier mitten in der Stadt.",
+      "start": 80.54,
+      "end": 89.14,
+      "words": [
+        {
+          "index": 134,
+          "text": "Ich",
+          "start": 80.54,
+          "end": 82.98
+        },
+        {
+          "index": 135,
+          "text": "hatte",
+          "start": 82.98,
+          "end": 83.14
+        },
+        {
+          "index": 136,
+          "text": "ein",
+          "start": 83.14,
+          "end": 83.36
+        },
+        {
+          "index": 137,
+          "text": "eigenes",
+          "start": 83.36,
+          "end": 83.88
+        },
+        {
+          "index": 138,
+          "text": "Auto,",
+          "start": 83.88,
+          "end": 84.58
+        },
+        {
+          "index": 139,
+          "text": "bis",
+          "start": 84.58,
+          "end": 84.88
+        },
+        {
+          "index": 140,
+          "text": "ich",
+          "start": 84.88,
+          "end": 85.02
+        },
+        {
+          "index": 141,
+          "text": "gemerkt",
+          "start": 85.02,
+          "end": 85.4
+        },
+        {
+          "index": 142,
+          "text": "habe,",
+          "start": 85.4,
+          "end": 85.9
+        },
+        {
+          "index": 143,
+          "text": "das",
+          "start": 85.9,
+          "end": 86.66
+        },
+        {
+          "index": 144,
+          "text": "lohnt",
+          "start": 86.66,
+          "end": 86.96
+        },
+        {
+          "index": 145,
+          "text": "sich",
+          "start": 86.96,
+          "end": 87.12
+        },
+        {
+          "index": 146,
+          "text": "nicht,",
+          "start": 87.12,
+          "end": 87.56
+        },
+        {
+          "index": 147,
+          "text": "hier",
+          "start": 87.56,
+          "end": 87.86
+        },
+        {
+          "index": 148,
+          "text": "mitten",
+          "start": 87.86,
+          "end": 88.22
+        },
+        {
+          "index": 149,
+          "text": "in",
+          "start": 88.22,
+          "end": 88.4
+        },
+        {
+          "index": 150,
+          "text": "der",
+          "start": 88.4,
+          "end": 88.58
+        },
+        {
+          "index": 151,
+          "text": "Stadt.",
+          "start": 88.58,
+          "end": 89.14
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Bis man da einen Parkplatz findet, ist man mit den öffentlichen Verkehrsmitteln oder mit dem Fahrrad schon lange am Ziel.",
+      "start": 89.82,
+      "end": 97.14,
+      "words": [
+        {
+          "index": 152,
+          "text": "Bis",
+          "start": 89.82,
+          "end": 90.02
+        },
+        {
+          "index": 153,
+          "text": "man",
+          "start": 90.02,
+          "end": 90.2
+        },
+        {
+          "index": 154,
+          "text": "da",
+          "start": 90.2,
+          "end": 90.4
+        },
+        {
+          "index": 155,
+          "text": "einen",
+          "start": 90.4,
+          "end": 90.7
+        },
+        {
+          "index": 156,
+          "text": "Parkplatz",
+          "start": 90.7,
+          "end": 91.26
+        },
+        {
+          "index": 157,
+          "text": "findet,",
+          "start": 91.26,
+          "end": 91.84
+        },
+        {
+          "index": 158,
+          "text": "ist",
+          "start": 91.84,
+          "end": 92.32
+        },
+        {
+          "index": 159,
+          "text": "man",
+          "start": 92.32,
+          "end": 92.56
+        },
+        {
+          "index": 160,
+          "text": "mit",
+          "start": 92.56,
+          "end": 92.76
+        },
+        {
+          "index": 161,
+          "text": "den",
+          "start": 92.76,
+          "end": 92.9
+        },
+        {
+          "index": 162,
+          "text": "öffentlichen",
+          "start": 92.9,
+          "end": 93.62
+        },
+        {
+          "index": 163,
+          "text": "Verkehrsmitteln",
+          "start": 93.62,
+          "end": 94.48
+        },
+        {
+          "index": 164,
+          "text": "oder",
+          "start": 94.48,
+          "end": 94.76
+        },
+        {
+          "index": 165,
+          "text": "mit",
+          "start": 94.76,
+          "end": 94.96
+        },
+        {
+          "index": 166,
+          "text": "dem",
+          "start": 94.96,
+          "end": 95.12
+        },
+        {
+          "index": 167,
+          "text": "Fahrrad",
+          "start": 95.12,
+          "end": 95.68
+        },
+        {
+          "index": 168,
+          "text": "schon",
+          "start": 95.68,
+          "end": 96.06
+        },
+        {
+          "index": 169,
+          "text": "lange",
+          "start": 96.06,
+          "end": 96.36
+        },
+        {
+          "index": 170,
+          "text": "am",
+          "start": 96.36,
+          "end": 96.66
+        },
+        {
+          "index": 171,
+          "text": "Ziel.",
+          "start": 96.66,
+          "end": 97.14
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Seit ich meinen Wagen verkauft habe, muss ich mich um nichts mehr kümmern.",
+      "start": 97.94,
+      "end": 101.88,
+      "words": [
+        {
+          "index": 172,
+          "text": "Seit",
+          "start": 97.94,
+          "end": 98.18
+        },
+        {
+          "index": 173,
+          "text": "ich",
+          "start": 98.18,
+          "end": 98.34
+        },
+        {
+          "index": 174,
+          "text": "meinen",
+          "start": 98.34,
+          "end": 98.6
+        },
+        {
+          "index": 175,
+          "text": "Wagen",
+          "start": 98.6,
+          "end": 98.98
+        },
+        {
+          "index": 176,
+          "text": "verkauft",
+          "start": 98.98,
+          "end": 99.46
+        },
+        {
+          "index": 177,
+          "text": "habe,",
+          "start": 99.46,
+          "end": 100.0
+        },
+        {
+          "index": 178,
+          "text": "muss",
+          "start": 100.0,
+          "end": 100.42
+        },
+        {
+          "index": 179,
+          "text": "ich",
+          "start": 100.42,
+          "end": 100.56
+        },
+        {
+          "index": 180,
+          "text": "mich",
+          "start": 100.56,
+          "end": 100.68
+        },
+        {
+          "index": 181,
+          "text": "um",
+          "start": 100.68,
+          "end": 100.9
+        },
+        {
+          "index": 182,
+          "text": "nichts",
+          "start": 100.9,
+          "end": 101.12
+        },
+        {
+          "index": 183,
+          "text": "mehr",
+          "start": 101.12,
+          "end": 101.34
+        },
+        {
+          "index": 184,
+          "text": "kümmern.",
+          "start": 101.34,
+          "end": 101.88
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Keine Reparaturen, keine Versicherung, keine Kfz-Steuern.",
+      "start": 102.72,
+      "end": 107.44,
+      "words": [
+        {
+          "index": 185,
+          "text": "Keine",
+          "start": 102.72,
+          "end": 103.02
+        },
+        {
+          "index": 186,
+          "text": "Reparaturen,",
+          "start": 103.02,
+          "end": 104.34
+        },
+        {
+          "index": 187,
+          "text": "keine",
+          "start": 104.34,
+          "end": 104.72
+        },
+        {
+          "index": 188,
+          "text": "Versicherung,",
+          "start": 104.72,
+          "end": 105.98
+        },
+        {
+          "index": 189,
+          "text": "keine",
+          "start": 105.98,
+          "end": 106.26
+        },
+        {
+          "index": 190,
+          "text": "Kfz-Steuern.",
+          "start": 106.26,
+          "end": 107.44
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Und wenn ich doch mal ein Auto brauche?",
+      "start": 108.56,
+      "end": 110.82,
+      "words": [
+        {
+          "index": 191,
+          "text": "Und",
+          "start": 108.56,
+          "end": 108.74
+        },
+        {
+          "index": 192,
+          "text": "wenn",
+          "start": 108.74,
+          "end": 108.9
+        },
+        {
+          "index": 193,
+          "text": "ich",
+          "start": 108.9,
+          "end": 109.04
+        },
+        {
+          "index": 194,
+          "text": "doch",
+          "start": 109.04,
+          "end": 109.22
+        },
+        {
+          "index": 195,
+          "text": "mal",
+          "start": 109.22,
+          "end": 109.44
+        },
+        {
+          "index": 196,
+          "text": "ein",
+          "start": 109.44,
+          "end": 109.62
+        },
+        {
+          "index": 197,
+          "text": "Auto",
+          "start": 109.62,
+          "end": 109.88
+        },
+        {
+          "index": 198,
+          "text": "brauche?",
+          "start": 109.88,
+          "end": 110.82
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Seitdem es Carsharing gibt, ist das gar kein Problem mehr.",
+      "start": 110.82,
+      "end": 114.88,
+      "words": [
+        {
+          "index": 199,
+          "text": "Seitdem",
+          "start": 110.82,
+          "end": 111.6
+        },
+        {
+          "index": 200,
+          "text": "es",
+          "start": 111.6,
+          "end": 111.74
+        },
+        {
+          "index": 201,
+          "text": "Carsharing",
+          "start": 111.74,
+          "end": 112.36
+        },
+        {
+          "index": 202,
+          "text": "gibt,",
+          "start": 112.36,
+          "end": 112.86
+        },
+        {
+          "index": 203,
+          "text": "ist",
+          "start": 112.86,
+          "end": 113.3
+        },
+        {
+          "index": 204,
+          "text": "das",
+          "start": 113.3,
+          "end": 113.5
+        },
+        {
+          "index": 205,
+          "text": "gar",
+          "start": 113.5,
+          "end": 113.72
+        },
+        {
+          "index": 206,
+          "text": "kein",
+          "start": 113.72,
+          "end": 113.96
+        },
+        {
+          "index": 207,
+          "text": "Problem",
+          "start": 113.96,
+          "end": 114.32
+        },
+        {
+          "index": 208,
+          "text": "mehr.",
+          "start": 114.32,
+          "end": 114.88
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Einsteigen, losfahren, abstellen, fertig.",
+      "start": 115.42,
+      "end": 118.9,
+      "words": [
+        {
+          "index": 209,
+          "text": "Einsteigen,",
+          "start": 115.42,
+          "end": 116.28
+        },
+        {
+          "index": 210,
+          "text": "losfahren,",
+          "start": 116.28,
+          "end": 117.22
+        },
+        {
+          "index": 211,
+          "text": "abstellen,",
+          "start": 117.22,
+          "end": 118.0
+        },
+        {
+          "index": 212,
+          "text": "fertig.",
+          "start": 118.0,
+          "end": 118.9
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Einfacher und billiger geht's nicht, oder?",
+      "start": 118.9,
+      "end": 121.8,
+      "words": [
+        {
+          "index": 213,
+          "text": "Einfacher",
+          "start": 118.9,
+          "end": 119.86
+        },
+        {
+          "index": 214,
+          "text": "und",
+          "start": 119.86,
+          "end": 120.1
+        },
+        {
+          "index": 215,
+          "text": "billiger",
+          "start": 120.1,
+          "end": 120.54
+        },
+        {
+          "index": 216,
+          "text": "geht's",
+          "start": 120.54,
+          "end": 120.94
+        },
+        {
+          "index": 217,
+          "text": "nicht,",
+          "start": 120.94,
+          "end": 121.38
+        },
+        {
+          "index": 218,
+          "text": "oder?",
+          "start": 121.38,
+          "end": 121.8
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Auch Dana Raditsch aus Österreich braucht kein eigenes Auto.",
+      "start": 121.8,
+      "end": 127.22,
+      "words": [
+        {
+          "index": 219,
+          "text": "Auch",
+          "start": 121.8,
+          "end": 123.18
+        },
+        {
+          "index": 220,
+          "text": "Dana",
+          "start": 123.18,
+          "end": 123.6
+        },
+        {
+          "index": 221,
+          "text": "Raditsch",
+          "start": 123.62,
+          "end": 124.22
+        },
+        {
+          "index": 222,
+          "text": "aus",
+          "start": 124.22,
+          "end": 124.48
+        },
+        {
+          "index": 223,
+          "text": "Österreich",
+          "start": 124.48,
+          "end": 125.04
+        },
+        {
+          "index": 224,
+          "text": "braucht",
+          "start": 125.04,
+          "end": 125.9
+        },
+        {
+          "index": 225,
+          "text": "kein",
+          "start": 125.9,
+          "end": 126.22
+        },
+        {
+          "index": 226,
+          "text": "eigenes",
+          "start": 126.22,
+          "end": 126.78
+        },
+        {
+          "index": 227,
+          "text": "Auto.",
+          "start": 126.78,
+          "end": 127.22
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Wir haben die selbstständige Unternehmerin in der Nähe des Hauptbahnhofs getroffen, wo sie gerade ein Carsharing-Auto eingeparkt hat.",
+      "start": 127.8,
+      "end": 136.18,
+      "words": [
+        {
+          "index": 228,
+          "text": "Wir",
+          "start": 127.8,
+          "end": 127.98
+        },
+        {
+          "index": 229,
+          "text": "haben",
+          "start": 127.98,
+          "end": 128.22
+        },
+        {
+          "index": 230,
+          "text": "die",
+          "start": 128.22,
+          "end": 128.42
+        },
+        {
+          "index": 231,
+          "text": "selbstständige",
+          "start": 128.42,
+          "end": 129.38
+        },
+        {
+          "index": 232,
+          "text": "Unternehmerin",
+          "start": 129.38,
+          "end": 130.3
+        },
+        {
+          "index": 233,
+          "text": "in",
+          "start": 130.3,
+          "end": 130.48
+        },
+        {
+          "index": 234,
+          "text": "der",
+          "start": 130.48,
+          "end": 130.62
+        },
+        {
+          "index": 235,
+          "text": "Nähe",
+          "start": 130.62,
+          "end": 130.88
+        },
+        {
+          "index": 236,
+          "text": "des",
+          "start": 130.88,
+          "end": 131.06
+        },
+        {
+          "index": 237,
+          "text": "Hauptbahnhofs",
+          "start": 131.06,
+          "end": 131.88
+        },
+        {
+          "index": 238,
+          "text": "getroffen,",
+          "start": 131.88,
+          "end": 132.5
+        },
+        {
+          "index": 239,
+          "text": "wo",
+          "start": 132.5,
+          "end": 133.1
+        },
+        {
+          "index": 240,
+          "text": "sie",
+          "start": 133.1,
+          "end": 133.24
+        },
+        {
+          "index": 241,
+          "text": "gerade",
+          "start": 133.24,
+          "end": 133.54
+        },
+        {
+          "index": 242,
+          "text": "ein",
+          "start": 133.54,
+          "end": 133.82
+        },
+        {
+          "index": 243,
+          "text": "Carsharing-Auto",
+          "start": 133.82,
+          "end": 134.94
+        },
+        {
+          "index": 244,
+          "text": "eingeparkt",
+          "start": 134.94,
+          "end": 135.92
+        },
+        {
+          "index": 245,
+          "text": "hat.",
+          "start": 135.92,
+          "end": 136.18
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Frau Raditsch nutzt Carsharing hauptsächlich beruflich.",
+      "start": 137.26,
+      "end": 141.22,
+      "words": [
+        {
+          "index": 246,
+          "text": "Frau",
+          "start": 137.26,
+          "end": 137.54
+        },
+        {
+          "index": 247,
+          "text": "Raditsch",
+          "start": 137.54,
+          "end": 138.2
+        },
+        {
+          "index": 248,
+          "text": "nutzt",
+          "start": 138.2,
+          "end": 138.68
+        },
+        {
+          "index": 249,
+          "text": "Carsharing",
+          "start": 138.68,
+          "end": 139.4
+        },
+        {
+          "index": 250,
+          "text": "hauptsächlich",
+          "start": 139.4,
+          "end": 140.36
+        },
+        {
+          "index": 251,
+          "text": "beruflich.",
+          "start": 140.36,
+          "end": 141.22
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Ich bin sehr viel unterwegs, seitdem ich als Firmenberaterin arbeite, vor allem in Österreich und in Deutschland.",
+      "start": 141.22,
+      "end": 150.26,
+      "words": [
+        {
+          "index": 252,
+          "text": "Ich",
+          "start": 141.22,
+          "end": 143.02
+        },
+        {
+          "index": 253,
+          "text": "bin",
+          "start": 143.02,
+          "end": 143.24
+        },
+        {
+          "index": 254,
+          "text": "sehr",
+          "start": 143.24,
+          "end": 143.5
+        },
+        {
+          "index": 255,
+          "text": "viel",
+          "start": 143.5,
+          "end": 143.8
+        },
+        {
+          "index": 256,
+          "text": "unterwegs,",
+          "start": 143.8,
+          "end": 144.7
+        },
+        {
+          "index": 257,
+          "text": "seitdem",
+          "start": 144.7,
+          "end": 145.14
+        },
+        {
+          "index": 258,
+          "text": "ich",
+          "start": 145.14,
+          "end": 145.28
+        },
+        {
+          "index": 259,
+          "text": "als",
+          "start": 145.28,
+          "end": 145.46
+        },
+        {
+          "index": 260,
+          "text": "Firmenberaterin",
+          "start": 145.46,
+          "end": 146.46
+        },
+        {
+          "index": 261,
+          "text": "arbeite,",
+          "start": 146.46,
+          "end": 147.28
+        },
+        {
+          "index": 262,
+          "text": "vor",
+          "start": 147.28,
+          "end": 148.08
+        },
+        {
+          "index": 263,
+          "text": "allem",
+          "start": 148.08,
+          "end": 148.3
+        },
+        {
+          "index": 264,
+          "text": "in",
+          "start": 148.3,
+          "end": 148.48
+        },
+        {
+          "index": 265,
+          "text": "Österreich",
+          "start": 148.48,
+          "end": 148.92
+        },
+        {
+          "index": 266,
+          "text": "und",
+          "start": 148.92,
+          "end": 149.34
+        },
+        {
+          "index": 267,
+          "text": "in",
+          "start": 149.34,
+          "end": 149.5
+        },
+        {
+          "index": 268,
+          "text": "Deutschland.",
+          "start": 149.5,
+          "end": 150.26
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Die Verkehrsmittel, Bahn, Taxi, Mietwagen oder Carsharing wähle ich je nach Reiseziel.",
+      "start": 151.5,
+      "end": 159.18,
+      "words": [
+        {
+          "index": 269,
+          "text": "Die",
+          "start": 151.5,
+          "end": 151.66
+        },
+        {
+          "index": 270,
+          "text": "Verkehrsmittel,",
+          "start": 151.66,
+          "end": 152.78
+        },
+        {
+          "index": 271,
+          "text": "Bahn,",
+          "start": 152.78,
+          "end": 153.96
+        },
+        {
+          "index": 272,
+          "text": "Taxi,",
+          "start": 153.96,
+          "end": 154.98
+        },
+        {
+          "index": 273,
+          "text": "Mietwagen",
+          "start": 154.98,
+          "end": 155.62
+        },
+        {
+          "index": 274,
+          "text": "oder",
+          "start": 155.62,
+          "end": 156.18
+        },
+        {
+          "index": 275,
+          "text": "Carsharing",
+          "start": 156.18,
+          "end": 157.02
+        },
+        {
+          "index": 276,
+          "text": "wähle",
+          "start": 157.02,
+          "end": 157.78
+        },
+        {
+          "index": 277,
+          "text": "ich",
+          "start": 157.78,
+          "end": 157.96
+        },
+        {
+          "index": 278,
+          "text": "je",
+          "start": 157.96,
+          "end": 158.16
+        },
+        {
+          "index": 279,
+          "text": "nach",
+          "start": 158.16,
+          "end": 158.34
+        },
+        {
+          "index": 280,
+          "text": "Reiseziel.",
+          "start": 158.34,
+          "end": 159.18
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Sie werden lachen, bei schönem Wetter, und wenn mein Ziel nicht zu weit vom Bahnhof entfernt ist, nehme ich im Zug sogar mein Fahrrad mit.",
+      "start": 160.14,
+      "end": 170.36,
+      "words": [
+        {
+          "index": 281,
+          "text": "Sie",
+          "start": 160.14,
+          "end": 160.34
+        },
+        {
+          "index": 282,
+          "text": "werden",
+          "start": 160.34,
+          "end": 160.54
+        },
+        {
+          "index": 283,
+          "text": "lachen,",
+          "start": 160.54,
+          "end": 161.16
+        },
+        {
+          "index": 284,
+          "text": "bei",
+          "start": 161.16,
+          "end": 162.3
+        },
+        {
+          "index": 285,
+          "text": "schönem",
+          "start": 162.3,
+          "end": 162.72
+        },
+        {
+          "index": 286,
+          "text": "Wetter,",
+          "start": 162.72,
+          "end": 163.2
+        },
+        {
+          "index": 287,
+          "text": "und",
+          "start": 163.2,
+          "end": 164.22
+        },
+        {
+          "index": 288,
+          "text": "wenn",
+          "start": 164.22,
+          "end": 164.38
+        },
+        {
+          "index": 289,
+          "text": "mein",
+          "start": 164.38,
+          "end": 164.58
+        },
+        {
+          "index": 290,
+          "text": "Ziel",
+          "start": 164.58,
+          "end": 164.92
+        },
+        {
+          "index": 291,
+          "text": "nicht",
+          "start": 164.92,
+          "end": 165.2
+        },
+        {
+          "index": 292,
+          "text": "zu",
+          "start": 165.2,
+          "end": 165.38
+        },
+        {
+          "index": 293,
+          "text": "weit",
+          "start": 165.38,
+          "end": 165.62
+        },
+        {
+          "index": 294,
+          "text": "vom",
+          "start": 165.62,
+          "end": 165.82
+        },
+        {
+          "index": 295,
+          "text": "Bahnhof",
+          "start": 165.82,
+          "end": 166.22
+        },
+        {
+          "index": 296,
+          "text": "entfernt",
+          "start": 166.22,
+          "end": 166.7
+        },
+        {
+          "index": 297,
+          "text": "ist,",
+          "start": 166.7,
+          "end": 167.56
+        },
+        {
+          "index": 298,
+          "text": "nehme",
+          "start": 167.56,
+          "end": 168.16
+        },
+        {
+          "index": 299,
+          "text": "ich",
+          "start": 168.16,
+          "end": 168.34
+        },
+        {
+          "index": 300,
+          "text": "im",
+          "start": 168.34,
+          "end": 168.48
+        },
+        {
+          "index": 301,
+          "text": "Zug",
+          "start": 168.48,
+          "end": 168.88
+        },
+        {
+          "index": 302,
+          "text": "sogar",
+          "start": 168.88,
+          "end": 169.32
+        },
+        {
+          "index": 303,
+          "text": "mein",
+          "start": 169.32,
+          "end": 169.58
+        },
+        {
+          "index": 304,
+          "text": "Fahrrad",
+          "start": 169.58,
+          "end": 169.98
+        },
+        {
+          "index": 305,
+          "text": "mit.",
+          "start": 169.98,
+          "end": 170.36
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "So ein Verkehrsmittel-Mix ist nicht teuer, praktisch und auch noch gut für die Umwelt.",
+      "start": 171.34,
+      "end": 178.22,
+      "words": [
+        {
+          "index": 306,
+          "text": "So",
+          "start": 171.34,
+          "end": 171.54
+        },
+        {
+          "index": 307,
+          "text": "ein",
+          "start": 171.54,
+          "end": 171.8
+        },
+        {
+          "index": 308,
+          "text": "Verkehrsmittel-Mix",
+          "start": 171.8,
+          "end": 173.06
+        },
+        {
+          "index": 309,
+          "text": "ist",
+          "start": 173.06,
+          "end": 173.68
+        },
+        {
+          "index": 310,
+          "text": "nicht",
+          "start": 173.68,
+          "end": 173.88
+        },
+        {
+          "index": 311,
+          "text": "teuer,",
+          "start": 173.88,
+          "end": 174.74
+        },
+        {
+          "index": 312,
+          "text": "praktisch",
+          "start": 174.74,
+          "end": 175.74
+        },
+        {
+          "index": 313,
+          "text": "und",
+          "start": 175.74,
+          "end": 176.64
+        },
+        {
+          "index": 314,
+          "text": "auch",
+          "start": 176.64,
+          "end": 176.92
+        },
+        {
+          "index": 315,
+          "text": "noch",
+          "start": 176.92,
+          "end": 177.08
+        },
+        {
+          "index": 316,
+          "text": "gut",
+          "start": 177.08,
+          "end": 177.3
+        },
+        {
+          "index": 317,
+          "text": "für",
+          "start": 177.3,
+          "end": 177.44
+        },
+        {
+          "index": 318,
+          "text": "die",
+          "start": 177.44,
+          "end": 177.58
+        },
+        {
+          "index": 319,
+          "text": "Umwelt.",
+          "start": 177.58,
+          "end": 178.22
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Ich glaube, es dauert nicht mehr lange, bis die meisten Geschäftsleute so reisen wie ich.",
+      "start": 179.42,
+      "end": 185.36,
+      "words": [
+        {
+          "index": 320,
+          "text": "Ich",
+          "start": 179.42,
+          "end": 179.7
+        },
+        {
+          "index": 321,
+          "text": "glaube,",
+          "start": 179.7,
+          "end": 180.48
+        },
+        {
+          "index": 322,
+          "text": "es",
+          "start": 180.48,
+          "end": 180.94
+        },
+        {
+          "index": 323,
+          "text": "dauert",
+          "start": 180.94,
+          "end": 181.34
+        },
+        {
+          "index": 324,
+          "text": "nicht",
+          "start": 181.34,
+          "end": 181.54
+        },
+        {
+          "index": 325,
+          "text": "mehr",
+          "start": 181.54,
+          "end": 181.74
+        },
+        {
+          "index": 326,
+          "text": "lange,",
+          "start": 181.74,
+          "end": 182.32
+        },
+        {
+          "index": 327,
+          "text": "bis",
+          "start": 182.32,
+          "end": 182.74
+        },
+        {
+          "index": 328,
+          "text": "die",
+          "start": 182.74,
+          "end": 182.9
+        },
+        {
+          "index": 329,
+          "text": "meisten",
+          "start": 182.9,
+          "end": 183.26
+        },
+        {
+          "index": 330,
+          "text": "Geschäftsleute",
+          "start": 183.26,
+          "end": 184.2
+        },
+        {
+          "index": 331,
+          "text": "so",
+          "start": 184.2,
+          "end": 184.42
+        },
+        {
+          "index": 332,
+          "text": "reisen",
+          "start": 184.42,
+          "end": 184.78
+        },
+        {
+          "index": 333,
+          "text": "wie",
+          "start": 184.78,
+          "end": 184.94
+        },
+        {
+          "index": 334,
+          "text": "ich.",
+          "start": 184.94,
+          "end": 185.36
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Ob es wirklich so kommt, wissen wir noch nicht.",
+      "start": 186.52,
+      "end": 189.24,
+      "words": [
+        {
+          "index": 335,
+          "text": "Ob",
+          "start": 186.52,
+          "end": 186.76
+        },
+        {
+          "index": 336,
+          "text": "es",
+          "start": 186.76,
+          "end": 186.96
+        },
+        {
+          "index": 337,
+          "text": "wirklich",
+          "start": 186.96,
+          "end": 187.32
+        },
+        {
+          "index": 338,
+          "text": "so",
+          "start": 187.32,
+          "end": 187.56
+        },
+        {
+          "index": 339,
+          "text": "kommt,",
+          "start": 187.56,
+          "end": 188.08
+        },
+        {
+          "index": 340,
+          "text": "wissen",
+          "start": 188.08,
+          "end": 188.46
+        },
+        {
+          "index": 341,
+          "text": "wir",
+          "start": 188.46,
+          "end": 188.64
+        },
+        {
+          "index": 342,
+          "text": "noch",
+          "start": 188.64,
+          "end": 188.84
+        },
+        {
+          "index": 343,
+          "text": "nicht.",
+          "start": 188.84,
+          "end": 189.24
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Aber die Entwicklung in den letzten Jahren gibt Frau Raditsch recht.",
+      "start": 189.24,
+      "end": 194.18,
+      "words": [
+        {
+          "index": 344,
+          "text": "Aber",
+          "start": 189.24,
+          "end": 190.32
+        },
+        {
+          "index": 345,
+          "text": "die",
+          "start": 190.32,
+          "end": 190.56
+        },
+        {
+          "index": 346,
+          "text": "Entwicklung",
+          "start": 190.56,
+          "end": 191.14
+        },
+        {
+          "index": 347,
+          "text": "in",
+          "start": 191.14,
+          "end": 191.4
+        },
+        {
+          "index": 348,
+          "text": "den",
+          "start": 191.4,
+          "end": 191.54
+        },
+        {
+          "index": 349,
+          "text": "letzten",
+          "start": 191.54,
+          "end": 191.86
+        },
+        {
+          "index": 350,
+          "text": "Jahren",
+          "start": 191.86,
+          "end": 192.3
+        },
+        {
+          "index": 351,
+          "text": "gibt",
+          "start": 192.3,
+          "end": 192.84
+        },
+        {
+          "index": 352,
+          "text": "Frau",
+          "start": 192.84,
+          "end": 193.14
+        },
+        {
+          "index": 353,
+          "text": "Raditsch",
+          "start": 193.14,
+          "end": 193.74
+        },
+        {
+          "index": 354,
+          "text": "recht.",
+          "start": 193.74,
+          "end": 194.18
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "In mittleren und grösseren Städten hat Carsharing heute schon einen festen Platz im Verkehrsmittelangebot.",
+      "start": 195.14,
+      "end": 201.8,
+      "words": [
+        {
+          "index": 355,
+          "text": "In",
+          "start": 195.14,
+          "end": 195.28
+        },
+        {
+          "index": 356,
+          "text": "mittleren",
+          "start": 195.28,
+          "end": 195.86
+        },
+        {
+          "index": 357,
+          "text": "und",
+          "start": 195.86,
+          "end": 196.1
+        },
+        {
+          "index": 358,
+          "text": "grösseren",
+          "start": 196.1,
+          "end": 196.68
+        },
+        {
+          "index": 359,
+          "text": "Städten",
+          "start": 196.68,
+          "end": 197.22
+        },
+        {
+          "index": 360,
+          "text": "hat",
+          "start": 197.22,
+          "end": 197.6
+        },
+        {
+          "index": 361,
+          "text": "Carsharing",
+          "start": 197.6,
+          "end": 198.36
+        },
+        {
+          "index": 362,
+          "text": "heute",
+          "start": 198.36,
+          "end": 198.68
+        },
+        {
+          "index": 363,
+          "text": "schon",
+          "start": 198.68,
+          "end": 198.96
+        },
+        {
+          "index": 364,
+          "text": "einen",
+          "start": 198.96,
+          "end": 199.32
+        },
+        {
+          "index": 365,
+          "text": "festen",
+          "start": 199.32,
+          "end": 199.82
+        },
+        {
+          "index": 366,
+          "text": "Platz",
+          "start": 199.82,
+          "end": 200.12
+        },
+        {
+          "index": 367,
+          "text": "im",
+          "start": 200.12,
+          "end": 200.42
+        },
+        {
+          "index": 368,
+          "text": "Verkehrsmittelangebot.",
+          "start": 200.42,
+          "end": 201.8
+        }
+      ]
+    }
+  ]
+}

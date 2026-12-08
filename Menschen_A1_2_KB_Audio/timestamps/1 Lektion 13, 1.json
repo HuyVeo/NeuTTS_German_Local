@@ -1,0 +1,1033 @@
+{
+  "id": "1 Lektion 13, 1",
+  "audio_file": "1 Lektion 13, 1.mp3",
+  "text_file": "1 Lektion 13, 1.txt",
+  "duration": 102.56,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740415.6538649,
+  "raw_text": "Lektion dreizehn. Wir suchen das Hotel Maritim. Aufgabe eins. Nach sechshundert Metern bitte rechts abbiegen. Sechshundert Meter? Ach, das ist da unten, vor der Brücke. Jetzt schon nach rechts? Meinst du? Nein, nein, das ist falsch. Was? Warum denn? Nach vierhundert Metern bitte rechts abbiegen. Hier auf meinem Plan steht das ganz anders. Ganz anders? Ja, wie denn? Was steht denn da? Nach zweihundert Metern bitte rechts abbiegen. Nein, das kann einfach nicht sein. Hier geht es noch ein oder zwei Kilometer geradeaus weiter. Ja, was jetzt? Jetzt bitte rechts abbiegen. Nein, nein, nicht abbiegen, fahr geradeaus weiter. Und wenn dein Plan falsch ist? Bitte wenden Sie. Hörst du? Bitte wenden Sie! Was machen wir dann? Bitte wenden Sie! So, Schluss! Bitte wenden Sie! Mein Plan ist nicht falsch!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion dreizehn.",
+      "start": 0.0,
+      "end": 2.32,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.3
+        },
+        {
+          "index": 1,
+          "text": "dreizehn.",
+          "start": 1.3,
+          "end": 2.32
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Wir suchen das Hotel Maritim.",
+      "start": 2.32,
+      "end": 5.56,
+      "words": [
+        {
+          "index": 2,
+          "text": "Wir",
+          "start": 2.32,
+          "end": 3.04
+        },
+        {
+          "index": 3,
+          "text": "suchen",
+          "start": 3.04,
+          "end": 3.42
+        },
+        {
+          "index": 4,
+          "text": "das",
+          "start": 3.42,
+          "end": 3.68
+        },
+        {
+          "index": 5,
+          "text": "Hotel",
+          "start": 3.68,
+          "end": 4.08
+        },
+        {
+          "index": 6,
+          "text": "Maritim.",
+          "start": 4.08,
+          "end": 5.56
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe eins.",
+      "start": 5.56,
+      "end": 9.46,
+      "words": [
+        {
+          "index": 7,
+          "text": "Aufgabe",
+          "start": 5.56,
+          "end": 7.08
+        },
+        {
+          "index": 8,
+          "text": "eins.",
+          "start": 7.08,
+          "end": 9.46
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Nach sechshundert Metern bitte rechts abbiegen.",
+      "start": 14.94,
+      "end": 18.04,
+      "words": [
+        {
+          "index": 9,
+          "text": "Nach",
+          "start": 14.94,
+          "end": 15.24
+        },
+        {
+          "index": 10,
+          "text": "sechshundert",
+          "start": 15.24,
+          "end": 15.94
+        },
+        {
+          "index": 11,
+          "text": "Metern",
+          "start": 15.94,
+          "end": 16.46
+        },
+        {
+          "index": 12,
+          "text": "bitte",
+          "start": 16.46,
+          "end": 16.8
+        },
+        {
+          "index": 13,
+          "text": "rechts",
+          "start": 16.8,
+          "end": 17.28
+        },
+        {
+          "index": 14,
+          "text": "abbiegen.",
+          "start": 17.28,
+          "end": 18.04
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Sechshundert Meter?",
+      "start": 18.84,
+      "end": 20.08,
+      "words": [
+        {
+          "index": 15,
+          "text": "Sechshundert",
+          "start": 18.84,
+          "end": 19.42
+        },
+        {
+          "index": 16,
+          "text": "Meter?",
+          "start": 19.42,
+          "end": 20.08
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Ach, das ist da unten, vor der Brücke.",
+      "start": 20.08,
+      "end": 23.6,
+      "words": [
+        {
+          "index": 17,
+          "text": "Ach,",
+          "start": 20.08,
+          "end": 21.46
+        },
+        {
+          "index": 18,
+          "text": "das",
+          "start": 21.46,
+          "end": 21.6
+        },
+        {
+          "index": 19,
+          "text": "ist",
+          "start": 21.6,
+          "end": 21.78
+        },
+        {
+          "index": 20,
+          "text": "da",
+          "start": 21.78,
+          "end": 21.94
+        },
+        {
+          "index": 21,
+          "text": "unten,",
+          "start": 21.94,
+          "end": 22.6
+        },
+        {
+          "index": 22,
+          "text": "vor",
+          "start": 22.6,
+          "end": 22.92
+        },
+        {
+          "index": 23,
+          "text": "der",
+          "start": 22.92,
+          "end": 23.06
+        },
+        {
+          "index": 24,
+          "text": "Brücke.",
+          "start": 23.06,
+          "end": 23.6
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Jetzt schon nach rechts?",
+      "start": 24.08,
+      "end": 25.94,
+      "words": [
+        {
+          "index": 25,
+          "text": "Jetzt",
+          "start": 24.08,
+          "end": 24.38
+        },
+        {
+          "index": 26,
+          "text": "schon",
+          "start": 24.38,
+          "end": 24.68
+        },
+        {
+          "index": 27,
+          "text": "nach",
+          "start": 24.68,
+          "end": 24.98
+        },
+        {
+          "index": 28,
+          "text": "rechts?",
+          "start": 24.98,
+          "end": 25.94
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Meinst du?",
+      "start": 25.94,
+      "end": 27.2,
+      "words": [
+        {
+          "index": 29,
+          "text": "Meinst",
+          "start": 25.94,
+          "end": 26.62
+        },
+        {
+          "index": 30,
+          "text": "du?",
+          "start": 26.62,
+          "end": 27.2
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Nein, nein, das ist falsch.",
+      "start": 29.38,
+      "end": 32.28,
+      "words": [
+        {
+          "index": 31,
+          "text": "Nein,",
+          "start": 29.38,
+          "end": 30.5
+        },
+        {
+          "index": 32,
+          "text": "nein,",
+          "start": 30.5,
+          "end": 31.2
+        },
+        {
+          "index": 33,
+          "text": "das",
+          "start": 31.2,
+          "end": 31.36
+        },
+        {
+          "index": 34,
+          "text": "ist",
+          "start": 31.36,
+          "end": 31.56
+        },
+        {
+          "index": 35,
+          "text": "falsch.",
+          "start": 31.56,
+          "end": 32.28
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Was?",
+      "start": 32.5,
+      "end": 33.16,
+      "words": [
+        {
+          "index": 36,
+          "text": "Was?",
+          "start": 32.5,
+          "end": 33.16
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Warum denn?",
+      "start": 33.16,
+      "end": 34.48,
+      "words": [
+        {
+          "index": 37,
+          "text": "Warum",
+          "start": 33.16,
+          "end": 33.96
+        },
+        {
+          "index": 38,
+          "text": "denn?",
+          "start": 33.96,
+          "end": 34.48
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Nach vierhundert Metern bitte rechts abbiegen.",
+      "start": 34.62,
+      "end": 37.94,
+      "words": [
+        {
+          "index": 39,
+          "text": "Nach",
+          "start": 34.62,
+          "end": 34.88
+        },
+        {
+          "index": 40,
+          "text": "vierhundert",
+          "start": 34.88,
+          "end": 35.6
+        },
+        {
+          "index": 41,
+          "text": "Metern",
+          "start": 35.6,
+          "end": 36.18
+        },
+        {
+          "index": 42,
+          "text": "bitte",
+          "start": 36.18,
+          "end": 36.62
+        },
+        {
+          "index": 43,
+          "text": "rechts",
+          "start": 36.62,
+          "end": 37.16
+        },
+        {
+          "index": 44,
+          "text": "abbiegen.",
+          "start": 37.16,
+          "end": 37.94
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Hier auf meinem Plan steht das ganz anders.",
+      "start": 38.7,
+      "end": 43.2,
+      "words": [
+        {
+          "index": 45,
+          "text": "Hier",
+          "start": 38.7,
+          "end": 39.06
+        },
+        {
+          "index": 46,
+          "text": "auf",
+          "start": 39.06,
+          "end": 39.36
+        },
+        {
+          "index": 47,
+          "text": "meinem",
+          "start": 39.36,
+          "end": 39.7
+        },
+        {
+          "index": 48,
+          "text": "Plan",
+          "start": 39.7,
+          "end": 40.26
+        },
+        {
+          "index": 49,
+          "text": "steht",
+          "start": 40.26,
+          "end": 41.66
+        },
+        {
+          "index": 50,
+          "text": "das",
+          "start": 41.66,
+          "end": 41.98
+        },
+        {
+          "index": 51,
+          "text": "ganz",
+          "start": 41.98,
+          "end": 42.24
+        },
+        {
+          "index": 52,
+          "text": "anders.",
+          "start": 42.24,
+          "end": 43.2
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Ganz anders?",
+      "start": 44.14,
+      "end": 45.42,
+      "words": [
+        {
+          "index": 53,
+          "text": "Ganz",
+          "start": 44.14,
+          "end": 44.46
+        },
+        {
+          "index": 54,
+          "text": "anders?",
+          "start": 44.46,
+          "end": 45.42
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Ja, wie denn?",
+      "start": 45.42,
+      "end": 46.78,
+      "words": [
+        {
+          "index": 55,
+          "text": "Ja,",
+          "start": 45.42,
+          "end": 46.18
+        },
+        {
+          "index": 56,
+          "text": "wie",
+          "start": 46.18,
+          "end": 46.28
+        },
+        {
+          "index": 57,
+          "text": "denn?",
+          "start": 46.28,
+          "end": 46.78
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Was steht denn da?",
+      "start": 46.78,
+      "end": 48.36,
+      "words": [
+        {
+          "index": 58,
+          "text": "Was",
+          "start": 46.78,
+          "end": 47.54
+        },
+        {
+          "index": 59,
+          "text": "steht",
+          "start": 47.54,
+          "end": 47.78
+        },
+        {
+          "index": 60,
+          "text": "denn",
+          "start": 47.78,
+          "end": 47.94
+        },
+        {
+          "index": 61,
+          "text": "da?",
+          "start": 47.94,
+          "end": 48.36
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Nach zweihundert Metern bitte rechts abbiegen.",
+      "start": 48.76,
+      "end": 52.1,
+      "words": [
+        {
+          "index": 62,
+          "text": "Nach",
+          "start": 48.76,
+          "end": 49.1
+        },
+        {
+          "index": 63,
+          "text": "zweihundert",
+          "start": 49.1,
+          "end": 49.8
+        },
+        {
+          "index": 64,
+          "text": "Metern",
+          "start": 49.8,
+          "end": 50.36
+        },
+        {
+          "index": 65,
+          "text": "bitte",
+          "start": 50.36,
+          "end": 50.8
+        },
+        {
+          "index": 66,
+          "text": "rechts",
+          "start": 50.8,
+          "end": 51.32
+        },
+        {
+          "index": 67,
+          "text": "abbiegen.",
+          "start": 51.32,
+          "end": 52.1
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Nein, das kann einfach nicht sein.",
+      "start": 54.1,
+      "end": 57.14,
+      "words": [
+        {
+          "index": 68,
+          "text": "Nein,",
+          "start": 54.1,
+          "end": 54.96
+        },
+        {
+          "index": 69,
+          "text": "das",
+          "start": 54.96,
+          "end": 55.58
+        },
+        {
+          "index": 70,
+          "text": "kann",
+          "start": 55.58,
+          "end": 55.82
+        },
+        {
+          "index": 71,
+          "text": "einfach",
+          "start": 55.82,
+          "end": 56.22
+        },
+        {
+          "index": 72,
+          "text": "nicht",
+          "start": 56.22,
+          "end": 56.44
+        },
+        {
+          "index": 73,
+          "text": "sein.",
+          "start": 56.44,
+          "end": 57.14
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Hier geht es noch ein oder zwei Kilometer geradeaus weiter.",
+      "start": 57.14,
+      "end": 62.84,
+      "words": [
+        {
+          "index": 74,
+          "text": "Hier",
+          "start": 57.14,
+          "end": 59.1
+        },
+        {
+          "index": 75,
+          "text": "geht",
+          "start": 59.1,
+          "end": 59.34
+        },
+        {
+          "index": 76,
+          "text": "es",
+          "start": 59.34,
+          "end": 59.52
+        },
+        {
+          "index": 77,
+          "text": "noch",
+          "start": 59.52,
+          "end": 59.76
+        },
+        {
+          "index": 78,
+          "text": "ein",
+          "start": 59.76,
+          "end": 60.14
+        },
+        {
+          "index": 79,
+          "text": "oder",
+          "start": 60.14,
+          "end": 60.36
+        },
+        {
+          "index": 80,
+          "text": "zwei",
+          "start": 60.36,
+          "end": 60.68
+        },
+        {
+          "index": 81,
+          "text": "Kilometer",
+          "start": 60.68,
+          "end": 61.42
+        },
+        {
+          "index": 82,
+          "text": "geradeaus",
+          "start": 61.42,
+          "end": 62.16
+        },
+        {
+          "index": 83,
+          "text": "weiter.",
+          "start": 62.16,
+          "end": 62.84
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Ja, was jetzt?",
+      "start": 63.6,
+      "end": 65.3,
+      "words": [
+        {
+          "index": 84,
+          "text": "Ja,",
+          "start": 63.6,
+          "end": 64.14
+        },
+        {
+          "index": 85,
+          "text": "was",
+          "start": 64.14,
+          "end": 64.62
+        },
+        {
+          "index": 86,
+          "text": "jetzt?",
+          "start": 64.62,
+          "end": 65.3
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Jetzt bitte rechts abbiegen.",
+      "start": 65.66,
+      "end": 67.78,
+      "words": [
+        {
+          "index": 87,
+          "text": "Jetzt",
+          "start": 65.66,
+          "end": 65.98
+        },
+        {
+          "index": 88,
+          "text": "bitte",
+          "start": 65.98,
+          "end": 66.42
+        },
+        {
+          "index": 89,
+          "text": "rechts",
+          "start": 66.42,
+          "end": 67.0
+        },
+        {
+          "index": 90,
+          "text": "abbiegen.",
+          "start": 67.0,
+          "end": 67.78
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Nein, nein, nicht abbiegen, fahr geradeaus weiter.",
+      "start": 68.18,
+      "end": 72.9,
+      "words": [
+        {
+          "index": 91,
+          "text": "Nein,",
+          "start": 68.18,
+          "end": 68.7
+        },
+        {
+          "index": 92,
+          "text": "nein,",
+          "start": 68.7,
+          "end": 69.38
+        },
+        {
+          "index": 93,
+          "text": "nicht",
+          "start": 69.38,
+          "end": 69.92
+        },
+        {
+          "index": 94,
+          "text": "abbiegen,",
+          "start": 69.92,
+          "end": 70.8
+        },
+        {
+          "index": 95,
+          "text": "fahr",
+          "start": 70.8,
+          "end": 71.48
+        },
+        {
+          "index": 96,
+          "text": "geradeaus",
+          "start": 71.48,
+          "end": 72.18
+        },
+        {
+          "index": 97,
+          "text": "weiter.",
+          "start": 72.18,
+          "end": 72.9
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Und wenn dein Plan falsch ist?",
+      "start": 79.04,
+      "end": 81.16,
+      "words": [
+        {
+          "index": 98,
+          "text": "Und",
+          "start": 79.04,
+          "end": 79.44
+        },
+        {
+          "index": 99,
+          "text": "wenn",
+          "start": 79.44,
+          "end": 79.9
+        },
+        {
+          "index": 100,
+          "text": "dein",
+          "start": 79.9,
+          "end": 80.08
+        },
+        {
+          "index": 101,
+          "text": "Plan",
+          "start": 80.08,
+          "end": 80.42
+        },
+        {
+          "index": 102,
+          "text": "falsch",
+          "start": 80.42,
+          "end": 80.78
+        },
+        {
+          "index": 103,
+          "text": "ist?",
+          "start": 80.78,
+          "end": 81.16
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Bitte wenden Sie.",
+      "start": 81.22,
+      "end": 82.46,
+      "words": [
+        {
+          "index": 104,
+          "text": "Bitte",
+          "start": 81.22,
+          "end": 81.5
+        },
+        {
+          "index": 105,
+          "text": "wenden",
+          "start": 81.5,
+          "end": 82.02
+        },
+        {
+          "index": 106,
+          "text": "Sie.",
+          "start": 82.02,
+          "end": 82.46
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Hörst du?",
+      "start": 82.68,
+      "end": 83.86,
+      "words": [
+        {
+          "index": 107,
+          "text": "Hörst",
+          "start": 82.68,
+          "end": 83.42
+        },
+        {
+          "index": 108,
+          "text": "du?",
+          "start": 83.42,
+          "end": 83.86
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Bitte wenden Sie!",
+      "start": 83.86,
+      "end": 85.6,
+      "words": [
+        {
+          "index": 109,
+          "text": "Bitte",
+          "start": 83.86,
+          "end": 84.56
+        },
+        {
+          "index": 110,
+          "text": "wenden",
+          "start": 84.56,
+          "end": 85.1
+        },
+        {
+          "index": 111,
+          "text": "Sie!",
+          "start": 85.1,
+          "end": 85.6
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Was machen wir dann?",
+      "start": 86.06,
+      "end": 87.4,
+      "words": [
+        {
+          "index": 112,
+          "text": "Was",
+          "start": 86.06,
+          "end": 86.48
+        },
+        {
+          "index": 113,
+          "text": "machen",
+          "start": 86.48,
+          "end": 86.82
+        },
+        {
+          "index": 114,
+          "text": "wir",
+          "start": 86.82,
+          "end": 87.0
+        },
+        {
+          "index": 115,
+          "text": "dann?",
+          "start": 87.0,
+          "end": 87.4
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Bitte wenden Sie!",
+      "start": 87.4,
+      "end": 88.58,
+      "words": [
+        {
+          "index": 116,
+          "text": "Bitte",
+          "start": 87.4,
+          "end": 87.68
+        },
+        {
+          "index": 117,
+          "text": "wenden",
+          "start": 87.68,
+          "end": 88.2
+        },
+        {
+          "index": 118,
+          "text": "Sie!",
+          "start": 88.2,
+          "end": 88.58
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "So, Schluss!",
+      "start": 88.6,
+      "end": 89.94,
+      "words": [
+        {
+          "index": 119,
+          "text": "So,",
+          "start": 88.6,
+          "end": 88.64
+        },
+        {
+          "index": 120,
+          "text": "Schluss!",
+          "start": 88.64,
+          "end": 89.94
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "Bitte wenden Sie!",
+      "start": 89.94,
+      "end": 91.5,
+      "words": [
+        {
+          "index": 121,
+          "text": "Bitte",
+          "start": 89.94,
+          "end": 90.76
+        },
+        {
+          "index": 122,
+          "text": "wenden",
+          "start": 90.76,
+          "end": 91.36
+        },
+        {
+          "index": 123,
+          "text": "Sie!",
+          "start": 91.36,
+          "end": 91.5
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Mein Plan ist nicht falsch!",
+      "start": 92.5,
+      "end": 94.78,
+      "words": [
+        {
+          "index": 124,
+          "text": "Mein",
+          "start": 92.5,
+          "end": 92.8
+        },
+        {
+          "index": 125,
+          "text": "Plan",
+          "start": 92.8,
+          "end": 93.24
+        },
+        {
+          "index": 126,
+          "text": "ist",
+          "start": 93.24,
+          "end": 93.64
+        },
+        {
+          "index": 127,
+          "text": "nicht",
+          "start": 93.64,
+          "end": 93.94
+        },
+        {
+          "index": 128,
+          "text": "falsch!",
+          "start": 93.94,
+          "end": 94.78
+        }
+      ]
+    }
+  ]
+}

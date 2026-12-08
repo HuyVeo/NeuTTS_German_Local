@@ -1,0 +1,239 @@
+{
+  "id": "34-Lektion12-5_4",
+  "audio_file": "34-Lektion12-5_4.mp3",
+  "text_file": "34-Lektion12-5_4.txt",
+  "duration": 15.88,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741676.681658,
+  "raw_text": "4. Ich esse gerne Süssigkeiten, Bananen und Schnitzel, aber nicht gleichzeitig. Wenn wir uns abends einen Film ansehen, dann macht Mama oft einen Teller mit Obst und Schokolade, manchmal gibt es auch Chips dazu.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "4.",
+      "start": 0.0,
+      "end": 1.02,
+      "words": [
+        {
+          "index": 0,
+          "text": "4.",
+          "start": 0.0,
+          "end": 1.02
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich esse gerne Süssigkeiten, Bananen und Schnitzel, aber nicht gleichzeitig.",
+      "start": 1.02,
+      "end": 7.5,
+      "words": [
+        {
+          "index": 1,
+          "text": "Ich",
+          "start": 1.02,
+          "end": 2.66
+        },
+        {
+          "index": 2,
+          "text": "esse",
+          "start": 2.66,
+          "end": 2.98
+        },
+        {
+          "index": 3,
+          "text": "gerne",
+          "start": 2.98,
+          "end": 3.3
+        },
+        {
+          "index": 4,
+          "text": "Süssigkeiten,",
+          "start": 3.3,
+          "end": 4.28
+        },
+        {
+          "index": 5,
+          "text": "Bananen",
+          "start": 4.28,
+          "end": 4.8
+        },
+        {
+          "index": 6,
+          "text": "und",
+          "start": 4.8,
+          "end": 4.98
+        },
+        {
+          "index": 7,
+          "text": "Schnitzel,",
+          "start": 4.98,
+          "end": 5.62
+        },
+        {
+          "index": 8,
+          "text": "aber",
+          "start": 5.62,
+          "end": 6.1
+        },
+        {
+          "index": 9,
+          "text": "nicht",
+          "start": 6.1,
+          "end": 6.38
+        },
+        {
+          "index": 10,
+          "text": "gleichzeitig.",
+          "start": 6.38,
+          "end": 7.5
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Wenn wir uns abends einen Film ansehen, dann macht Mama oft einen Teller mit Obst und Schokolade, manchmal gibt es auch Chips dazu.",
+      "start": 8.04,
+      "end": 15.16,
+      "words": [
+        {
+          "index": 11,
+          "text": "Wenn",
+          "start": 8.04,
+          "end": 8.24
+        },
+        {
+          "index": 12,
+          "text": "wir",
+          "start": 8.24,
+          "end": 8.36
+        },
+        {
+          "index": 13,
+          "text": "uns",
+          "start": 8.36,
+          "end": 8.54
+        },
+        {
+          "index": 14,
+          "text": "abends",
+          "start": 8.54,
+          "end": 8.88
+        },
+        {
+          "index": 15,
+          "text": "einen",
+          "start": 8.88,
+          "end": 9.1
+        },
+        {
+          "index": 16,
+          "text": "Film",
+          "start": 9.1,
+          "end": 9.38
+        },
+        {
+          "index": 17,
+          "text": "ansehen,",
+          "start": 9.38,
+          "end": 10.08
+        },
+        {
+          "index": 18,
+          "text": "dann",
+          "start": 10.08,
+          "end": 10.3
+        },
+        {
+          "index": 19,
+          "text": "macht",
+          "start": 10.3,
+          "end": 10.56
+        },
+        {
+          "index": 20,
+          "text": "Mama",
+          "start": 10.56,
+          "end": 10.86
+        },
+        {
+          "index": 21,
+          "text": "oft",
+          "start": 10.86,
+          "end": 11.1
+        },
+        {
+          "index": 22,
+          "text": "einen",
+          "start": 11.1,
+          "end": 11.34
+        },
+        {
+          "index": 23,
+          "text": "Teller",
+          "start": 11.34,
+          "end": 11.66
+        },
+        {
+          "index": 24,
+          "text": "mit",
+          "start": 11.66,
+          "end": 11.84
+        },
+        {
+          "index": 25,
+          "text": "Obst",
+          "start": 11.84,
+          "end": 12.16
+        },
+        {
+          "index": 26,
+          "text": "und",
+          "start": 12.16,
+          "end": 12.28
+        },
+        {
+          "index": 27,
+          "text": "Schokolade,",
+          "start": 12.28,
+          "end": 13.14
+        },
+        {
+          "index": 28,
+          "text": "manchmal",
+          "start": 13.14,
+          "end": 13.68
+        },
+        {
+          "index": 29,
+          "text": "gibt",
+          "start": 13.68,
+          "end": 13.98
+        },
+        {
+          "index": 30,
+          "text": "es",
+          "start": 13.98,
+          "end": 14.14
+        },
+        {
+          "index": 31,
+          "text": "auch",
+          "start": 14.14,
+          "end": 14.32
+        },
+        {
+          "index": 32,
+          "text": "Chips",
+          "start": 14.32,
+          "end": 14.6
+        },
+        {
+          "index": 33,
+          "text": "dazu.",
+          "start": 14.6,
+          "end": 15.16
+        }
+      ]
+    }
+  ]
+}

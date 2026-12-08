@@ -11,9 +11,6 @@ from flask import Flask, jsonify, render_template, request, send_from_directory,
 from flask_cors import CORS
 
 from align_menschen import (
-    AUDIO_ROOT,
-    TEXT_DIR,
-    TS_DIR,
     build_payload,
     ensure_ffmpeg,
     get_audio_duration,
@@ -25,9 +22,38 @@ if hasattr(sys.stderr, "reconfigure"):
     sys.stderr.reconfigure(encoding="utf-8")
 
 APP_DIR = Path(__file__).resolve().parent
-VI_DIR = AUDIO_ROOT / "vi"
-VI_DIR.mkdir(parents=True, exist_ok=True)
-TS_DIR.mkdir(parents=True, exist_ok=True)
+
+BOOKS = {
+    "a1_1": {
+        "id": "a1_1",
+        "title": "Menschen A1.1",
+        "subtitle": "Shadowing Studio",
+        "root": APP_DIR / "Menschen_A1_1_KB_Audio",
+    },
+    "a1_2": {
+        "id": "a1_2",
+        "title": "Menschen A1.2",
+        "subtitle": "Shadowing Studio",
+        "root": APP_DIR / "Menschen_A1_2_KB_Audio",
+    },
+    "a2_1": {
+        "id": "a2_1",
+        "title": "Menschen A2.1",
+        "subtitle": "Shadowing Studio",
+        "root": APP_DIR / "Menschen_A2_1_KB_Audio",
+    },
+    "a2_2": {
+        "id": "a2_2",
+        "title": "Menschen A2.2",
+        "subtitle": "Shadowing Studio",
+        "root": APP_DIR / "Menschen_A2_2_KB_Audio",
+    },
+}
+
+for _b in BOOKS.values():
+    (_b["root"] / "text").mkdir(parents=True, exist_ok=True)
+    (_b["root"] / "timestamps").mkdir(parents=True, exist_ok=True)
+    (_b["root"] / "vi").mkdir(parents=True, exist_ok=True)
 
 FFMPEG_EXE = ensure_ffmpeg()
 
@@ -39,27 +65,70 @@ app = Flask(
 CORS(app)
 
 
+def get_book_context(book_id: str | None = None) -> tuple[dict, Path, Path, Path, Path]:
+    """Lấy thông tin và thư mục cho bộ sách đang chọn (mặc định a1_1)."""
+    bid = (book_id or request.args.get("book") or "a1_1").strip()
+    if bid not in BOOKS:
+        abort(404)
+    book = BOOKS[bid]
+    root = book["root"]
+    return book, root, root / "text", root / "timestamps", root / "vi"
+
+
 def natural_track_sort_key(stem: str) -> tuple:
-    """Sắp xếp tự nhiên: Intro trước, Lektion 1..12, rồi Modul 1..4."""
+    """Sắp xếp tự nhiên cho A1.1, A1.2, A2.1 và A2.2 (có số thứ tự đầu file hoặc không)."""
     if stem.lower() == "intro":
         return (0, 0, 0, "", 0)
+    m_num = re.match(r"^(\d+)[\s_-]+(.+)$", stem)
+    if m_num:
+        return (1, int(m_num.group(1)), 0, m_num.group(2).lower(), 0)
     m = re.match(r"^Lektion\s+(\d+),\s*(\d+)([a-zA-Z]*)(?:[_\s]+(\d+))?$", stem, re.IGNORECASE)
     if m:
         lek = int(m.group(1))
         num = int(m.group(2))
         sub = m.group(3).lower()
         extra = int(m.group(4)) if m.group(4) else 0
-        return (1, lek, num, sub, extra)
+        return (2, lek, num, sub, extra)
     m_mod = re.match(r"^Modul\s+(\d+),\s*(.+)$", stem, re.IGNORECASE)
     if m_mod:
-        return (2, int(m_mod.group(1)), 0, m_mod.group(2).lower(), 0)
-    return (3, 0, 0, stem.lower(), 0)
+        return (3, int(m_mod.group(1)), 0, m_mod.group(2).lower(), 0)
+    return (4, 0, 0, stem.lower(), 0)
 
 
 def parse_track_meta(stem: str) -> tuple[str, str]:
     """Tách tên nhóm (Lektion X / Modul X) và nhãn ngắn của bài."""
     if stem.lower() == "intro":
         return ("Intro", "Intro")
+    m_a2_intro = re.match(r"^\d+-Intro$", stem, re.IGNORECASE)
+    if m_a2_intro:
+        return ("Intro", "Intro")
+    m_a22 = re.match(r"^(\d+)_(Lektion|Modul)_(\d+)_(.+)$", stem, re.IGNORECASE)
+    if m_a22:
+        track_no = m_a22.group(1)
+        kind = m_a22.group(2).capitalize()
+        num = m_a22.group(3)
+        part = m_a22.group(4).replace("_", " ")
+        if kind == "Lektion":
+            return (f"Lektion {num}", f"Aufgabe {part} (#{int(track_no)})")
+        return (f"Modul {num}", part)
+    m_a2_lek = re.match(r"^(\d+)-Lektion(\d+)[-_](.+)$", stem, re.IGNORECASE)
+    if m_a2_lek:
+        num = m_a2_lek.group(2)
+        part = m_a2_lek.group(3).replace("_", "-")
+        return (f"Lektion {num}", f"Aufgabe {part}")
+    m_a2_mod = re.match(r"^(\d+)-Modul(\d+)[-_](.+)$", stem, re.IGNORECASE)
+    if m_a2_mod:
+        num = m_a2_mod.group(2)
+        part = m_a2_mod.group(3).replace("_", "-")
+        return (f"Modul {num}", part)
+    m_prefixed = re.match(r"^(\d+)\s+(Lektion|Modul)\s+(\d+),\s*(.+)$", stem, re.IGNORECASE)
+    if m_prefixed:
+        track_no = m_prefixed.group(1)
+        kind = m_prefixed.group(2).capitalize()
+        num = m_prefixed.group(3)
+        part = m_prefixed.group(4).replace("_", "-")
+        prefix_word = "Aufgabe" if kind == "Lektion" else "Teil"
+        return (f"{kind} {num}", f"{prefix_word} {part} (#{track_no})")
     m = re.match(r"^(Lektion\s+\d+),\s*(.+)$", stem, re.IGNORECASE)
     if m:
         return (m.group(1), f"Aufgabe {m.group(2).replace('_', '-')}")
@@ -69,9 +138,9 @@ def parse_track_meta(stem: str) -> tuple[str, str]:
     return ("Khác", stem)
 
 
-def load_vi_map(stem: str) -> dict[str, str]:
+def load_vi_map(vi_dir: Path, stem: str) -> dict[str, str]:
     """Đọc bản dịch tiếng Việt nếu có."""
-    vi_path = VI_DIR / f"{stem}.json"
+    vi_path = vi_dir / f"{stem}.json"
     if not vi_path.exists():
         return {}
     try:
@@ -90,23 +159,35 @@ def index():
     return render_template("shadowing.html")
 
 
+@app.route("/api/books", methods=["GET"])
+def list_books():
+    return jsonify({
+        "books": [
+            {"id": b["id"], "title": b["title"], "subtitle": b["subtitle"]}
+            for b in BOOKS.values()
+        ]
+    })
+
+
 @app.route("/api/tracks", methods=["GET"])
 def list_tracks():
-    mp3_files = sorted(AUDIO_ROOT.glob("*.mp3"), key=lambda p: natural_track_sort_key(p.stem))
+    book, audio_root, text_dir, ts_dir, vi_dir = get_book_context()
+    mp3_files = sorted(audio_root.glob("*.mp3"), key=lambda p: natural_track_sort_key(p.stem))
     tracks = []
     for mp3 in mp3_files:
         stem = mp3.stem
-        txt_path = TEXT_DIR / f"{stem}.txt"
+        txt_path = text_dir / f"{stem}.txt"
         if not txt_path.exists():
             continue
         group, label = parse_track_meta(stem)
-        ts_path = TS_DIR / f"{stem}.json"
-        vi_path = VI_DIR / f"{stem}.json"
+        ts_path = ts_dir / f"{stem}.json"
+        vi_path = vi_dir / f"{stem}.json"
         preview = txt_path.read_text(encoding="utf-8").strip()
         if len(preview) > 90:
             preview = preview[:87].rstrip() + "..."
         tracks.append({
             "id": stem,
+            "book": book["id"],
             "group": group,
             "label": label,
             "audio_file": mp3.name,
@@ -114,7 +195,7 @@ def list_tracks():
             "has_timestamps": ts_path.exists() and ts_path.stat().st_size > 0,
             "has_vi": vi_path.exists() and vi_path.stat().st_size > 0,
         })
-    return jsonify({"tracks": tracks, "total": len(tracks)})
+    return jsonify({"book": book["id"], "tracks": tracks, "total": len(tracks)})
 
 
 @app.route("/api/tracks/<path:track_id>", methods=["GET"])
@@ -123,12 +204,13 @@ def get_track(track_id: str):
     if "/" in track_id or "\\" in track_id or ".." in track_id:
         abort(400)
 
-    mp3_path = AUDIO_ROOT / f"{track_id}.mp3"
-    txt_path = TEXT_DIR / f"{track_id}.txt"
+    book, audio_root, text_dir, ts_dir, vi_dir = get_book_context()
+    mp3_path = audio_root / f"{track_id}.mp3"
+    txt_path = text_dir / f"{track_id}.txt"
     if not mp3_path.exists() or not txt_path.exists():
         return jsonify({"error": "Không tìm thấy bài audio hoặc file txt tương ứng"}), 404
 
-    ts_path = TS_DIR / f"{track_id}.json"
+    ts_path = ts_dir / f"{track_id}.json"
     txt_mtime = txt_path.stat().st_mtime
     payload = None
 
@@ -151,14 +233,15 @@ def get_track(track_id: str):
             method="proportional",
         )
 
-    vi_map = load_vi_map(track_id)
+    vi_map = load_vi_map(vi_dir, track_id)
     for sent in payload.get("sentences", []):
         sent["vi"] = vi_map.get(str(sent["id"]), "")
 
     group, label = parse_track_meta(track_id)
+    payload["book"] = book["id"]
     payload["group"] = group
     payload["label"] = label
-    payload["audio_url"] = f"/audio/{mp3_path.name}"
+    payload["audio_url"] = f"/audio/{book['id']}/{mp3_path.name}"
     return jsonify(payload)
 
 
@@ -167,11 +250,12 @@ def save_track_vi(track_id: str):
     if "/" in track_id or "\\" in track_id or ".." in track_id:
         abort(400)
     data = request.get_json() or {}
+    _, _, _, _, vi_dir = get_book_context(data.get("book"))
     translations = data.get("translations")
     if not isinstance(translations, dict):
         return jsonify({"error": "Dữ liệu translations không hợp lệ"}), 400
     clean = {str(k): str(v).strip() for k, v in translations.items() if str(v).strip()}
-    vi_path = VI_DIR / f"{track_id}.json"
+    vi_path = vi_dir / f"{track_id}.json"
     vi_path.write_text(json.dumps(clean, ensure_ascii=False, indent=2), encoding="utf-8")
     return jsonify({"success": True, "count": len(clean)})
 
@@ -180,30 +264,39 @@ def save_track_vi(track_id: str):
 def save_track_text(track_id: str):
     if "/" in track_id or "\\" in track_id or ".." in track_id:
         abort(400)
-    txt_path = TEXT_DIR / f"{track_id}.txt"
-    mp3_path = AUDIO_ROOT / f"{track_id}.mp3"
+    data = request.get_json() or {}
+    _, audio_root, text_dir, ts_dir, _ = get_book_context(data.get("book"))
+    txt_path = text_dir / f"{track_id}.txt"
+    mp3_path = audio_root / f"{track_id}.mp3"
     if not txt_path.exists() or not mp3_path.exists():
         return jsonify({"error": "Không tìm thấy bài"}), 404
 
-    data = request.get_json() or {}
     new_text = str(data.get("text", "")).strip()
     if not new_text:
         return jsonify({"error": "Nội dung văn bản không được để trống"}), 400
 
     txt_path.write_text(new_text, encoding="utf-8")
     # Xóa cache timestamp cũ nếu text thay đổi để server tính lại (hoặc align lại sau)
-    ts_path = TS_DIR / f"{track_id}.json"
+    ts_path = ts_dir / f"{track_id}.json"
     if ts_path.exists():
         ts_path.unlink()
 
     return jsonify({"success": True})
 
 
+@app.route("/audio/<book_id>/<path:filename>", methods=["GET"])
+def serve_book_audio(book_id: str, filename: str):
+    if "/" in filename or "\\" in filename or ".." in filename:
+        abort(400)
+    _, audio_root, _, _, _ = get_book_context(book_id)
+    return send_from_directory(str(audio_root), filename, conditional=True)
+
+
 @app.route("/audio/<path:filename>", methods=["GET"])
 def serve_audio(filename: str):
     if "/" in filename or "\\" in filename or ".." in filename:
         abort(400)
-    return send_from_directory(str(AUDIO_ROOT), filename, conditional=True)
+    return send_from_directory(str(BOOKS["a1_1"]["root"]), filename, conditional=True)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,649 @@
+{
+  "id": "11_Lektion_16_3",
+  "audio_file": "11_Lektion_16_3.mp3",
+  "text_file": "11_Lektion_16_3.txt",
+  "duration": 52.04,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742153.7513487,
+  "raw_text": ",,Aufgabe fünf b\". Entschuldigen Sie? Ja, bitte? Wo ist denn hier die Sauna? Ich glaube, ich bin hier falsch. Ja, da haben Sie recht. Am besten Sie gehen am Frühstücksraum vorbei, durch die Glastür und dann die Treppen nach unten. Ist die Sauna gegenüber von der Kellerbar? Nein, gegenüber vom Schwimmbad. Nach der Kellerbar noch ein Stück geradeaus und dann links. Hoffentlich finde ich das. Wenn Sie wollen, bringe ich Sie hin. Nein, danke, jetzt weiss ich ja den Weg, aber vorher war ich schon im Konferenzraum, im Bademantel.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": ",,Aufgabe fünf b\".",
+      "start": 0.4,
+      "end": 2.68,
+      "words": [
+        {
+          "index": 0,
+          "text": ",,Aufgabe",
+          "start": 0.4,
+          "end": 1.02
+        },
+        {
+          "index": 1,
+          "text": "fünf",
+          "start": 1.02,
+          "end": 1.76
+        },
+        {
+          "index": 2,
+          "text": "b\".",
+          "start": 1.76,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Entschuldigen Sie?",
+      "start": 9.46,
+      "end": 10.62,
+      "words": [
+        {
+          "index": 3,
+          "text": "Entschuldigen",
+          "start": 9.46,
+          "end": 10.12
+        },
+        {
+          "index": 4,
+          "text": "Sie?",
+          "start": 10.12,
+          "end": 10.62
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Ja, bitte?",
+      "start": 10.62,
+      "end": 11.84,
+      "words": [
+        {
+          "index": 5,
+          "text": "Ja,",
+          "start": 10.62,
+          "end": 11.44
+        },
+        {
+          "index": 6,
+          "text": "bitte?",
+          "start": 11.44,
+          "end": 11.84
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Wo ist denn hier die Sauna?",
+      "start": 12.38,
+      "end": 13.96,
+      "words": [
+        {
+          "index": 7,
+          "text": "Wo",
+          "start": 12.38,
+          "end": 12.56
+        },
+        {
+          "index": 8,
+          "text": "ist",
+          "start": 12.56,
+          "end": 12.8
+        },
+        {
+          "index": 9,
+          "text": "denn",
+          "start": 12.8,
+          "end": 12.98
+        },
+        {
+          "index": 10,
+          "text": "hier",
+          "start": 12.98,
+          "end": 13.16
+        },
+        {
+          "index": 11,
+          "text": "die",
+          "start": 13.16,
+          "end": 13.32
+        },
+        {
+          "index": 12,
+          "text": "Sauna?",
+          "start": 13.32,
+          "end": 13.96
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ich glaube, ich bin hier falsch.",
+      "start": 13.96,
+      "end": 15.92,
+      "words": [
+        {
+          "index": 13,
+          "text": "Ich",
+          "start": 13.96,
+          "end": 14.36
+        },
+        {
+          "index": 14,
+          "text": "glaube,",
+          "start": 14.36,
+          "end": 14.9
+        },
+        {
+          "index": 15,
+          "text": "ich",
+          "start": 14.9,
+          "end": 14.96
+        },
+        {
+          "index": 16,
+          "text": "bin",
+          "start": 14.96,
+          "end": 15.12
+        },
+        {
+          "index": 17,
+          "text": "hier",
+          "start": 15.12,
+          "end": 15.28
+        },
+        {
+          "index": 18,
+          "text": "falsch.",
+          "start": 15.28,
+          "end": 15.92
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Ja, da haben Sie recht.",
+      "start": 16.3,
+      "end": 17.72,
+      "words": [
+        {
+          "index": 19,
+          "text": "Ja,",
+          "start": 16.3,
+          "end": 16.74
+        },
+        {
+          "index": 20,
+          "text": "da",
+          "start": 16.74,
+          "end": 16.86
+        },
+        {
+          "index": 21,
+          "text": "haben",
+          "start": 16.86,
+          "end": 17.1
+        },
+        {
+          "index": 22,
+          "text": "Sie",
+          "start": 17.1,
+          "end": 17.26
+        },
+        {
+          "index": 23,
+          "text": "recht.",
+          "start": 17.26,
+          "end": 17.72
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Am besten Sie gehen am Frühstücksraum vorbei, durch die Glastür und dann die Treppen nach unten.",
+      "start": 17.72,
+      "end": 23.34,
+      "words": [
+        {
+          "index": 24,
+          "text": "Am",
+          "start": 17.72,
+          "end": 18.32
+        },
+        {
+          "index": 25,
+          "text": "besten",
+          "start": 18.32,
+          "end": 18.64
+        },
+        {
+          "index": 26,
+          "text": "Sie",
+          "start": 18.64,
+          "end": 18.82
+        },
+        {
+          "index": 27,
+          "text": "gehen",
+          "start": 18.82,
+          "end": 19.02
+        },
+        {
+          "index": 28,
+          "text": "am",
+          "start": 19.02,
+          "end": 19.2
+        },
+        {
+          "index": 29,
+          "text": "Frühstücksraum",
+          "start": 19.2,
+          "end": 19.98
+        },
+        {
+          "index": 30,
+          "text": "vorbei,",
+          "start": 19.98,
+          "end": 20.66
+        },
+        {
+          "index": 31,
+          "text": "durch",
+          "start": 20.88,
+          "end": 20.92
+        },
+        {
+          "index": 32,
+          "text": "die",
+          "start": 20.92,
+          "end": 21.06
+        },
+        {
+          "index": 33,
+          "text": "Glastür",
+          "start": 21.06,
+          "end": 21.7
+        },
+        {
+          "index": 34,
+          "text": "und",
+          "start": 21.7,
+          "end": 22.0
+        },
+        {
+          "index": 35,
+          "text": "dann",
+          "start": 22.0,
+          "end": 22.16
+        },
+        {
+          "index": 36,
+          "text": "die",
+          "start": 22.16,
+          "end": 22.32
+        },
+        {
+          "index": 37,
+          "text": "Treppen",
+          "start": 22.32,
+          "end": 22.66
+        },
+        {
+          "index": 38,
+          "text": "nach",
+          "start": 22.66,
+          "end": 22.86
+        },
+        {
+          "index": 39,
+          "text": "unten.",
+          "start": 22.86,
+          "end": 23.34
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ist die Sauna gegenüber von der Kellerbar?",
+      "start": 23.86,
+      "end": 26.58,
+      "words": [
+        {
+          "index": 40,
+          "text": "Ist",
+          "start": 23.86,
+          "end": 24.08
+        },
+        {
+          "index": 41,
+          "text": "die",
+          "start": 24.08,
+          "end": 24.3
+        },
+        {
+          "index": 42,
+          "text": "Sauna",
+          "start": 24.3,
+          "end": 24.78
+        },
+        {
+          "index": 43,
+          "text": "gegenüber",
+          "start": 24.78,
+          "end": 25.26
+        },
+        {
+          "index": 44,
+          "text": "von",
+          "start": 25.26,
+          "end": 25.66
+        },
+        {
+          "index": 45,
+          "text": "der",
+          "start": 25.66,
+          "end": 25.86
+        },
+        {
+          "index": 46,
+          "text": "Kellerbar?",
+          "start": 25.86,
+          "end": 26.58
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Nein, gegenüber vom Schwimmbad.",
+      "start": 26.92,
+      "end": 29.44,
+      "words": [
+        {
+          "index": 47,
+          "text": "Nein,",
+          "start": 26.92,
+          "end": 27.8
+        },
+        {
+          "index": 48,
+          "text": "gegenüber",
+          "start": 27.8,
+          "end": 28.28
+        },
+        {
+          "index": 49,
+          "text": "vom",
+          "start": 28.28,
+          "end": 28.62
+        },
+        {
+          "index": 50,
+          "text": "Schwimmbad.",
+          "start": 28.62,
+          "end": 29.44
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Nach der Kellerbar noch ein Stück geradeaus und dann links.",
+      "start": 29.44,
+      "end": 33.18,
+      "words": [
+        {
+          "index": 51,
+          "text": "Nach",
+          "start": 29.44,
+          "end": 30.02
+        },
+        {
+          "index": 52,
+          "text": "der",
+          "start": 30.02,
+          "end": 30.18
+        },
+        {
+          "index": 53,
+          "text": "Kellerbar",
+          "start": 30.18,
+          "end": 30.72
+        },
+        {
+          "index": 54,
+          "text": "noch",
+          "start": 30.72,
+          "end": 30.96
+        },
+        {
+          "index": 55,
+          "text": "ein",
+          "start": 30.96,
+          "end": 31.14
+        },
+        {
+          "index": 56,
+          "text": "Stück",
+          "start": 31.14,
+          "end": 31.36
+        },
+        {
+          "index": 57,
+          "text": "geradeaus",
+          "start": 31.36,
+          "end": 32.1
+        },
+        {
+          "index": 58,
+          "text": "und",
+          "start": 32.1,
+          "end": 32.44
+        },
+        {
+          "index": 59,
+          "text": "dann",
+          "start": 32.44,
+          "end": 32.62
+        },
+        {
+          "index": 60,
+          "text": "links.",
+          "start": 32.62,
+          "end": 33.18
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Hoffentlich finde ich das.",
+      "start": 33.68,
+      "end": 35.1,
+      "words": [
+        {
+          "index": 61,
+          "text": "Hoffentlich",
+          "start": 33.68,
+          "end": 34.1
+        },
+        {
+          "index": 62,
+          "text": "finde",
+          "start": 34.1,
+          "end": 34.46
+        },
+        {
+          "index": 63,
+          "text": "ich",
+          "start": 34.46,
+          "end": 34.66
+        },
+        {
+          "index": 64,
+          "text": "das.",
+          "start": 34.66,
+          "end": 35.1
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Wenn Sie wollen, bringe ich Sie hin.",
+      "start": 35.56,
+      "end": 37.24,
+      "words": [
+        {
+          "index": 65,
+          "text": "Wenn",
+          "start": 35.56,
+          "end": 35.76
+        },
+        {
+          "index": 66,
+          "text": "Sie",
+          "start": 35.76,
+          "end": 35.9
+        },
+        {
+          "index": 67,
+          "text": "wollen,",
+          "start": 35.9,
+          "end": 36.36
+        },
+        {
+          "index": 68,
+          "text": "bringe",
+          "start": 36.36,
+          "end": 36.58
+        },
+        {
+          "index": 69,
+          "text": "ich",
+          "start": 36.58,
+          "end": 36.66
+        },
+        {
+          "index": 70,
+          "text": "Sie",
+          "start": 36.66,
+          "end": 36.8
+        },
+        {
+          "index": 71,
+          "text": "hin.",
+          "start": 36.8,
+          "end": 37.24
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Nein, danke, jetzt weiss ich ja den Weg, aber vorher war ich schon im Konferenzraum, im Bademantel.",
+      "start": 37.58,
+      "end": 44.24,
+      "words": [
+        {
+          "index": 72,
+          "text": "Nein,",
+          "start": 37.58,
+          "end": 38.04
+        },
+        {
+          "index": 73,
+          "text": "danke,",
+          "start": 38.04,
+          "end": 38.54
+        },
+        {
+          "index": 74,
+          "text": "jetzt",
+          "start": 38.54,
+          "end": 39.02
+        },
+        {
+          "index": 75,
+          "text": "weiss",
+          "start": 39.02,
+          "end": 39.34
+        },
+        {
+          "index": 76,
+          "text": "ich",
+          "start": 39.34,
+          "end": 39.46
+        },
+        {
+          "index": 77,
+          "text": "ja",
+          "start": 39.46,
+          "end": 39.58
+        },
+        {
+          "index": 78,
+          "text": "den",
+          "start": 39.58,
+          "end": 39.72
+        },
+        {
+          "index": 79,
+          "text": "Weg,",
+          "start": 39.72,
+          "end": 40.16
+        },
+        {
+          "index": 80,
+          "text": "aber",
+          "start": 40.16,
+          "end": 40.66
+        },
+        {
+          "index": 81,
+          "text": "vorher",
+          "start": 40.66,
+          "end": 41.1
+        },
+        {
+          "index": 82,
+          "text": "war",
+          "start": 41.1,
+          "end": 41.32
+        },
+        {
+          "index": 83,
+          "text": "ich",
+          "start": 41.32,
+          "end": 41.44
+        },
+        {
+          "index": 84,
+          "text": "schon",
+          "start": 41.44,
+          "end": 41.6
+        },
+        {
+          "index": 85,
+          "text": "im",
+          "start": 41.6,
+          "end": 41.78
+        },
+        {
+          "index": 86,
+          "text": "Konferenzraum,",
+          "start": 41.78,
+          "end": 42.8
+        },
+        {
+          "index": 87,
+          "text": "im",
+          "start": 42.8,
+          "end": 43.36
+        },
+        {
+          "index": 88,
+          "text": "Bademantel.",
+          "start": 43.36,
+          "end": 44.24
+        }
+      ]
+    }
+  ]
+}

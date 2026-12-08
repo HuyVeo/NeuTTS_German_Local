@@ -1,0 +1,1275 @@
+{
+  "id": "24_Modul_7_Ausklang",
+  "audio_file": "24_Modul_7_Ausklang.mp3",
+  "text_file": "24_Modul_7_Ausklang.txt",
+  "duration": 171.99,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742343.2085342,
+  "raw_text": "Modul sieben, Ausklang, Herr Kraus musste raus. Herr Kraus musste raus, Frau Klein konnte nicht rein, Herr Munter sollte runter und Frau Stauf wollte nicht rauf, Herr Kraus musste raus, Frau Klein konnte nicht rein, Herr Munter sollte runter und Frau Stauf wollte nicht rauf, nur der Herr Klar durfte bleiben, wo er war, nur der Herr Klar durfte bleiben, wo er war. Frau Hein musste weinen, Herr Bach konnte nur lachen, Frau Lingen sollte singen und Herr Möhr wollte nicht hören, Frau Hein musste weinen, Herr Bach konnte nur lachen, Frau Lingen sollte singen und Herr Möhr wollte nicht hören, nur die Frau Nolte durfte machen, was sie wollte, nur die Frau Nolte durfte machen, was sie wollte. Herr Klos musste los, Frau Marten konnte nicht warten, Herr Klarwein sollte schon da sein, und Frau Behn wollte jetzt gehen, nur der Herr Eiben durfte liegen bleiben, nur der Herr Eiben durfte liegenbleiben. Frau Rasch musste waschen, Herr Pocher konnte kochen, Frau Hacker sollte backen und Herr Lutz wollte putzen. Frau Rasch musste waschen, Herr Pocher konnte kochen, Frau Hacker sollte backen und Herr Lutz wollte putzen, nur die Frau Schön durfte schon nach Hause gehen.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Modul sieben, Ausklang, Herr Kraus musste raus.",
+      "start": 0.0,
+      "end": 6.52,
+      "words": [
+        {
+          "index": 0,
+          "text": "Modul",
+          "start": 0.0,
+          "end": 0.76
+        },
+        {
+          "index": 1,
+          "text": "sieben,",
+          "start": 0.76,
+          "end": 1.78
+        },
+        {
+          "index": 2,
+          "text": "Ausklang,",
+          "start": 1.78,
+          "end": 3.26
+        },
+        {
+          "index": 3,
+          "text": "Herr",
+          "start": 3.26,
+          "end": 4.38
+        },
+        {
+          "index": 4,
+          "text": "Kraus",
+          "start": 4.38,
+          "end": 5.02
+        },
+        {
+          "index": 5,
+          "text": "musste",
+          "start": 5.02,
+          "end": 5.76
+        },
+        {
+          "index": 6,
+          "text": "raus.",
+          "start": 5.76,
+          "end": 6.52
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Herr Kraus musste raus, Frau Klein konnte nicht rein, Herr Munter sollte runter und Frau Stauf wollte nicht rauf, Herr Kraus musste raus, Frau Klein konnte nicht rein,",
+      "start": 15.26,
+      "end": 31.38,
+      "words": [
+        {
+          "index": 7,
+          "text": "Herr",
+          "start": 15.26,
+          "end": 15.52
+        },
+        {
+          "index": 8,
+          "text": "Kraus",
+          "start": 15.52,
+          "end": 16.28
+        },
+        {
+          "index": 9,
+          "text": "musste",
+          "start": 16.28,
+          "end": 16.8
+        },
+        {
+          "index": 10,
+          "text": "raus,",
+          "start": 16.8,
+          "end": 17.9
+        },
+        {
+          "index": 11,
+          "text": "Frau",
+          "start": 17.9,
+          "end": 18.22
+        },
+        {
+          "index": 12,
+          "text": "Klein",
+          "start": 18.22,
+          "end": 18.74
+        },
+        {
+          "index": 13,
+          "text": "konnte",
+          "start": 18.74,
+          "end": 19.32
+        },
+        {
+          "index": 14,
+          "text": "nicht",
+          "start": 19.32,
+          "end": 19.66
+        },
+        {
+          "index": 15,
+          "text": "rein,",
+          "start": 19.66,
+          "end": 20.42
+        },
+        {
+          "index": 16,
+          "text": "Herr",
+          "start": 20.42,
+          "end": 21.02
+        },
+        {
+          "index": 17,
+          "text": "Munter",
+          "start": 21.02,
+          "end": 21.68
+        },
+        {
+          "index": 18,
+          "text": "sollte",
+          "start": 21.68,
+          "end": 22.18
+        },
+        {
+          "index": 19,
+          "text": "runter",
+          "start": 22.18,
+          "end": 22.86
+        },
+        {
+          "index": 20,
+          "text": "und",
+          "start": 22.86,
+          "end": 23.38
+        },
+        {
+          "index": 21,
+          "text": "Frau",
+          "start": 23.38,
+          "end": 23.68
+        },
+        {
+          "index": 22,
+          "text": "Stauf",
+          "start": 23.68,
+          "end": 24.3
+        },
+        {
+          "index": 23,
+          "text": "wollte",
+          "start": 24.3,
+          "end": 24.76
+        },
+        {
+          "index": 24,
+          "text": "nicht",
+          "start": 24.76,
+          "end": 25.12
+        },
+        {
+          "index": 25,
+          "text": "rauf,",
+          "start": 25.12,
+          "end": 25.92
+        },
+        {
+          "index": 26,
+          "text": "Herr",
+          "start": 25.92,
+          "end": 26.44
+        },
+        {
+          "index": 27,
+          "text": "Kraus",
+          "start": 26.44,
+          "end": 27.16
+        },
+        {
+          "index": 28,
+          "text": "musste",
+          "start": 27.16,
+          "end": 27.72
+        },
+        {
+          "index": 29,
+          "text": "raus,",
+          "start": 27.72,
+          "end": 28.82
+        },
+        {
+          "index": 30,
+          "text": "Frau",
+          "start": 28.82,
+          "end": 29.12
+        },
+        {
+          "index": 31,
+          "text": "Klein",
+          "start": 29.12,
+          "end": 29.66
+        },
+        {
+          "index": 32,
+          "text": "konnte",
+          "start": 29.66,
+          "end": 30.22
+        },
+        {
+          "index": 33,
+          "text": "nicht",
+          "start": 30.22,
+          "end": 30.58
+        },
+        {
+          "index": 34,
+          "text": "rein,",
+          "start": 30.58,
+          "end": 31.38
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Herr Munter sollte runter und Frau Stauf wollte nicht rauf, nur der Herr Klar durfte bleiben, wo er war, nur der Herr Klar durfte bleiben,",
+      "start": 31.38,
+      "end": 47.02,
+      "words": [
+        {
+          "index": 35,
+          "text": "Herr",
+          "start": 31.38,
+          "end": 31.92
+        },
+        {
+          "index": 36,
+          "text": "Munter",
+          "start": 31.92,
+          "end": 32.58
+        },
+        {
+          "index": 37,
+          "text": "sollte",
+          "start": 32.58,
+          "end": 33.08
+        },
+        {
+          "index": 38,
+          "text": "runter",
+          "start": 33.08,
+          "end": 33.8
+        },
+        {
+          "index": 39,
+          "text": "und",
+          "start": 33.8,
+          "end": 34.3
+        },
+        {
+          "index": 40,
+          "text": "Frau",
+          "start": 34.3,
+          "end": 34.56
+        },
+        {
+          "index": 41,
+          "text": "Stauf",
+          "start": 34.56,
+          "end": 35.14
+        },
+        {
+          "index": 42,
+          "text": "wollte",
+          "start": 35.14,
+          "end": 35.68
+        },
+        {
+          "index": 43,
+          "text": "nicht",
+          "start": 35.68,
+          "end": 36.02
+        },
+        {
+          "index": 44,
+          "text": "rauf,",
+          "start": 36.02,
+          "end": 37.12
+        },
+        {
+          "index": 45,
+          "text": "nur",
+          "start": 37.12,
+          "end": 37.84
+        },
+        {
+          "index": 46,
+          "text": "der",
+          "start": 37.84,
+          "end": 38.34
+        },
+        {
+          "index": 47,
+          "text": "Herr",
+          "start": 38.34,
+          "end": 38.64
+        },
+        {
+          "index": 48,
+          "text": "Klar",
+          "start": 38.64,
+          "end": 38.92
+        },
+        {
+          "index": 49,
+          "text": "durfte",
+          "start": 38.92,
+          "end": 39.92
+        },
+        {
+          "index": 50,
+          "text": "bleiben,",
+          "start": 39.92,
+          "end": 40.92
+        },
+        {
+          "index": 51,
+          "text": "wo",
+          "start": 40.92,
+          "end": 41.08
+        },
+        {
+          "index": 52,
+          "text": "er",
+          "start": 41.08,
+          "end": 41.3
+        },
+        {
+          "index": 53,
+          "text": "war,",
+          "start": 41.3,
+          "end": 42.14
+        },
+        {
+          "index": 54,
+          "text": "nur",
+          "start": 42.14,
+          "end": 43.18
+        },
+        {
+          "index": 55,
+          "text": "der",
+          "start": 43.28,
+          "end": 43.8
+        },
+        {
+          "index": 56,
+          "text": "Herr",
+          "start": 43.8,
+          "end": 44.06
+        },
+        {
+          "index": 57,
+          "text": "Klar",
+          "start": 44.06,
+          "end": 44.42
+        },
+        {
+          "index": 58,
+          "text": "durfte",
+          "start": 44.42,
+          "end": 45.38
+        },
+        {
+          "index": 59,
+          "text": "bleiben,",
+          "start": 45.38,
+          "end": 47.02
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "wo er war.",
+      "start": 47.02,
+      "end": 49.04,
+      "words": [
+        {
+          "index": 60,
+          "text": "wo",
+          "start": 47.02,
+          "end": 47.44
+        },
+        {
+          "index": 61,
+          "text": "er",
+          "start": 47.44,
+          "end": 48.1
+        },
+        {
+          "index": 62,
+          "text": "war.",
+          "start": 48.1,
+          "end": 49.04
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Frau Hein musste weinen, Herr Bach konnte nur lachen, Frau Lingen sollte singen und Herr Möhr wollte nicht hören, Frau Hein musste weinen, Herr Bach konnte nur lachen,",
+      "start": 53.4,
+      "end": 69.74,
+      "words": [
+        {
+          "index": 63,
+          "text": "Frau",
+          "start": 53.4,
+          "end": 53.72
+        },
+        {
+          "index": 64,
+          "text": "Hein",
+          "start": 53.72,
+          "end": 54.14
+        },
+        {
+          "index": 65,
+          "text": "musste",
+          "start": 54.14,
+          "end": 54.96
+        },
+        {
+          "index": 66,
+          "text": "weinen,",
+          "start": 54.96,
+          "end": 56.02
+        },
+        {
+          "index": 67,
+          "text": "Herr",
+          "start": 56.02,
+          "end": 56.42
+        },
+        {
+          "index": 68,
+          "text": "Bach",
+          "start": 56.42,
+          "end": 56.92
+        },
+        {
+          "index": 69,
+          "text": "konnte",
+          "start": 56.92,
+          "end": 57.52
+        },
+        {
+          "index": 70,
+          "text": "nur",
+          "start": 57.52,
+          "end": 57.82
+        },
+        {
+          "index": 71,
+          "text": "lachen,",
+          "start": 57.82,
+          "end": 58.76
+        },
+        {
+          "index": 72,
+          "text": "Frau",
+          "start": 58.76,
+          "end": 59.18
+        },
+        {
+          "index": 73,
+          "text": "Lingen",
+          "start": 59.18,
+          "end": 59.76
+        },
+        {
+          "index": 74,
+          "text": "sollte",
+          "start": 59.76,
+          "end": 60.34
+        },
+        {
+          "index": 75,
+          "text": "singen",
+          "start": 60.34,
+          "end": 61.22
+        },
+        {
+          "index": 76,
+          "text": "und",
+          "start": 61.22,
+          "end": 61.6
+        },
+        {
+          "index": 77,
+          "text": "Herr",
+          "start": 61.6,
+          "end": 61.9
+        },
+        {
+          "index": 78,
+          "text": "Möhr",
+          "start": 61.9,
+          "end": 62.5
+        },
+        {
+          "index": 79,
+          "text": "wollte",
+          "start": 62.5,
+          "end": 62.96
+        },
+        {
+          "index": 80,
+          "text": "nicht",
+          "start": 62.96,
+          "end": 63.26
+        },
+        {
+          "index": 81,
+          "text": "hören,",
+          "start": 63.26,
+          "end": 64.08
+        },
+        {
+          "index": 82,
+          "text": "Frau",
+          "start": 64.08,
+          "end": 64.74
+        },
+        {
+          "index": 83,
+          "text": "Hein",
+          "start": 64.74,
+          "end": 65.14
+        },
+        {
+          "index": 84,
+          "text": "musste",
+          "start": 65.14,
+          "end": 65.86
+        },
+        {
+          "index": 85,
+          "text": "weinen,",
+          "start": 65.86,
+          "end": 67.02
+        },
+        {
+          "index": 86,
+          "text": "Herr",
+          "start": 67.02,
+          "end": 67.32
+        },
+        {
+          "index": 87,
+          "text": "Bach",
+          "start": 67.32,
+          "end": 67.8
+        },
+        {
+          "index": 88,
+          "text": "konnte",
+          "start": 67.8,
+          "end": 68.44
+        },
+        {
+          "index": 89,
+          "text": "nur",
+          "start": 68.44,
+          "end": 68.74
+        },
+        {
+          "index": 90,
+          "text": "lachen,",
+          "start": 68.74,
+          "end": 69.74
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Frau Lingen sollte singen und Herr Möhr wollte nicht hören, nur die Frau Nolte durfte machen, was sie wollte, nur die Frau Nolte durfte machen,",
+      "start": 69.74,
+      "end": 84.6,
+      "words": [
+        {
+          "index": 91,
+          "text": "Frau",
+          "start": 69.74,
+          "end": 70.08
+        },
+        {
+          "index": 92,
+          "text": "Lingen",
+          "start": 70.08,
+          "end": 70.68
+        },
+        {
+          "index": 93,
+          "text": "sollte",
+          "start": 70.68,
+          "end": 71.26
+        },
+        {
+          "index": 94,
+          "text": "singen",
+          "start": 71.26,
+          "end": 72.18
+        },
+        {
+          "index": 95,
+          "text": "und",
+          "start": 72.18,
+          "end": 72.52
+        },
+        {
+          "index": 96,
+          "text": "Herr",
+          "start": 72.52,
+          "end": 72.78
+        },
+        {
+          "index": 97,
+          "text": "Möhr",
+          "start": 72.78,
+          "end": 73.42
+        },
+        {
+          "index": 98,
+          "text": "wollte",
+          "start": 73.42,
+          "end": 73.88
+        },
+        {
+          "index": 99,
+          "text": "nicht",
+          "start": 73.88,
+          "end": 74.18
+        },
+        {
+          "index": 100,
+          "text": "hören,",
+          "start": 74.18,
+          "end": 75.64
+        },
+        {
+          "index": 101,
+          "text": "nur",
+          "start": 75.64,
+          "end": 76.02
+        },
+        {
+          "index": 102,
+          "text": "die",
+          "start": 76.02,
+          "end": 76.54
+        },
+        {
+          "index": 103,
+          "text": "Frau",
+          "start": 76.54,
+          "end": 76.9
+        },
+        {
+          "index": 104,
+          "text": "Nolte",
+          "start": 76.9,
+          "end": 77.52
+        },
+        {
+          "index": 105,
+          "text": "durfte",
+          "start": 77.52,
+          "end": 78.14
+        },
+        {
+          "index": 106,
+          "text": "machen,",
+          "start": 78.14,
+          "end": 78.8
+        },
+        {
+          "index": 107,
+          "text": "was",
+          "start": 78.8,
+          "end": 79.36
+        },
+        {
+          "index": 108,
+          "text": "sie",
+          "start": 79.36,
+          "end": 79.58
+        },
+        {
+          "index": 109,
+          "text": "wollte,",
+          "start": 79.58,
+          "end": 80.44
+        },
+        {
+          "index": 110,
+          "text": "nur",
+          "start": 80.44,
+          "end": 81.36
+        },
+        {
+          "index": 111,
+          "text": "die",
+          "start": 81.36,
+          "end": 81.98
+        },
+        {
+          "index": 112,
+          "text": "Frau",
+          "start": 81.98,
+          "end": 82.34
+        },
+        {
+          "index": 113,
+          "text": "Nolte",
+          "start": 82.34,
+          "end": 82.98
+        },
+        {
+          "index": 114,
+          "text": "durfte",
+          "start": 82.98,
+          "end": 83.58
+        },
+        {
+          "index": 115,
+          "text": "machen,",
+          "start": 83.58,
+          "end": 84.6
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "was sie wollte.",
+      "start": 84.6,
+      "end": 87.28,
+      "words": [
+        {
+          "index": 116,
+          "text": "was",
+          "start": 84.6,
+          "end": 85.68
+        },
+        {
+          "index": 117,
+          "text": "sie",
+          "start": 85.68,
+          "end": 86.32
+        },
+        {
+          "index": 118,
+          "text": "wollte.",
+          "start": 86.32,
+          "end": 87.28
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Herr Klos musste los, Frau Marten konnte nicht warten, Herr Klarwein sollte schon da sein, und Frau Behn wollte jetzt gehen, nur der Herr Eiben durfte liegen bleiben,",
+      "start": 91.64,
+      "end": 118.7,
+      "words": [
+        {
+          "index": 119,
+          "text": "Herr",
+          "start": 91.64,
+          "end": 91.94
+        },
+        {
+          "index": 120,
+          "text": "Klos",
+          "start": 91.94,
+          "end": 92.4
+        },
+        {
+          "index": 121,
+          "text": "musste",
+          "start": 92.4,
+          "end": 93.14
+        },
+        {
+          "index": 122,
+          "text": "los,",
+          "start": 93.14,
+          "end": 94.28
+        },
+        {
+          "index": 123,
+          "text": "Frau",
+          "start": 94.28,
+          "end": 94.64
+        },
+        {
+          "index": 124,
+          "text": "Marten",
+          "start": 94.64,
+          "end": 95.3
+        },
+        {
+          "index": 125,
+          "text": "konnte",
+          "start": 95.3,
+          "end": 95.72
+        },
+        {
+          "index": 126,
+          "text": "nicht",
+          "start": 95.72,
+          "end": 96.06
+        },
+        {
+          "index": 127,
+          "text": "warten,",
+          "start": 96.06,
+          "end": 96.98
+        },
+        {
+          "index": 128,
+          "text": "Herr",
+          "start": 96.98,
+          "end": 97.34
+        },
+        {
+          "index": 129,
+          "text": "Klarwein",
+          "start": 97.34,
+          "end": 98.02
+        },
+        {
+          "index": 130,
+          "text": "sollte",
+          "start": 98.02,
+          "end": 98.44
+        },
+        {
+          "index": 131,
+          "text": "schon",
+          "start": 98.44,
+          "end": 98.76
+        },
+        {
+          "index": 132,
+          "text": "da",
+          "start": 98.76,
+          "end": 99.08
+        },
+        {
+          "index": 133,
+          "text": "sein,",
+          "start": 99.08,
+          "end": 99.56
+        },
+        {
+          "index": 134,
+          "text": "und",
+          "start": 99.56,
+          "end": 99.76
+        },
+        {
+          "index": 135,
+          "text": "Frau",
+          "start": 99.76,
+          "end": 100.06
+        },
+        {
+          "index": 136,
+          "text": "Behn",
+          "start": 100.06,
+          "end": 100.76
+        },
+        {
+          "index": 137,
+          "text": "wollte",
+          "start": 111.6,
+          "end": 112.04
+        },
+        {
+          "index": 138,
+          "text": "jetzt",
+          "start": 112.04,
+          "end": 112.42
+        },
+        {
+          "index": 139,
+          "text": "gehen,",
+          "start": 112.42,
+          "end": 113.52
+        },
+        {
+          "index": 140,
+          "text": "nur",
+          "start": 113.52,
+          "end": 114.32
+        },
+        {
+          "index": 141,
+          "text": "der",
+          "start": 114.32,
+          "end": 114.78
+        },
+        {
+          "index": 142,
+          "text": "Herr",
+          "start": 114.78,
+          "end": 115.12
+        },
+        {
+          "index": 143,
+          "text": "Eiben",
+          "start": 115.12,
+          "end": 115.86
+        },
+        {
+          "index": 144,
+          "text": "durfte",
+          "start": 115.86,
+          "end": 117.1
+        },
+        {
+          "index": 145,
+          "text": "liegen",
+          "start": 117.1,
+          "end": 117.7
+        },
+        {
+          "index": 146,
+          "text": "bleiben,",
+          "start": 117.7,
+          "end": 118.7
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "nur der Herr Eiben durfte liegenbleiben.",
+      "start": 118.7,
+      "end": 125.6,
+      "words": [
+        {
+          "index": 147,
+          "text": "nur",
+          "start": 118.7,
+          "end": 119.6
+        },
+        {
+          "index": 148,
+          "text": "der",
+          "start": 119.6,
+          "end": 120.22
+        },
+        {
+          "index": 149,
+          "text": "Herr",
+          "start": 120.22,
+          "end": 120.52
+        },
+        {
+          "index": 150,
+          "text": "Eiben",
+          "start": 120.52,
+          "end": 121.26
+        },
+        {
+          "index": 151,
+          "text": "durfte",
+          "start": 121.26,
+          "end": 122.9
+        },
+        {
+          "index": 152,
+          "text": "liegenbleiben.",
+          "start": 122.9,
+          "end": 125.6
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Frau Rasch musste waschen, Herr Pocher konnte kochen, Frau Hacker sollte backen und Herr Lutz wollte putzen.",
+      "start": 129.74,
+      "end": 140.28,
+      "words": [
+        {
+          "index": 153,
+          "text": "Frau",
+          "start": 129.74,
+          "end": 130.14
+        },
+        {
+          "index": 154,
+          "text": "Rasch",
+          "start": 130.14,
+          "end": 130.74
+        },
+        {
+          "index": 155,
+          "text": "musste",
+          "start": 130.74,
+          "end": 131.28
+        },
+        {
+          "index": 156,
+          "text": "waschen,",
+          "start": 131.28,
+          "end": 132.3
+        },
+        {
+          "index": 157,
+          "text": "Herr",
+          "start": 132.3,
+          "end": 132.82
+        },
+        {
+          "index": 158,
+          "text": "Pocher",
+          "start": 132.82,
+          "end": 133.38
+        },
+        {
+          "index": 159,
+          "text": "konnte",
+          "start": 133.38,
+          "end": 134.02
+        },
+        {
+          "index": 160,
+          "text": "kochen,",
+          "start": 134.02,
+          "end": 135.14
+        },
+        {
+          "index": 161,
+          "text": "Frau",
+          "start": 135.24,
+          "end": 135.52
+        },
+        {
+          "index": 162,
+          "text": "Hacker",
+          "start": 135.52,
+          "end": 136.14
+        },
+        {
+          "index": 163,
+          "text": "sollte",
+          "start": 136.14,
+          "end": 136.74
+        },
+        {
+          "index": 164,
+          "text": "backen",
+          "start": 136.74,
+          "end": 137.6
+        },
+        {
+          "index": 165,
+          "text": "und",
+          "start": 137.6,
+          "end": 137.98
+        },
+        {
+          "index": 166,
+          "text": "Herr",
+          "start": 137.98,
+          "end": 138.26
+        },
+        {
+          "index": 167,
+          "text": "Lutz",
+          "start": 138.26,
+          "end": 138.78
+        },
+        {
+          "index": 168,
+          "text": "wollte",
+          "start": 138.78,
+          "end": 139.48
+        },
+        {
+          "index": 169,
+          "text": "putzen.",
+          "start": 139.48,
+          "end": 140.28
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Frau Rasch musste waschen, Herr Pocher konnte kochen, Frau Hacker sollte backen und Herr Lutz wollte putzen, nur die Frau Schön durfte schon nach Hause gehen.",
+      "start": 140.68,
+      "end": 164.04,
+      "words": [
+        {
+          "index": 170,
+          "text": "Frau",
+          "start": 140.68,
+          "end": 141.06
+        },
+        {
+          "index": 171,
+          "text": "Rasch",
+          "start": 141.06,
+          "end": 141.56
+        },
+        {
+          "index": 172,
+          "text": "musste",
+          "start": 141.56,
+          "end": 142.18
+        },
+        {
+          "index": 173,
+          "text": "waschen,",
+          "start": 142.18,
+          "end": 143.18
+        },
+        {
+          "index": 174,
+          "text": "Herr",
+          "start": 143.18,
+          "end": 143.7
+        },
+        {
+          "index": 175,
+          "text": "Pocher",
+          "start": 143.7,
+          "end": 144.34
+        },
+        {
+          "index": 176,
+          "text": "konnte",
+          "start": 144.34,
+          "end": 144.92
+        },
+        {
+          "index": 177,
+          "text": "kochen,",
+          "start": 144.92,
+          "end": 145.96
+        },
+        {
+          "index": 178,
+          "text": "Frau",
+          "start": 145.96,
+          "end": 146.46
+        },
+        {
+          "index": 179,
+          "text": "Hacker",
+          "start": 146.46,
+          "end": 147.06
+        },
+        {
+          "index": 180,
+          "text": "sollte",
+          "start": 147.06,
+          "end": 147.66
+        },
+        {
+          "index": 181,
+          "text": "backen",
+          "start": 147.66,
+          "end": 148.54
+        },
+        {
+          "index": 182,
+          "text": "und",
+          "start": 148.54,
+          "end": 148.92
+        },
+        {
+          "index": 183,
+          "text": "Herr",
+          "start": 148.92,
+          "end": 149.2
+        },
+        {
+          "index": 184,
+          "text": "Lutz",
+          "start": 149.2,
+          "end": 149.74
+        },
+        {
+          "index": 185,
+          "text": "wollte",
+          "start": 149.74,
+          "end": 150.4
+        },
+        {
+          "index": 186,
+          "text": "putzen,",
+          "start": 150.4,
+          "end": 151.7
+        },
+        {
+          "index": 187,
+          "text": "nur",
+          "start": 151.7,
+          "end": 152.36
+        },
+        {
+          "index": 188,
+          "text": "die",
+          "start": 152.36,
+          "end": 152.84
+        },
+        {
+          "index": 189,
+          "text": "Frau",
+          "start": 152.84,
+          "end": 153.16
+        },
+        {
+          "index": 190,
+          "text": "Schön",
+          "start": 153.16,
+          "end": 153.74
+        },
+        {
+          "index": 191,
+          "text": "durfte",
+          "start": 153.74,
+          "end": 154.58
+        },
+        {
+          "index": 192,
+          "text": "schon",
+          "start": 159.94,
+          "end": 160.6
+        },
+        {
+          "index": 193,
+          "text": "nach",
+          "start": 160.6,
+          "end": 161.38
+        },
+        {
+          "index": 194,
+          "text": "Hause",
+          "start": 161.38,
+          "end": 162.4
+        },
+        {
+          "index": 195,
+          "text": "gehen.",
+          "start": 162.4,
+          "end": 164.04
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "id": "07_Lektion_15_5a",
+  "audio_file": "07_Lektion_15_5a.mp3",
+  "text_file": "07_Lektion_15_5a.txt",
+  "duration": 51.36,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742079.9662025,
+  "raw_text": "Ich sehe am liebsten den Tatort. Manchmal gucke ich ihn allein zu Hause, aber meistens zusammen mit einer Freundin. Dazu gibt's immer Erdnüsse und ein, zwei Gläschen Sekt oder Wein. Ich sehe oft den Tatort, aber ich habe keine feste Gewohnheit. Ich gucke den Tatort auch nicht immer am Sonntagabend. Wenn ich am Sonntagabend keine Zeit habe, gucke ich ihn später in der Mediathek. Meine Lieblingssendung ist der Tatort. Ich treffe mich jeden Sonntagabend mit zwei Freundinnen aus der Uni. Dann kochen wir zusammen und anschliessend sehen wir uns den neuen Tatort an. Das macht echt Spass!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Ich sehe am liebsten den Tatort.",
+      "start": 0.0,
+      "end": 5.76,
+      "words": [
+        {
+          "index": 0,
+          "text": "Ich",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "index": 1,
+          "text": "sehe",
+          "start": 3.74,
+          "end": 4.04
+        },
+        {
+          "index": 2,
+          "text": "am",
+          "start": 4.04,
+          "end": 4.26
+        },
+        {
+          "index": 3,
+          "text": "liebsten",
+          "start": 4.26,
+          "end": 4.64
+        },
+        {
+          "index": 4,
+          "text": "den",
+          "start": 4.64,
+          "end": 4.88
+        },
+        {
+          "index": 5,
+          "text": "Tatort.",
+          "start": 4.88,
+          "end": 5.76
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Manchmal gucke ich ihn allein zu Hause, aber meistens zusammen mit einer Freundin.",
+      "start": 5.76,
+      "end": 11.88,
+      "words": [
+        {
+          "index": 6,
+          "text": "Manchmal",
+          "start": 5.76,
+          "end": 6.7
+        },
+        {
+          "index": 7,
+          "text": "gucke",
+          "start": 6.7,
+          "end": 6.98
+        },
+        {
+          "index": 8,
+          "text": "ich",
+          "start": 6.98,
+          "end": 7.12
+        },
+        {
+          "index": 9,
+          "text": "ihn",
+          "start": 7.12,
+          "end": 7.28
+        },
+        {
+          "index": 10,
+          "text": "allein",
+          "start": 7.28,
+          "end": 7.62
+        },
+        {
+          "index": 11,
+          "text": "zu",
+          "start": 7.62,
+          "end": 7.9
+        },
+        {
+          "index": 12,
+          "text": "Hause,",
+          "start": 7.9,
+          "end": 8.44
+        },
+        {
+          "index": 13,
+          "text": "aber",
+          "start": 8.44,
+          "end": 9.04
+        },
+        {
+          "index": 14,
+          "text": "meistens",
+          "start": 9.04,
+          "end": 9.76
+        },
+        {
+          "index": 15,
+          "text": "zusammen",
+          "start": 9.76,
+          "end": 10.18
+        },
+        {
+          "index": 16,
+          "text": "mit",
+          "start": 10.18,
+          "end": 10.52
+        },
+        {
+          "index": 17,
+          "text": "einer",
+          "start": 10.52,
+          "end": 10.84
+        },
+        {
+          "index": 18,
+          "text": "Freundin.",
+          "start": 10.84,
+          "end": 11.88
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Dazu gibt's immer Erdnüsse und ein, zwei Gläschen Sekt oder Wein.",
+      "start": 11.88,
+      "end": 17.22,
+      "words": [
+        {
+          "index": 19,
+          "text": "Dazu",
+          "start": 11.88,
+          "end": 12.6
+        },
+        {
+          "index": 20,
+          "text": "gibt's",
+          "start": 12.6,
+          "end": 13.06
+        },
+        {
+          "index": 21,
+          "text": "immer",
+          "start": 13.06,
+          "end": 13.32
+        },
+        {
+          "index": 22,
+          "text": "Erdnüsse",
+          "start": 13.32,
+          "end": 14.08
+        },
+        {
+          "index": 23,
+          "text": "und",
+          "start": 14.08,
+          "end": 14.38
+        },
+        {
+          "index": 24,
+          "text": "ein,",
+          "start": 14.38,
+          "end": 15.28
+        },
+        {
+          "index": 25,
+          "text": "zwei",
+          "start": 15.28,
+          "end": 15.38
+        },
+        {
+          "index": 26,
+          "text": "Gläschen",
+          "start": 15.38,
+          "end": 16.08
+        },
+        {
+          "index": 27,
+          "text": "Sekt",
+          "start": 16.08,
+          "end": 16.44
+        },
+        {
+          "index": 28,
+          "text": "oder",
+          "start": 16.44,
+          "end": 16.74
+        },
+        {
+          "index": 29,
+          "text": "Wein.",
+          "start": 16.74,
+          "end": 17.22
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Ich sehe oft den Tatort, aber ich habe keine feste Gewohnheit.",
+      "start": 17.22,
+      "end": 24.34,
+      "words": [
+        {
+          "index": 30,
+          "text": "Ich",
+          "start": 17.22,
+          "end": 17.92
+        },
+        {
+          "index": 31,
+          "text": "sehe",
+          "start": 20.42,
+          "end": 20.68
+        },
+        {
+          "index": 32,
+          "text": "oft",
+          "start": 20.68,
+          "end": 20.98
+        },
+        {
+          "index": 33,
+          "text": "den",
+          "start": 20.98,
+          "end": 21.18
+        },
+        {
+          "index": 34,
+          "text": "Tatort,",
+          "start": 21.18,
+          "end": 22.06
+        },
+        {
+          "index": 35,
+          "text": "aber",
+          "start": 22.06,
+          "end": 22.46
+        },
+        {
+          "index": 36,
+          "text": "ich",
+          "start": 22.46,
+          "end": 22.6
+        },
+        {
+          "index": 37,
+          "text": "habe",
+          "start": 22.6,
+          "end": 22.76
+        },
+        {
+          "index": 38,
+          "text": "keine",
+          "start": 22.76,
+          "end": 23.1
+        },
+        {
+          "index": 39,
+          "text": "feste",
+          "start": 23.1,
+          "end": 23.56
+        },
+        {
+          "index": 40,
+          "text": "Gewohnheit.",
+          "start": 23.56,
+          "end": 24.34
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ich gucke den Tatort auch nicht immer am Sonntagabend.",
+      "start": 24.88,
+      "end": 27.68,
+      "words": [
+        {
+          "index": 41,
+          "text": "Ich",
+          "start": 24.88,
+          "end": 25.08
+        },
+        {
+          "index": 42,
+          "text": "gucke",
+          "start": 25.08,
+          "end": 25.32
+        },
+        {
+          "index": 43,
+          "text": "den",
+          "start": 25.32,
+          "end": 25.54
+        },
+        {
+          "index": 44,
+          "text": "Tatort",
+          "start": 25.54,
+          "end": 26.08
+        },
+        {
+          "index": 45,
+          "text": "auch",
+          "start": 26.08,
+          "end": 26.26
+        },
+        {
+          "index": 46,
+          "text": "nicht",
+          "start": 26.26,
+          "end": 26.44
+        },
+        {
+          "index": 47,
+          "text": "immer",
+          "start": 26.44,
+          "end": 26.66
+        },
+        {
+          "index": 48,
+          "text": "am",
+          "start": 26.66,
+          "end": 26.8
+        },
+        {
+          "index": 49,
+          "text": "Sonntagabend.",
+          "start": 26.8,
+          "end": 27.68
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Wenn ich am Sonntagabend keine Zeit habe, gucke ich ihn später in der Mediathek.",
+      "start": 28.36,
+      "end": 32.66,
+      "words": [
+        {
+          "index": 50,
+          "text": "Wenn",
+          "start": 28.36,
+          "end": 28.44
+        },
+        {
+          "index": 51,
+          "text": "ich",
+          "start": 28.44,
+          "end": 28.58
+        },
+        {
+          "index": 52,
+          "text": "am",
+          "start": 28.58,
+          "end": 28.7
+        },
+        {
+          "index": 53,
+          "text": "Sonntagabend",
+          "start": 28.7,
+          "end": 29.42
+        },
+        {
+          "index": 54,
+          "text": "keine",
+          "start": 29.42,
+          "end": 29.62
+        },
+        {
+          "index": 55,
+          "text": "Zeit",
+          "start": 29.62,
+          "end": 29.98
+        },
+        {
+          "index": 56,
+          "text": "habe,",
+          "start": 29.98,
+          "end": 30.5
+        },
+        {
+          "index": 57,
+          "text": "gucke",
+          "start": 30.5,
+          "end": 30.78
+        },
+        {
+          "index": 58,
+          "text": "ich",
+          "start": 30.78,
+          "end": 30.92
+        },
+        {
+          "index": 59,
+          "text": "ihn",
+          "start": 30.92,
+          "end": 31.08
+        },
+        {
+          "index": 60,
+          "text": "später",
+          "start": 31.08,
+          "end": 31.46
+        },
+        {
+          "index": 61,
+          "text": "in",
+          "start": 31.46,
+          "end": 31.7
+        },
+        {
+          "index": 62,
+          "text": "der",
+          "start": 31.7,
+          "end": 31.84
+        },
+        {
+          "index": 63,
+          "text": "Mediathek.",
+          "start": 31.84,
+          "end": 32.66
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Meine Lieblingssendung ist der Tatort.",
+      "start": 32.66,
+      "end": 38.06,
+      "words": [
+        {
+          "index": 64,
+          "text": "Meine",
+          "start": 32.66,
+          "end": 33.36
+        },
+        {
+          "index": 65,
+          "text": "Lieblingssendung",
+          "start": 35.86,
+          "end": 36.8
+        },
+        {
+          "index": 66,
+          "text": "ist",
+          "start": 36.8,
+          "end": 36.96
+        },
+        {
+          "index": 67,
+          "text": "der",
+          "start": 36.96,
+          "end": 37.14
+        },
+        {
+          "index": 68,
+          "text": "Tatort.",
+          "start": 37.14,
+          "end": 38.06
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ich treffe mich jeden Sonntagabend mit zwei Freundinnen aus der Uni.",
+      "start": 38.06,
+      "end": 42.9,
+      "words": [
+        {
+          "index": 69,
+          "text": "Ich",
+          "start": 38.06,
+          "end": 38.84
+        },
+        {
+          "index": 70,
+          "text": "treffe",
+          "start": 38.84,
+          "end": 39.2
+        },
+        {
+          "index": 71,
+          "text": "mich",
+          "start": 39.2,
+          "end": 39.42
+        },
+        {
+          "index": 72,
+          "text": "jeden",
+          "start": 39.42,
+          "end": 39.78
+        },
+        {
+          "index": 73,
+          "text": "Sonntagabend",
+          "start": 39.78,
+          "end": 40.68
+        },
+        {
+          "index": 74,
+          "text": "mit",
+          "start": 40.68,
+          "end": 40.88
+        },
+        {
+          "index": 75,
+          "text": "zwei",
+          "start": 40.88,
+          "end": 41.2
+        },
+        {
+          "index": 76,
+          "text": "Freundinnen",
+          "start": 41.2,
+          "end": 41.84
+        },
+        {
+          "index": 77,
+          "text": "aus",
+          "start": 41.84,
+          "end": 42.12
+        },
+        {
+          "index": 78,
+          "text": "der",
+          "start": 42.12,
+          "end": 42.3
+        },
+        {
+          "index": 79,
+          "text": "Uni.",
+          "start": 42.3,
+          "end": 42.9
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Dann kochen wir zusammen und anschliessend sehen wir uns den neuen Tatort an.",
+      "start": 43.5,
+      "end": 48.86,
+      "words": [
+        {
+          "index": 80,
+          "text": "Dann",
+          "start": 43.5,
+          "end": 43.68
+        },
+        {
+          "index": 81,
+          "text": "kochen",
+          "start": 43.68,
+          "end": 44.12
+        },
+        {
+          "index": 82,
+          "text": "wir",
+          "start": 44.12,
+          "end": 44.28
+        },
+        {
+          "index": 83,
+          "text": "zusammen",
+          "start": 44.28,
+          "end": 44.74
+        },
+        {
+          "index": 84,
+          "text": "und",
+          "start": 44.74,
+          "end": 45.56
+        },
+        {
+          "index": 85,
+          "text": "anschliessend",
+          "start": 45.56,
+          "end": 46.44
+        },
+        {
+          "index": 86,
+          "text": "sehen",
+          "start": 46.44,
+          "end": 47.02
+        },
+        {
+          "index": 87,
+          "text": "wir",
+          "start": 47.02,
+          "end": 47.18
+        },
+        {
+          "index": 88,
+          "text": "uns",
+          "start": 47.18,
+          "end": 47.38
+        },
+        {
+          "index": 89,
+          "text": "den",
+          "start": 47.38,
+          "end": 47.56
+        },
+        {
+          "index": 90,
+          "text": "neuen",
+          "start": 47.56,
+          "end": 47.84
+        },
+        {
+          "index": 91,
+          "text": "Tatort",
+          "start": 47.84,
+          "end": 48.38
+        },
+        {
+          "index": 92,
+          "text": "an.",
+          "start": 48.38,
+          "end": 48.86
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Das macht echt Spass!",
+      "start": 48.86,
+      "end": 50.58,
+      "words": [
+        {
+          "index": 93,
+          "text": "Das",
+          "start": 48.86,
+          "end": 49.44
+        },
+        {
+          "index": 94,
+          "text": "macht",
+          "start": 49.44,
+          "end": 49.7
+        },
+        {
+          "index": 95,
+          "text": "echt",
+          "start": 49.7,
+          "end": 49.96
+        },
+        {
+          "index": 96,
+          "text": "Spass!",
+          "start": 49.96,
+          "end": 50.58
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "31_Lektion_23_5_a_und_b",
+  "audio_file": "31_Lektion_23_5_a_und_b.mp3",
+  "text_file": "31_Lektion_23_5_a_und_b.txt",
+  "duration": 16.48,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742407.85498,
+  "raw_text": "3. Eigentlich bin ich Ingenieurin, aber zurzeit arbeite ich als Verkäuferin. Der Job ist nicht toll, aber okay. Ich kann hier Teilzeit arbeiten und mich um meine kleine Tochter kümmern.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "3.",
+      "start": 0.0,
+      "end": 1.48,
+      "words": [
+        {
+          "index": 0,
+          "text": "3.",
+          "start": 0.0,
+          "end": 1.48
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Eigentlich bin ich Ingenieurin, aber zurzeit arbeite ich als Verkäuferin.",
+      "start": 1.48,
+      "end": 7.48,
+      "words": [
+        {
+          "index": 1,
+          "text": "Eigentlich",
+          "start": 1.48,
+          "end": 2.92
+        },
+        {
+          "index": 2,
+          "text": "bin",
+          "start": 2.92,
+          "end": 3.18
+        },
+        {
+          "index": 3,
+          "text": "ich",
+          "start": 3.18,
+          "end": 3.34
+        },
+        {
+          "index": 4,
+          "text": "Ingenieurin,",
+          "start": 3.34,
+          "end": 4.44
+        },
+        {
+          "index": 5,
+          "text": "aber",
+          "start": 4.44,
+          "end": 5.02
+        },
+        {
+          "index": 6,
+          "text": "zurzeit",
+          "start": 5.02,
+          "end": 5.56
+        },
+        {
+          "index": 7,
+          "text": "arbeite",
+          "start": 5.56,
+          "end": 6.1
+        },
+        {
+          "index": 8,
+          "text": "ich",
+          "start": 6.1,
+          "end": 6.28
+        },
+        {
+          "index": 9,
+          "text": "als",
+          "start": 6.28,
+          "end": 6.5
+        },
+        {
+          "index": 10,
+          "text": "Verkäuferin.",
+          "start": 6.5,
+          "end": 7.48
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Der Job ist nicht toll, aber okay.",
+      "start": 7.48,
+      "end": 11.36,
+      "words": [
+        {
+          "index": 11,
+          "text": "Der",
+          "start": 7.48,
+          "end": 8.6
+        },
+        {
+          "index": 12,
+          "text": "Job",
+          "start": 8.6,
+          "end": 8.88
+        },
+        {
+          "index": 13,
+          "text": "ist",
+          "start": 8.88,
+          "end": 9.1
+        },
+        {
+          "index": 14,
+          "text": "nicht",
+          "start": 9.1,
+          "end": 9.3
+        },
+        {
+          "index": 15,
+          "text": "toll,",
+          "start": 9.3,
+          "end": 9.96
+        },
+        {
+          "index": 16,
+          "text": "aber",
+          "start": 9.96,
+          "end": 10.54
+        },
+        {
+          "index": 17,
+          "text": "okay.",
+          "start": 10.54,
+          "end": 11.36
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Ich kann hier Teilzeit arbeiten und mich um meine kleine Tochter kümmern.",
+      "start": 11.36,
+      "end": 16.14,
+      "words": [
+        {
+          "index": 18,
+          "text": "Ich",
+          "start": 11.36,
+          "end": 12.02
+        },
+        {
+          "index": 19,
+          "text": "kann",
+          "start": 12.02,
+          "end": 12.22
+        },
+        {
+          "index": 20,
+          "text": "hier",
+          "start": 12.22,
+          "end": 12.4
+        },
+        {
+          "index": 21,
+          "text": "Teilzeit",
+          "start": 12.4,
+          "end": 12.98
+        },
+        {
+          "index": 22,
+          "text": "arbeiten",
+          "start": 12.98,
+          "end": 13.5
+        },
+        {
+          "index": 23,
+          "text": "und",
+          "start": 13.5,
+          "end": 14.16
+        },
+        {
+          "index": 24,
+          "text": "mich",
+          "start": 14.16,
+          "end": 14.36
+        },
+        {
+          "index": 25,
+          "text": "um",
+          "start": 14.36,
+          "end": 14.54
+        },
+        {
+          "index": 26,
+          "text": "meine",
+          "start": 14.54,
+          "end": 14.78
+        },
+        {
+          "index": 27,
+          "text": "kleine",
+          "start": 14.78,
+          "end": 15.12
+        },
+        {
+          "index": 28,
+          "text": "Tochter",
+          "start": 15.12,
+          "end": 15.56
+        },
+        {
+          "index": 29,
+          "text": "kümmern.",
+          "start": 15.56,
+          "end": 16.14
+        }
+      ]
+    }
+  ]
+}

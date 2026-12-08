@@ -8,17 +8,57 @@
 </head>
 <body>
     <div class="app-shell">
-        <!-- Sidebar: Danh sách 62 bài nghe Menschen A1.1 -->
+        <!-- Sidebar: Danh sách bài nghe Menschen A1.1 / A1.2 / A2.1 / A2.2 -->
         <aside class="sidebar" id="sidebar">
             <div class="sidebar-header">
-                <div class="brand">
+                <button
+                    type="button"
+                    class="brand brand-switcher"
+                    id="bookSwitcherBtn"
+                    aria-expanded="false"
+                    title="Ấn để chuyển giữa Menschen A1.1, A1.2, A2.1 và A2.2"
+                >
                     <span class="brand-dot"></span>
-                    <div>
-                        <div class="brand-title">Menschen A1.1</div>
-                        <div class="brand-sub">Shadowing Studio</div>
+                    <div class="brand-text">
+                        <div class="brand-title-row">
+                            <span class="brand-title" id="brandTitle">Menschen A1.1</span>
+                            <span class="brand-switch-pill" id="brandSwitchPill">▾ Đổi sách</span>
+                        </div>
+                        <div class="brand-sub" id="brandSub">Shadowing Studio</div>
                     </div>
-                </div>
+                </button>
                 <button class="icon-btn mobile-only" id="closeSidebarBtn" title="Đóng danh sách">✕</button>
+
+                <div class="book-menu hidden" id="bookMenu" role="menu">
+                    <button type="button" class="book-menu-item active" data-book="a1_1">
+                        <div>
+                            <div class="book-menu-title">Menschen A1.1</div>
+                            <div class="book-menu-sub">62 bài nghe · Cơ bản</div>
+                        </div>
+                        <span class="book-menu-check">✓</span>
+                    </button>
+                    <button type="button" class="book-menu-item" data-book="a1_2">
+                        <div>
+                            <div class="book-menu-title">Menschen A1.2</div>
+                            <div class="book-menu-sub">23 bài nghe · Sơ cấp</div>
+                        </div>
+                        <span class="book-menu-check">✓</span>
+                    </button>
+                    <button type="button" class="book-menu-item" data-book="a2_1">
+                        <div>
+                            <div class="book-menu-title">Menschen A2.1</div>
+                            <div class="book-menu-sub">35 bài nghe · Trung sơ cấp</div>
+                        </div>
+                        <span class="book-menu-check">✓</span>
+                    </button>
+                    <button type="button" class="book-menu-item" data-book="a2_2">
+                        <div>
+                            <div class="book-menu-title">Menschen A2.2</div>
+                            <div class="book-menu-sub">33 bài nghe · Trung cấp</div>
+                        </div>
+                        <span class="book-menu-check">✓</span>
+                    </button>
+                </div>
             </div>
 
             <div class="sidebar-search-wrap">
@@ -153,7 +193,7 @@
                     <label>Dịch tiếng Việt cho từng câu (hiển thị ngay dưới mỗi câu):</label>
                     <div class="vi-editor-list" id="viEditorList"></div>
                     <div class="editor-actions">
-                        <span class="editor-note">Lưu vào thư mục <code>Menschen_A1_1_KB_Audio/vi/</code>.</span>
+                        <span class="editor-note" id="viEditorNote">Lưu vào thư mục <code>Menschen_A1_1_KB_Audio/vi/</code>.</span>
                         <button class="primary-btn" id="saveViBtn">Lưu bản dịch VI</button>
                     </div>
                 </div>

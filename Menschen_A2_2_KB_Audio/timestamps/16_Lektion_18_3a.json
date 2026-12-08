@@ -1,0 +1,839 @@
+{
+  "id": "16_Lektion_18_3a",
+  "audio_file": "16_Lektion_18_3a.mp3",
+  "text_file": "16_Lektion_18_3a.txt",
+  "duration": 85.37,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742203.3826385,
+  "raw_text": "b Hallo? Hallo? Wie bitte? Sprechen Sie mit mir? Ja, ich interessiere mich für Ihre Meinung zum Wetter. So? Na, was glauben Sie, welche Meinung habe ich? Ich denke, Sie mögen diesen tollen Sommer. Wie kommen Sie darauf? Na, wie Sie hier sitzen, mit geschlossenen Augen. Ich denke, Sie sind so richtig zufrieden mit diesem schönen Sommertag. Quatsch! Ich habe vom Winter geträumt. Wirklich? Erzählen Sie mehr darüber. Ich hasse den Sommer und ärgere mich über die Hitze, über den Staub und über die vielen Insekten. Ich habe Lust auf Kälte und Schnee und ich freue mich schon auf Skifahren und aufs Eislaufen. Na, zufrieden? Erstaunlich. Tja, vielen Dank! Tschüss!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "b Hallo?",
+      "start": 0.0,
+      "end": 15.32,
+      "words": [
+        {
+          "index": 0,
+          "text": "b",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "index": 1,
+          "text": "Hallo?",
+          "start": 14.02,
+          "end": 15.32
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Hallo?",
+      "start": 15.32,
+      "end": 16.98,
+      "words": [
+        {
+          "index": 2,
+          "text": "Hallo?",
+          "start": 15.32,
+          "end": 16.98
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Wie bitte?",
+      "start": 17.52,
+      "end": 18.32,
+      "words": [
+        {
+          "index": 3,
+          "text": "Wie",
+          "start": 17.52,
+          "end": 17.76
+        },
+        {
+          "index": 4,
+          "text": "bitte?",
+          "start": 17.76,
+          "end": 18.32
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Sprechen Sie mit mir?",
+      "start": 18.32,
+      "end": 19.78,
+      "words": [
+        {
+          "index": 5,
+          "text": "Sprechen",
+          "start": 18.32,
+          "end": 19.02
+        },
+        {
+          "index": 6,
+          "text": "Sie",
+          "start": 19.02,
+          "end": 19.16
+        },
+        {
+          "index": 7,
+          "text": "mit",
+          "start": 19.16,
+          "end": 19.34
+        },
+        {
+          "index": 8,
+          "text": "mir?",
+          "start": 19.34,
+          "end": 19.78
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ja, ich interessiere mich für Ihre Meinung zum Wetter.",
+      "start": 20.14,
+      "end": 23.24,
+      "words": [
+        {
+          "index": 9,
+          "text": "Ja,",
+          "start": 20.14,
+          "end": 20.6
+        },
+        {
+          "index": 10,
+          "text": "ich",
+          "start": 20.6,
+          "end": 20.92
+        },
+        {
+          "index": 11,
+          "text": "interessiere",
+          "start": 20.92,
+          "end": 21.52
+        },
+        {
+          "index": 12,
+          "text": "mich",
+          "start": 21.52,
+          "end": 21.68
+        },
+        {
+          "index": 13,
+          "text": "für",
+          "start": 21.68,
+          "end": 21.82
+        },
+        {
+          "index": 14,
+          "text": "Ihre",
+          "start": 21.82,
+          "end": 22.02
+        },
+        {
+          "index": 15,
+          "text": "Meinung",
+          "start": 22.02,
+          "end": 22.36
+        },
+        {
+          "index": 16,
+          "text": "zum",
+          "start": 22.36,
+          "end": 22.68
+        },
+        {
+          "index": 17,
+          "text": "Wetter.",
+          "start": 22.68,
+          "end": 23.24
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "So?",
+      "start": 23.68,
+      "end": 24.6,
+      "words": [
+        {
+          "index": 18,
+          "text": "So?",
+          "start": 23.68,
+          "end": 24.6
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Na, was glauben Sie, welche Meinung habe ich?",
+      "start": 24.6,
+      "end": 27.42,
+      "words": [
+        {
+          "index": 19,
+          "text": "Na,",
+          "start": 24.6,
+          "end": 25.18
+        },
+        {
+          "index": 20,
+          "text": "was",
+          "start": 25.18,
+          "end": 25.3
+        },
+        {
+          "index": 21,
+          "text": "glauben",
+          "start": 25.3,
+          "end": 25.66
+        },
+        {
+          "index": 22,
+          "text": "Sie,",
+          "start": 25.66,
+          "end": 26.06
+        },
+        {
+          "index": 23,
+          "text": "welche",
+          "start": 26.06,
+          "end": 26.46
+        },
+        {
+          "index": 24,
+          "text": "Meinung",
+          "start": 26.46,
+          "end": 26.78
+        },
+        {
+          "index": 25,
+          "text": "habe",
+          "start": 26.78,
+          "end": 27.08
+        },
+        {
+          "index": 26,
+          "text": "ich?",
+          "start": 27.08,
+          "end": 27.42
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ich denke, Sie mögen diesen tollen Sommer.",
+      "start": 27.72,
+      "end": 30.12,
+      "words": [
+        {
+          "index": 27,
+          "text": "Ich",
+          "start": 27.72,
+          "end": 28.0
+        },
+        {
+          "index": 28,
+          "text": "denke,",
+          "start": 28.0,
+          "end": 28.46
+        },
+        {
+          "index": 29,
+          "text": "Sie",
+          "start": 28.46,
+          "end": 28.52
+        },
+        {
+          "index": 30,
+          "text": "mögen",
+          "start": 28.52,
+          "end": 28.92
+        },
+        {
+          "index": 31,
+          "text": "diesen",
+          "start": 28.92,
+          "end": 29.18
+        },
+        {
+          "index": 32,
+          "text": "tollen",
+          "start": 29.18,
+          "end": 29.66
+        },
+        {
+          "index": 33,
+          "text": "Sommer.",
+          "start": 29.66,
+          "end": 30.12
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Wie kommen Sie darauf?",
+      "start": 30.72,
+      "end": 32.48,
+      "words": [
+        {
+          "index": 34,
+          "text": "Wie",
+          "start": 30.72,
+          "end": 30.98
+        },
+        {
+          "index": 35,
+          "text": "kommen",
+          "start": 30.98,
+          "end": 31.46
+        },
+        {
+          "index": 36,
+          "text": "Sie",
+          "start": 31.46,
+          "end": 31.68
+        },
+        {
+          "index": 37,
+          "text": "darauf?",
+          "start": 31.68,
+          "end": 32.48
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Na, wie Sie hier sitzen, mit geschlossenen Augen.",
+      "start": 33.06,
+      "end": 36.34,
+      "words": [
+        {
+          "index": 38,
+          "text": "Na,",
+          "start": 33.06,
+          "end": 33.5
+        },
+        {
+          "index": 39,
+          "text": "wie",
+          "start": 33.5,
+          "end": 33.76
+        },
+        {
+          "index": 40,
+          "text": "Sie",
+          "start": 33.76,
+          "end": 33.92
+        },
+        {
+          "index": 41,
+          "text": "hier",
+          "start": 33.92,
+          "end": 34.1
+        },
+        {
+          "index": 42,
+          "text": "sitzen,",
+          "start": 34.1,
+          "end": 34.72
+        },
+        {
+          "index": 43,
+          "text": "mit",
+          "start": 34.72,
+          "end": 35.02
+        },
+        {
+          "index": 44,
+          "text": "geschlossenen",
+          "start": 35.02,
+          "end": 35.72
+        },
+        {
+          "index": 45,
+          "text": "Augen.",
+          "start": 35.72,
+          "end": 36.34
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Ich denke, Sie sind so richtig zufrieden mit diesem schönen Sommertag.",
+      "start": 36.34,
+      "end": 40.66,
+      "words": [
+        {
+          "index": 46,
+          "text": "Ich",
+          "start": 36.34,
+          "end": 36.98
+        },
+        {
+          "index": 47,
+          "text": "denke,",
+          "start": 36.98,
+          "end": 37.42
+        },
+        {
+          "index": 48,
+          "text": "Sie",
+          "start": 37.42,
+          "end": 37.48
+        },
+        {
+          "index": 49,
+          "text": "sind",
+          "start": 37.48,
+          "end": 37.68
+        },
+        {
+          "index": 50,
+          "text": "so",
+          "start": 37.68,
+          "end": 37.86
+        },
+        {
+          "index": 51,
+          "text": "richtig",
+          "start": 37.86,
+          "end": 38.2
+        },
+        {
+          "index": 52,
+          "text": "zufrieden",
+          "start": 38.2,
+          "end": 38.96
+        },
+        {
+          "index": 53,
+          "text": "mit",
+          "start": 38.96,
+          "end": 39.1
+        },
+        {
+          "index": 54,
+          "text": "diesem",
+          "start": 39.1,
+          "end": 39.36
+        },
+        {
+          "index": 55,
+          "text": "schönen",
+          "start": 39.36,
+          "end": 39.82
+        },
+        {
+          "index": 56,
+          "text": "Sommertag.",
+          "start": 39.82,
+          "end": 40.66
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Quatsch!",
+      "start": 43.4,
+      "end": 44.3,
+      "words": [
+        {
+          "index": 57,
+          "text": "Quatsch!",
+          "start": 43.4,
+          "end": 44.3
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Ich habe vom Winter geträumt.",
+      "start": 44.3,
+      "end": 46.48,
+      "words": [
+        {
+          "index": 58,
+          "text": "Ich",
+          "start": 44.3,
+          "end": 44.82
+        },
+        {
+          "index": 59,
+          "text": "habe",
+          "start": 44.82,
+          "end": 45.04
+        },
+        {
+          "index": 60,
+          "text": "vom",
+          "start": 45.04,
+          "end": 45.3
+        },
+        {
+          "index": 61,
+          "text": "Winter",
+          "start": 45.3,
+          "end": 45.66
+        },
+        {
+          "index": 62,
+          "text": "geträumt.",
+          "start": 45.66,
+          "end": 46.48
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Wirklich?",
+      "start": 46.9,
+      "end": 47.62,
+      "words": [
+        {
+          "index": 63,
+          "text": "Wirklich?",
+          "start": 46.9,
+          "end": 47.62
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Erzählen Sie mehr darüber.",
+      "start": 47.62,
+      "end": 49.32,
+      "words": [
+        {
+          "index": 64,
+          "text": "Erzählen",
+          "start": 47.62,
+          "end": 48.42
+        },
+        {
+          "index": 65,
+          "text": "Sie",
+          "start": 48.42,
+          "end": 48.54
+        },
+        {
+          "index": 66,
+          "text": "mehr",
+          "start": 48.54,
+          "end": 48.72
+        },
+        {
+          "index": 67,
+          "text": "darüber.",
+          "start": 48.72,
+          "end": 49.32
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Ich hasse den Sommer und ärgere mich über die Hitze, über den Staub und über die vielen Insekten.",
+      "start": 50.12,
+      "end": 56.6,
+      "words": [
+        {
+          "index": 68,
+          "text": "Ich",
+          "start": 50.12,
+          "end": 50.36
+        },
+        {
+          "index": 69,
+          "text": "hasse",
+          "start": 50.36,
+          "end": 50.9
+        },
+        {
+          "index": 70,
+          "text": "den",
+          "start": 50.9,
+          "end": 51.1
+        },
+        {
+          "index": 71,
+          "text": "Sommer",
+          "start": 51.1,
+          "end": 51.42
+        },
+        {
+          "index": 72,
+          "text": "und",
+          "start": 51.42,
+          "end": 51.8
+        },
+        {
+          "index": 73,
+          "text": "ärgere",
+          "start": 51.8,
+          "end": 52.18
+        },
+        {
+          "index": 74,
+          "text": "mich",
+          "start": 52.18,
+          "end": 52.42
+        },
+        {
+          "index": 75,
+          "text": "über",
+          "start": 52.42,
+          "end": 52.62
+        },
+        {
+          "index": 76,
+          "text": "die",
+          "start": 52.62,
+          "end": 52.8
+        },
+        {
+          "index": 77,
+          "text": "Hitze,",
+          "start": 52.8,
+          "end": 53.42
+        },
+        {
+          "index": 78,
+          "text": "über",
+          "start": 53.42,
+          "end": 53.78
+        },
+        {
+          "index": 79,
+          "text": "den",
+          "start": 53.78,
+          "end": 54.0
+        },
+        {
+          "index": 80,
+          "text": "Staub",
+          "start": 54.0,
+          "end": 54.48
+        },
+        {
+          "index": 81,
+          "text": "und",
+          "start": 54.48,
+          "end": 55.0
+        },
+        {
+          "index": 82,
+          "text": "über",
+          "start": 55.0,
+          "end": 55.26
+        },
+        {
+          "index": 83,
+          "text": "die",
+          "start": 55.26,
+          "end": 55.44
+        },
+        {
+          "index": 84,
+          "text": "vielen",
+          "start": 55.44,
+          "end": 55.8
+        },
+        {
+          "index": 85,
+          "text": "Insekten.",
+          "start": 55.8,
+          "end": 56.6
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Ich habe Lust auf Kälte und Schnee und ich freue mich schon auf Skifahren und aufs Eislaufen.",
+      "start": 57.22,
+      "end": 62.04,
+      "words": [
+        {
+          "index": 86,
+          "text": "Ich",
+          "start": 57.22,
+          "end": 57.44
+        },
+        {
+          "index": 87,
+          "text": "habe",
+          "start": 57.44,
+          "end": 57.64
+        },
+        {
+          "index": 88,
+          "text": "Lust",
+          "start": 57.64,
+          "end": 57.92
+        },
+        {
+          "index": 89,
+          "text": "auf",
+          "start": 57.92,
+          "end": 58.2
+        },
+        {
+          "index": 90,
+          "text": "Kälte",
+          "start": 58.2,
+          "end": 58.56
+        },
+        {
+          "index": 91,
+          "text": "und",
+          "start": 58.56,
+          "end": 58.7
+        },
+        {
+          "index": 92,
+          "text": "Schnee",
+          "start": 58.7,
+          "end": 59.1
+        },
+        {
+          "index": 93,
+          "text": "und",
+          "start": 59.1,
+          "end": 59.3
+        },
+        {
+          "index": 94,
+          "text": "ich",
+          "start": 59.3,
+          "end": 59.48
+        },
+        {
+          "index": 95,
+          "text": "freue",
+          "start": 59.48,
+          "end": 59.72
+        },
+        {
+          "index": 96,
+          "text": "mich",
+          "start": 59.72,
+          "end": 59.9
+        },
+        {
+          "index": 97,
+          "text": "schon",
+          "start": 59.9,
+          "end": 60.04
+        },
+        {
+          "index": 98,
+          "text": "auf",
+          "start": 60.04,
+          "end": 60.22
+        },
+        {
+          "index": 99,
+          "text": "Skifahren",
+          "start": 60.22,
+          "end": 60.76
+        },
+        {
+          "index": 100,
+          "text": "und",
+          "start": 60.76,
+          "end": 60.96
+        },
+        {
+          "index": 101,
+          "text": "aufs",
+          "start": 60.96,
+          "end": 61.2
+        },
+        {
+          "index": 102,
+          "text": "Eislaufen.",
+          "start": 61.2,
+          "end": 62.04
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Na, zufrieden?",
+      "start": 62.04,
+      "end": 63.24,
+      "words": [
+        {
+          "index": 103,
+          "text": "Na,",
+          "start": 62.04,
+          "end": 62.62
+        },
+        {
+          "index": 104,
+          "text": "zufrieden?",
+          "start": 62.62,
+          "end": 63.24
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Erstaunlich.",
+      "start": 63.54,
+      "end": 64.8,
+      "words": [
+        {
+          "index": 105,
+          "text": "Erstaunlich.",
+          "start": 63.54,
+          "end": 64.8
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Tja, vielen Dank!",
+      "start": 64.8,
+      "end": 66.58,
+      "words": [
+        {
+          "index": 106,
+          "text": "Tja,",
+          "start": 64.8,
+          "end": 65.8
+        },
+        {
+          "index": 107,
+          "text": "vielen",
+          "start": 65.8,
+          "end": 66.02
+        },
+        {
+          "index": 108,
+          "text": "Dank!",
+          "start": 66.02,
+          "end": 66.58
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Tschüss!",
+      "start": 66.58,
+      "end": 67.4,
+      "words": [
+        {
+          "index": 109,
+          "text": "Tschüss!",
+          "start": 66.58,
+          "end": 67.4
+        }
+      ]
+    }
+  ]
+}

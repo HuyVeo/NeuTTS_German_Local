@@ -1,0 +1,725 @@
+{
+  "id": "06_Lektion_15_1",
+  "audio_file": "06_Lektion_15_1.mp3",
+  "text_file": "06_Lektion_15_1.txt",
+  "duration": 84.51,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742069.0759585,
+  "raw_text": "Lektion fünfzehn. Gleich geht's los. Aufgabe eins. Gleich geht's los. Ach, Mist! Was denn? Jetzt hätte ich so gerne was zu knabbern. Na und? Wo ist das Problem? Ich habe Chips gekauft. Echt? Super! Wo hast du sie? Warte, ich bring sie dir. Du bist ein Schatz. Hey, ja sag mal, geht unsere Uhr falsch? Der Tatort hat ja schon angefangen. Was? Na sowas! So, bin schon da. Hier, bitte. Danke. So, bin schon da. Hier, bitte. Danke! Lecker! Ach, ist das gemütlich!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion fünfzehn.",
+      "start": 0.0,
+      "end": 2.06,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 0.9
+        },
+        {
+          "index": 1,
+          "text": "fünfzehn.",
+          "start": 0.9,
+          "end": 2.06
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Gleich geht's los.",
+      "start": 2.06,
+      "end": 4.62,
+      "words": [
+        {
+          "index": 2,
+          "text": "Gleich",
+          "start": 2.06,
+          "end": 2.76
+        },
+        {
+          "index": 3,
+          "text": "geht's",
+          "start": 2.76,
+          "end": 3.32
+        },
+        {
+          "index": 4,
+          "text": "los.",
+          "start": 3.32,
+          "end": 4.62
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe eins.",
+      "start": 4.62,
+      "end": 6.82,
+      "words": [
+        {
+          "index": 5,
+          "text": "Aufgabe",
+          "start": 4.62,
+          "end": 5.66
+        },
+        {
+          "index": 6,
+          "text": "eins.",
+          "start": 5.66,
+          "end": 6.82
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Gleich geht's los.",
+      "start": 12.6,
+      "end": 14.2,
+      "words": [
+        {
+          "index": 7,
+          "text": "Gleich",
+          "start": 12.6,
+          "end": 12.96
+        },
+        {
+          "index": 8,
+          "text": "geht's",
+          "start": 12.96,
+          "end": 13.34
+        },
+        {
+          "index": 9,
+          "text": "los.",
+          "start": 13.34,
+          "end": 14.2
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ach, Mist!",
+      "start": 17.04,
+      "end": 18.9,
+      "words": [
+        {
+          "index": 10,
+          "text": "Ach,",
+          "start": 17.04,
+          "end": 17.76
+        },
+        {
+          "index": 11,
+          "text": "Mist!",
+          "start": 17.76,
+          "end": 18.9
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Was denn?",
+      "start": 19.36,
+      "end": 20.22,
+      "words": [
+        {
+          "index": 12,
+          "text": "Was",
+          "start": 19.36,
+          "end": 19.66
+        },
+        {
+          "index": 13,
+          "text": "denn?",
+          "start": 19.66,
+          "end": 20.22
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Jetzt hätte ich so gerne was zu knabbern.",
+      "start": 20.82,
+      "end": 24.32,
+      "words": [
+        {
+          "index": 14,
+          "text": "Jetzt",
+          "start": 20.82,
+          "end": 21.06
+        },
+        {
+          "index": 15,
+          "text": "hätte",
+          "start": 21.06,
+          "end": 21.3
+        },
+        {
+          "index": 16,
+          "text": "ich",
+          "start": 21.3,
+          "end": 21.48
+        },
+        {
+          "index": 17,
+          "text": "so",
+          "start": 21.48,
+          "end": 21.96
+        },
+        {
+          "index": 18,
+          "text": "gerne",
+          "start": 21.96,
+          "end": 22.78
+        },
+        {
+          "index": 19,
+          "text": "was",
+          "start": 22.78,
+          "end": 23.1
+        },
+        {
+          "index": 20,
+          "text": "zu",
+          "start": 23.1,
+          "end": 23.32
+        },
+        {
+          "index": 21,
+          "text": "knabbern.",
+          "start": 23.32,
+          "end": 24.32
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Na und?",
+      "start": 25.06,
+      "end": 25.68,
+      "words": [
+        {
+          "index": 22,
+          "text": "Na",
+          "start": 25.06,
+          "end": 25.24
+        },
+        {
+          "index": 23,
+          "text": "und?",
+          "start": 25.24,
+          "end": 25.68
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Wo ist das Problem?",
+      "start": 25.68,
+      "end": 27.1,
+      "words": [
+        {
+          "index": 24,
+          "text": "Wo",
+          "start": 25.68,
+          "end": 26.22
+        },
+        {
+          "index": 25,
+          "text": "ist",
+          "start": 26.22,
+          "end": 26.36
+        },
+        {
+          "index": 26,
+          "text": "das",
+          "start": 26.36,
+          "end": 26.52
+        },
+        {
+          "index": 27,
+          "text": "Problem?",
+          "start": 26.52,
+          "end": 27.1
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ich habe Chips gekauft.",
+      "start": 27.1,
+      "end": 28.68,
+      "words": [
+        {
+          "index": 28,
+          "text": "Ich",
+          "start": 27.1,
+          "end": 27.58
+        },
+        {
+          "index": 29,
+          "text": "habe",
+          "start": 27.58,
+          "end": 27.72
+        },
+        {
+          "index": 30,
+          "text": "Chips",
+          "start": 27.72,
+          "end": 28.02
+        },
+        {
+          "index": 31,
+          "text": "gekauft.",
+          "start": 28.02,
+          "end": 28.68
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Echt?",
+      "start": 28.88,
+      "end": 29.58,
+      "words": [
+        {
+          "index": 32,
+          "text": "Echt?",
+          "start": 28.88,
+          "end": 29.58
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Super!",
+      "start": 29.58,
+      "end": 30.74,
+      "words": [
+        {
+          "index": 33,
+          "text": "Super!",
+          "start": 29.58,
+          "end": 30.74
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Wo hast du sie?",
+      "start": 30.74,
+      "end": 32.16,
+      "words": [
+        {
+          "index": 34,
+          "text": "Wo",
+          "start": 30.74,
+          "end": 31.26
+        },
+        {
+          "index": 35,
+          "text": "hast",
+          "start": 31.26,
+          "end": 31.54
+        },
+        {
+          "index": 36,
+          "text": "du",
+          "start": 31.54,
+          "end": 31.7
+        },
+        {
+          "index": 37,
+          "text": "sie?",
+          "start": 31.7,
+          "end": 32.16
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Warte, ich bring sie dir.",
+      "start": 33.74,
+      "end": 36.56,
+      "words": [
+        {
+          "index": 38,
+          "text": "Warte,",
+          "start": 33.74,
+          "end": 34.36
+        },
+        {
+          "index": 39,
+          "text": "ich",
+          "start": 34.36,
+          "end": 35.82
+        },
+        {
+          "index": 40,
+          "text": "bring",
+          "start": 35.82,
+          "end": 35.98
+        },
+        {
+          "index": 41,
+          "text": "sie",
+          "start": 35.98,
+          "end": 36.16
+        },
+        {
+          "index": 42,
+          "text": "dir.",
+          "start": 36.16,
+          "end": 36.56
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Du bist ein Schatz.",
+      "start": 37.18,
+      "end": 38.8,
+      "words": [
+        {
+          "index": 43,
+          "text": "Du",
+          "start": 37.18,
+          "end": 37.36
+        },
+        {
+          "index": 44,
+          "text": "bist",
+          "start": 37.36,
+          "end": 37.62
+        },
+        {
+          "index": 45,
+          "text": "ein",
+          "start": 37.62,
+          "end": 37.82
+        },
+        {
+          "index": 46,
+          "text": "Schatz.",
+          "start": 37.82,
+          "end": 38.8
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Hey, ja sag mal, geht unsere Uhr falsch?",
+      "start": 42.62,
+      "end": 46.68,
+      "words": [
+        {
+          "index": 47,
+          "text": "Hey,",
+          "start": 42.62,
+          "end": 43.6
+        },
+        {
+          "index": 48,
+          "text": "ja",
+          "start": 43.6,
+          "end": 44.04
+        },
+        {
+          "index": 49,
+          "text": "sag",
+          "start": 44.04,
+          "end": 44.26
+        },
+        {
+          "index": 50,
+          "text": "mal,",
+          "start": 44.26,
+          "end": 44.72
+        },
+        {
+          "index": 51,
+          "text": "geht",
+          "start": 44.72,
+          "end": 45.28
+        },
+        {
+          "index": 52,
+          "text": "unsere",
+          "start": 45.28,
+          "end": 45.66
+        },
+        {
+          "index": 53,
+          "text": "Uhr",
+          "start": 45.66,
+          "end": 45.9
+        },
+        {
+          "index": 54,
+          "text": "falsch?",
+          "start": 45.9,
+          "end": 46.68
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Der Tatort hat ja schon angefangen.",
+      "start": 46.68,
+      "end": 49.42,
+      "words": [
+        {
+          "index": 55,
+          "text": "Der",
+          "start": 46.68,
+          "end": 47.3
+        },
+        {
+          "index": 56,
+          "text": "Tatort",
+          "start": 47.3,
+          "end": 47.84
+        },
+        {
+          "index": 57,
+          "text": "hat",
+          "start": 47.84,
+          "end": 48.02
+        },
+        {
+          "index": 58,
+          "text": "ja",
+          "start": 48.02,
+          "end": 48.16
+        },
+        {
+          "index": 59,
+          "text": "schon",
+          "start": 48.16,
+          "end": 48.36
+        },
+        {
+          "index": 60,
+          "text": "angefangen.",
+          "start": 48.36,
+          "end": 49.42
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Was?",
+      "start": 50.02,
+      "end": 50.88,
+      "words": [
+        {
+          "index": 61,
+          "text": "Was?",
+          "start": 50.02,
+          "end": 50.88
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Na sowas!",
+      "start": 50.88,
+      "end": 52.54,
+      "words": [
+        {
+          "index": 62,
+          "text": "Na",
+          "start": 50.88,
+          "end": 51.7
+        },
+        {
+          "index": 63,
+          "text": "sowas!",
+          "start": 51.7,
+          "end": 52.54
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "So, bin schon da.",
+      "start": 59.92,
+      "end": 61.86,
+      "words": [
+        {
+          "index": 64,
+          "text": "So,",
+          "start": 59.92,
+          "end": 60.54
+        },
+        {
+          "index": 65,
+          "text": "bin",
+          "start": 60.54,
+          "end": 60.9
+        },
+        {
+          "index": 66,
+          "text": "schon",
+          "start": 60.9,
+          "end": 61.08
+        },
+        {
+          "index": 67,
+          "text": "da.",
+          "start": 61.08,
+          "end": 61.86
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Hier, bitte.",
+      "start": 61.86,
+      "end": 64.2,
+      "words": [
+        {
+          "index": 68,
+          "text": "Hier,",
+          "start": 61.86,
+          "end": 63.12
+        },
+        {
+          "index": 69,
+          "text": "bitte.",
+          "start": 63.12,
+          "end": 64.2
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Danke.",
+      "start": 64.74,
+      "end": 65.46,
+      "words": [
+        {
+          "index": 70,
+          "text": "Danke.",
+          "start": 64.74,
+          "end": 65.46
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "So, bin schon da.",
+      "start": 65.46,
+      "end": 65.62,
+      "words": [
+        {
+          "index": 71,
+          "text": "So,",
+          "start": 65.46,
+          "end": 65.5
+        },
+        {
+          "index": 72,
+          "text": "bin",
+          "start": 65.5,
+          "end": 65.54
+        },
+        {
+          "index": 73,
+          "text": "schon",
+          "start": 65.54,
+          "end": 65.58
+        },
+        {
+          "index": 74,
+          "text": "da.",
+          "start": 65.58,
+          "end": 65.62
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Hier, bitte.",
+      "start": 65.62,
+      "end": 65.7,
+      "words": [
+        {
+          "index": 75,
+          "text": "Hier,",
+          "start": 65.62,
+          "end": 65.66
+        },
+        {
+          "index": 76,
+          "text": "bitte.",
+          "start": 65.66,
+          "end": 65.7
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Danke!",
+      "start": 65.7,
+      "end": 65.74,
+      "words": [
+        {
+          "index": 77,
+          "text": "Danke!",
+          "start": 65.7,
+          "end": 65.74
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Lecker!",
+      "start": 71.1,
+      "end": 72.84,
+      "words": [
+        {
+          "index": 78,
+          "text": "Lecker!",
+          "start": 71.1,
+          "end": 72.84
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Ach, ist das gemütlich!",
+      "start": 72.84,
+      "end": 76.62,
+      "words": [
+        {
+          "index": 79,
+          "text": "Ach,",
+          "start": 72.84,
+          "end": 75.4
+        },
+        {
+          "index": 80,
+          "text": "ist",
+          "start": 75.4,
+          "end": 75.46
+        },
+        {
+          "index": 81,
+          "text": "das",
+          "start": 75.46,
+          "end": 75.68
+        },
+        {
+          "index": 82,
+          "text": "gemütlich!",
+          "start": 75.68,
+          "end": 76.62
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "29-Lektion11-1",
+  "audio_file": "29-Lektion11-1.mp3",
+  "text_file": "29-Lektion11-1.txt",
+  "duration": 64.05,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741644.8419383,
+  "raw_text": "Lektion 11. Ich freue mich so über unsere tolle Arbeit in den letzten zehn Jahren, und ich bin auch restlos glücklich mit euch. Danke, das Buffet ist eröffnet.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion 11.",
+      "start": 0.0,
+      "end": 1.88,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.1
+        },
+        {
+          "index": 1,
+          "text": "11.",
+          "start": 1.1,
+          "end": 1.88
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich freue mich so über unsere tolle Arbeit in den letzten zehn Jahren, und ich bin auch restlos glücklich mit euch.",
+      "start": 1.88,
+      "end": 51.1,
+      "words": [
+        {
+          "index": 2,
+          "text": "Ich",
+          "start": 1.88,
+          "end": 2.66
+        },
+        {
+          "index": 3,
+          "text": "freue",
+          "start": 41.62,
+          "end": 41.98
+        },
+        {
+          "index": 4,
+          "text": "mich",
+          "start": 41.98,
+          "end": 42.2
+        },
+        {
+          "index": 5,
+          "text": "so",
+          "start": 42.2,
+          "end": 42.48
+        },
+        {
+          "index": 6,
+          "text": "über",
+          "start": 42.48,
+          "end": 42.72
+        },
+        {
+          "index": 7,
+          "text": "unsere",
+          "start": 42.72,
+          "end": 43.02
+        },
+        {
+          "index": 8,
+          "text": "tolle",
+          "start": 43.02,
+          "end": 43.4
+        },
+        {
+          "index": 9,
+          "text": "Arbeit",
+          "start": 43.4,
+          "end": 43.82
+        },
+        {
+          "index": 10,
+          "text": "in",
+          "start": 43.82,
+          "end": 44.04
+        },
+        {
+          "index": 11,
+          "text": "den",
+          "start": 44.04,
+          "end": 44.16
+        },
+        {
+          "index": 12,
+          "text": "letzten",
+          "start": 44.16,
+          "end": 44.62
+        },
+        {
+          "index": 13,
+          "text": "zehn",
+          "start": 44.62,
+          "end": 45.0
+        },
+        {
+          "index": 14,
+          "text": "Jahren,",
+          "start": 45.0,
+          "end": 45.68
+        },
+        {
+          "index": 15,
+          "text": "und",
+          "start": 45.68,
+          "end": 47.2
+        },
+        {
+          "index": 16,
+          "text": "ich",
+          "start": 47.2,
+          "end": 47.4
+        },
+        {
+          "index": 17,
+          "text": "bin",
+          "start": 47.4,
+          "end": 47.6
+        },
+        {
+          "index": 18,
+          "text": "auch",
+          "start": 47.6,
+          "end": 48.0
+        },
+        {
+          "index": 19,
+          "text": "restlos",
+          "start": 48.0,
+          "end": 48.82
+        },
+        {
+          "index": 20,
+          "text": "glücklich",
+          "start": 48.82,
+          "end": 49.4
+        },
+        {
+          "index": 21,
+          "text": "mit",
+          "start": 49.4,
+          "end": 50.06
+        },
+        {
+          "index": 22,
+          "text": "euch.",
+          "start": 50.06,
+          "end": 51.1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Danke, das Buffet ist eröffnet.",
+      "start": 51.1,
+      "end": 55.24,
+      "words": [
+        {
+          "index": 23,
+          "text": "Danke,",
+          "start": 51.1,
+          "end": 52.56
+        },
+        {
+          "index": 24,
+          "text": "das",
+          "start": 52.56,
+          "end": 53.38
+        },
+        {
+          "index": 25,
+          "text": "Buffet",
+          "start": 53.38,
+          "end": 53.9
+        },
+        {
+          "index": 26,
+          "text": "ist",
+          "start": 53.9,
+          "end": 54.26
+        },
+        {
+          "index": 27,
+          "text": "eröffnet.",
+          "start": 54.26,
+          "end": 55.24
+        }
+      ]
+    }
+  ]
+}

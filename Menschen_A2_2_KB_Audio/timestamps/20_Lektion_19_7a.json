@@ -1,0 +1,507 @@
+{
+  "id": "20_Lektion_19_7a",
+  "audio_file": "20_Lektion_19_7a.mp3",
+  "text_file": "20_Lektion_19_7a.txt",
+  "duration": 64.31,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742272.2238255,
+  "raw_text": "Aufgabe 7a Hi, mein Name ist Sascha, ich trage heute ein Gedicht vor. Es heisst Wo, woher, wohin? Wo warst du so lange? Woher kommst du so spät? wohin gehst du schon wieder, wo hast du deine Jacke vergessen, woher hast du diese Blumen, wohin hast du den Brief geschickt, wo ist dein Lachen geblieben, woher kommt meine Angst,ohin ist unsere Liebe gegangen? Wo, woher, wohin? Oder sollte ich besser fragen, wer?",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 7a Hi, mein Name ist Sascha, ich trage heute ein Gedicht vor.",
+      "start": 0.0,
+      "end": 11.88,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.24
+        },
+        {
+          "index": 1,
+          "text": "7a",
+          "start": 1.24,
+          "end": 2.36
+        },
+        {
+          "index": 2,
+          "text": "Hi,",
+          "start": 6.94,
+          "end": 7.56
+        },
+        {
+          "index": 3,
+          "text": "mein",
+          "start": 7.56,
+          "end": 8.28
+        },
+        {
+          "index": 4,
+          "text": "Name",
+          "start": 8.28,
+          "end": 8.54
+        },
+        {
+          "index": 5,
+          "text": "ist",
+          "start": 8.54,
+          "end": 8.76
+        },
+        {
+          "index": 6,
+          "text": "Sascha,",
+          "start": 8.76,
+          "end": 9.46
+        },
+        {
+          "index": 7,
+          "text": "ich",
+          "start": 9.46,
+          "end": 10.14
+        },
+        {
+          "index": 8,
+          "text": "trage",
+          "start": 10.14,
+          "end": 10.56
+        },
+        {
+          "index": 9,
+          "text": "heute",
+          "start": 10.56,
+          "end": 10.82
+        },
+        {
+          "index": 10,
+          "text": "ein",
+          "start": 10.82,
+          "end": 11.02
+        },
+        {
+          "index": 11,
+          "text": "Gedicht",
+          "start": 11.02,
+          "end": 11.38
+        },
+        {
+          "index": 12,
+          "text": "vor.",
+          "start": 11.38,
+          "end": 11.88
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Es heisst Wo, woher, wohin?",
+      "start": 11.88,
+      "end": 16.34,
+      "words": [
+        {
+          "index": 13,
+          "text": "Es",
+          "start": 11.88,
+          "end": 12.54
+        },
+        {
+          "index": 14,
+          "text": "heisst",
+          "start": 12.54,
+          "end": 12.88
+        },
+        {
+          "index": 15,
+          "text": "Wo,",
+          "start": 12.88,
+          "end": 14.3
+        },
+        {
+          "index": 16,
+          "text": "woher,",
+          "start": 14.3,
+          "end": 15.48
+        },
+        {
+          "index": 17,
+          "text": "wohin?",
+          "start": 15.48,
+          "end": 16.34
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Wo warst du so lange?",
+      "start": 16.34,
+      "end": 22.44,
+      "words": [
+        {
+          "index": 18,
+          "text": "Wo",
+          "start": 16.34,
+          "end": 17.04
+        },
+        {
+          "index": 19,
+          "text": "warst",
+          "start": 21.0,
+          "end": 21.42
+        },
+        {
+          "index": 20,
+          "text": "du",
+          "start": 21.42,
+          "end": 21.52
+        },
+        {
+          "index": 21,
+          "text": "so",
+          "start": 21.52,
+          "end": 21.76
+        },
+        {
+          "index": 22,
+          "text": "lange?",
+          "start": 21.76,
+          "end": 22.44
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Woher kommst du so spät?",
+      "start": 22.44,
+      "end": 25.0,
+      "words": [
+        {
+          "index": 23,
+          "text": "Woher",
+          "start": 22.44,
+          "end": 23.5
+        },
+        {
+          "index": 24,
+          "text": "kommst",
+          "start": 23.5,
+          "end": 23.88
+        },
+        {
+          "index": 25,
+          "text": "du",
+          "start": 23.88,
+          "end": 23.98
+        },
+        {
+          "index": 26,
+          "text": "so",
+          "start": 23.98,
+          "end": 24.16
+        },
+        {
+          "index": 27,
+          "text": "spät?",
+          "start": 24.16,
+          "end": 25.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "wohin gehst du schon wieder, wo hast du deine Jacke vergessen, woher hast du diese Blumen, wohin hast du den Brief geschickt, wo ist dein Lachen geblieben,",
+      "start": 25.0,
+      "end": 40.06,
+      "words": [
+        {
+          "index": 28,
+          "text": "wohin",
+          "start": 25.0,
+          "end": 25.9
+        },
+        {
+          "index": 29,
+          "text": "gehst",
+          "start": 25.9,
+          "end": 26.28
+        },
+        {
+          "index": 30,
+          "text": "du",
+          "start": 26.28,
+          "end": 26.38
+        },
+        {
+          "index": 31,
+          "text": "schon",
+          "start": 26.38,
+          "end": 26.6
+        },
+        {
+          "index": 32,
+          "text": "wieder,",
+          "start": 26.6,
+          "end": 27.48
+        },
+        {
+          "index": 33,
+          "text": "wo",
+          "start": 27.48,
+          "end": 28.9
+        },
+        {
+          "index": 34,
+          "text": "hast",
+          "start": 28.9,
+          "end": 29.24
+        },
+        {
+          "index": 35,
+          "text": "du",
+          "start": 29.24,
+          "end": 29.4
+        },
+        {
+          "index": 36,
+          "text": "deine",
+          "start": 29.4,
+          "end": 29.66
+        },
+        {
+          "index": 37,
+          "text": "Jacke",
+          "start": 29.66,
+          "end": 30.0
+        },
+        {
+          "index": 38,
+          "text": "vergessen,",
+          "start": 30.0,
+          "end": 31.1
+        },
+        {
+          "index": 39,
+          "text": "woher",
+          "start": 31.1,
+          "end": 31.86
+        },
+        {
+          "index": 40,
+          "text": "hast",
+          "start": 31.86,
+          "end": 32.12
+        },
+        {
+          "index": 41,
+          "text": "du",
+          "start": 32.12,
+          "end": 32.26
+        },
+        {
+          "index": 42,
+          "text": "diese",
+          "start": 32.26,
+          "end": 32.52
+        },
+        {
+          "index": 43,
+          "text": "Blumen,",
+          "start": 32.52,
+          "end": 33.64
+        },
+        {
+          "index": 44,
+          "text": "wohin",
+          "start": 33.64,
+          "end": 34.52
+        },
+        {
+          "index": 45,
+          "text": "hast",
+          "start": 34.52,
+          "end": 34.82
+        },
+        {
+          "index": 46,
+          "text": "du",
+          "start": 34.82,
+          "end": 34.96
+        },
+        {
+          "index": 47,
+          "text": "den",
+          "start": 34.96,
+          "end": 35.14
+        },
+        {
+          "index": 48,
+          "text": "Brief",
+          "start": 35.14,
+          "end": 35.44
+        },
+        {
+          "index": 49,
+          "text": "geschickt,",
+          "start": 35.44,
+          "end": 36.58
+        },
+        {
+          "index": 50,
+          "text": "wo",
+          "start": 36.58,
+          "end": 38.02
+        },
+        {
+          "index": 51,
+          "text": "ist",
+          "start": 38.02,
+          "end": 38.32
+        },
+        {
+          "index": 52,
+          "text": "dein",
+          "start": 38.32,
+          "end": 38.56
+        },
+        {
+          "index": 53,
+          "text": "Lachen",
+          "start": 38.56,
+          "end": 38.92
+        },
+        {
+          "index": 54,
+          "text": "geblieben,",
+          "start": 38.92,
+          "end": 40.06
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "woher kommt meine Angst,ohin ist unsere Liebe gegangen?",
+      "start": 40.06,
+      "end": 45.98,
+      "words": [
+        {
+          "index": 55,
+          "text": "woher",
+          "start": 40.06,
+          "end": 40.98
+        },
+        {
+          "index": 56,
+          "text": "kommt",
+          "start": 40.98,
+          "end": 41.38
+        },
+        {
+          "index": 57,
+          "text": "meine",
+          "start": 41.38,
+          "end": 41.74
+        },
+        {
+          "index": 58,
+          "text": "Angst,ohin",
+          "start": 41.74,
+          "end": 43.78
+        },
+        {
+          "index": 59,
+          "text": "ist",
+          "start": 43.78,
+          "end": 44.38
+        },
+        {
+          "index": 60,
+          "text": "unsere",
+          "start": 44.38,
+          "end": 44.74
+        },
+        {
+          "index": 61,
+          "text": "Liebe",
+          "start": 44.74,
+          "end": 45.04
+        },
+        {
+          "index": 62,
+          "text": "gegangen?",
+          "start": 45.04,
+          "end": 45.98
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Wo, woher, wohin?",
+      "start": 45.98,
+      "end": 50.76,
+      "words": [
+        {
+          "index": 63,
+          "text": "Wo,",
+          "start": 45.98,
+          "end": 47.96
+        },
+        {
+          "index": 64,
+          "text": "woher,",
+          "start": 47.96,
+          "end": 49.3
+        },
+        {
+          "index": 65,
+          "text": "wohin?",
+          "start": 49.3,
+          "end": 50.76
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Oder sollte ich besser fragen, wer?",
+      "start": 50.76,
+      "end": 54.52,
+      "words": [
+        {
+          "index": 66,
+          "text": "Oder",
+          "start": 50.76,
+          "end": 51.66
+        },
+        {
+          "index": 67,
+          "text": "sollte",
+          "start": 51.66,
+          "end": 52.14
+        },
+        {
+          "index": 68,
+          "text": "ich",
+          "start": 52.14,
+          "end": 52.34
+        },
+        {
+          "index": 69,
+          "text": "besser",
+          "start": 52.34,
+          "end": 52.64
+        },
+        {
+          "index": 70,
+          "text": "fragen,",
+          "start": 52.64,
+          "end": 53.36
+        },
+        {
+          "index": 71,
+          "text": "wer?",
+          "start": 53.36,
+          "end": 54.52
+        }
+      ]
+    }
+  ]
+}

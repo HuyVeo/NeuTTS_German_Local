@@ -1,0 +1,833 @@
+{
+  "id": "21_Lektion_20_2",
+  "audio_file": "21_Lektion_20_2.mp3",
+  "text_file": "21_Lektion_20_2.txt",
+  "duration": 97.04,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742288.6283293,
+  "raw_text": "Lektion zwanzig. Ich durfte eigentlich keine Comics lesen. Aufgabe zwei. Mischa sitzt am Tisch und wartet. Endlich klingelt das Telefon, ihr Herz schlägt schneller. Nächste Heitestelle, Schlossstraße. Und, ruft Mischa ins Telefon, was hat er gesagt? Er kommt um drei Uhr mit Julius zum See, antwortet Paula. Mischas Herz schlägt noch schneller, dann fragt sie unsicher. Meinst du, Daniel mag mich ein bisschen? Zurückbleiben bitte. Paula lacht. Er mag dich nicht nur ein bisschen, er mag dich sehr. Du bist hübsch, nett und nicht dumm. Er muss dich doch einfach mögen, oder? Vielleicht ist es ja die grosse... Nächste Haltestelle, Rathaus Steglitz, Übergang zur Oberlinie 9. Mist, jetzt habe ich meine Haltestelle verpasst!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion zwanzig.",
+      "start": 0.0,
+      "end": 2.26,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.14
+        },
+        {
+          "index": 1,
+          "text": "zwanzig.",
+          "start": 1.14,
+          "end": 2.26
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich durfte eigentlich keine Comics lesen.",
+      "start": 2.26,
+      "end": 6.84,
+      "words": [
+        {
+          "index": 2,
+          "text": "Ich",
+          "start": 2.26,
+          "end": 3.74
+        },
+        {
+          "index": 3,
+          "text": "durfte",
+          "start": 3.74,
+          "end": 4.3
+        },
+        {
+          "index": 4,
+          "text": "eigentlich",
+          "start": 4.3,
+          "end": 4.92
+        },
+        {
+          "index": 5,
+          "text": "keine",
+          "start": 4.92,
+          "end": 5.6
+        },
+        {
+          "index": 6,
+          "text": "Comics",
+          "start": 5.6,
+          "end": 6.12
+        },
+        {
+          "index": 7,
+          "text": "lesen.",
+          "start": 6.12,
+          "end": 6.84
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe zwei.",
+      "start": 7.96,
+      "end": 9.72,
+      "words": [
+        {
+          "index": 8,
+          "text": "Aufgabe",
+          "start": 7.96,
+          "end": 8.58
+        },
+        {
+          "index": 9,
+          "text": "zwei.",
+          "start": 8.58,
+          "end": 9.72
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Mischa sitzt am Tisch und wartet.",
+      "start": 19.84,
+      "end": 22.24,
+      "words": [
+        {
+          "index": 10,
+          "text": "Mischa",
+          "start": 19.84,
+          "end": 20.28
+        },
+        {
+          "index": 11,
+          "text": "sitzt",
+          "start": 20.28,
+          "end": 20.54
+        },
+        {
+          "index": 12,
+          "text": "am",
+          "start": 20.54,
+          "end": 20.78
+        },
+        {
+          "index": 13,
+          "text": "Tisch",
+          "start": 20.78,
+          "end": 21.02
+        },
+        {
+          "index": 14,
+          "text": "und",
+          "start": 21.02,
+          "end": 21.28
+        },
+        {
+          "index": 15,
+          "text": "wartet.",
+          "start": 21.28,
+          "end": 22.24
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Endlich klingelt das Telefon, ihr Herz schlägt schneller.",
+      "start": 22.24,
+      "end": 26.46,
+      "words": [
+        {
+          "index": 16,
+          "text": "Endlich",
+          "start": 22.24,
+          "end": 23.08
+        },
+        {
+          "index": 17,
+          "text": "klingelt",
+          "start": 23.08,
+          "end": 23.44
+        },
+        {
+          "index": 18,
+          "text": "das",
+          "start": 23.44,
+          "end": 23.62
+        },
+        {
+          "index": 19,
+          "text": "Telefon,",
+          "start": 23.62,
+          "end": 24.52
+        },
+        {
+          "index": 20,
+          "text": "ihr",
+          "start": 24.52,
+          "end": 25.16
+        },
+        {
+          "index": 21,
+          "text": "Herz",
+          "start": 25.16,
+          "end": 25.44
+        },
+        {
+          "index": 22,
+          "text": "schlägt",
+          "start": 25.44,
+          "end": 25.76
+        },
+        {
+          "index": 23,
+          "text": "schneller.",
+          "start": 25.76,
+          "end": 26.46
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Nächste Heitestelle, Schlossstraße.",
+      "start": 27.3,
+      "end": 30.16,
+      "words": [
+        {
+          "index": 24,
+          "text": "Nächste",
+          "start": 27.3,
+          "end": 27.74
+        },
+        {
+          "index": 25,
+          "text": "Heitestelle,",
+          "start": 27.74,
+          "end": 28.8
+        },
+        {
+          "index": 26,
+          "text": "Schlossstraße.",
+          "start": 28.8,
+          "end": 30.16
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Und, ruft Mischa ins Telefon, was hat er gesagt?",
+      "start": 33.0,
+      "end": 37.2,
+      "words": [
+        {
+          "index": 27,
+          "text": "Und,",
+          "start": 33.0,
+          "end": 33.54
+        },
+        {
+          "index": 28,
+          "text": "ruft",
+          "start": 33.54,
+          "end": 34.26
+        },
+        {
+          "index": 29,
+          "text": "Mischa",
+          "start": 34.26,
+          "end": 34.56
+        },
+        {
+          "index": 30,
+          "text": "ins",
+          "start": 34.56,
+          "end": 34.76
+        },
+        {
+          "index": 31,
+          "text": "Telefon,",
+          "start": 34.76,
+          "end": 35.62
+        },
+        {
+          "index": 32,
+          "text": "was",
+          "start": 35.62,
+          "end": 36.16
+        },
+        {
+          "index": 33,
+          "text": "hat",
+          "start": 36.16,
+          "end": 36.3
+        },
+        {
+          "index": 34,
+          "text": "er",
+          "start": 36.3,
+          "end": 36.42
+        },
+        {
+          "index": 35,
+          "text": "gesagt?",
+          "start": 36.42,
+          "end": 37.2
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Er kommt um drei Uhr mit Julius zum See, antwortet Paula.",
+      "start": 37.2,
+      "end": 43.46,
+      "words": [
+        {
+          "index": 36,
+          "text": "Er",
+          "start": 37.2,
+          "end": 38.2
+        },
+        {
+          "index": 37,
+          "text": "kommt",
+          "start": 38.2,
+          "end": 38.5
+        },
+        {
+          "index": 38,
+          "text": "um",
+          "start": 38.5,
+          "end": 38.72
+        },
+        {
+          "index": 39,
+          "text": "drei",
+          "start": 38.72,
+          "end": 38.98
+        },
+        {
+          "index": 40,
+          "text": "Uhr",
+          "start": 38.98,
+          "end": 39.38
+        },
+        {
+          "index": 41,
+          "text": "mit",
+          "start": 39.38,
+          "end": 40.02
+        },
+        {
+          "index": 42,
+          "text": "Julius",
+          "start": 40.02,
+          "end": 40.46
+        },
+        {
+          "index": 43,
+          "text": "zum",
+          "start": 40.46,
+          "end": 40.84
+        },
+        {
+          "index": 44,
+          "text": "See,",
+          "start": 40.84,
+          "end": 41.72
+        },
+        {
+          "index": 45,
+          "text": "antwortet",
+          "start": 41.72,
+          "end": 42.38
+        },
+        {
+          "index": 46,
+          "text": "Paula.",
+          "start": 42.38,
+          "end": 43.46
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Mischas Herz schlägt noch schneller, dann fragt sie unsicher.",
+      "start": 43.46,
+      "end": 50.14,
+      "words": [
+        {
+          "index": 47,
+          "text": "Mischas",
+          "start": 43.46,
+          "end": 44.44
+        },
+        {
+          "index": 48,
+          "text": "Herz",
+          "start": 46.62,
+          "end": 46.9
+        },
+        {
+          "index": 49,
+          "text": "schlägt",
+          "start": 46.9,
+          "end": 47.28
+        },
+        {
+          "index": 50,
+          "text": "noch",
+          "start": 47.28,
+          "end": 47.52
+        },
+        {
+          "index": 51,
+          "text": "schneller,",
+          "start": 47.52,
+          "end": 48.22
+        },
+        {
+          "index": 52,
+          "text": "dann",
+          "start": 48.22,
+          "end": 48.86
+        },
+        {
+          "index": 53,
+          "text": "fragt",
+          "start": 48.86,
+          "end": 49.32
+        },
+        {
+          "index": 54,
+          "text": "sie",
+          "start": 49.32,
+          "end": 49.44
+        },
+        {
+          "index": 55,
+          "text": "unsicher.",
+          "start": 49.44,
+          "end": 50.14
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Meinst du, Daniel mag mich ein bisschen?",
+      "start": 51.54,
+      "end": 55.02,
+      "words": [
+        {
+          "index": 56,
+          "text": "Meinst",
+          "start": 51.54,
+          "end": 51.88
+        },
+        {
+          "index": 57,
+          "text": "du,",
+          "start": 51.88,
+          "end": 52.88
+        },
+        {
+          "index": 58,
+          "text": "Daniel",
+          "start": 52.88,
+          "end": 53.46
+        },
+        {
+          "index": 59,
+          "text": "mag",
+          "start": 53.46,
+          "end": 53.84
+        },
+        {
+          "index": 60,
+          "text": "mich",
+          "start": 53.84,
+          "end": 54.06
+        },
+        {
+          "index": 61,
+          "text": "ein",
+          "start": 54.06,
+          "end": 54.28
+        },
+        {
+          "index": 62,
+          "text": "bisschen?",
+          "start": 54.28,
+          "end": 55.02
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Zurückbleiben bitte.",
+      "start": 56.54,
+      "end": 57.8,
+      "words": [
+        {
+          "index": 63,
+          "text": "Zurückbleiben",
+          "start": 56.54,
+          "end": 57.22
+        },
+        {
+          "index": 64,
+          "text": "bitte.",
+          "start": 57.22,
+          "end": 57.8
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Paula lacht.",
+      "start": 60.78,
+      "end": 61.9,
+      "words": [
+        {
+          "index": 65,
+          "text": "Paula",
+          "start": 60.78,
+          "end": 61.16
+        },
+        {
+          "index": 66,
+          "text": "lacht.",
+          "start": 61.16,
+          "end": 61.9
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Er mag dich nicht nur ein bisschen, er mag dich sehr.",
+      "start": 61.9,
+      "end": 66.96,
+      "words": [
+        {
+          "index": 67,
+          "text": "Er",
+          "start": 61.9,
+          "end": 63.44
+        },
+        {
+          "index": 68,
+          "text": "mag",
+          "start": 63.44,
+          "end": 63.76
+        },
+        {
+          "index": 69,
+          "text": "dich",
+          "start": 63.76,
+          "end": 63.92
+        },
+        {
+          "index": 70,
+          "text": "nicht",
+          "start": 63.92,
+          "end": 64.08
+        },
+        {
+          "index": 71,
+          "text": "nur",
+          "start": 64.08,
+          "end": 64.28
+        },
+        {
+          "index": 72,
+          "text": "ein",
+          "start": 64.28,
+          "end": 64.5
+        },
+        {
+          "index": 73,
+          "text": "bisschen,",
+          "start": 64.5,
+          "end": 65.18
+        },
+        {
+          "index": 74,
+          "text": "er",
+          "start": 65.18,
+          "end": 65.62
+        },
+        {
+          "index": 75,
+          "text": "mag",
+          "start": 65.62,
+          "end": 65.92
+        },
+        {
+          "index": 76,
+          "text": "dich",
+          "start": 65.92,
+          "end": 66.16
+        },
+        {
+          "index": 77,
+          "text": "sehr.",
+          "start": 66.16,
+          "end": 66.96
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Du bist hübsch, nett und nicht dumm.",
+      "start": 66.96,
+      "end": 71.76,
+      "words": [
+        {
+          "index": 78,
+          "text": "Du",
+          "start": 66.96,
+          "end": 67.62
+        },
+        {
+          "index": 79,
+          "text": "bist",
+          "start": 67.62,
+          "end": 67.92
+        },
+        {
+          "index": 80,
+          "text": "hübsch,",
+          "start": 67.92,
+          "end": 68.96
+        },
+        {
+          "index": 81,
+          "text": "nett",
+          "start": 68.96,
+          "end": 69.64
+        },
+        {
+          "index": 82,
+          "text": "und",
+          "start": 69.64,
+          "end": 70.64
+        },
+        {
+          "index": 83,
+          "text": "nicht",
+          "start": 70.64,
+          "end": 70.94
+        },
+        {
+          "index": 84,
+          "text": "dumm.",
+          "start": 70.94,
+          "end": 71.76
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Er muss dich doch einfach mögen, oder?",
+      "start": 71.76,
+      "end": 75.88,
+      "words": [
+        {
+          "index": 85,
+          "text": "Er",
+          "start": 71.76,
+          "end": 72.56
+        },
+        {
+          "index": 86,
+          "text": "muss",
+          "start": 72.56,
+          "end": 72.92
+        },
+        {
+          "index": 87,
+          "text": "dich",
+          "start": 72.92,
+          "end": 73.08
+        },
+        {
+          "index": 88,
+          "text": "doch",
+          "start": 73.08,
+          "end": 73.26
+        },
+        {
+          "index": 89,
+          "text": "einfach",
+          "start": 73.26,
+          "end": 73.72
+        },
+        {
+          "index": 90,
+          "text": "mögen,",
+          "start": 73.72,
+          "end": 74.34
+        },
+        {
+          "index": 91,
+          "text": "oder?",
+          "start": 74.34,
+          "end": 75.88
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Vielleicht ist es ja die grosse...",
+      "start": 75.88,
+      "end": 78.86,
+      "words": [
+        {
+          "index": 92,
+          "text": "Vielleicht",
+          "start": 75.88,
+          "end": 77.02
+        },
+        {
+          "index": 93,
+          "text": "ist",
+          "start": 77.02,
+          "end": 77.48
+        },
+        {
+          "index": 94,
+          "text": "es",
+          "start": 77.48,
+          "end": 77.72
+        },
+        {
+          "index": 95,
+          "text": "ja",
+          "start": 77.72,
+          "end": 77.9
+        },
+        {
+          "index": 96,
+          "text": "die",
+          "start": 77.9,
+          "end": 78.08
+        },
+        {
+          "index": 97,
+          "text": "grosse...",
+          "start": 78.08,
+          "end": 78.86
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Nächste Haltestelle, Rathaus Steglitz, Übergang zur Oberlinie 9.",
+      "start": 79.06,
+      "end": 83.94,
+      "words": [
+        {
+          "index": 98,
+          "text": "Nächste",
+          "start": 79.06,
+          "end": 79.44
+        },
+        {
+          "index": 99,
+          "text": "Haltestelle,",
+          "start": 79.44,
+          "end": 80.54
+        },
+        {
+          "index": 100,
+          "text": "Rathaus",
+          "start": 80.54,
+          "end": 80.98
+        },
+        {
+          "index": 101,
+          "text": "Steglitz,",
+          "start": 80.98,
+          "end": 81.96
+        },
+        {
+          "index": 102,
+          "text": "Übergang",
+          "start": 81.96,
+          "end": 82.54
+        },
+        {
+          "index": 103,
+          "text": "zur",
+          "start": 82.54,
+          "end": 82.76
+        },
+        {
+          "index": 104,
+          "text": "Oberlinie",
+          "start": 82.76,
+          "end": 83.36
+        },
+        {
+          "index": 105,
+          "text": "9.",
+          "start": 83.36,
+          "end": 83.94
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Mist, jetzt habe ich meine Haltestelle verpasst!",
+      "start": 84.62,
+      "end": 87.54,
+      "words": [
+        {
+          "index": 106,
+          "text": "Mist,",
+          "start": 84.62,
+          "end": 85.34
+        },
+        {
+          "index": 107,
+          "text": "jetzt",
+          "start": 85.34,
+          "end": 85.76
+        },
+        {
+          "index": 108,
+          "text": "habe",
+          "start": 85.76,
+          "end": 85.96
+        },
+        {
+          "index": 109,
+          "text": "ich",
+          "start": 85.96,
+          "end": 86.04
+        },
+        {
+          "index": 110,
+          "text": "meine",
+          "start": 86.04,
+          "end": 86.26
+        },
+        {
+          "index": 111,
+          "text": "Haltestelle",
+          "start": 86.26,
+          "end": 86.84
+        },
+        {
+          "index": 112,
+          "text": "verpasst!",
+          "start": 86.84,
+          "end": 87.54
+        }
+      ]
+    }
+  ]
+}

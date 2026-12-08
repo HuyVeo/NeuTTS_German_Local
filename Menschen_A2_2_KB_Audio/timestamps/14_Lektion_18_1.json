@@ -1,0 +1,593 @@
+{
+  "id": "14_Lektion_18_1",
+  "audio_file": "14_Lektion_18_1.mp3",
+  "text_file": "14_Lektion_18_1.txt",
+  "duration": 86.78,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742183.3251014,
+  "raw_text": "Lektion achtzehn. Ich freue mich auf Sonne und Wärme. Aufgabe eins. Boah, ist das eisig! Und dabei ist es erst Mitte Januar. Wenn wir Pech haben, bleibt es noch zwei bis drei Monate lang so kalt. Mistwetter! Naja, ist doch wahr, oder? Ich hasse sie einfach, diese da wieder eine Hitze heute. Und das geht schon seit Wochen so. Dabei haben wir erst Mitte Juli. Sogar nachts ist es mir inzwischen viel zu warm, aber tagsüber ist es noch viel schlimmer.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion achtzehn.",
+      "start": 0.0,
+      "end": 2.14,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 0.94
+        },
+        {
+          "index": 1,
+          "text": "achtzehn.",
+          "start": 0.94,
+          "end": 2.14
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich freue mich auf Sonne und Wärme.",
+      "start": 2.14,
+      "end": 5.9,
+      "words": [
+        {
+          "index": 2,
+          "text": "Ich",
+          "start": 2.14,
+          "end": 2.9
+        },
+        {
+          "index": 3,
+          "text": "freue",
+          "start": 2.9,
+          "end": 3.28
+        },
+        {
+          "index": 4,
+          "text": "mich",
+          "start": 3.28,
+          "end": 3.58
+        },
+        {
+          "index": 5,
+          "text": "auf",
+          "start": 3.58,
+          "end": 4.02
+        },
+        {
+          "index": 6,
+          "text": "Sonne",
+          "start": 4.02,
+          "end": 4.48
+        },
+        {
+          "index": 7,
+          "text": "und",
+          "start": 4.48,
+          "end": 4.8
+        },
+        {
+          "index": 8,
+          "text": "Wärme.",
+          "start": 4.8,
+          "end": 5.9
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe eins.",
+      "start": 5.9,
+      "end": 8.4,
+      "words": [
+        {
+          "index": 9,
+          "text": "Aufgabe",
+          "start": 5.9,
+          "end": 7.34
+        },
+        {
+          "index": 10,
+          "text": "eins.",
+          "start": 7.34,
+          "end": 8.4
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Boah, ist das eisig!",
+      "start": 16.86,
+      "end": 19.82,
+      "words": [
+        {
+          "index": 11,
+          "text": "Boah,",
+          "start": 16.86,
+          "end": 17.98
+        },
+        {
+          "index": 12,
+          "text": "ist",
+          "start": 17.98,
+          "end": 18.54
+        },
+        {
+          "index": 13,
+          "text": "das",
+          "start": 18.54,
+          "end": 18.84
+        },
+        {
+          "index": 14,
+          "text": "eisig!",
+          "start": 18.84,
+          "end": 19.82
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Und dabei ist es erst Mitte Januar.",
+      "start": 19.82,
+      "end": 23.04,
+      "words": [
+        {
+          "index": 15,
+          "text": "Und",
+          "start": 19.82,
+          "end": 20.5
+        },
+        {
+          "index": 16,
+          "text": "dabei",
+          "start": 20.5,
+          "end": 20.78
+        },
+        {
+          "index": 17,
+          "text": "ist",
+          "start": 20.78,
+          "end": 21.22
+        },
+        {
+          "index": 18,
+          "text": "es",
+          "start": 21.22,
+          "end": 21.42
+        },
+        {
+          "index": 19,
+          "text": "erst",
+          "start": 21.42,
+          "end": 21.72
+        },
+        {
+          "index": 20,
+          "text": "Mitte",
+          "start": 21.72,
+          "end": 22.1
+        },
+        {
+          "index": 21,
+          "text": "Januar.",
+          "start": 22.1,
+          "end": 23.04
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Wenn wir Pech haben, bleibt es noch zwei bis drei Monate lang so kalt.",
+      "start": 23.04,
+      "end": 28.1,
+      "words": [
+        {
+          "index": 22,
+          "text": "Wenn",
+          "start": 23.04,
+          "end": 23.98
+        },
+        {
+          "index": 23,
+          "text": "wir",
+          "start": 23.98,
+          "end": 24.2
+        },
+        {
+          "index": 24,
+          "text": "Pech",
+          "start": 24.2,
+          "end": 24.54
+        },
+        {
+          "index": 25,
+          "text": "haben,",
+          "start": 24.54,
+          "end": 25.04
+        },
+        {
+          "index": 26,
+          "text": "bleibt",
+          "start": 25.04,
+          "end": 25.26
+        },
+        {
+          "index": 27,
+          "text": "es",
+          "start": 25.26,
+          "end": 25.42
+        },
+        {
+          "index": 28,
+          "text": "noch",
+          "start": 25.42,
+          "end": 25.58
+        },
+        {
+          "index": 29,
+          "text": "zwei",
+          "start": 25.58,
+          "end": 25.88
+        },
+        {
+          "index": 30,
+          "text": "bis",
+          "start": 25.88,
+          "end": 26.08
+        },
+        {
+          "index": 31,
+          "text": "drei",
+          "start": 26.08,
+          "end": 26.36
+        },
+        {
+          "index": 32,
+          "text": "Monate",
+          "start": 26.36,
+          "end": 26.82
+        },
+        {
+          "index": 33,
+          "text": "lang",
+          "start": 26.82,
+          "end": 27.04
+        },
+        {
+          "index": 34,
+          "text": "so",
+          "start": 27.04,
+          "end": 27.3
+        },
+        {
+          "index": 35,
+          "text": "kalt.",
+          "start": 27.3,
+          "end": 28.1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Mistwetter!",
+      "start": 28.98,
+      "end": 30.18,
+      "words": [
+        {
+          "index": 36,
+          "text": "Mistwetter!",
+          "start": 28.98,
+          "end": 30.18
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Naja, ist doch wahr, oder?",
+      "start": 30.18,
+      "end": 32.86,
+      "words": [
+        {
+          "index": 37,
+          "text": "Naja,",
+          "start": 30.18,
+          "end": 31.52
+        },
+        {
+          "index": 38,
+          "text": "ist",
+          "start": 31.52,
+          "end": 31.7
+        },
+        {
+          "index": 39,
+          "text": "doch",
+          "start": 31.7,
+          "end": 31.88
+        },
+        {
+          "index": 40,
+          "text": "wahr,",
+          "start": 31.88,
+          "end": 32.32
+        },
+        {
+          "index": 41,
+          "text": "oder?",
+          "start": 32.32,
+          "end": 32.86
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ich hasse sie einfach, diese da wieder eine Hitze heute.",
+      "start": 32.86,
+      "end": 56.14,
+      "words": [
+        {
+          "index": 42,
+          "text": "Ich",
+          "start": 32.86,
+          "end": 33.64
+        },
+        {
+          "index": 43,
+          "text": "hasse",
+          "start": 33.64,
+          "end": 34.06
+        },
+        {
+          "index": 44,
+          "text": "sie",
+          "start": 34.06,
+          "end": 34.2
+        },
+        {
+          "index": 45,
+          "text": "einfach,",
+          "start": 34.2,
+          "end": 34.9
+        },
+        {
+          "index": 46,
+          "text": "diese",
+          "start": 34.9,
+          "end": 35.14
+        },
+        {
+          "index": 47,
+          "text": "da",
+          "start": 35.14,
+          "end": 35.42
+        },
+        {
+          "index": 48,
+          "text": "wieder",
+          "start": 54.26,
+          "end": 54.5
+        },
+        {
+          "index": 49,
+          "text": "eine",
+          "start": 54.5,
+          "end": 54.8
+        },
+        {
+          "index": 50,
+          "text": "Hitze",
+          "start": 54.8,
+          "end": 55.34
+        },
+        {
+          "index": 51,
+          "text": "heute.",
+          "start": 55.34,
+          "end": 56.14
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Und das geht schon seit Wochen so.",
+      "start": 56.14,
+      "end": 59.8,
+      "words": [
+        {
+          "index": 52,
+          "text": "Und",
+          "start": 56.14,
+          "end": 57.46
+        },
+        {
+          "index": 53,
+          "text": "das",
+          "start": 57.46,
+          "end": 57.72
+        },
+        {
+          "index": 54,
+          "text": "geht",
+          "start": 57.72,
+          "end": 57.92
+        },
+        {
+          "index": 55,
+          "text": "schon",
+          "start": 57.92,
+          "end": 58.12
+        },
+        {
+          "index": 56,
+          "text": "seit",
+          "start": 58.12,
+          "end": 58.44
+        },
+        {
+          "index": 57,
+          "text": "Wochen",
+          "start": 58.44,
+          "end": 59.02
+        },
+        {
+          "index": 58,
+          "text": "so.",
+          "start": 59.02,
+          "end": 59.8
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Dabei haben wir erst Mitte Juli.",
+      "start": 59.8,
+      "end": 63.06,
+      "words": [
+        {
+          "index": 59,
+          "text": "Dabei",
+          "start": 59.8,
+          "end": 60.84
+        },
+        {
+          "index": 60,
+          "text": "haben",
+          "start": 60.84,
+          "end": 61.22
+        },
+        {
+          "index": 61,
+          "text": "wir",
+          "start": 61.22,
+          "end": 61.38
+        },
+        {
+          "index": 62,
+          "text": "erst",
+          "start": 61.38,
+          "end": 61.62
+        },
+        {
+          "index": 63,
+          "text": "Mitte",
+          "start": 61.62,
+          "end": 61.96
+        },
+        {
+          "index": 64,
+          "text": "Juli.",
+          "start": 61.96,
+          "end": 63.06
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Sogar nachts ist es mir inzwischen viel zu warm, aber tagsüber ist es noch viel schlimmer.",
+      "start": 63.06,
+      "end": 74.3,
+      "words": [
+        {
+          "index": 65,
+          "text": "Sogar",
+          "start": 63.06,
+          "end": 63.76
+        },
+        {
+          "index": 66,
+          "text": "nachts",
+          "start": 67.18,
+          "end": 67.54
+        },
+        {
+          "index": 67,
+          "text": "ist",
+          "start": 67.54,
+          "end": 67.78
+        },
+        {
+          "index": 68,
+          "text": "es",
+          "start": 67.78,
+          "end": 67.92
+        },
+        {
+          "index": 69,
+          "text": "mir",
+          "start": 67.92,
+          "end": 68.08
+        },
+        {
+          "index": 70,
+          "text": "inzwischen",
+          "start": 68.08,
+          "end": 68.5
+        },
+        {
+          "index": 71,
+          "text": "viel",
+          "start": 68.5,
+          "end": 69.04
+        },
+        {
+          "index": 72,
+          "text": "zu",
+          "start": 69.04,
+          "end": 69.28
+        },
+        {
+          "index": 73,
+          "text": "warm,",
+          "start": 69.28,
+          "end": 70.14
+        },
+        {
+          "index": 74,
+          "text": "aber",
+          "start": 70.14,
+          "end": 71.34
+        },
+        {
+          "index": 75,
+          "text": "tagsüber",
+          "start": 71.34,
+          "end": 72.08
+        },
+        {
+          "index": 76,
+          "text": "ist",
+          "start": 72.08,
+          "end": 72.32
+        },
+        {
+          "index": 77,
+          "text": "es",
+          "start": 72.32,
+          "end": 72.46
+        },
+        {
+          "index": 78,
+          "text": "noch",
+          "start": 72.46,
+          "end": 72.7
+        },
+        {
+          "index": 79,
+          "text": "viel",
+          "start": 72.7,
+          "end": 73.16
+        },
+        {
+          "index": 80,
+          "text": "schlimmer.",
+          "start": 73.16,
+          "end": 74.3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2443 @@
+{
+  "id": "02_Lektion_13_3_a_und_b",
+  "audio_file": "02_Lektion_13_3_a_und_b.mp3",
+  "text_file": "02_Lektion_13_3_a_und_b.txt",
+  "duration": 196.65,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742020.7691164,
+  "raw_text": "Aufgabe drei, a und b. Bei uns zu Hause, am Strand. Marie hat eine Weltreise gemacht, als sie mit der Schule fertig war. Und wie habt ihr euch verständigt? Zuerst mal auf Englisch. Sie hat mir viel über Deutschland erzählt. Und hat dir die ersten deutschen Sätze beigebracht? Ja, das hat Spass gemacht. Weisst du, Frauke, für Fremdsprachen habe ich mich schon interessiert, als ich noch ganz klein war. Und wie ist deine Deutschgeschichte dann weitergegangen? Marie ist schon nach ein paar Tagen weitergereist, aber sie hat mich dann nach Berlin eingeladen, als sie wieder zu Hause war. Darüber habe ich mich wahnsinnig gefreut. Und du hast sie also besucht? Ja, es sollte nur für eine Woche sein, aber dann sind's eineinhalb Monate geworden. Du hast dich verliebt? Ja. Aha. Nein, nicht das, was du jetzt meinst. Ich habe mich in Deutschland verliebt. Mir ist damals klar geworden, dass ich viel mehr über Deutschland lernen möchte. Zum Beispiel die Sprache. Genau. Mit dem Deutschunterricht habe ich sofort angefangen, als ich wieder zu Hause war. Ich habe studiert und ausserdem Deutschkurse an der Uni und am Goethe-Institut belegt. Und wie bist du hierher an die Frankfurter Uni gekommen? Ich habe mich um ein Stipendium für Deutschland beworben und habe es bekommen, als ich im vierten Semester war. Jetzt bist du im achten Semester. Mhm. Du lernst also noch nicht mal zwei Jahre lang Deutsch. Trotzdem sprichst du fast ohne Fehler. Wie machst du das, Paul? Bist du ein Sprachgenie? Quatsch, da gibt's nur einen Weg, üben, üben, üben. Wenn du eine Fremdsprache lernen willst, musst du sie so oft wie möglich sprechen. Im Kurs und am besten auch mit Muttersprachlern. Und genau das habe ich gemacht. Mit Freunden, an der Uni, beim Einkaufen, überall und jeden Tag. Dein Erfolgsrezept ist also Sprachkurse plus Sprachpraxis? Ja, genau. Das ist genau wie mit dem Führerschein. In der Fahrschule lernst du Technik und Regeln. Zum perfekten Fahrer wirst du aber erst draussen im Strassenverkehr. Spassvogel! Hey, das Wort kenne ich ja noch gar nicht. Spassvogel, hm? Klingt lustig.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe drei, a und b.",
+      "start": 0.0,
+      "end": 3.54,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.14
+        },
+        {
+          "index": 1,
+          "text": "drei,",
+          "start": 1.14,
+          "end": 2.0
+        },
+        {
+          "index": 2,
+          "text": "a",
+          "start": 2.0,
+          "end": 2.48
+        },
+        {
+          "index": 3,
+          "text": "und",
+          "start": 2.48,
+          "end": 2.98
+        },
+        {
+          "index": 4,
+          "text": "b.",
+          "start": 2.98,
+          "end": 3.54
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Bei uns zu Hause, am Strand.",
+      "start": 20.0,
+      "end": 23.98,
+      "words": [
+        {
+          "index": 5,
+          "text": "Bei",
+          "start": 20.0,
+          "end": 21.26
+        },
+        {
+          "index": 6,
+          "text": "uns",
+          "start": 21.26,
+          "end": 21.58
+        },
+        {
+          "index": 7,
+          "text": "zu",
+          "start": 21.58,
+          "end": 21.82
+        },
+        {
+          "index": 8,
+          "text": "Hause,",
+          "start": 21.82,
+          "end": 22.44
+        },
+        {
+          "index": 9,
+          "text": "am",
+          "start": 22.44,
+          "end": 23.0
+        },
+        {
+          "index": 10,
+          "text": "Strand.",
+          "start": 23.0,
+          "end": 23.98
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Marie hat eine Weltreise gemacht, als sie mit der Schule fertig war.",
+      "start": 23.98,
+      "end": 28.26,
+      "words": [
+        {
+          "index": 11,
+          "text": "Marie",
+          "start": 23.98,
+          "end": 24.62
+        },
+        {
+          "index": 12,
+          "text": "hat",
+          "start": 24.62,
+          "end": 24.86
+        },
+        {
+          "index": 13,
+          "text": "eine",
+          "start": 24.86,
+          "end": 25.12
+        },
+        {
+          "index": 14,
+          "text": "Weltreise",
+          "start": 25.12,
+          "end": 25.8
+        },
+        {
+          "index": 15,
+          "text": "gemacht,",
+          "start": 25.8,
+          "end": 26.4
+        },
+        {
+          "index": 16,
+          "text": "als",
+          "start": 26.4,
+          "end": 26.8
+        },
+        {
+          "index": 17,
+          "text": "sie",
+          "start": 26.8,
+          "end": 26.96
+        },
+        {
+          "index": 18,
+          "text": "mit",
+          "start": 26.96,
+          "end": 27.14
+        },
+        {
+          "index": 19,
+          "text": "der",
+          "start": 27.14,
+          "end": 27.24
+        },
+        {
+          "index": 20,
+          "text": "Schule",
+          "start": 27.24,
+          "end": 27.5
+        },
+        {
+          "index": 21,
+          "text": "fertig",
+          "start": 27.5,
+          "end": 27.82
+        },
+        {
+          "index": 22,
+          "text": "war.",
+          "start": 27.82,
+          "end": 28.26
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Und wie habt ihr euch verständigt?",
+      "start": 29.02,
+      "end": 31.06,
+      "words": [
+        {
+          "index": 23,
+          "text": "Und",
+          "start": 29.02,
+          "end": 29.24
+        },
+        {
+          "index": 24,
+          "text": "wie",
+          "start": 29.24,
+          "end": 29.48
+        },
+        {
+          "index": 25,
+          "text": "habt",
+          "start": 29.48,
+          "end": 29.74
+        },
+        {
+          "index": 26,
+          "text": "ihr",
+          "start": 29.74,
+          "end": 29.88
+        },
+        {
+          "index": 27,
+          "text": "euch",
+          "start": 29.88,
+          "end": 30.08
+        },
+        {
+          "index": 28,
+          "text": "verständigt?",
+          "start": 30.08,
+          "end": 31.06
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Zuerst mal auf Englisch.",
+      "start": 31.7,
+      "end": 33.42,
+      "words": [
+        {
+          "index": 29,
+          "text": "Zuerst",
+          "start": 31.7,
+          "end": 32.26
+        },
+        {
+          "index": 30,
+          "text": "mal",
+          "start": 32.26,
+          "end": 32.46
+        },
+        {
+          "index": 31,
+          "text": "auf",
+          "start": 32.46,
+          "end": 32.74
+        },
+        {
+          "index": 32,
+          "text": "Englisch.",
+          "start": 32.74,
+          "end": 33.42
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Sie hat mir viel über Deutschland erzählt.",
+      "start": 33.42,
+      "end": 36.04,
+      "words": [
+        {
+          "index": 33,
+          "text": "Sie",
+          "start": 33.42,
+          "end": 33.96
+        },
+        {
+          "index": 34,
+          "text": "hat",
+          "start": 33.96,
+          "end": 34.16
+        },
+        {
+          "index": 35,
+          "text": "mir",
+          "start": 34.16,
+          "end": 34.34
+        },
+        {
+          "index": 36,
+          "text": "viel",
+          "start": 34.34,
+          "end": 34.68
+        },
+        {
+          "index": 37,
+          "text": "über",
+          "start": 34.68,
+          "end": 34.94
+        },
+        {
+          "index": 38,
+          "text": "Deutschland",
+          "start": 34.94,
+          "end": 35.34
+        },
+        {
+          "index": 39,
+          "text": "erzählt.",
+          "start": 35.34,
+          "end": 36.04
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Und hat dir die ersten deutschen Sätze beigebracht?",
+      "start": 36.64,
+      "end": 39.84,
+      "words": [
+        {
+          "index": 40,
+          "text": "Und",
+          "start": 36.64,
+          "end": 36.92
+        },
+        {
+          "index": 41,
+          "text": "hat",
+          "start": 36.92,
+          "end": 37.18
+        },
+        {
+          "index": 42,
+          "text": "dir",
+          "start": 37.18,
+          "end": 37.36
+        },
+        {
+          "index": 43,
+          "text": "die",
+          "start": 37.36,
+          "end": 37.54
+        },
+        {
+          "index": 44,
+          "text": "ersten",
+          "start": 37.54,
+          "end": 37.98
+        },
+        {
+          "index": 45,
+          "text": "deutschen",
+          "start": 37.98,
+          "end": 38.46
+        },
+        {
+          "index": 46,
+          "text": "Sätze",
+          "start": 38.46,
+          "end": 38.96
+        },
+        {
+          "index": 47,
+          "text": "beigebracht?",
+          "start": 38.96,
+          "end": 39.84
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ja, das hat Spass gemacht.",
+      "start": 40.3,
+      "end": 42.44,
+      "words": [
+        {
+          "index": 48,
+          "text": "Ja,",
+          "start": 40.3,
+          "end": 40.88
+        },
+        {
+          "index": 49,
+          "text": "das",
+          "start": 40.88,
+          "end": 41.3
+        },
+        {
+          "index": 50,
+          "text": "hat",
+          "start": 41.3,
+          "end": 41.48
+        },
+        {
+          "index": 51,
+          "text": "Spass",
+          "start": 41.48,
+          "end": 41.84
+        },
+        {
+          "index": 52,
+          "text": "gemacht.",
+          "start": 41.84,
+          "end": 42.44
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Weisst du, Frauke, für Fremdsprachen habe ich mich schon interessiert, als ich noch ganz klein war.",
+      "start": 42.44,
+      "end": 49.14,
+      "words": [
+        {
+          "index": 53,
+          "text": "Weisst",
+          "start": 42.44,
+          "end": 43.28
+        },
+        {
+          "index": 54,
+          "text": "du,",
+          "start": 43.28,
+          "end": 43.5
+        },
+        {
+          "index": 55,
+          "text": "Frauke,",
+          "start": 43.5,
+          "end": 44.0
+        },
+        {
+          "index": 56,
+          "text": "für",
+          "start": 44.0,
+          "end": 44.58
+        },
+        {
+          "index": 57,
+          "text": "Fremdsprachen",
+          "start": 44.58,
+          "end": 45.34
+        },
+        {
+          "index": 58,
+          "text": "habe",
+          "start": 45.34,
+          "end": 45.56
+        },
+        {
+          "index": 59,
+          "text": "ich",
+          "start": 45.56,
+          "end": 45.66
+        },
+        {
+          "index": 60,
+          "text": "mich",
+          "start": 45.66,
+          "end": 45.8
+        },
+        {
+          "index": 61,
+          "text": "schon",
+          "start": 45.8,
+          "end": 46.06
+        },
+        {
+          "index": 62,
+          "text": "interessiert,",
+          "start": 46.06,
+          "end": 47.06
+        },
+        {
+          "index": 63,
+          "text": "als",
+          "start": 47.06,
+          "end": 47.52
+        },
+        {
+          "index": 64,
+          "text": "ich",
+          "start": 47.52,
+          "end": 47.7
+        },
+        {
+          "index": 65,
+          "text": "noch",
+          "start": 47.7,
+          "end": 47.92
+        },
+        {
+          "index": 66,
+          "text": "ganz",
+          "start": 47.92,
+          "end": 48.4
+        },
+        {
+          "index": 67,
+          "text": "klein",
+          "start": 48.4,
+          "end": 48.74
+        },
+        {
+          "index": 68,
+          "text": "war.",
+          "start": 48.74,
+          "end": 49.14
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Und wie ist deine Deutschgeschichte dann weitergegangen?",
+      "start": 49.78,
+      "end": 53.2,
+      "words": [
+        {
+          "index": 69,
+          "text": "Und",
+          "start": 49.78,
+          "end": 49.98
+        },
+        {
+          "index": 70,
+          "text": "wie",
+          "start": 49.98,
+          "end": 50.22
+        },
+        {
+          "index": 71,
+          "text": "ist",
+          "start": 50.22,
+          "end": 50.4
+        },
+        {
+          "index": 72,
+          "text": "deine",
+          "start": 50.4,
+          "end": 50.76
+        },
+        {
+          "index": 73,
+          "text": "Deutschgeschichte",
+          "start": 50.76,
+          "end": 51.94
+        },
+        {
+          "index": 74,
+          "text": "dann",
+          "start": 51.94,
+          "end": 52.16
+        },
+        {
+          "index": 75,
+          "text": "weitergegangen?",
+          "start": 52.16,
+          "end": 53.2
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Marie ist schon nach ein paar Tagen weitergereist, aber sie hat mich dann nach Berlin eingeladen, als sie wieder zu Hause war.",
+      "start": 53.94,
+      "end": 62.16,
+      "words": [
+        {
+          "index": 76,
+          "text": "Marie",
+          "start": 53.94,
+          "end": 54.24
+        },
+        {
+          "index": 77,
+          "text": "ist",
+          "start": 54.24,
+          "end": 54.64
+        },
+        {
+          "index": 78,
+          "text": "schon",
+          "start": 54.64,
+          "end": 54.9
+        },
+        {
+          "index": 79,
+          "text": "nach",
+          "start": 54.9,
+          "end": 55.14
+        },
+        {
+          "index": 80,
+          "text": "ein",
+          "start": 55.14,
+          "end": 55.4
+        },
+        {
+          "index": 81,
+          "text": "paar",
+          "start": 55.4,
+          "end": 55.56
+        },
+        {
+          "index": 82,
+          "text": "Tagen",
+          "start": 55.56,
+          "end": 55.96
+        },
+        {
+          "index": 83,
+          "text": "weitergereist,",
+          "start": 55.96,
+          "end": 56.9
+        },
+        {
+          "index": 84,
+          "text": "aber",
+          "start": 56.9,
+          "end": 57.82
+        },
+        {
+          "index": 85,
+          "text": "sie",
+          "start": 57.82,
+          "end": 58.18
+        },
+        {
+          "index": 86,
+          "text": "hat",
+          "start": 58.18,
+          "end": 58.38
+        },
+        {
+          "index": 87,
+          "text": "mich",
+          "start": 58.38,
+          "end": 58.58
+        },
+        {
+          "index": 88,
+          "text": "dann",
+          "start": 58.58,
+          "end": 58.78
+        },
+        {
+          "index": 89,
+          "text": "nach",
+          "start": 58.78,
+          "end": 59.02
+        },
+        {
+          "index": 90,
+          "text": "Berlin",
+          "start": 59.02,
+          "end": 59.52
+        },
+        {
+          "index": 91,
+          "text": "eingeladen,",
+          "start": 59.52,
+          "end": 60.46
+        },
+        {
+          "index": 92,
+          "text": "als",
+          "start": 60.46,
+          "end": 60.82
+        },
+        {
+          "index": 93,
+          "text": "sie",
+          "start": 60.82,
+          "end": 60.96
+        },
+        {
+          "index": 94,
+          "text": "wieder",
+          "start": 60.96,
+          "end": 61.2
+        },
+        {
+          "index": 95,
+          "text": "zu",
+          "start": 61.2,
+          "end": 61.42
+        },
+        {
+          "index": 96,
+          "text": "Hause",
+          "start": 61.42,
+          "end": 61.64
+        },
+        {
+          "index": 97,
+          "text": "war.",
+          "start": 61.64,
+          "end": 62.16
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Darüber habe ich mich wahnsinnig gefreut.",
+      "start": 62.72,
+      "end": 64.84,
+      "words": [
+        {
+          "index": 98,
+          "text": "Darüber",
+          "start": 62.72,
+          "end": 63.1
+        },
+        {
+          "index": 99,
+          "text": "habe",
+          "start": 63.1,
+          "end": 63.32
+        },
+        {
+          "index": 100,
+          "text": "ich",
+          "start": 63.32,
+          "end": 63.44
+        },
+        {
+          "index": 101,
+          "text": "mich",
+          "start": 63.44,
+          "end": 63.6
+        },
+        {
+          "index": 102,
+          "text": "wahnsinnig",
+          "start": 63.6,
+          "end": 64.22
+        },
+        {
+          "index": 103,
+          "text": "gefreut.",
+          "start": 64.22,
+          "end": 64.84
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Und du hast sie also besucht?",
+      "start": 65.6,
+      "end": 67.54,
+      "words": [
+        {
+          "index": 104,
+          "text": "Und",
+          "start": 65.6,
+          "end": 65.8
+        },
+        {
+          "index": 105,
+          "text": "du",
+          "start": 65.8,
+          "end": 65.96
+        },
+        {
+          "index": 106,
+          "text": "hast",
+          "start": 65.96,
+          "end": 66.22
+        },
+        {
+          "index": 107,
+          "text": "sie",
+          "start": 66.22,
+          "end": 66.44
+        },
+        {
+          "index": 108,
+          "text": "also",
+          "start": 66.44,
+          "end": 66.76
+        },
+        {
+          "index": 109,
+          "text": "besucht?",
+          "start": 66.76,
+          "end": 67.54
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Ja, es sollte nur für eine Woche sein, aber dann sind's eineinhalb Monate geworden.",
+      "start": 67.82,
+      "end": 73.96,
+      "words": [
+        {
+          "index": 110,
+          "text": "Ja,",
+          "start": 67.82,
+          "end": 68.38
+        },
+        {
+          "index": 111,
+          "text": "es",
+          "start": 68.38,
+          "end": 69.16
+        },
+        {
+          "index": 112,
+          "text": "sollte",
+          "start": 69.16,
+          "end": 69.46
+        },
+        {
+          "index": 113,
+          "text": "nur",
+          "start": 69.46,
+          "end": 69.7
+        },
+        {
+          "index": 114,
+          "text": "für",
+          "start": 69.7,
+          "end": 69.94
+        },
+        {
+          "index": 115,
+          "text": "eine",
+          "start": 69.94,
+          "end": 70.1
+        },
+        {
+          "index": 116,
+          "text": "Woche",
+          "start": 70.1,
+          "end": 70.36
+        },
+        {
+          "index": 117,
+          "text": "sein,",
+          "start": 70.36,
+          "end": 71.02
+        },
+        {
+          "index": 118,
+          "text": "aber",
+          "start": 71.02,
+          "end": 71.5
+        },
+        {
+          "index": 119,
+          "text": "dann",
+          "start": 71.5,
+          "end": 71.74
+        },
+        {
+          "index": 120,
+          "text": "sind's",
+          "start": 71.74,
+          "end": 72.14
+        },
+        {
+          "index": 121,
+          "text": "eineinhalb",
+          "start": 72.14,
+          "end": 72.84
+        },
+        {
+          "index": 122,
+          "text": "Monate",
+          "start": 72.84,
+          "end": 73.26
+        },
+        {
+          "index": 123,
+          "text": "geworden.",
+          "start": 73.26,
+          "end": 73.96
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Du hast dich verliebt?",
+      "start": 74.7,
+      "end": 76.26,
+      "words": [
+        {
+          "index": 124,
+          "text": "Du",
+          "start": 74.7,
+          "end": 74.86
+        },
+        {
+          "index": 125,
+          "text": "hast",
+          "start": 74.86,
+          "end": 75.14
+        },
+        {
+          "index": 126,
+          "text": "dich",
+          "start": 75.14,
+          "end": 75.34
+        },
+        {
+          "index": 127,
+          "text": "verliebt?",
+          "start": 75.34,
+          "end": 76.26
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Ja.",
+      "start": 76.48,
+      "end": 77.0,
+      "words": [
+        {
+          "index": 128,
+          "text": "Ja.",
+          "start": 76.48,
+          "end": 77.0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Aha.",
+      "start": 77.78,
+      "end": 78.52,
+      "words": [
+        {
+          "index": 129,
+          "text": "Aha.",
+          "start": 77.78,
+          "end": 78.52
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Nein, nicht das, was du jetzt meinst.",
+      "start": 79.28,
+      "end": 82.36,
+      "words": [
+        {
+          "index": 130,
+          "text": "Nein,",
+          "start": 79.28,
+          "end": 80.12
+        },
+        {
+          "index": 131,
+          "text": "nicht",
+          "start": 80.12,
+          "end": 80.52
+        },
+        {
+          "index": 132,
+          "text": "das,",
+          "start": 80.52,
+          "end": 80.84
+        },
+        {
+          "index": 133,
+          "text": "was",
+          "start": 80.84,
+          "end": 80.98
+        },
+        {
+          "index": 134,
+          "text": "du",
+          "start": 80.98,
+          "end": 81.2
+        },
+        {
+          "index": 135,
+          "text": "jetzt",
+          "start": 81.2,
+          "end": 81.5
+        },
+        {
+          "index": 136,
+          "text": "meinst.",
+          "start": 81.5,
+          "end": 82.36
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Ich habe mich in Deutschland verliebt.",
+      "start": 82.36,
+      "end": 85.22,
+      "words": [
+        {
+          "index": 137,
+          "text": "Ich",
+          "start": 82.36,
+          "end": 83.0
+        },
+        {
+          "index": 138,
+          "text": "habe",
+          "start": 83.0,
+          "end": 83.18
+        },
+        {
+          "index": 139,
+          "text": "mich",
+          "start": 83.18,
+          "end": 83.36
+        },
+        {
+          "index": 140,
+          "text": "in",
+          "start": 83.36,
+          "end": 83.58
+        },
+        {
+          "index": 141,
+          "text": "Deutschland",
+          "start": 83.58,
+          "end": 84.12
+        },
+        {
+          "index": 142,
+          "text": "verliebt.",
+          "start": 84.12,
+          "end": 85.22
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Mir ist damals klar geworden, dass ich viel mehr über Deutschland lernen möchte.",
+      "start": 85.22,
+      "end": 90.28,
+      "words": [
+        {
+          "index": 143,
+          "text": "Mir",
+          "start": 85.22,
+          "end": 85.92
+        },
+        {
+          "index": 144,
+          "text": "ist",
+          "start": 85.92,
+          "end": 86.14
+        },
+        {
+          "index": 145,
+          "text": "damals",
+          "start": 86.14,
+          "end": 86.44
+        },
+        {
+          "index": 146,
+          "text": "klar",
+          "start": 86.44,
+          "end": 86.78
+        },
+        {
+          "index": 147,
+          "text": "geworden,",
+          "start": 86.78,
+          "end": 87.52
+        },
+        {
+          "index": 148,
+          "text": "dass",
+          "start": 87.52,
+          "end": 87.96
+        },
+        {
+          "index": 149,
+          "text": "ich",
+          "start": 87.96,
+          "end": 88.14
+        },
+        {
+          "index": 150,
+          "text": "viel",
+          "start": 88.14,
+          "end": 88.46
+        },
+        {
+          "index": 151,
+          "text": "mehr",
+          "start": 88.46,
+          "end": 88.66
+        },
+        {
+          "index": 152,
+          "text": "über",
+          "start": 88.66,
+          "end": 88.9
+        },
+        {
+          "index": 153,
+          "text": "Deutschland",
+          "start": 88.9,
+          "end": 89.34
+        },
+        {
+          "index": 154,
+          "text": "lernen",
+          "start": 89.34,
+          "end": 89.7
+        },
+        {
+          "index": 155,
+          "text": "möchte.",
+          "start": 89.7,
+          "end": 90.28
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Zum Beispiel die Sprache.",
+      "start": 90.64,
+      "end": 92.42,
+      "words": [
+        {
+          "index": 156,
+          "text": "Zum",
+          "start": 90.64,
+          "end": 90.9
+        },
+        {
+          "index": 157,
+          "text": "Beispiel",
+          "start": 90.9,
+          "end": 91.34
+        },
+        {
+          "index": 158,
+          "text": "die",
+          "start": 91.34,
+          "end": 91.58
+        },
+        {
+          "index": 159,
+          "text": "Sprache.",
+          "start": 91.58,
+          "end": 92.42
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Genau.",
+      "start": 93.04,
+      "end": 93.78,
+      "words": [
+        {
+          "index": 160,
+          "text": "Genau.",
+          "start": 93.04,
+          "end": 93.78
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Mit dem Deutschunterricht habe ich sofort angefangen, als ich wieder zu Hause war.",
+      "start": 93.78,
+      "end": 99.16,
+      "words": [
+        {
+          "index": 161,
+          "text": "Mit",
+          "start": 93.78,
+          "end": 94.48
+        },
+        {
+          "index": 162,
+          "text": "dem",
+          "start": 94.48,
+          "end": 94.68
+        },
+        {
+          "index": 163,
+          "text": "Deutschunterricht",
+          "start": 94.68,
+          "end": 95.54
+        },
+        {
+          "index": 164,
+          "text": "habe",
+          "start": 95.54,
+          "end": 95.76
+        },
+        {
+          "index": 165,
+          "text": "ich",
+          "start": 95.76,
+          "end": 95.88
+        },
+        {
+          "index": 166,
+          "text": "sofort",
+          "start": 95.88,
+          "end": 96.2
+        },
+        {
+          "index": 167,
+          "text": "angefangen,",
+          "start": 96.2,
+          "end": 97.1
+        },
+        {
+          "index": 168,
+          "text": "als",
+          "start": 97.1,
+          "end": 97.5
+        },
+        {
+          "index": 169,
+          "text": "ich",
+          "start": 97.5,
+          "end": 97.68
+        },
+        {
+          "index": 170,
+          "text": "wieder",
+          "start": 97.68,
+          "end": 97.92
+        },
+        {
+          "index": 171,
+          "text": "zu",
+          "start": 97.92,
+          "end": 98.16
+        },
+        {
+          "index": 172,
+          "text": "Hause",
+          "start": 98.16,
+          "end": 98.36
+        },
+        {
+          "index": 173,
+          "text": "war.",
+          "start": 98.36,
+          "end": 99.16
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Ich habe studiert und ausserdem Deutschkurse an der Uni und am Goethe-Institut belegt.",
+      "start": 99.16,
+      "end": 105.5,
+      "words": [
+        {
+          "index": 174,
+          "text": "Ich",
+          "start": 99.16,
+          "end": 99.7
+        },
+        {
+          "index": 175,
+          "text": "habe",
+          "start": 99.7,
+          "end": 99.9
+        },
+        {
+          "index": 176,
+          "text": "studiert",
+          "start": 99.9,
+          "end": 100.48
+        },
+        {
+          "index": 177,
+          "text": "und",
+          "start": 100.48,
+          "end": 101.24
+        },
+        {
+          "index": 178,
+          "text": "ausserdem",
+          "start": 101.24,
+          "end": 101.76
+        },
+        {
+          "index": 179,
+          "text": "Deutschkurse",
+          "start": 101.76,
+          "end": 102.56
+        },
+        {
+          "index": 180,
+          "text": "an",
+          "start": 102.56,
+          "end": 102.84
+        },
+        {
+          "index": 181,
+          "text": "der",
+          "start": 102.84,
+          "end": 103.02
+        },
+        {
+          "index": 182,
+          "text": "Uni",
+          "start": 103.02,
+          "end": 103.34
+        },
+        {
+          "index": 183,
+          "text": "und",
+          "start": 103.36,
+          "end": 103.84
+        },
+        {
+          "index": 184,
+          "text": "am",
+          "start": 103.84,
+          "end": 104.06
+        },
+        {
+          "index": 185,
+          "text": "Goethe-Institut",
+          "start": 104.06,
+          "end": 104.96
+        },
+        {
+          "index": 186,
+          "text": "belegt.",
+          "start": 104.96,
+          "end": 105.5
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Und wie bist du hierher an die Frankfurter Uni gekommen?",
+      "start": 106.08,
+      "end": 109.52,
+      "words": [
+        {
+          "index": 187,
+          "text": "Und",
+          "start": 106.08,
+          "end": 106.32
+        },
+        {
+          "index": 188,
+          "text": "wie",
+          "start": 106.32,
+          "end": 106.54
+        },
+        {
+          "index": 189,
+          "text": "bist",
+          "start": 106.54,
+          "end": 106.8
+        },
+        {
+          "index": 190,
+          "text": "du",
+          "start": 106.8,
+          "end": 106.98
+        },
+        {
+          "index": 191,
+          "text": "hierher",
+          "start": 106.98,
+          "end": 107.58
+        },
+        {
+          "index": 192,
+          "text": "an",
+          "start": 107.58,
+          "end": 107.78
+        },
+        {
+          "index": 193,
+          "text": "die",
+          "start": 107.78,
+          "end": 107.92
+        },
+        {
+          "index": 194,
+          "text": "Frankfurter",
+          "start": 107.92,
+          "end": 108.68
+        },
+        {
+          "index": 195,
+          "text": "Uni",
+          "start": 108.68,
+          "end": 108.94
+        },
+        {
+          "index": 196,
+          "text": "gekommen?",
+          "start": 108.94,
+          "end": 109.52
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Ich habe mich um ein Stipendium für Deutschland beworben und habe es bekommen, als ich im vierten Semester war.",
+      "start": 109.94,
+      "end": 116.72,
+      "words": [
+        {
+          "index": 197,
+          "text": "Ich",
+          "start": 109.94,
+          "end": 110.2
+        },
+        {
+          "index": 198,
+          "text": "habe",
+          "start": 110.2,
+          "end": 110.38
+        },
+        {
+          "index": 199,
+          "text": "mich",
+          "start": 110.38,
+          "end": 110.6
+        },
+        {
+          "index": 200,
+          "text": "um",
+          "start": 110.6,
+          "end": 110.8
+        },
+        {
+          "index": 201,
+          "text": "ein",
+          "start": 110.8,
+          "end": 111.06
+        },
+        {
+          "index": 202,
+          "text": "Stipendium",
+          "start": 111.06,
+          "end": 111.78
+        },
+        {
+          "index": 203,
+          "text": "für",
+          "start": 111.78,
+          "end": 111.96
+        },
+        {
+          "index": 204,
+          "text": "Deutschland",
+          "start": 111.96,
+          "end": 112.36
+        },
+        {
+          "index": 205,
+          "text": "beworben",
+          "start": 112.36,
+          "end": 112.9
+        },
+        {
+          "index": 206,
+          "text": "und",
+          "start": 112.9,
+          "end": 113.78
+        },
+        {
+          "index": 207,
+          "text": "habe",
+          "start": 113.78,
+          "end": 114.02
+        },
+        {
+          "index": 208,
+          "text": "es",
+          "start": 114.02,
+          "end": 114.12
+        },
+        {
+          "index": 209,
+          "text": "bekommen,",
+          "start": 114.12,
+          "end": 114.62
+        },
+        {
+          "index": 210,
+          "text": "als",
+          "start": 114.62,
+          "end": 114.88
+        },
+        {
+          "index": 211,
+          "text": "ich",
+          "start": 114.88,
+          "end": 115.1
+        },
+        {
+          "index": 212,
+          "text": "im",
+          "start": 115.1,
+          "end": 115.36
+        },
+        {
+          "index": 213,
+          "text": "vierten",
+          "start": 115.36,
+          "end": 115.8
+        },
+        {
+          "index": 214,
+          "text": "Semester",
+          "start": 115.8,
+          "end": 116.3
+        },
+        {
+          "index": 215,
+          "text": "war.",
+          "start": 116.3,
+          "end": 116.72
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Jetzt bist du im achten Semester.",
+      "start": 117.34,
+      "end": 119.46,
+      "words": [
+        {
+          "index": 216,
+          "text": "Jetzt",
+          "start": 117.34,
+          "end": 117.64
+        },
+        {
+          "index": 217,
+          "text": "bist",
+          "start": 117.64,
+          "end": 117.9
+        },
+        {
+          "index": 218,
+          "text": "du",
+          "start": 117.9,
+          "end": 118.08
+        },
+        {
+          "index": 219,
+          "text": "im",
+          "start": 118.08,
+          "end": 118.28
+        },
+        {
+          "index": 220,
+          "text": "achten",
+          "start": 118.28,
+          "end": 118.7
+        },
+        {
+          "index": 221,
+          "text": "Semester.",
+          "start": 118.7,
+          "end": 119.46
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Mhm.",
+      "start": 119.9,
+      "end": 120.44,
+      "words": [
+        {
+          "index": 222,
+          "text": "Mhm.",
+          "start": 119.9,
+          "end": 120.44
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Du lernst also noch nicht mal zwei Jahre lang Deutsch.",
+      "start": 121.1,
+      "end": 125.94,
+      "words": [
+        {
+          "index": 223,
+          "text": "Du",
+          "start": 121.1,
+          "end": 121.36
+        },
+        {
+          "index": 224,
+          "text": "lernst",
+          "start": 121.36,
+          "end": 121.84
+        },
+        {
+          "index": 225,
+          "text": "also",
+          "start": 121.84,
+          "end": 122.36
+        },
+        {
+          "index": 226,
+          "text": "noch",
+          "start": 122.36,
+          "end": 123.36
+        },
+        {
+          "index": 227,
+          "text": "nicht",
+          "start": 123.36,
+          "end": 123.64
+        },
+        {
+          "index": 228,
+          "text": "mal",
+          "start": 123.64,
+          "end": 123.92
+        },
+        {
+          "index": 229,
+          "text": "zwei",
+          "start": 123.92,
+          "end": 124.3
+        },
+        {
+          "index": 230,
+          "text": "Jahre",
+          "start": 124.3,
+          "end": 124.8
+        },
+        {
+          "index": 231,
+          "text": "lang",
+          "start": 124.8,
+          "end": 125.08
+        },
+        {
+          "index": 232,
+          "text": "Deutsch.",
+          "start": 125.08,
+          "end": 125.94
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "Trotzdem sprichst du fast ohne Fehler.",
+      "start": 125.94,
+      "end": 129.6,
+      "words": [
+        {
+          "index": 233,
+          "text": "Trotzdem",
+          "start": 125.94,
+          "end": 127.24
+        },
+        {
+          "index": 234,
+          "text": "sprichst",
+          "start": 127.24,
+          "end": 127.96
+        },
+        {
+          "index": 235,
+          "text": "du",
+          "start": 127.96,
+          "end": 128.04
+        },
+        {
+          "index": 236,
+          "text": "fast",
+          "start": 128.04,
+          "end": 128.38
+        },
+        {
+          "index": 237,
+          "text": "ohne",
+          "start": 128.38,
+          "end": 128.68
+        },
+        {
+          "index": 238,
+          "text": "Fehler.",
+          "start": 128.68,
+          "end": 129.6
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Wie machst du das, Paul?",
+      "start": 129.6,
+      "end": 131.88,
+      "words": [
+        {
+          "index": 239,
+          "text": "Wie",
+          "start": 129.6,
+          "end": 130.24
+        },
+        {
+          "index": 240,
+          "text": "machst",
+          "start": 130.24,
+          "end": 130.56
+        },
+        {
+          "index": 241,
+          "text": "du",
+          "start": 130.56,
+          "end": 130.7
+        },
+        {
+          "index": 242,
+          "text": "das,",
+          "start": 130.7,
+          "end": 131.06
+        },
+        {
+          "index": 243,
+          "text": "Paul?",
+          "start": 131.06,
+          "end": 131.88
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "Bist du ein Sprachgenie?",
+      "start": 131.88,
+      "end": 133.98,
+      "words": [
+        {
+          "index": 244,
+          "text": "Bist",
+          "start": 131.88,
+          "end": 132.64
+        },
+        {
+          "index": 245,
+          "text": "du",
+          "start": 132.64,
+          "end": 132.74
+        },
+        {
+          "index": 246,
+          "text": "ein",
+          "start": 132.74,
+          "end": 132.94
+        },
+        {
+          "index": 247,
+          "text": "Sprachgenie?",
+          "start": 132.94,
+          "end": 133.98
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "Quatsch, da gibt's nur einen Weg, üben, üben, üben.",
+      "start": 133.98,
+      "end": 140.0,
+      "words": [
+        {
+          "index": 248,
+          "text": "Quatsch,",
+          "start": 133.98,
+          "end": 135.34
+        },
+        {
+          "index": 249,
+          "text": "da",
+          "start": 135.34,
+          "end": 135.92
+        },
+        {
+          "index": 250,
+          "text": "gibt's",
+          "start": 135.92,
+          "end": 136.26
+        },
+        {
+          "index": 251,
+          "text": "nur",
+          "start": 136.26,
+          "end": 136.46
+        },
+        {
+          "index": 252,
+          "text": "einen",
+          "start": 136.46,
+          "end": 136.94
+        },
+        {
+          "index": 253,
+          "text": "Weg,",
+          "start": 136.94,
+          "end": 137.66
+        },
+        {
+          "index": 254,
+          "text": "üben,",
+          "start": 137.66,
+          "end": 138.8
+        },
+        {
+          "index": 255,
+          "text": "üben,",
+          "start": 138.8,
+          "end": 139.46
+        },
+        {
+          "index": 256,
+          "text": "üben.",
+          "start": 139.46,
+          "end": 140.0
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "Wenn du eine Fremdsprache lernen willst, musst du sie so oft wie möglich sprechen.",
+      "start": 140.0,
+      "end": 145.66,
+      "words": [
+        {
+          "index": 257,
+          "text": "Wenn",
+          "start": 140.0,
+          "end": 140.84
+        },
+        {
+          "index": 258,
+          "text": "du",
+          "start": 140.84,
+          "end": 140.98
+        },
+        {
+          "index": 259,
+          "text": "eine",
+          "start": 140.98,
+          "end": 141.26
+        },
+        {
+          "index": 260,
+          "text": "Fremdsprache",
+          "start": 141.26,
+          "end": 142.1
+        },
+        {
+          "index": 261,
+          "text": "lernen",
+          "start": 142.1,
+          "end": 142.42
+        },
+        {
+          "index": 262,
+          "text": "willst,",
+          "start": 142.42,
+          "end": 143.12
+        },
+        {
+          "index": 263,
+          "text": "musst",
+          "start": 143.12,
+          "end": 143.52
+        },
+        {
+          "index": 264,
+          "text": "du",
+          "start": 143.52,
+          "end": 143.66
+        },
+        {
+          "index": 265,
+          "text": "sie",
+          "start": 143.66,
+          "end": 143.82
+        },
+        {
+          "index": 266,
+          "text": "so",
+          "start": 143.82,
+          "end": 144.02
+        },
+        {
+          "index": 267,
+          "text": "oft",
+          "start": 144.02,
+          "end": 144.28
+        },
+        {
+          "index": 268,
+          "text": "wie",
+          "start": 144.28,
+          "end": 144.44
+        },
+        {
+          "index": 269,
+          "text": "möglich",
+          "start": 144.44,
+          "end": 144.84
+        },
+        {
+          "index": 270,
+          "text": "sprechen.",
+          "start": 144.84,
+          "end": 145.66
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "Im Kurs und am besten auch mit Muttersprachlern.",
+      "start": 145.66,
+      "end": 149.26,
+      "words": [
+        {
+          "index": 271,
+          "text": "Im",
+          "start": 145.66,
+          "end": 146.12
+        },
+        {
+          "index": 272,
+          "text": "Kurs",
+          "start": 146.12,
+          "end": 146.5
+        },
+        {
+          "index": 273,
+          "text": "und",
+          "start": 146.5,
+          "end": 147.1
+        },
+        {
+          "index": 274,
+          "text": "am",
+          "start": 147.1,
+          "end": 147.3
+        },
+        {
+          "index": 275,
+          "text": "besten",
+          "start": 147.3,
+          "end": 147.54
+        },
+        {
+          "index": 276,
+          "text": "auch",
+          "start": 147.54,
+          "end": 147.86
+        },
+        {
+          "index": 277,
+          "text": "mit",
+          "start": 147.86,
+          "end": 148.16
+        },
+        {
+          "index": 278,
+          "text": "Muttersprachlern.",
+          "start": 148.16,
+          "end": 149.26
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "Und genau das habe ich gemacht.",
+      "start": 149.26,
+      "end": 151.76,
+      "words": [
+        {
+          "index": 279,
+          "text": "Und",
+          "start": 149.26,
+          "end": 150.02
+        },
+        {
+          "index": 280,
+          "text": "genau",
+          "start": 150.02,
+          "end": 150.36
+        },
+        {
+          "index": 281,
+          "text": "das",
+          "start": 150.36,
+          "end": 150.72
+        },
+        {
+          "index": 282,
+          "text": "habe",
+          "start": 150.72,
+          "end": 150.92
+        },
+        {
+          "index": 283,
+          "text": "ich",
+          "start": 150.92,
+          "end": 151.04
+        },
+        {
+          "index": 284,
+          "text": "gemacht.",
+          "start": 151.04,
+          "end": 151.76
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "Mit Freunden, an der Uni, beim Einkaufen, überall und jeden Tag.",
+      "start": 151.76,
+      "end": 158.18,
+      "words": [
+        {
+          "index": 285,
+          "text": "Mit",
+          "start": 151.76,
+          "end": 152.36
+        },
+        {
+          "index": 286,
+          "text": "Freunden,",
+          "start": 152.36,
+          "end": 153.12
+        },
+        {
+          "index": 287,
+          "text": "an",
+          "start": 153.12,
+          "end": 153.72
+        },
+        {
+          "index": 288,
+          "text": "der",
+          "start": 153.72,
+          "end": 153.88
+        },
+        {
+          "index": 289,
+          "text": "Uni,",
+          "start": 153.88,
+          "end": 154.96
+        },
+        {
+          "index": 290,
+          "text": "beim",
+          "start": 154.96,
+          "end": 155.3
+        },
+        {
+          "index": 291,
+          "text": "Einkaufen,",
+          "start": 155.3,
+          "end": 156.42
+        },
+        {
+          "index": 292,
+          "text": "überall",
+          "start": 156.42,
+          "end": 157.02
+        },
+        {
+          "index": 293,
+          "text": "und",
+          "start": 157.02,
+          "end": 157.4
+        },
+        {
+          "index": 294,
+          "text": "jeden",
+          "start": 157.4,
+          "end": 157.68
+        },
+        {
+          "index": 295,
+          "text": "Tag.",
+          "start": 157.68,
+          "end": 158.18
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "Dein Erfolgsrezept ist also Sprachkurse plus Sprachpraxis?",
+      "start": 158.88,
+      "end": 164.24,
+      "words": [
+        {
+          "index": 296,
+          "text": "Dein",
+          "start": 158.88,
+          "end": 159.16
+        },
+        {
+          "index": 297,
+          "text": "Erfolgsrezept",
+          "start": 159.16,
+          "end": 160.26
+        },
+        {
+          "index": 298,
+          "text": "ist",
+          "start": 160.26,
+          "end": 160.46
+        },
+        {
+          "index": 299,
+          "text": "also",
+          "start": 160.46,
+          "end": 160.96
+        },
+        {
+          "index": 300,
+          "text": "Sprachkurse",
+          "start": 160.96,
+          "end": 162.5
+        },
+        {
+          "index": 301,
+          "text": "plus",
+          "start": 162.5,
+          "end": 163.0
+        },
+        {
+          "index": 302,
+          "text": "Sprachpraxis?",
+          "start": 163.0,
+          "end": 164.24
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "Ja, genau.",
+      "start": 164.24,
+      "end": 165.78,
+      "words": [
+        {
+          "index": 303,
+          "text": "Ja,",
+          "start": 164.24,
+          "end": 165.06
+        },
+        {
+          "index": 304,
+          "text": "genau.",
+          "start": 165.06,
+          "end": 165.78
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "Das ist genau wie mit dem Führerschein.",
+      "start": 165.78,
+      "end": 168.58,
+      "words": [
+        {
+          "index": 305,
+          "text": "Das",
+          "start": 165.78,
+          "end": 166.4
+        },
+        {
+          "index": 306,
+          "text": "ist",
+          "start": 166.4,
+          "end": 166.6
+        },
+        {
+          "index": 307,
+          "text": "genau",
+          "start": 166.6,
+          "end": 166.9
+        },
+        {
+          "index": 308,
+          "text": "wie",
+          "start": 166.9,
+          "end": 167.18
+        },
+        {
+          "index": 309,
+          "text": "mit",
+          "start": 167.18,
+          "end": 167.38
+        },
+        {
+          "index": 310,
+          "text": "dem",
+          "start": 167.38,
+          "end": 167.52
+        },
+        {
+          "index": 311,
+          "text": "Führerschein.",
+          "start": 167.52,
+          "end": 168.58
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "In der Fahrschule lernst du Technik und Regeln.",
+      "start": 168.58,
+      "end": 172.28,
+      "words": [
+        {
+          "index": 312,
+          "text": "In",
+          "start": 168.58,
+          "end": 169.08
+        },
+        {
+          "index": 313,
+          "text": "der",
+          "start": 169.08,
+          "end": 169.3
+        },
+        {
+          "index": 314,
+          "text": "Fahrschule",
+          "start": 169.3,
+          "end": 170.0
+        },
+        {
+          "index": 315,
+          "text": "lernst",
+          "start": 170.0,
+          "end": 170.76
+        },
+        {
+          "index": 316,
+          "text": "du",
+          "start": 170.76,
+          "end": 170.9
+        },
+        {
+          "index": 317,
+          "text": "Technik",
+          "start": 170.9,
+          "end": 171.44
+        },
+        {
+          "index": 318,
+          "text": "und",
+          "start": 171.44,
+          "end": 171.64
+        },
+        {
+          "index": 319,
+          "text": "Regeln.",
+          "start": 171.64,
+          "end": 172.28
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "text": "Zum perfekten Fahrer wirst du aber erst draussen im Strassenverkehr.",
+      "start": 172.9,
+      "end": 177.38,
+      "words": [
+        {
+          "index": 320,
+          "text": "Zum",
+          "start": 172.9,
+          "end": 173.12
+        },
+        {
+          "index": 321,
+          "text": "perfekten",
+          "start": 173.12,
+          "end": 174.04
+        },
+        {
+          "index": 322,
+          "text": "Fahrer",
+          "start": 174.04,
+          "end": 174.42
+        },
+        {
+          "index": 323,
+          "text": "wirst",
+          "start": 174.42,
+          "end": 174.68
+        },
+        {
+          "index": 324,
+          "text": "du",
+          "start": 174.68,
+          "end": 174.82
+        },
+        {
+          "index": 325,
+          "text": "aber",
+          "start": 174.82,
+          "end": 175.02
+        },
+        {
+          "index": 326,
+          "text": "erst",
+          "start": 175.02,
+          "end": 175.38
+        },
+        {
+          "index": 327,
+          "text": "draussen",
+          "start": 175.38,
+          "end": 175.94
+        },
+        {
+          "index": 328,
+          "text": "im",
+          "start": 175.94,
+          "end": 176.18
+        },
+        {
+          "index": 329,
+          "text": "Strassenverkehr.",
+          "start": 176.18,
+          "end": 177.38
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "text": "Spassvogel!",
+      "start": 181.14,
+      "end": 182.68,
+      "words": [
+        {
+          "index": 330,
+          "text": "Spassvogel!",
+          "start": 181.14,
+          "end": 182.68
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "text": "Hey, das Wort kenne ich ja noch gar nicht.",
+      "start": 184.16,
+      "end": 188.08,
+      "words": [
+        {
+          "index": 331,
+          "text": "Hey,",
+          "start": 184.16,
+          "end": 186.1
+        },
+        {
+          "index": 332,
+          "text": "das",
+          "start": 186.1,
+          "end": 186.54
+        },
+        {
+          "index": 333,
+          "text": "Wort",
+          "start": 186.54,
+          "end": 186.76
+        },
+        {
+          "index": 334,
+          "text": "kenne",
+          "start": 186.76,
+          "end": 187.0
+        },
+        {
+          "index": 335,
+          "text": "ich",
+          "start": 187.0,
+          "end": 187.12
+        },
+        {
+          "index": 336,
+          "text": "ja",
+          "start": 187.12,
+          "end": 187.22
+        },
+        {
+          "index": 337,
+          "text": "noch",
+          "start": 187.22,
+          "end": 187.4
+        },
+        {
+          "index": 338,
+          "text": "gar",
+          "start": 187.4,
+          "end": 187.64
+        },
+        {
+          "index": 339,
+          "text": "nicht.",
+          "start": 187.64,
+          "end": 188.08
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "Spassvogel, hm?",
+      "start": 188.08,
+      "end": 189.9,
+      "words": [
+        {
+          "index": 340,
+          "text": "Spassvogel,",
+          "start": 188.08,
+          "end": 189.42
+        },
+        {
+          "index": 341,
+          "text": "hm?",
+          "start": 189.42,
+          "end": 189.9
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "text": "Klingt lustig.",
+      "start": 189.9,
+      "end": 191.48,
+      "words": [
+        {
+          "index": 342,
+          "text": "Klingt",
+          "start": 189.9,
+          "end": 190.76
+        },
+        {
+          "index": 343,
+          "text": "lustig.",
+          "start": 190.76,
+          "end": 191.48
+        }
+      ]
+    }
+  ]
+}

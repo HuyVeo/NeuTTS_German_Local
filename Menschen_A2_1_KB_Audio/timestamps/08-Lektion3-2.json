@@ -1,0 +1,669 @@
+{
+  "id": "08-Lektion3-2",
+  "audio_file": "08-Lektion3-2.mp3",
+  "text_file": "08-Lektion3-2.txt",
+  "duration": 113.48,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741283.5035734,
+  "raw_text": "Lektion drei. Hier finden Sie Ruhe und Erholung. Aufgabe zwei. A. Tach! Willkommen in Rostock. Rostock ist die grösste Stadt in Mecklenburg-Vorpommern. Mecklenburg-Vorpommern ist ein deutsches Bundesland und liegt im Norden, an der Ostsee. Grüß Gott und herzlich willkommen hier in Österreich, im herrlichen Bundesland Tirol und in der Landeshauptstadt Innsbruck. C. Kürze miteinander im Schweizer Kanton Sankt Gallen. Der Kanton und sein Hauptort, die Stadt Sankt Gallen, liegen in der Nordostschweiz. D Guten Tag und willkommen in Berlin. Berlin ist eines der deutschen Bundesländer und zugleich die Hauptstadt von Deutschland.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion drei.",
+      "start": 0.0,
+      "end": 1.82,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.02
+        },
+        {
+          "index": 1,
+          "text": "drei.",
+          "start": 1.02,
+          "end": 1.82
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Hier finden Sie Ruhe und Erholung.",
+      "start": 1.82,
+      "end": 5.58,
+      "words": [
+        {
+          "index": 2,
+          "text": "Hier",
+          "start": 1.82,
+          "end": 2.7
+        },
+        {
+          "index": 3,
+          "text": "finden",
+          "start": 2.7,
+          "end": 3.2
+        },
+        {
+          "index": 4,
+          "text": "Sie",
+          "start": 3.2,
+          "end": 3.52
+        },
+        {
+          "index": 5,
+          "text": "Ruhe",
+          "start": 3.52,
+          "end": 4.04
+        },
+        {
+          "index": 6,
+          "text": "und",
+          "start": 4.04,
+          "end": 4.34
+        },
+        {
+          "index": 7,
+          "text": "Erholung.",
+          "start": 4.34,
+          "end": 5.58
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe zwei.",
+      "start": 5.58,
+      "end": 8.08,
+      "words": [
+        {
+          "index": 8,
+          "text": "Aufgabe",
+          "start": 5.58,
+          "end": 6.54
+        },
+        {
+          "index": 9,
+          "text": "zwei.",
+          "start": 6.54,
+          "end": 8.08
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "A.",
+      "start": 8.08,
+      "end": 9.0,
+      "words": [
+        {
+          "index": 10,
+          "text": "A.",
+          "start": 8.08,
+          "end": 9.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Tach!",
+      "start": 14.36,
+      "end": 15.14,
+      "words": [
+        {
+          "index": 11,
+          "text": "Tach!",
+          "start": 14.36,
+          "end": 15.14
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Willkommen in Rostock.",
+      "start": 15.14,
+      "end": 17.02,
+      "words": [
+        {
+          "index": 12,
+          "text": "Willkommen",
+          "start": 15.14,
+          "end": 16.04
+        },
+        {
+          "index": 13,
+          "text": "in",
+          "start": 16.04,
+          "end": 16.26
+        },
+        {
+          "index": 14,
+          "text": "Rostock.",
+          "start": 16.26,
+          "end": 17.02
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Rostock ist die grösste Stadt in Mecklenburg-Vorpommern.",
+      "start": 17.02,
+      "end": 21.05,
+      "words": [
+        {
+          "index": 15,
+          "text": "Rostock",
+          "start": 17.02,
+          "end": 17.9
+        },
+        {
+          "index": 16,
+          "text": "ist",
+          "start": 17.9,
+          "end": 18.2
+        },
+        {
+          "index": 17,
+          "text": "die",
+          "start": 18.2,
+          "end": 18.38
+        },
+        {
+          "index": 18,
+          "text": "grösste",
+          "start": 18.38,
+          "end": 18.88
+        },
+        {
+          "index": 19,
+          "text": "Stadt",
+          "start": 18.88,
+          "end": 19.14
+        },
+        {
+          "index": 20,
+          "text": "in",
+          "start": 19.14,
+          "end": 19.4
+        },
+        {
+          "index": 21,
+          "text": "Mecklenburg-Vorpommern.",
+          "start": 19.4,
+          "end": 21.05
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Mecklenburg-Vorpommern ist ein deutsches Bundesland und liegt im Norden, an der Ostsee.",
+      "start": 21.05,
+      "end": 27.36,
+      "words": [
+        {
+          "index": 22,
+          "text": "Mecklenburg-Vorpommern",
+          "start": 21.05,
+          "end": 22.7
+        },
+        {
+          "index": 23,
+          "text": "ist",
+          "start": 22.7,
+          "end": 22.96
+        },
+        {
+          "index": 24,
+          "text": "ein",
+          "start": 22.96,
+          "end": 23.2
+        },
+        {
+          "index": 25,
+          "text": "deutsches",
+          "start": 23.2,
+          "end": 23.68
+        },
+        {
+          "index": 26,
+          "text": "Bundesland",
+          "start": 23.68,
+          "end": 24.36
+        },
+        {
+          "index": 27,
+          "text": "und",
+          "start": 24.36,
+          "end": 24.88
+        },
+        {
+          "index": 28,
+          "text": "liegt",
+          "start": 24.88,
+          "end": 25.18
+        },
+        {
+          "index": 29,
+          "text": "im",
+          "start": 25.18,
+          "end": 25.4
+        },
+        {
+          "index": 30,
+          "text": "Norden,",
+          "start": 25.4,
+          "end": 26.02
+        },
+        {
+          "index": 31,
+          "text": "an",
+          "start": 26.02,
+          "end": 26.36
+        },
+        {
+          "index": 32,
+          "text": "der",
+          "start": 26.36,
+          "end": 26.54
+        },
+        {
+          "index": 33,
+          "text": "Ostsee.",
+          "start": 26.54,
+          "end": 27.36
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Grüß Gott und herzlich willkommen hier in Österreich, im herrlichen Bundesland Tirol und in der Landeshauptstadt Innsbruck.",
+      "start": 27.36,
+      "end": 52.32,
+      "words": [
+        {
+          "index": 34,
+          "text": "Grüß",
+          "start": 27.36,
+          "end": 28.06
+        },
+        {
+          "index": 35,
+          "text": "Gott",
+          "start": 43.6,
+          "end": 43.98
+        },
+        {
+          "index": 36,
+          "text": "und",
+          "start": 43.98,
+          "end": 44.4
+        },
+        {
+          "index": 37,
+          "text": "herzlich",
+          "start": 44.4,
+          "end": 44.78
+        },
+        {
+          "index": 38,
+          "text": "willkommen",
+          "start": 44.78,
+          "end": 45.44
+        },
+        {
+          "index": 39,
+          "text": "hier",
+          "start": 45.44,
+          "end": 46.02
+        },
+        {
+          "index": 40,
+          "text": "in",
+          "start": 46.02,
+          "end": 46.32
+        },
+        {
+          "index": 41,
+          "text": "Österreich,",
+          "start": 46.32,
+          "end": 47.2
+        },
+        {
+          "index": 42,
+          "text": "im",
+          "start": 47.2,
+          "end": 47.56
+        },
+        {
+          "index": 43,
+          "text": "herrlichen",
+          "start": 47.56,
+          "end": 48.06
+        },
+        {
+          "index": 44,
+          "text": "Bundesland",
+          "start": 48.06,
+          "end": 48.82
+        },
+        {
+          "index": 45,
+          "text": "Tirol",
+          "start": 48.82,
+          "end": 49.4
+        },
+        {
+          "index": 46,
+          "text": "und",
+          "start": 49.4,
+          "end": 50.06
+        },
+        {
+          "index": 47,
+          "text": "in",
+          "start": 50.06,
+          "end": 50.38
+        },
+        {
+          "index": 48,
+          "text": "der",
+          "start": 50.38,
+          "end": 50.52
+        },
+        {
+          "index": 49,
+          "text": "Landeshauptstadt",
+          "start": 50.52,
+          "end": 51.56
+        },
+        {
+          "index": 50,
+          "text": "Innsbruck.",
+          "start": 51.56,
+          "end": 52.32
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "C.",
+      "start": 59.8,
+      "end": 60.44,
+      "words": [
+        {
+          "index": 51,
+          "text": "C.",
+          "start": 59.8,
+          "end": 60.44
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Kürze miteinander im Schweizer Kanton Sankt Gallen.",
+      "start": 60.44,
+      "end": 71.92,
+      "words": [
+        {
+          "index": 52,
+          "text": "Kürze",
+          "start": 60.44,
+          "end": 61.14
+        },
+        {
+          "index": 53,
+          "text": "miteinander",
+          "start": 69.04,
+          "end": 69.5
+        },
+        {
+          "index": 54,
+          "text": "im",
+          "start": 69.5,
+          "end": 69.88
+        },
+        {
+          "index": 55,
+          "text": "Schweizer",
+          "start": 69.88,
+          "end": 70.4
+        },
+        {
+          "index": 56,
+          "text": "Kanton",
+          "start": 70.4,
+          "end": 70.98
+        },
+        {
+          "index": 57,
+          "text": "Sankt",
+          "start": 70.98,
+          "end": 71.38
+        },
+        {
+          "index": 58,
+          "text": "Gallen.",
+          "start": 71.38,
+          "end": 71.92
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Der Kanton und sein Hauptort, die Stadt Sankt Gallen, liegen in der Nordostschweiz.",
+      "start": 71.92,
+      "end": 77.7,
+      "words": [
+        {
+          "index": 59,
+          "text": "Der",
+          "start": 71.92,
+          "end": 72.52
+        },
+        {
+          "index": 60,
+          "text": "Kanton",
+          "start": 72.52,
+          "end": 73.1
+        },
+        {
+          "index": 61,
+          "text": "und",
+          "start": 73.1,
+          "end": 73.34
+        },
+        {
+          "index": 62,
+          "text": "sein",
+          "start": 73.34,
+          "end": 73.58
+        },
+        {
+          "index": 63,
+          "text": "Hauptort,",
+          "start": 73.58,
+          "end": 74.34
+        },
+        {
+          "index": 64,
+          "text": "die",
+          "start": 74.34,
+          "end": 74.5
+        },
+        {
+          "index": 65,
+          "text": "Stadt",
+          "start": 74.5,
+          "end": 74.74
+        },
+        {
+          "index": 66,
+          "text": "Sankt",
+          "start": 74.74,
+          "end": 75.4
+        },
+        {
+          "index": 67,
+          "text": "Gallen,",
+          "start": 75.4,
+          "end": 75.68
+        },
+        {
+          "index": 68,
+          "text": "liegen",
+          "start": 75.68,
+          "end": 76.18
+        },
+        {
+          "index": 69,
+          "text": "in",
+          "start": 76.18,
+          "end": 76.4
+        },
+        {
+          "index": 70,
+          "text": "der",
+          "start": 76.4,
+          "end": 76.54
+        },
+        {
+          "index": 71,
+          "text": "Nordostschweiz.",
+          "start": 76.54,
+          "end": 77.7
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "D Guten Tag und willkommen in Berlin.",
+      "start": 86.16,
+      "end": 101.16,
+      "words": [
+        {
+          "index": 72,
+          "text": "D",
+          "start": 86.16,
+          "end": 86.42
+        },
+        {
+          "index": 73,
+          "text": "Guten",
+          "start": 86.42,
+          "end": 87.12
+        },
+        {
+          "index": 74,
+          "text": "Tag",
+          "start": 91.92,
+          "end": 92.62
+        },
+        {
+          "index": 75,
+          "text": "und",
+          "start": 99.44,
+          "end": 99.62
+        },
+        {
+          "index": 76,
+          "text": "willkommen",
+          "start": 99.62,
+          "end": 100.14
+        },
+        {
+          "index": 77,
+          "text": "in",
+          "start": 100.14,
+          "end": 100.44
+        },
+        {
+          "index": 78,
+          "text": "Berlin.",
+          "start": 100.44,
+          "end": 101.16
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Berlin ist eines der deutschen Bundesländer und zugleich die Hauptstadt von Deutschland.",
+      "start": 101.6,
+      "end": 106.6,
+      "words": [
+        {
+          "index": 79,
+          "text": "Berlin",
+          "start": 101.6,
+          "end": 102.0
+        },
+        {
+          "index": 80,
+          "text": "ist",
+          "start": 102.0,
+          "end": 102.2
+        },
+        {
+          "index": 81,
+          "text": "eines",
+          "start": 102.2,
+          "end": 102.48
+        },
+        {
+          "index": 82,
+          "text": "der",
+          "start": 102.48,
+          "end": 102.72
+        },
+        {
+          "index": 83,
+          "text": "deutschen",
+          "start": 102.72,
+          "end": 103.06
+        },
+        {
+          "index": 84,
+          "text": "Bundesländer",
+          "start": 103.06,
+          "end": 103.9
+        },
+        {
+          "index": 85,
+          "text": "und",
+          "start": 103.9,
+          "end": 104.36
+        },
+        {
+          "index": 86,
+          "text": "zugleich",
+          "start": 104.36,
+          "end": 104.82
+        },
+        {
+          "index": 87,
+          "text": "die",
+          "start": 104.82,
+          "end": 105.0
+        },
+        {
+          "index": 88,
+          "text": "Hauptstadt",
+          "start": 105.0,
+          "end": 105.52
+        },
+        {
+          "index": 89,
+          "text": "von",
+          "start": 105.52,
+          "end": 105.74
+        },
+        {
+          "index": 90,
+          "text": "Deutschland.",
+          "start": 105.74,
+          "end": 106.6
+        }
+      ]
+    }
+  ]
+}

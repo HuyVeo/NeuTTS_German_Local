@@ -1,0 +1,957 @@
+{
+  "id": "30-Lektion12-2",
+  "audio_file": "30-Lektion12-2.mp3",
+  "text_file": "30-Lektion12-2.txt",
+  "duration": 78.92,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741661.290559,
+  "raw_text": "Lektion zwölf Wenn es warm ist, essen wir meist Salat. Aufgabe zwei Heute sind wir bei Familie Schneider zu Besuch. Die Familie bereitet alles für ein Foto vor. Eine Zeitschrift will über ihre Essgewohnheiten berichten. Was ist eine deutsche Familie innerhalb einer Woche? Familie Schneider ist eine deutsche Durchschnittsfamilie, Vater, Mutter, eine zehnjährige Tochter, ein vierzehnjähriger Sohn. Gemeinsam stellen sie ihre Wocheneinkäufe auf den Tisch. Wo soll das Gemüse hin? Leg es auf die rechte Seite, da ist noch Platz. Ich stell den Saft auf den Tisch. Okay, am besten zwischen das Bier und die Pizza. Prima, so sieht es gut aus. Fertig? Ja! Komm zu mir, wir stellen uns hinter den Tisch. Wir sind die Familie Schneider, und das essen wir alles in einer Woche. Auf dem Tisch sieht man nun zehn Liter Saft.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion zwölf Wenn es warm ist, essen wir meist Salat.",
+      "start": 0.0,
+      "end": 5.58,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.1
+        },
+        {
+          "index": 1,
+          "text": "zwölf",
+          "start": 1.1,
+          "end": 1.66
+        },
+        {
+          "index": 2,
+          "text": "Wenn",
+          "start": 1.66,
+          "end": 2.5
+        },
+        {
+          "index": 3,
+          "text": "es",
+          "start": 2.5,
+          "end": 2.76
+        },
+        {
+          "index": 4,
+          "text": "warm",
+          "start": 2.76,
+          "end": 3.14
+        },
+        {
+          "index": 5,
+          "text": "ist,",
+          "start": 3.14,
+          "end": 3.7
+        },
+        {
+          "index": 6,
+          "text": "essen",
+          "start": 3.7,
+          "end": 4.1
+        },
+        {
+          "index": 7,
+          "text": "wir",
+          "start": 4.1,
+          "end": 4.36
+        },
+        {
+          "index": 8,
+          "text": "meist",
+          "start": 4.36,
+          "end": 4.76
+        },
+        {
+          "index": 9,
+          "text": "Salat.",
+          "start": 4.76,
+          "end": 5.58
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Aufgabe zwei Heute sind wir bei Familie Schneider zu Besuch.",
+      "start": 6.58,
+      "end": 12.3,
+      "words": [
+        {
+          "index": 10,
+          "text": "Aufgabe",
+          "start": 6.58,
+          "end": 7.22
+        },
+        {
+          "index": 11,
+          "text": "zwei",
+          "start": 7.22,
+          "end": 7.88
+        },
+        {
+          "index": 12,
+          "text": "Heute",
+          "start": 7.88,
+          "end": 9.76
+        },
+        {
+          "index": 13,
+          "text": "sind",
+          "start": 9.76,
+          "end": 10.02
+        },
+        {
+          "index": 14,
+          "text": "wir",
+          "start": 10.02,
+          "end": 10.2
+        },
+        {
+          "index": 15,
+          "text": "bei",
+          "start": 10.2,
+          "end": 10.42
+        },
+        {
+          "index": 16,
+          "text": "Familie",
+          "start": 10.42,
+          "end": 10.92
+        },
+        {
+          "index": 17,
+          "text": "Schneider",
+          "start": 10.92,
+          "end": 11.48
+        },
+        {
+          "index": 18,
+          "text": "zu",
+          "start": 11.48,
+          "end": 11.72
+        },
+        {
+          "index": 19,
+          "text": "Besuch.",
+          "start": 11.72,
+          "end": 12.3
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Die Familie bereitet alles für ein Foto vor.",
+      "start": 12.42,
+      "end": 15.14,
+      "words": [
+        {
+          "index": 20,
+          "text": "Die",
+          "start": 12.42,
+          "end": 12.5
+        },
+        {
+          "index": 21,
+          "text": "Familie",
+          "start": 12.5,
+          "end": 12.9
+        },
+        {
+          "index": 22,
+          "text": "bereitet",
+          "start": 12.9,
+          "end": 13.4
+        },
+        {
+          "index": 23,
+          "text": "alles",
+          "start": 13.4,
+          "end": 13.68
+        },
+        {
+          "index": 24,
+          "text": "für",
+          "start": 13.68,
+          "end": 13.98
+        },
+        {
+          "index": 25,
+          "text": "ein",
+          "start": 13.98,
+          "end": 14.22
+        },
+        {
+          "index": 26,
+          "text": "Foto",
+          "start": 14.22,
+          "end": 14.64
+        },
+        {
+          "index": 27,
+          "text": "vor.",
+          "start": 14.64,
+          "end": 15.14
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Eine Zeitschrift will über ihre Essgewohnheiten berichten.",
+      "start": 15.7,
+      "end": 18.86,
+      "words": [
+        {
+          "index": 28,
+          "text": "Eine",
+          "start": 15.7,
+          "end": 15.96
+        },
+        {
+          "index": 29,
+          "text": "Zeitschrift",
+          "start": 15.96,
+          "end": 16.64
+        },
+        {
+          "index": 30,
+          "text": "will",
+          "start": 16.64,
+          "end": 16.84
+        },
+        {
+          "index": 31,
+          "text": "über",
+          "start": 16.84,
+          "end": 17.06
+        },
+        {
+          "index": 32,
+          "text": "ihre",
+          "start": 17.06,
+          "end": 17.32
+        },
+        {
+          "index": 33,
+          "text": "Essgewohnheiten",
+          "start": 17.32,
+          "end": 18.18
+        },
+        {
+          "index": 34,
+          "text": "berichten.",
+          "start": 18.18,
+          "end": 18.86
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Was ist eine deutsche Familie innerhalb einer Woche?",
+      "start": 19.02,
+      "end": 22.72,
+      "words": [
+        {
+          "index": 35,
+          "text": "Was",
+          "start": 19.02,
+          "end": 19.32
+        },
+        {
+          "index": 36,
+          "text": "ist",
+          "start": 19.32,
+          "end": 19.76
+        },
+        {
+          "index": 37,
+          "text": "eine",
+          "start": 19.76,
+          "end": 20.28
+        },
+        {
+          "index": 38,
+          "text": "deutsche",
+          "start": 20.28,
+          "end": 20.62
+        },
+        {
+          "index": 39,
+          "text": "Familie",
+          "start": 20.62,
+          "end": 21.12
+        },
+        {
+          "index": 40,
+          "text": "innerhalb",
+          "start": 21.12,
+          "end": 21.58
+        },
+        {
+          "index": 41,
+          "text": "einer",
+          "start": 21.58,
+          "end": 22.18
+        },
+        {
+          "index": 42,
+          "text": "Woche?",
+          "start": 22.18,
+          "end": 22.72
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Familie Schneider ist eine deutsche Durchschnittsfamilie, Vater, Mutter, eine zehnjährige Tochter, ein vierzehnjähriger Sohn.",
+      "start": 23.74,
+      "end": 31.78,
+      "words": [
+        {
+          "index": 43,
+          "text": "Familie",
+          "start": 23.74,
+          "end": 24.14
+        },
+        {
+          "index": 44,
+          "text": "Schneider",
+          "start": 24.14,
+          "end": 24.58
+        },
+        {
+          "index": 45,
+          "text": "ist",
+          "start": 24.58,
+          "end": 24.76
+        },
+        {
+          "index": 46,
+          "text": "eine",
+          "start": 24.76,
+          "end": 24.96
+        },
+        {
+          "index": 47,
+          "text": "deutsche",
+          "start": 24.96,
+          "end": 25.34
+        },
+        {
+          "index": 48,
+          "text": "Durchschnittsfamilie,",
+          "start": 25.34,
+          "end": 26.76
+        },
+        {
+          "index": 49,
+          "text": "Vater,",
+          "start": 26.76,
+          "end": 27.58
+        },
+        {
+          "index": 50,
+          "text": "Mutter,",
+          "start": 27.58,
+          "end": 28.24
+        },
+        {
+          "index": 51,
+          "text": "eine",
+          "start": 28.24,
+          "end": 28.64
+        },
+        {
+          "index": 52,
+          "text": "zehnjährige",
+          "start": 28.64,
+          "end": 29.32
+        },
+        {
+          "index": 53,
+          "text": "Tochter,",
+          "start": 29.32,
+          "end": 29.92
+        },
+        {
+          "index": 54,
+          "text": "ein",
+          "start": 29.92,
+          "end": 30.44
+        },
+        {
+          "index": 55,
+          "text": "vierzehnjähriger",
+          "start": 30.44,
+          "end": 31.34
+        },
+        {
+          "index": 56,
+          "text": "Sohn.",
+          "start": 31.34,
+          "end": 31.78
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Gemeinsam stellen sie ihre Wocheneinkäufe auf den Tisch.",
+      "start": 32.36,
+      "end": 35.66,
+      "words": [
+        {
+          "index": 57,
+          "text": "Gemeinsam",
+          "start": 32.36,
+          "end": 32.98
+        },
+        {
+          "index": 58,
+          "text": "stellen",
+          "start": 32.98,
+          "end": 33.24
+        },
+        {
+          "index": 59,
+          "text": "sie",
+          "start": 33.24,
+          "end": 33.44
+        },
+        {
+          "index": 60,
+          "text": "ihre",
+          "start": 33.44,
+          "end": 33.7
+        },
+        {
+          "index": 61,
+          "text": "Wocheneinkäufe",
+          "start": 33.7,
+          "end": 34.7
+        },
+        {
+          "index": 62,
+          "text": "auf",
+          "start": 34.7,
+          "end": 34.92
+        },
+        {
+          "index": 63,
+          "text": "den",
+          "start": 34.92,
+          "end": 35.1
+        },
+        {
+          "index": 64,
+          "text": "Tisch.",
+          "start": 35.1,
+          "end": 35.66
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Wo soll das Gemüse hin?",
+      "start": 39.42,
+      "end": 41.1,
+      "words": [
+        {
+          "index": 65,
+          "text": "Wo",
+          "start": 39.42,
+          "end": 39.66
+        },
+        {
+          "index": 66,
+          "text": "soll",
+          "start": 39.66,
+          "end": 39.9
+        },
+        {
+          "index": 67,
+          "text": "das",
+          "start": 39.9,
+          "end": 40.12
+        },
+        {
+          "index": 68,
+          "text": "Gemüse",
+          "start": 40.12,
+          "end": 40.62
+        },
+        {
+          "index": 69,
+          "text": "hin?",
+          "start": 40.62,
+          "end": 41.1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Leg es auf die rechte Seite, da ist noch Platz.",
+      "start": 41.24,
+      "end": 45.42,
+      "words": [
+        {
+          "index": 70,
+          "text": "Leg",
+          "start": 41.24,
+          "end": 41.44
+        },
+        {
+          "index": 71,
+          "text": "es",
+          "start": 41.44,
+          "end": 41.64
+        },
+        {
+          "index": 72,
+          "text": "auf",
+          "start": 41.64,
+          "end": 41.82
+        },
+        {
+          "index": 73,
+          "text": "die",
+          "start": 41.82,
+          "end": 41.98
+        },
+        {
+          "index": 74,
+          "text": "rechte",
+          "start": 41.98,
+          "end": 42.3
+        },
+        {
+          "index": 75,
+          "text": "Seite,",
+          "start": 42.3,
+          "end": 42.94
+        },
+        {
+          "index": 76,
+          "text": "da",
+          "start": 42.94,
+          "end": 43.4
+        },
+        {
+          "index": 77,
+          "text": "ist",
+          "start": 43.4,
+          "end": 43.62
+        },
+        {
+          "index": 78,
+          "text": "noch",
+          "start": 43.62,
+          "end": 43.8
+        },
+        {
+          "index": 79,
+          "text": "Platz.",
+          "start": 43.8,
+          "end": 45.42
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ich stell den Saft auf den Tisch.",
+      "start": 46.56,
+      "end": 48.46,
+      "words": [
+        {
+          "index": 80,
+          "text": "Ich",
+          "start": 46.56,
+          "end": 46.8
+        },
+        {
+          "index": 81,
+          "text": "stell",
+          "start": 46.8,
+          "end": 47.04
+        },
+        {
+          "index": 82,
+          "text": "den",
+          "start": 47.04,
+          "end": 47.22
+        },
+        {
+          "index": 83,
+          "text": "Saft",
+          "start": 47.22,
+          "end": 47.56
+        },
+        {
+          "index": 84,
+          "text": "auf",
+          "start": 47.56,
+          "end": 47.76
+        },
+        {
+          "index": 85,
+          "text": "den",
+          "start": 47.76,
+          "end": 47.92
+        },
+        {
+          "index": 86,
+          "text": "Tisch.",
+          "start": 47.92,
+          "end": 48.46
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Okay, am besten zwischen das Bier und die Pizza.",
+      "start": 49.78,
+      "end": 53.76,
+      "words": [
+        {
+          "index": 87,
+          "text": "Okay,",
+          "start": 49.78,
+          "end": 50.6
+        },
+        {
+          "index": 88,
+          "text": "am",
+          "start": 50.6,
+          "end": 50.94
+        },
+        {
+          "index": 89,
+          "text": "besten",
+          "start": 50.94,
+          "end": 51.36
+        },
+        {
+          "index": 90,
+          "text": "zwischen",
+          "start": 51.36,
+          "end": 51.9
+        },
+        {
+          "index": 91,
+          "text": "das",
+          "start": 51.9,
+          "end": 52.3
+        },
+        {
+          "index": 92,
+          "text": "Bier",
+          "start": 52.3,
+          "end": 52.62
+        },
+        {
+          "index": 93,
+          "text": "und",
+          "start": 52.62,
+          "end": 52.9
+        },
+        {
+          "index": 94,
+          "text": "die",
+          "start": 52.9,
+          "end": 53.06
+        },
+        {
+          "index": 95,
+          "text": "Pizza.",
+          "start": 53.06,
+          "end": 53.76
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Prima, so sieht es gut aus.",
+      "start": 55.98,
+      "end": 58.72,
+      "words": [
+        {
+          "index": 96,
+          "text": "Prima,",
+          "start": 55.98,
+          "end": 56.86
+        },
+        {
+          "index": 97,
+          "text": "so",
+          "start": 56.86,
+          "end": 57.36
+        },
+        {
+          "index": 98,
+          "text": "sieht",
+          "start": 57.36,
+          "end": 57.62
+        },
+        {
+          "index": 99,
+          "text": "es",
+          "start": 57.62,
+          "end": 57.78
+        },
+        {
+          "index": 100,
+          "text": "gut",
+          "start": 57.78,
+          "end": 58.04
+        },
+        {
+          "index": 101,
+          "text": "aus.",
+          "start": 58.04,
+          "end": 58.72
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Fertig?",
+      "start": 59.06,
+      "end": 60.12,
+      "words": [
+        {
+          "index": 102,
+          "text": "Fertig?",
+          "start": 59.06,
+          "end": 60.12
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Ja!",
+      "start": 60.68,
+      "end": 61.44,
+      "words": [
+        {
+          "index": 103,
+          "text": "Ja!",
+          "start": 60.68,
+          "end": 61.44
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Komm zu mir, wir stellen uns hinter den Tisch.",
+      "start": 61.86,
+      "end": 65.02,
+      "words": [
+        {
+          "index": 104,
+          "text": "Komm",
+          "start": 61.86,
+          "end": 62.02
+        },
+        {
+          "index": 105,
+          "text": "zu",
+          "start": 62.02,
+          "end": 62.22
+        },
+        {
+          "index": 106,
+          "text": "mir,",
+          "start": 62.22,
+          "end": 62.84
+        },
+        {
+          "index": 107,
+          "text": "wir",
+          "start": 62.84,
+          "end": 63.24
+        },
+        {
+          "index": 108,
+          "text": "stellen",
+          "start": 63.24,
+          "end": 63.58
+        },
+        {
+          "index": 109,
+          "text": "uns",
+          "start": 63.58,
+          "end": 63.88
+        },
+        {
+          "index": 110,
+          "text": "hinter",
+          "start": 63.88,
+          "end": 64.14
+        },
+        {
+          "index": 111,
+          "text": "den",
+          "start": 64.14,
+          "end": 64.38
+        },
+        {
+          "index": 112,
+          "text": "Tisch.",
+          "start": 64.38,
+          "end": 65.02
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Wir sind die Familie Schneider, und das essen wir alles in einer Woche.",
+      "start": 68.14,
+      "end": 74.18,
+      "words": [
+        {
+          "index": 113,
+          "text": "Wir",
+          "start": 68.14,
+          "end": 68.38
+        },
+        {
+          "index": 114,
+          "text": "sind",
+          "start": 68.38,
+          "end": 68.64
+        },
+        {
+          "index": 115,
+          "text": "die",
+          "start": 68.64,
+          "end": 68.82
+        },
+        {
+          "index": 116,
+          "text": "Familie",
+          "start": 68.82,
+          "end": 69.5
+        },
+        {
+          "index": 117,
+          "text": "Schneider,",
+          "start": 69.5,
+          "end": 70.4
+        },
+        {
+          "index": 118,
+          "text": "und",
+          "start": 70.4,
+          "end": 70.8
+        },
+        {
+          "index": 119,
+          "text": "das",
+          "start": 70.8,
+          "end": 71.22
+        },
+        {
+          "index": 120,
+          "text": "essen",
+          "start": 71.22,
+          "end": 71.66
+        },
+        {
+          "index": 121,
+          "text": "wir",
+          "start": 71.66,
+          "end": 71.94
+        },
+        {
+          "index": 122,
+          "text": "alles",
+          "start": 71.94,
+          "end": 72.54
+        },
+        {
+          "index": 123,
+          "text": "in",
+          "start": 72.54,
+          "end": 73.08
+        },
+        {
+          "index": 124,
+          "text": "einer",
+          "start": 73.08,
+          "end": 73.48
+        },
+        {
+          "index": 125,
+          "text": "Woche.",
+          "start": 73.48,
+          "end": 74.18
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Auf dem Tisch sieht man nun zehn Liter Saft.",
+      "start": 75.88,
+      "end": 78.28,
+      "words": [
+        {
+          "index": 126,
+          "text": "Auf",
+          "start": 75.88,
+          "end": 76.12
+        },
+        {
+          "index": 127,
+          "text": "dem",
+          "start": 76.12,
+          "end": 76.26
+        },
+        {
+          "index": 128,
+          "text": "Tisch",
+          "start": 76.26,
+          "end": 76.44
+        },
+        {
+          "index": 129,
+          "text": "sieht",
+          "start": 76.44,
+          "end": 76.72
+        },
+        {
+          "index": 130,
+          "text": "man",
+          "start": 76.72,
+          "end": 76.86
+        },
+        {
+          "index": 131,
+          "text": "nun",
+          "start": 76.86,
+          "end": 77.08
+        },
+        {
+          "index": 132,
+          "text": "zehn",
+          "start": 77.08,
+          "end": 77.42
+        },
+        {
+          "index": 133,
+          "text": "Liter",
+          "start": 77.42,
+          "end": 77.78
+        },
+        {
+          "index": 134,
+          "text": "Saft.",
+          "start": 77.78,
+          "end": 78.28
+        }
+      ]
+    }
+  ]
+}

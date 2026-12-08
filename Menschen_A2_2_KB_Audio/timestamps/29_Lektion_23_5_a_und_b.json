@@ -1,0 +1,255 @@
+{
+  "id": "29_Lektion_23_5_a_und_b",
+  "audio_file": "29_Lektion_23_5_a_und_b.mp3",
+  "text_file": "29_Lektion_23_5_a_und_b.txt",
+  "duration": 21.16,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742403.2486327,
+  "raw_text": "Ich bin gar nicht zufrieden mit meiner Ausbildung. Immer muss ich kopieren und Kaffee kochen. Das ist langweilig, und das ärgert mich. Ich habe wirklich genug. Am liebsten würde ich eine neue Ausbildung anfangen.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Ich bin gar nicht zufrieden mit meiner Ausbildung.",
+      "start": 0.0,
+      "end": 9.48,
+      "words": [
+        {
+          "index": 0,
+          "text": "Ich",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "index": 1,
+          "text": "bin",
+          "start": 4.74,
+          "end": 7.26
+        },
+        {
+          "index": 2,
+          "text": "gar",
+          "start": 7.26,
+          "end": 7.48
+        },
+        {
+          "index": 3,
+          "text": "nicht",
+          "start": 7.48,
+          "end": 7.66
+        },
+        {
+          "index": 4,
+          "text": "zufrieden",
+          "start": 7.66,
+          "end": 8.2
+        },
+        {
+          "index": 5,
+          "text": "mit",
+          "start": 8.2,
+          "end": 8.32
+        },
+        {
+          "index": 6,
+          "text": "meiner",
+          "start": 8.32,
+          "end": 8.58
+        },
+        {
+          "index": 7,
+          "text": "Ausbildung.",
+          "start": 8.58,
+          "end": 9.48
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Immer muss ich kopieren und Kaffee kochen.",
+      "start": 9.48,
+      "end": 12.06,
+      "words": [
+        {
+          "index": 8,
+          "text": "Immer",
+          "start": 9.48,
+          "end": 9.9
+        },
+        {
+          "index": 9,
+          "text": "muss",
+          "start": 9.9,
+          "end": 10.14
+        },
+        {
+          "index": 10,
+          "text": "ich",
+          "start": 10.14,
+          "end": 10.28
+        },
+        {
+          "index": 11,
+          "text": "kopieren",
+          "start": 10.28,
+          "end": 10.84
+        },
+        {
+          "index": 12,
+          "text": "und",
+          "start": 10.84,
+          "end": 11.1
+        },
+        {
+          "index": 13,
+          "text": "Kaffee",
+          "start": 11.1,
+          "end": 11.5
+        },
+        {
+          "index": 14,
+          "text": "kochen.",
+          "start": 11.5,
+          "end": 12.06
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Das ist langweilig, und das ärgert mich.",
+      "start": 12.06,
+      "end": 15.04,
+      "words": [
+        {
+          "index": 15,
+          "text": "Das",
+          "start": 12.06,
+          "end": 12.42
+        },
+        {
+          "index": 16,
+          "text": "ist",
+          "start": 12.42,
+          "end": 12.62
+        },
+        {
+          "index": 17,
+          "text": "langweilig,",
+          "start": 12.62,
+          "end": 13.62
+        },
+        {
+          "index": 18,
+          "text": "und",
+          "start": 13.62,
+          "end": 13.92
+        },
+        {
+          "index": 19,
+          "text": "das",
+          "start": 13.92,
+          "end": 14.14
+        },
+        {
+          "index": 20,
+          "text": "ärgert",
+          "start": 14.14,
+          "end": 14.56
+        },
+        {
+          "index": 21,
+          "text": "mich.",
+          "start": 14.56,
+          "end": 15.04
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Ich habe wirklich genug.",
+      "start": 15.04,
+      "end": 17.16,
+      "words": [
+        {
+          "index": 22,
+          "text": "Ich",
+          "start": 15.04,
+          "end": 15.62
+        },
+        {
+          "index": 23,
+          "text": "habe",
+          "start": 15.62,
+          "end": 15.86
+        },
+        {
+          "index": 24,
+          "text": "wirklich",
+          "start": 15.86,
+          "end": 16.3
+        },
+        {
+          "index": 25,
+          "text": "genug.",
+          "start": 16.3,
+          "end": 17.16
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Am liebsten würde ich eine neue Ausbildung anfangen.",
+      "start": 17.16,
+      "end": 20.5,
+      "words": [
+        {
+          "index": 26,
+          "text": "Am",
+          "start": 17.16,
+          "end": 17.66
+        },
+        {
+          "index": 27,
+          "text": "liebsten",
+          "start": 17.66,
+          "end": 18.1
+        },
+        {
+          "index": 28,
+          "text": "würde",
+          "start": 18.1,
+          "end": 18.32
+        },
+        {
+          "index": 29,
+          "text": "ich",
+          "start": 18.32,
+          "end": 18.44
+        },
+        {
+          "index": 30,
+          "text": "eine",
+          "start": 18.44,
+          "end": 18.68
+        },
+        {
+          "index": 31,
+          "text": "neue",
+          "start": 18.68,
+          "end": 19.0
+        },
+        {
+          "index": 32,
+          "text": "Ausbildung",
+          "start": 19.0,
+          "end": 19.68
+        },
+        {
+          "index": 33,
+          "text": "anfangen.",
+          "start": 19.68,
+          "end": 20.5
+        }
+      ]
+    }
+  ]
+}

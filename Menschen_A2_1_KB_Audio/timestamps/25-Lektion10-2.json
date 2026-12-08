@@ -1,0 +1,641 @@
+{
+  "id": "25-Lektion10-2",
+  "audio_file": "25-Lektion10-2.mp3",
+  "text_file": "25-Lektion10-2.txt",
+  "duration": 93.96,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741606.0108583,
+  "raw_text": "Lektion 10. Gut, dass du reserviert hast. Aufgabe zwei. Guten Tag, sind Sie ... Ich glaube schon, wenn Sie … Wahrscheinlich, weil … wir haben die gleiche Blume. Natürlich, eine rosa Gerbera war gar nicht so einfach. Ich bin Julia. Ich heisse … Olli, ich weiss. Du tanzt Tango und sammelst Frösche. Ach, woher? Das habe ich doch in deinem Profil gelesen, im Internet. Natürlich, habe ich ganz vergessen. Ein nettes Rüstung. Entschuldigung, wir möchten bitte bestellen. Komme sofort zu Ihnen.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion 10.",
+      "start": 0.0,
+      "end": 1.62,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 0.84
+        },
+        {
+          "index": 1,
+          "text": "10.",
+          "start": 0.84,
+          "end": 1.62
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Gut, dass du reserviert hast.",
+      "start": 1.62,
+      "end": 4.68,
+      "words": [
+        {
+          "index": 2,
+          "text": "Gut,",
+          "start": 1.62,
+          "end": 2.82
+        },
+        {
+          "index": 3,
+          "text": "dass",
+          "start": 2.82,
+          "end": 2.94
+        },
+        {
+          "index": 4,
+          "text": "du",
+          "start": 2.94,
+          "end": 3.1
+        },
+        {
+          "index": 5,
+          "text": "reserviert",
+          "start": 3.1,
+          "end": 3.78
+        },
+        {
+          "index": 6,
+          "text": "hast.",
+          "start": 3.78,
+          "end": 4.68
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe zwei.",
+      "start": 4.68,
+      "end": 7.0,
+      "words": [
+        {
+          "index": 7,
+          "text": "Aufgabe",
+          "start": 4.68,
+          "end": 5.88
+        },
+        {
+          "index": 8,
+          "text": "zwei.",
+          "start": 5.88,
+          "end": 7.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Guten Tag, sind Sie ...",
+      "start": 20.0,
+      "end": 43.48,
+      "words": [
+        {
+          "index": 9,
+          "text": "Guten",
+          "start": 20.0,
+          "end": 20.7
+        },
+        {
+          "index": 10,
+          "text": "Tag,",
+          "start": 41.32,
+          "end": 42.2
+        },
+        {
+          "index": 11,
+          "text": "sind",
+          "start": 42.2,
+          "end": 42.8
+        },
+        {
+          "index": 12,
+          "text": "Sie",
+          "start": 42.8,
+          "end": 43.08
+        },
+        {
+          "index": 13,
+          "text": "...",
+          "start": 43.08,
+          "end": 43.48
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ich glaube schon, wenn Sie …",
+      "start": 43.92,
+      "end": 46.44,
+      "words": [
+        {
+          "index": 14,
+          "text": "Ich",
+          "start": 43.92,
+          "end": 44.38
+        },
+        {
+          "index": 15,
+          "text": "glaube",
+          "start": 44.38,
+          "end": 44.86
+        },
+        {
+          "index": 16,
+          "text": "schon,",
+          "start": 44.86,
+          "end": 45.52
+        },
+        {
+          "index": 17,
+          "text": "wenn",
+          "start": 45.52,
+          "end": 45.76
+        },
+        {
+          "index": 18,
+          "text": "Sie",
+          "start": 45.76,
+          "end": 46.06
+        },
+        {
+          "index": 19,
+          "text": "…",
+          "start": 46.06,
+          "end": 46.44
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Wahrscheinlich, weil …",
+      "start": 47.24,
+      "end": 49.0,
+      "words": [
+        {
+          "index": 20,
+          "text": "Wahrscheinlich,",
+          "start": 47.24,
+          "end": 48.16
+        },
+        {
+          "index": 21,
+          "text": "weil",
+          "start": 48.16,
+          "end": 48.64
+        },
+        {
+          "index": 22,
+          "text": "…",
+          "start": 48.64,
+          "end": 49.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "wir haben die gleiche Blume.",
+      "start": 49.0,
+      "end": 51.94,
+      "words": [
+        {
+          "index": 23,
+          "text": "wir",
+          "start": 49.0,
+          "end": 50.08
+        },
+        {
+          "index": 24,
+          "text": "haben",
+          "start": 50.08,
+          "end": 50.48
+        },
+        {
+          "index": 25,
+          "text": "die",
+          "start": 50.48,
+          "end": 50.84
+        },
+        {
+          "index": 26,
+          "text": "gleiche",
+          "start": 50.84,
+          "end": 51.3
+        },
+        {
+          "index": 27,
+          "text": "Blume.",
+          "start": 51.3,
+          "end": 51.94
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Natürlich, eine rosa Gerbera war gar nicht so einfach.",
+      "start": 52.86,
+      "end": 57.66,
+      "words": [
+        {
+          "index": 28,
+          "text": "Natürlich,",
+          "start": 52.86,
+          "end": 53.74
+        },
+        {
+          "index": 29,
+          "text": "eine",
+          "start": 53.74,
+          "end": 54.28
+        },
+        {
+          "index": 30,
+          "text": "rosa",
+          "start": 54.28,
+          "end": 54.8
+        },
+        {
+          "index": 31,
+          "text": "Gerbera",
+          "start": 54.8,
+          "end": 55.58
+        },
+        {
+          "index": 32,
+          "text": "war",
+          "start": 55.58,
+          "end": 56.26
+        },
+        {
+          "index": 33,
+          "text": "gar",
+          "start": 56.26,
+          "end": 56.48
+        },
+        {
+          "index": 34,
+          "text": "nicht",
+          "start": 56.48,
+          "end": 56.7
+        },
+        {
+          "index": 35,
+          "text": "so",
+          "start": 56.7,
+          "end": 56.9
+        },
+        {
+          "index": 36,
+          "text": "einfach.",
+          "start": 56.9,
+          "end": 57.66
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ich bin Julia.",
+      "start": 58.22,
+      "end": 59.28,
+      "words": [
+        {
+          "index": 37,
+          "text": "Ich",
+          "start": 58.22,
+          "end": 58.42
+        },
+        {
+          "index": 38,
+          "text": "bin",
+          "start": 58.42,
+          "end": 58.6
+        },
+        {
+          "index": 39,
+          "text": "Julia.",
+          "start": 58.6,
+          "end": 59.28
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ich heisse …",
+      "start": 59.54,
+      "end": 60.42,
+      "words": [
+        {
+          "index": 40,
+          "text": "Ich",
+          "start": 59.54,
+          "end": 59.78
+        },
+        {
+          "index": 41,
+          "text": "heisse",
+          "start": 59.78,
+          "end": 60.18
+        },
+        {
+          "index": 42,
+          "text": "…",
+          "start": 60.18,
+          "end": 60.42
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Olli, ich weiss.",
+      "start": 60.64,
+      "end": 61.96,
+      "words": [
+        {
+          "index": 43,
+          "text": "Olli,",
+          "start": 60.64,
+          "end": 61.18
+        },
+        {
+          "index": 44,
+          "text": "ich",
+          "start": 61.18,
+          "end": 61.3
+        },
+        {
+          "index": 45,
+          "text": "weiss.",
+          "start": 61.3,
+          "end": 61.96
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Du tanzt Tango und sammelst Frösche.",
+      "start": 66.22,
+      "end": 69.16,
+      "words": [
+        {
+          "index": 46,
+          "text": "Du",
+          "start": 66.22,
+          "end": 66.48
+        },
+        {
+          "index": 47,
+          "text": "tanzt",
+          "start": 66.48,
+          "end": 66.9
+        },
+        {
+          "index": 48,
+          "text": "Tango",
+          "start": 66.9,
+          "end": 67.36
+        },
+        {
+          "index": 49,
+          "text": "und",
+          "start": 67.36,
+          "end": 68.02
+        },
+        {
+          "index": 50,
+          "text": "sammelst",
+          "start": 68.02,
+          "end": 68.52
+        },
+        {
+          "index": 51,
+          "text": "Frösche.",
+          "start": 68.52,
+          "end": 69.16
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Ach, woher?",
+      "start": 69.72,
+      "end": 71.46,
+      "words": [
+        {
+          "index": 52,
+          "text": "Ach,",
+          "start": 69.72,
+          "end": 70.4
+        },
+        {
+          "index": 53,
+          "text": "woher?",
+          "start": 70.4,
+          "end": 71.46
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Das habe ich doch in deinem Profil gelesen, im Internet.",
+      "start": 71.82,
+      "end": 75.38,
+      "words": [
+        {
+          "index": 54,
+          "text": "Das",
+          "start": 71.82,
+          "end": 72.02
+        },
+        {
+          "index": 55,
+          "text": "habe",
+          "start": 72.02,
+          "end": 72.3
+        },
+        {
+          "index": 56,
+          "text": "ich",
+          "start": 72.3,
+          "end": 72.44
+        },
+        {
+          "index": 57,
+          "text": "doch",
+          "start": 72.44,
+          "end": 72.58
+        },
+        {
+          "index": 58,
+          "text": "in",
+          "start": 72.58,
+          "end": 72.7
+        },
+        {
+          "index": 59,
+          "text": "deinem",
+          "start": 72.7,
+          "end": 72.96
+        },
+        {
+          "index": 60,
+          "text": "Profil",
+          "start": 72.96,
+          "end": 73.48
+        },
+        {
+          "index": 61,
+          "text": "gelesen,",
+          "start": 73.48,
+          "end": 74.12
+        },
+        {
+          "index": 62,
+          "text": "im",
+          "start": 74.12,
+          "end": 74.52
+        },
+        {
+          "index": 63,
+          "text": "Internet.",
+          "start": 74.52,
+          "end": 75.38
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Natürlich, habe ich ganz vergessen.",
+      "start": 75.86,
+      "end": 78.76,
+      "words": [
+        {
+          "index": 64,
+          "text": "Natürlich,",
+          "start": 75.86,
+          "end": 76.96
+        },
+        {
+          "index": 65,
+          "text": "habe",
+          "start": 76.96,
+          "end": 77.42
+        },
+        {
+          "index": 66,
+          "text": "ich",
+          "start": 77.42,
+          "end": 77.56
+        },
+        {
+          "index": 67,
+          "text": "ganz",
+          "start": 77.56,
+          "end": 77.84
+        },
+        {
+          "index": 68,
+          "text": "vergessen.",
+          "start": 77.84,
+          "end": 78.76
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Ein nettes Rüstung.",
+      "start": 83.46,
+      "end": 84.2,
+      "words": [
+        {
+          "index": 69,
+          "text": "Ein",
+          "start": 83.46,
+          "end": 83.72
+        },
+        {
+          "index": 70,
+          "text": "nettes",
+          "start": 83.72,
+          "end": 84.16
+        },
+        {
+          "index": 71,
+          "text": "Rüstung.",
+          "start": 84.16,
+          "end": 84.2
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Entschuldigung, wir möchten bitte bestellen.",
+      "start": 84.2,
+      "end": 86.8,
+      "words": [
+        {
+          "index": 72,
+          "text": "Entschuldigung,",
+          "start": 84.2,
+          "end": 85.06
+        },
+        {
+          "index": 73,
+          "text": "wir",
+          "start": 85.06,
+          "end": 85.4
+        },
+        {
+          "index": 74,
+          "text": "möchten",
+          "start": 85.4,
+          "end": 85.72
+        },
+        {
+          "index": 75,
+          "text": "bitte",
+          "start": 85.72,
+          "end": 86.0
+        },
+        {
+          "index": 76,
+          "text": "bestellen.",
+          "start": 86.0,
+          "end": 86.8
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Komme sofort zu Ihnen.",
+      "start": 87.62,
+      "end": 89.1,
+      "words": [
+        {
+          "index": 77,
+          "text": "Komme",
+          "start": 87.62,
+          "end": 87.94
+        },
+        {
+          "index": 78,
+          "text": "sofort",
+          "start": 87.94,
+          "end": 88.4
+        },
+        {
+          "index": 79,
+          "text": "zu",
+          "start": 88.4,
+          "end": 88.64
+        },
+        {
+          "index": 80,
+          "text": "Ihnen.",
+          "start": 88.64,
+          "end": 89.1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "id": "31 Lektion 20, 2",
+  "audio_file": "31 Lektion 20, 2.mp3",
+  "text_file": "31 Lektion 20, 2.txt",
+  "duration": 60.55,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740453.318405,
+  "raw_text": "Lektion zwanzig. Komm sofort runter. Aufgabe zwei. Mann, Mann, Mann, was will sie denn jetzt schon wieder? Das gibt's doch nicht. Ach, hier bist du. Du sollst jetzt nicht Tagebuch schreiben, das weisst du ganz genau. Komm sofort runter da!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion zwanzig.",
+      "start": 0.0,
+      "end": 1.96,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 0.98
+        },
+        {
+          "index": 1,
+          "text": "zwanzig.",
+          "start": 0.98,
+          "end": 1.96
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Komm sofort runter.",
+      "start": 1.96,
+      "end": 3.86,
+      "words": [
+        {
+          "index": 2,
+          "text": "Komm",
+          "start": 1.96,
+          "end": 2.54
+        },
+        {
+          "index": 3,
+          "text": "sofort",
+          "start": 2.54,
+          "end": 3.0
+        },
+        {
+          "index": 4,
+          "text": "runter.",
+          "start": 3.0,
+          "end": 3.86
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe zwei.",
+      "start": 4.64,
+      "end": 6.24,
+      "words": [
+        {
+          "index": 5,
+          "text": "Aufgabe",
+          "start": 4.64,
+          "end": 5.28
+        },
+        {
+          "index": 6,
+          "text": "zwei.",
+          "start": 5.28,
+          "end": 6.24
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Mann, Mann, Mann, was will sie denn jetzt schon wieder?",
+      "start": 15.94,
+      "end": 43.26,
+      "words": [
+        {
+          "index": 7,
+          "text": "Mann,",
+          "start": 15.94,
+          "end": 16.4
+        },
+        {
+          "index": 8,
+          "text": "Mann,",
+          "start": 16.4,
+          "end": 16.68
+        },
+        {
+          "index": 9,
+          "text": "Mann,",
+          "start": 16.68,
+          "end": 17.38
+        },
+        {
+          "index": 10,
+          "text": "was",
+          "start": 41.3,
+          "end": 41.48
+        },
+        {
+          "index": 11,
+          "text": "will",
+          "start": 41.48,
+          "end": 41.66
+        },
+        {
+          "index": 12,
+          "text": "sie",
+          "start": 41.66,
+          "end": 41.8
+        },
+        {
+          "index": 13,
+          "text": "denn",
+          "start": 41.8,
+          "end": 42.0
+        },
+        {
+          "index": 14,
+          "text": "jetzt",
+          "start": 42.0,
+          "end": 42.4
+        },
+        {
+          "index": 15,
+          "text": "schon",
+          "start": 42.4,
+          "end": 42.72
+        },
+        {
+          "index": 16,
+          "text": "wieder?",
+          "start": 42.72,
+          "end": 43.26
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Das gibt's doch nicht.",
+      "start": 43.26,
+      "end": 44.96,
+      "words": [
+        {
+          "index": 17,
+          "text": "Das",
+          "start": 43.26,
+          "end": 43.62
+        },
+        {
+          "index": 18,
+          "text": "gibt's",
+          "start": 43.62,
+          "end": 44.06
+        },
+        {
+          "index": 19,
+          "text": "doch",
+          "start": 44.06,
+          "end": 44.3
+        },
+        {
+          "index": 20,
+          "text": "nicht.",
+          "start": 44.3,
+          "end": 44.96
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Ach, hier bist du.",
+      "start": 47.32,
+      "end": 48.7,
+      "words": [
+        {
+          "index": 21,
+          "text": "Ach,",
+          "start": 47.32,
+          "end": 47.74
+        },
+        {
+          "index": 22,
+          "text": "hier",
+          "start": 47.74,
+          "end": 47.9
+        },
+        {
+          "index": 23,
+          "text": "bist",
+          "start": 47.9,
+          "end": 48.18
+        },
+        {
+          "index": 24,
+          "text": "du.",
+          "start": 48.18,
+          "end": 48.7
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Du sollst jetzt nicht Tagebuch schreiben, das weisst du ganz genau.",
+      "start": 48.7,
+      "end": 52.44,
+      "words": [
+        {
+          "index": 25,
+          "text": "Du",
+          "start": 48.7,
+          "end": 49.48
+        },
+        {
+          "index": 26,
+          "text": "sollst",
+          "start": 49.48,
+          "end": 49.9
+        },
+        {
+          "index": 27,
+          "text": "jetzt",
+          "start": 49.9,
+          "end": 50.1
+        },
+        {
+          "index": 28,
+          "text": "nicht",
+          "start": 50.1,
+          "end": 50.32
+        },
+        {
+          "index": 29,
+          "text": "Tagebuch",
+          "start": 50.32,
+          "end": 50.88
+        },
+        {
+          "index": 30,
+          "text": "schreiben,",
+          "start": 50.88,
+          "end": 51.24
+        },
+        {
+          "index": 31,
+          "text": "das",
+          "start": 51.24,
+          "end": 51.42
+        },
+        {
+          "index": 32,
+          "text": "weisst",
+          "start": 51.42,
+          "end": 51.64
+        },
+        {
+          "index": 33,
+          "text": "du",
+          "start": 51.64,
+          "end": 51.76
+        },
+        {
+          "index": 34,
+          "text": "ganz",
+          "start": 51.76,
+          "end": 52.0
+        },
+        {
+          "index": 35,
+          "text": "genau.",
+          "start": 52.0,
+          "end": 52.44
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Komm sofort runter da!",
+      "start": 52.44,
+      "end": 53.76,
+      "words": [
+        {
+          "index": 36,
+          "text": "Komm",
+          "start": 52.44,
+          "end": 52.6
+        },
+        {
+          "index": 37,
+          "text": "sofort",
+          "start": 52.6,
+          "end": 53.0
+        },
+        {
+          "index": 38,
+          "text": "runter",
+          "start": 53.0,
+          "end": 53.3
+        },
+        {
+          "index": 39,
+          "text": "da!",
+          "start": 53.3,
+          "end": 53.76
+        }
+      ]
+    }
+  ]
+}

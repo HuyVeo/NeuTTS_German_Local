@@ -1,0 +1,629 @@
+{
+  "id": "03_Lektion_13_7",
+  "audio_file": "03_Lektion_13_7.mp3",
+  "text_file": "03_Lektion_13_7.txt",
+  "duration": 62.8,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742027.810596,
+  "raw_text": "Aufgabe siebenKan je rentre chez moi, je m'occupe de mon jardin et de mes chats, j'en ai douze. Привет, меня зовут Екатерина, я из Санкт-Петербурга, но сейчас я живу в Москве. Я не замужем, у меня есть кот, по профессии я дизайнер. Tên tôi là Khiêm, tôi đến từ Việtchen, in Italien und habe zwei Kinder. Ich habe meine Freundschaft mit Töpfe, Töpfe und Musik. Hallo, mein Name ist Nihal. Ich bin Ankaral und in Istanbul leben. Ich bin ein Kind und ein Mädchen. Ich mache Spiele und ich meine Freunde.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe siebenKan je rentre chez moi, je m'occupe de mon jardin et de mes chats, j'en ai douze.",
+      "start": 0.0,
+      "end": 24.96,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.04
+        },
+        {
+          "index": 1,
+          "text": "siebenKan",
+          "start": 1.04,
+          "end": 2.3
+        },
+        {
+          "index": 2,
+          "text": "je",
+          "start": 20.3,
+          "end": 20.42
+        },
+        {
+          "index": 3,
+          "text": "rentre",
+          "start": 20.42,
+          "end": 20.74
+        },
+        {
+          "index": 4,
+          "text": "chez",
+          "start": 20.74,
+          "end": 20.92
+        },
+        {
+          "index": 5,
+          "text": "moi,",
+          "start": 20.92,
+          "end": 21.5
+        },
+        {
+          "index": 6,
+          "text": "je",
+          "start": 21.5,
+          "end": 21.64
+        },
+        {
+          "index": 7,
+          "text": "m'occupe",
+          "start": 21.64,
+          "end": 21.98
+        },
+        {
+          "index": 8,
+          "text": "de",
+          "start": 21.98,
+          "end": 22.08
+        },
+        {
+          "index": 9,
+          "text": "mon",
+          "start": 22.08,
+          "end": 22.2
+        },
+        {
+          "index": 10,
+          "text": "jardin",
+          "start": 22.2,
+          "end": 22.66
+        },
+        {
+          "index": 11,
+          "text": "et",
+          "start": 22.66,
+          "end": 22.82
+        },
+        {
+          "index": 12,
+          "text": "de",
+          "start": 22.82,
+          "end": 22.94
+        },
+        {
+          "index": 13,
+          "text": "mes",
+          "start": 22.94,
+          "end": 23.12
+        },
+        {
+          "index": 14,
+          "text": "chats,",
+          "start": 23.12,
+          "end": 23.9
+        },
+        {
+          "index": 15,
+          "text": "j'en",
+          "start": 23.9,
+          "end": 24.12
+        },
+        {
+          "index": 16,
+          "text": "ai",
+          "start": 24.12,
+          "end": 24.26
+        },
+        {
+          "index": 17,
+          "text": "douze.",
+          "start": 24.26,
+          "end": 24.96
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Привет, меня зовут Екатерина, я из Санкт-Петербурга, но сейчас я живу в Москве.",
+      "start": 26.96,
+      "end": 32.82,
+      "words": [
+        {
+          "index": 18,
+          "text": "Привет,",
+          "start": 26.96,
+          "end": 27.6
+        },
+        {
+          "index": 19,
+          "text": "меня",
+          "start": 27.6,
+          "end": 27.82
+        },
+        {
+          "index": 20,
+          "text": "зовут",
+          "start": 27.82,
+          "end": 28.18
+        },
+        {
+          "index": 21,
+          "text": "Екатерина,",
+          "start": 28.18,
+          "end": 29.22
+        },
+        {
+          "index": 22,
+          "text": "я",
+          "start": 29.22,
+          "end": 29.56
+        },
+        {
+          "index": 23,
+          "text": "из",
+          "start": 29.56,
+          "end": 29.74
+        },
+        {
+          "index": 24,
+          "text": "Санкт-Петербурга,",
+          "start": 29.74,
+          "end": 30.94
+        },
+        {
+          "index": 25,
+          "text": "но",
+          "start": 30.94,
+          "end": 31.26
+        },
+        {
+          "index": 26,
+          "text": "сейчас",
+          "start": 31.26,
+          "end": 31.5
+        },
+        {
+          "index": 27,
+          "text": "я",
+          "start": 31.5,
+          "end": 31.74
+        },
+        {
+          "index": 28,
+          "text": "живу",
+          "start": 31.74,
+          "end": 32.0
+        },
+        {
+          "index": 29,
+          "text": "в",
+          "start": 32.0,
+          "end": 32.1
+        },
+        {
+          "index": 30,
+          "text": "Москве.",
+          "start": 32.1,
+          "end": 32.82
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Я не замужем, у меня есть кот, по профессии я дизайнер.",
+      "start": 33.1,
+      "end": 36.98,
+      "words": [
+        {
+          "index": 31,
+          "text": "Я",
+          "start": 33.1,
+          "end": 33.22
+        },
+        {
+          "index": 32,
+          "text": "не",
+          "start": 33.22,
+          "end": 33.38
+        },
+        {
+          "index": 33,
+          "text": "замужем,",
+          "start": 33.38,
+          "end": 34.16
+        },
+        {
+          "index": 34,
+          "text": "у",
+          "start": 34.16,
+          "end": 34.38
+        },
+        {
+          "index": 35,
+          "text": "меня",
+          "start": 34.38,
+          "end": 34.5
+        },
+        {
+          "index": 36,
+          "text": "есть",
+          "start": 34.5,
+          "end": 34.76
+        },
+        {
+          "index": 37,
+          "text": "кот,",
+          "start": 34.76,
+          "end": 35.26
+        },
+        {
+          "index": 38,
+          "text": "по",
+          "start": 35.26,
+          "end": 35.4
+        },
+        {
+          "index": 39,
+          "text": "профессии",
+          "start": 35.4,
+          "end": 35.96
+        },
+        {
+          "index": 40,
+          "text": "я",
+          "start": 35.96,
+          "end": 36.12
+        },
+        {
+          "index": 41,
+          "text": "дизайнер.",
+          "start": 36.12,
+          "end": 36.98
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Tên tôi là Khiêm, tôi đến từ Việtchen, in Italien und habe zwei Kinder.",
+      "start": 39.12,
+      "end": 44.72,
+      "words": [
+        {
+          "index": 42,
+          "text": "Tên",
+          "start": 39.12,
+          "end": 39.32
+        },
+        {
+          "index": 43,
+          "text": "tôi",
+          "start": 39.32,
+          "end": 39.48
+        },
+        {
+          "index": 44,
+          "text": "là",
+          "start": 39.48,
+          "end": 39.64
+        },
+        {
+          "index": 45,
+          "text": "Khiêm,",
+          "start": 39.64,
+          "end": 40.22
+        },
+        {
+          "index": 46,
+          "text": "tôi",
+          "start": 40.22,
+          "end": 40.48
+        },
+        {
+          "index": 47,
+          "text": "đến",
+          "start": 40.48,
+          "end": 40.64
+        },
+        {
+          "index": 48,
+          "text": "từ",
+          "start": 40.64,
+          "end": 40.84
+        },
+        {
+          "index": 49,
+          "text": "Việtchen,",
+          "start": 40.84,
+          "end": 42.96
+        },
+        {
+          "index": 50,
+          "text": "in",
+          "start": 42.96,
+          "end": 43.2
+        },
+        {
+          "index": 51,
+          "text": "Italien",
+          "start": 43.2,
+          "end": 43.4
+        },
+        {
+          "index": 52,
+          "text": "und",
+          "start": 43.4,
+          "end": 43.78
+        },
+        {
+          "index": 53,
+          "text": "habe",
+          "start": 43.78,
+          "end": 43.94
+        },
+        {
+          "index": 54,
+          "text": "zwei",
+          "start": 43.94,
+          "end": 44.16
+        },
+        {
+          "index": 55,
+          "text": "Kinder.",
+          "start": 44.16,
+          "end": 44.72
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ich habe meine Freundschaft mit Töpfe, Töpfe und Musik.",
+      "start": 45.2,
+      "end": 48.02,
+      "words": [
+        {
+          "index": 56,
+          "text": "Ich",
+          "start": 45.2,
+          "end": 45.26
+        },
+        {
+          "index": 57,
+          "text": "habe",
+          "start": 45.26,
+          "end": 45.4
+        },
+        {
+          "index": 58,
+          "text": "meine",
+          "start": 45.4,
+          "end": 45.44
+        },
+        {
+          "index": 59,
+          "text": "Freundschaft",
+          "start": 45.44,
+          "end": 45.48
+        },
+        {
+          "index": 60,
+          "text": "mit",
+          "start": 45.48,
+          "end": 45.6
+        },
+        {
+          "index": 61,
+          "text": "Töpfe,",
+          "start": 45.6,
+          "end": 46.74
+        },
+        {
+          "index": 62,
+          "text": "Töpfe",
+          "start": 46.74,
+          "end": 47.22
+        },
+        {
+          "index": 63,
+          "text": "und",
+          "start": 47.22,
+          "end": 47.58
+        },
+        {
+          "index": 64,
+          "text": "Musik.",
+          "start": 47.58,
+          "end": 48.02
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Hallo, mein Name ist Nihal.",
+      "start": 50.24,
+      "end": 52.24,
+      "words": [
+        {
+          "index": 65,
+          "text": "Hallo,",
+          "start": 50.24,
+          "end": 50.92
+        },
+        {
+          "index": 66,
+          "text": "mein",
+          "start": 50.92,
+          "end": 51.14
+        },
+        {
+          "index": 67,
+          "text": "Name",
+          "start": 51.14,
+          "end": 51.46
+        },
+        {
+          "index": 68,
+          "text": "ist",
+          "start": 51.46,
+          "end": 51.58
+        },
+        {
+          "index": 69,
+          "text": "Nihal.",
+          "start": 51.58,
+          "end": 52.24
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ich bin Ankaral und in Istanbul leben.",
+      "start": 52.24,
+      "end": 54.7,
+      "words": [
+        {
+          "index": 70,
+          "text": "Ich",
+          "start": 52.24,
+          "end": 52.68
+        },
+        {
+          "index": 71,
+          "text": "bin",
+          "start": 52.68,
+          "end": 52.72
+        },
+        {
+          "index": 72,
+          "text": "Ankaral",
+          "start": 52.72,
+          "end": 53.12
+        },
+        {
+          "index": 73,
+          "text": "und",
+          "start": 53.12,
+          "end": 53.48
+        },
+        {
+          "index": 74,
+          "text": "in",
+          "start": 53.48,
+          "end": 53.6
+        },
+        {
+          "index": 75,
+          "text": "Istanbul",
+          "start": 53.6,
+          "end": 53.94
+        },
+        {
+          "index": 76,
+          "text": "leben.",
+          "start": 53.94,
+          "end": 54.7
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ich bin ein Kind und ein Mädchen.",
+      "start": 55.48,
+      "end": 57.34,
+      "words": [
+        {
+          "index": 77,
+          "text": "Ich",
+          "start": 55.48,
+          "end": 55.64
+        },
+        {
+          "index": 78,
+          "text": "bin",
+          "start": 55.64,
+          "end": 55.68
+        },
+        {
+          "index": 79,
+          "text": "ein",
+          "start": 55.68,
+          "end": 55.72
+        },
+        {
+          "index": 80,
+          "text": "Kind",
+          "start": 55.72,
+          "end": 55.76
+        },
+        {
+          "index": 81,
+          "text": "und",
+          "start": 55.76,
+          "end": 56.1
+        },
+        {
+          "index": 82,
+          "text": "ein",
+          "start": 56.1,
+          "end": 56.36
+        },
+        {
+          "index": 83,
+          "text": "Mädchen.",
+          "start": 56.36,
+          "end": 57.34
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ich mache Spiele und ich meine Freunde.",
+      "start": 57.34,
+      "end": 61.56,
+      "words": [
+        {
+          "index": 84,
+          "text": "Ich",
+          "start": 57.34,
+          "end": 58.12
+        },
+        {
+          "index": 85,
+          "text": "mache",
+          "start": 58.12,
+          "end": 58.16
+        },
+        {
+          "index": 86,
+          "text": "Spiele",
+          "start": 58.16,
+          "end": 59.26
+        },
+        {
+          "index": 87,
+          "text": "und",
+          "start": 59.26,
+          "end": 59.96
+        },
+        {
+          "index": 88,
+          "text": "ich",
+          "start": 59.96,
+          "end": 60.48
+        },
+        {
+          "index": 89,
+          "text": "meine",
+          "start": 60.48,
+          "end": 60.52
+        },
+        {
+          "index": 90,
+          "text": "Freunde.",
+          "start": 60.52,
+          "end": 61.56
+        }
+      ]
+    }
+  ]
+}

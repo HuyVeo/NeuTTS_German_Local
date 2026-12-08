@@ -1,0 +1,773 @@
+{
+  "id": "27-Lektion10-5",
+  "audio_file": "27-Lektion10-5.mp3",
+  "text_file": "27-Lektion10-5.txt",
+  "duration": 65.1,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741625.9269428,
+  "raw_text": "Aufgabe fünf So, Sie bekommen? Ich nehme das Steak, aber nicht mit Kartoffeln, sondern mit Pommes frites. Gern. Wie wollen Sie das Steak? Auf einem Teller. Ja, gut durch, Medium oder? Medium. Und Sie? Ich hätte gern ... Ach, warten Sie, ich nehme doch keine Pommes frites. Bringen Sie mir lieber einen Salat, aber mit viel Öl und wenig Essig. Ich hoffe, dass er frisch ist. Aber natürlich, Steak und Salat. Erst den Salat, dann das Steak. Ich hätte gern den Fisch. Mhm, mit Salat oder Kartoffelpüree? Mit Kartoffelpüree. Irgendwelche Sonderwünsche? Nein, danke. So wie in der Karte. Danke.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe fünf So, Sie bekommen?",
+      "start": 0.0,
+      "end": 7.28,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.16
+        },
+        {
+          "index": 1,
+          "text": "fünf",
+          "start": 1.16,
+          "end": 1.6
+        },
+        {
+          "index": 2,
+          "text": "So,",
+          "start": 5.02,
+          "end": 5.9
+        },
+        {
+          "index": 3,
+          "text": "Sie",
+          "start": 5.9,
+          "end": 6.52
+        },
+        {
+          "index": 4,
+          "text": "bekommen?",
+          "start": 6.52,
+          "end": 7.28
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich nehme das Steak, aber nicht mit Kartoffeln, sondern mit Pommes frites.",
+      "start": 7.78,
+      "end": 12.94,
+      "words": [
+        {
+          "index": 5,
+          "text": "Ich",
+          "start": 7.78,
+          "end": 8.06
+        },
+        {
+          "index": 6,
+          "text": "nehme",
+          "start": 8.06,
+          "end": 8.36
+        },
+        {
+          "index": 7,
+          "text": "das",
+          "start": 8.36,
+          "end": 8.6
+        },
+        {
+          "index": 8,
+          "text": "Steak,",
+          "start": 8.6,
+          "end": 9.34
+        },
+        {
+          "index": 9,
+          "text": "aber",
+          "start": 9.34,
+          "end": 9.74
+        },
+        {
+          "index": 10,
+          "text": "nicht",
+          "start": 9.74,
+          "end": 10.02
+        },
+        {
+          "index": 11,
+          "text": "mit",
+          "start": 10.02,
+          "end": 10.3
+        },
+        {
+          "index": 12,
+          "text": "Kartoffeln,",
+          "start": 10.3,
+          "end": 11.28
+        },
+        {
+          "index": 13,
+          "text": "sondern",
+          "start": 11.28,
+          "end": 11.8
+        },
+        {
+          "index": 14,
+          "text": "mit",
+          "start": 11.8,
+          "end": 12.08
+        },
+        {
+          "index": 15,
+          "text": "Pommes",
+          "start": 12.08,
+          "end": 12.36
+        },
+        {
+          "index": 16,
+          "text": "frites.",
+          "start": 12.36,
+          "end": 12.94
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Gern.",
+      "start": 13.32,
+      "end": 13.96,
+      "words": [
+        {
+          "index": 17,
+          "text": "Gern.",
+          "start": 13.32,
+          "end": 13.96
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Wie wollen Sie das Steak?",
+      "start": 13.96,
+      "end": 15.92,
+      "words": [
+        {
+          "index": 18,
+          "text": "Wie",
+          "start": 13.96,
+          "end": 14.64
+        },
+        {
+          "index": 19,
+          "text": "wollen",
+          "start": 14.64,
+          "end": 14.98
+        },
+        {
+          "index": 20,
+          "text": "Sie",
+          "start": 14.98,
+          "end": 15.18
+        },
+        {
+          "index": 21,
+          "text": "das",
+          "start": 15.18,
+          "end": 15.38
+        },
+        {
+          "index": 22,
+          "text": "Steak?",
+          "start": 15.38,
+          "end": 15.92
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Auf einem Teller.",
+      "start": 16.44,
+      "end": 17.94,
+      "words": [
+        {
+          "index": 23,
+          "text": "Auf",
+          "start": 16.44,
+          "end": 16.68
+        },
+        {
+          "index": 24,
+          "text": "einem",
+          "start": 16.68,
+          "end": 17.02
+        },
+        {
+          "index": 25,
+          "text": "Teller.",
+          "start": 17.02,
+          "end": 17.94
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Ja, gut durch, Medium oder?",
+      "start": 19.94,
+      "end": 24.06,
+      "words": [
+        {
+          "index": 26,
+          "text": "Ja,",
+          "start": 19.94,
+          "end": 21.14
+        },
+        {
+          "index": 27,
+          "text": "gut",
+          "start": 21.14,
+          "end": 21.64
+        },
+        {
+          "index": 28,
+          "text": "durch,",
+          "start": 21.64,
+          "end": 22.52
+        },
+        {
+          "index": 29,
+          "text": "Medium",
+          "start": 22.52,
+          "end": 23.18
+        },
+        {
+          "index": 30,
+          "text": "oder?",
+          "start": 23.18,
+          "end": 24.06
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Medium.",
+      "start": 24.46,
+      "end": 25.12,
+      "words": [
+        {
+          "index": 31,
+          "text": "Medium.",
+          "start": 24.46,
+          "end": 25.12
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Und Sie?",
+      "start": 26.74,
+      "end": 27.58,
+      "words": [
+        {
+          "index": 32,
+          "text": "Und",
+          "start": 26.74,
+          "end": 27.06
+        },
+        {
+          "index": 33,
+          "text": "Sie?",
+          "start": 27.06,
+          "end": 27.58
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ich hätte gern ...",
+      "start": 27.58,
+      "end": 28.88,
+      "words": [
+        {
+          "index": 34,
+          "text": "Ich",
+          "start": 27.58,
+          "end": 28.16
+        },
+        {
+          "index": 35,
+          "text": "hätte",
+          "start": 28.16,
+          "end": 28.4
+        },
+        {
+          "index": 36,
+          "text": "gern",
+          "start": 28.4,
+          "end": 28.78
+        },
+        {
+          "index": 37,
+          "text": "...",
+          "start": 28.78,
+          "end": 28.88
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ach, warten Sie, ich nehme doch keine Pommes frites.",
+      "start": 28.94,
+      "end": 32.66,
+      "words": [
+        {
+          "index": 38,
+          "text": "Ach,",
+          "start": 28.94,
+          "end": 29.26
+        },
+        {
+          "index": 39,
+          "text": "warten",
+          "start": 29.26,
+          "end": 29.58
+        },
+        {
+          "index": 40,
+          "text": "Sie,",
+          "start": 29.58,
+          "end": 30.04
+        },
+        {
+          "index": 41,
+          "text": "ich",
+          "start": 30.04,
+          "end": 30.58
+        },
+        {
+          "index": 42,
+          "text": "nehme",
+          "start": 30.58,
+          "end": 30.86
+        },
+        {
+          "index": 43,
+          "text": "doch",
+          "start": 30.86,
+          "end": 31.28
+        },
+        {
+          "index": 44,
+          "text": "keine",
+          "start": 31.28,
+          "end": 31.64
+        },
+        {
+          "index": 45,
+          "text": "Pommes",
+          "start": 31.64,
+          "end": 31.98
+        },
+        {
+          "index": 46,
+          "text": "frites.",
+          "start": 31.98,
+          "end": 32.66
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Bringen Sie mir lieber einen Salat, aber mit viel Öl und wenig Essig.",
+      "start": 32.66,
+      "end": 38.14,
+      "words": [
+        {
+          "index": 47,
+          "text": "Bringen",
+          "start": 32.66,
+          "end": 33.12
+        },
+        {
+          "index": 48,
+          "text": "Sie",
+          "start": 33.12,
+          "end": 33.28
+        },
+        {
+          "index": 49,
+          "text": "mir",
+          "start": 33.28,
+          "end": 33.48
+        },
+        {
+          "index": 50,
+          "text": "lieber",
+          "start": 33.48,
+          "end": 33.74
+        },
+        {
+          "index": 51,
+          "text": "einen",
+          "start": 33.74,
+          "end": 34.02
+        },
+        {
+          "index": 52,
+          "text": "Salat,",
+          "start": 34.02,
+          "end": 34.8
+        },
+        {
+          "index": 53,
+          "text": "aber",
+          "start": 34.8,
+          "end": 35.28
+        },
+        {
+          "index": 54,
+          "text": "mit",
+          "start": 35.28,
+          "end": 35.52
+        },
+        {
+          "index": 55,
+          "text": "viel",
+          "start": 35.52,
+          "end": 35.9
+        },
+        {
+          "index": 56,
+          "text": "Öl",
+          "start": 35.9,
+          "end": 36.46
+        },
+        {
+          "index": 57,
+          "text": "und",
+          "start": 36.46,
+          "end": 36.92
+        },
+        {
+          "index": 58,
+          "text": "wenig",
+          "start": 36.92,
+          "end": 37.36
+        },
+        {
+          "index": 59,
+          "text": "Essig.",
+          "start": 37.36,
+          "end": 38.14
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Ich hoffe, dass er frisch ist.",
+      "start": 38.14,
+      "end": 39.86,
+      "words": [
+        {
+          "index": 60,
+          "text": "Ich",
+          "start": 38.14,
+          "end": 38.58
+        },
+        {
+          "index": 61,
+          "text": "hoffe,",
+          "start": 38.58,
+          "end": 38.9
+        },
+        {
+          "index": 62,
+          "text": "dass",
+          "start": 38.9,
+          "end": 39.02
+        },
+        {
+          "index": 63,
+          "text": "er",
+          "start": 39.02,
+          "end": 39.14
+        },
+        {
+          "index": 64,
+          "text": "frisch",
+          "start": 39.14,
+          "end": 39.44
+        },
+        {
+          "index": 65,
+          "text": "ist.",
+          "start": 39.44,
+          "end": 39.86
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Aber natürlich, Steak und Salat.",
+      "start": 40.26,
+      "end": 43.76,
+      "words": [
+        {
+          "index": 66,
+          "text": "Aber",
+          "start": 40.26,
+          "end": 40.58
+        },
+        {
+          "index": 67,
+          "text": "natürlich,",
+          "start": 40.58,
+          "end": 41.88
+        },
+        {
+          "index": 68,
+          "text": "Steak",
+          "start": 41.88,
+          "end": 42.66
+        },
+        {
+          "index": 69,
+          "text": "und",
+          "start": 42.66,
+          "end": 43.06
+        },
+        {
+          "index": 70,
+          "text": "Salat.",
+          "start": 43.06,
+          "end": 43.76
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Erst den Salat, dann das Steak.",
+      "start": 43.96,
+      "end": 46.42,
+      "words": [
+        {
+          "index": 71,
+          "text": "Erst",
+          "start": 43.96,
+          "end": 44.32
+        },
+        {
+          "index": 72,
+          "text": "den",
+          "start": 44.32,
+          "end": 44.52
+        },
+        {
+          "index": 73,
+          "text": "Salat,",
+          "start": 44.52,
+          "end": 45.24
+        },
+        {
+          "index": 74,
+          "text": "dann",
+          "start": 45.24,
+          "end": 45.54
+        },
+        {
+          "index": 75,
+          "text": "das",
+          "start": 45.54,
+          "end": 45.84
+        },
+        {
+          "index": 76,
+          "text": "Steak.",
+          "start": 45.84,
+          "end": 46.42
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Ich hätte gern den Fisch.",
+      "start": 46.94,
+      "end": 48.54,
+      "words": [
+        {
+          "index": 77,
+          "text": "Ich",
+          "start": 46.94,
+          "end": 47.14
+        },
+        {
+          "index": 78,
+          "text": "hätte",
+          "start": 47.14,
+          "end": 47.38
+        },
+        {
+          "index": 79,
+          "text": "gern",
+          "start": 47.38,
+          "end": 47.7
+        },
+        {
+          "index": 80,
+          "text": "den",
+          "start": 47.7,
+          "end": 47.92
+        },
+        {
+          "index": 81,
+          "text": "Fisch.",
+          "start": 47.92,
+          "end": 48.54
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Mhm, mit Salat oder Kartoffelpüree?",
+      "start": 48.94,
+      "end": 52.2,
+      "words": [
+        {
+          "index": 82,
+          "text": "Mhm,",
+          "start": 48.94,
+          "end": 49.54
+        },
+        {
+          "index": 83,
+          "text": "mit",
+          "start": 49.54,
+          "end": 50.12
+        },
+        {
+          "index": 84,
+          "text": "Salat",
+          "start": 50.12,
+          "end": 50.8
+        },
+        {
+          "index": 85,
+          "text": "oder",
+          "start": 50.8,
+          "end": 51.06
+        },
+        {
+          "index": 86,
+          "text": "Kartoffelpüree?",
+          "start": 51.06,
+          "end": 52.2
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Mit Kartoffelpüree.",
+      "start": 52.72,
+      "end": 54.0,
+      "words": [
+        {
+          "index": 87,
+          "text": "Mit",
+          "start": 52.72,
+          "end": 52.94
+        },
+        {
+          "index": 88,
+          "text": "Kartoffelpüree.",
+          "start": 52.94,
+          "end": 54.0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Irgendwelche Sonderwünsche?",
+      "start": 54.46,
+      "end": 56.12,
+      "words": [
+        {
+          "index": 89,
+          "text": "Irgendwelche",
+          "start": 54.46,
+          "end": 55.22
+        },
+        {
+          "index": 90,
+          "text": "Sonderwünsche?",
+          "start": 55.22,
+          "end": 56.12
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Nein, danke.",
+      "start": 56.48,
+      "end": 57.24,
+      "words": [
+        {
+          "index": 91,
+          "text": "Nein,",
+          "start": 56.48,
+          "end": 56.82
+        },
+        {
+          "index": 92,
+          "text": "danke.",
+          "start": 56.82,
+          "end": 57.24
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "So wie in der Karte.",
+      "start": 57.24,
+      "end": 58.86,
+      "words": [
+        {
+          "index": 93,
+          "text": "So",
+          "start": 57.24,
+          "end": 57.66
+        },
+        {
+          "index": 94,
+          "text": "wie",
+          "start": 57.66,
+          "end": 57.9
+        },
+        {
+          "index": 95,
+          "text": "in",
+          "start": 57.9,
+          "end": 58.06
+        },
+        {
+          "index": 96,
+          "text": "der",
+          "start": 58.06,
+          "end": 58.2
+        },
+        {
+          "index": 97,
+          "text": "Karte.",
+          "start": 58.2,
+          "end": 58.86
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Danke.",
+      "start": 59.3,
+      "end": 59.9,
+      "words": [
+        {
+          "index": 98,
+          "text": "Danke.",
+          "start": 59.3,
+          "end": 59.9
+        }
+      ]
+    }
+  ]
+}

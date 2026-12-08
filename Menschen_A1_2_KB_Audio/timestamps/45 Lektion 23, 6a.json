@@ -1,0 +1,117 @@
+{
+  "id": "45 Lektion 23, 6a",
+  "audio_file": "45 Lektion 23, 6a.mp3",
+  "text_file": "45 Lektion 23, 6a.txt",
+  "duration": 56.97,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740593.9868345,
+  "raw_text": ",,Vier\". Untertitelung des ZDF, 2020 Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": ",,Vier\".",
+      "start": 0.34,
+      "end": 0.96,
+      "words": [
+        {
+          "index": 0,
+          "text": ",,Vier\".",
+          "start": 0.34,
+          "end": 0.96
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Untertitelung des ZDF, 2020 Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+      "start": 20.0,
+      "end": 56.97,
+      "words": [
+        {
+          "index": 1,
+          "text": "Untertitelung",
+          "start": 20.0,
+          "end": 21.8
+        },
+        {
+          "index": 2,
+          "text": "des",
+          "start": 34.4,
+          "end": 34.44
+        },
+        {
+          "index": 3,
+          "text": "ZDF,",
+          "start": 34.44,
+          "end": 35.14
+        },
+        {
+          "index": 4,
+          "text": "2020",
+          "start": 46.56,
+          "end": 46.6
+        },
+        {
+          "index": 5,
+          "text": "Vertraue",
+          "start": 46.6,
+          "end": 47.72
+        },
+        {
+          "index": 6,
+          "text": "und",
+          "start": 53.56,
+          "end": 53.6
+        },
+        {
+          "index": 7,
+          "text": "glaube,",
+          "start": 53.6,
+          "end": 53.64
+        },
+        {
+          "index": 8,
+          "text": "es",
+          "start": 53.64,
+          "end": 53.68
+        },
+        {
+          "index": 9,
+          "text": "hilft,",
+          "start": 53.68,
+          "end": 54.02
+        },
+        {
+          "index": 10,
+          "text": "es",
+          "start": 54.02,
+          "end": 54.06
+        },
+        {
+          "index": 11,
+          "text": "heilt",
+          "start": 54.06,
+          "end": 54.1
+        },
+        {
+          "index": 12,
+          "text": "die",
+          "start": 54.1,
+          "end": 54.8
+        },
+        {
+          "index": 13,
+          "text": "göttliche",
+          "start": 56.93,
+          "end": 56.97
+        },
+        {
+          "index": 14,
+          "text": "Kraft!",
+          "start": 56.93,
+          "end": 56.97
+        }
+      ]
+    }
+  ]
+}

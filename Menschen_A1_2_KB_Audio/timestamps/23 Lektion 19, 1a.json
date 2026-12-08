@@ -1,0 +1,89 @@
+{
+  "id": "23 Lektion 19, 1a",
+  "audio_file": "23 Lektion 19, 1a.mp3",
+  "text_file": "23 Lektion 19, 1a.txt",
+  "duration": 24.92,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740435.6339436,
+  "raw_text": "Lektion 19. Der hatte doch keinen Bauch. Aufgabe 1a.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion 19.",
+      "start": 0.0,
+      "end": 2.22,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.26
+        },
+        {
+          "index": 1,
+          "text": "19.",
+          "start": 1.26,
+          "end": 2.22
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Der hatte doch keinen Bauch.",
+      "start": 2.22,
+      "end": 5.06,
+      "words": [
+        {
+          "index": 2,
+          "text": "Der",
+          "start": 2.22,
+          "end": 3.36
+        },
+        {
+          "index": 3,
+          "text": "hatte",
+          "start": 3.36,
+          "end": 3.62
+        },
+        {
+          "index": 4,
+          "text": "doch",
+          "start": 3.62,
+          "end": 3.86
+        },
+        {
+          "index": 5,
+          "text": "keinen",
+          "start": 3.86,
+          "end": 4.2
+        },
+        {
+          "index": 6,
+          "text": "Bauch.",
+          "start": 4.2,
+          "end": 5.06
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe 1a.",
+      "start": 5.06,
+      "end": 8.5,
+      "words": [
+        {
+          "index": 7,
+          "text": "Aufgabe",
+          "start": 5.06,
+          "end": 6.8
+        },
+        {
+          "index": 8,
+          "text": "1a.",
+          "start": 6.8,
+          "end": 8.5
+        }
+      ]
+    }
+  ]
+}

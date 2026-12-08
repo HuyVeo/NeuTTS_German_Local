@@ -1,0 +1,1617 @@
+{
+  "id": "35 Lektion 22, 3",
+  "audio_file": "35 Lektion 22, 3.mp3",
+  "text_file": "35 Lektion 22, 3.txt",
+  "duration": 128.26,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740525.7117918,
+  "raw_text": "Hey Elena! Hey Michael! Hallo Fabi! Super Kostüm, Fabi! Danke! Ihr seht aber auch echt hässlich aus. Bis später! Ja? Am besten sind seine Schuhe, ja, stimmt, und seine Strümpfe sehen auch wahnsinnig billig aus. Und Janas Hose, wie gefällt dir die? Die gefällt mir gerne. Ja, stimmt. Und seine Strümpfe sehen auch wahnsinnig billig aus. Und Janas Hose, wie gefällt dir die? Die gefällt mir genauso gut wie ihr Mantel und ihre Bluse. Das ist alles so richtig schön golden. Hey, guck mal, Veras Strumpfhose ist auch nicht schlecht. Rosa und lila, das gefällt mir. Dir nicht? Nö, lila mag ich nicht so gern. Ach? Ich mag lieber beige. Echt? Beige? So wie Harrys Jacke? Oder sein Hut? Sieh doch mal, findest du diesen Hut wirklich gut, Maike? Immer noch besser als Jasmins Mütze, oder? Na ja, Jasmin. Hast du ihr Kleid schon gesehen? Dieses Kleid ist ja so langweilig. Und ihr Pullover ist auch nicht besser. Hallo Maike, hallo Elena. Hallo Jasmin! Na, wie findet ihr mein Outfit? Total lustig. Ja, das Kleid. Und der Pullover. So viele Farben. Ja, stimmt. Wirklich? Ihr beide seht aber auch richtig hässlich aus. Oh, danke! Tja dann, viel Spass noch. Dir auch! Tschüss! Puh, aber echt!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Hey Elena!",
+      "start": 0.0,
+      "end": 4.9,
+      "words": [
+        {
+          "index": 0,
+          "text": "Hey",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "index": 1,
+          "text": "Elena!",
+          "start": 4.12,
+          "end": 4.9
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Hey Michael!",
+      "start": 4.9,
+      "end": 6.26,
+      "words": [
+        {
+          "index": 2,
+          "text": "Hey",
+          "start": 4.9,
+          "end": 5.28
+        },
+        {
+          "index": 3,
+          "text": "Michael!",
+          "start": 5.28,
+          "end": 6.26
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Hallo Fabi!",
+      "start": 6.26,
+      "end": 7.6,
+      "words": [
+        {
+          "index": 4,
+          "text": "Hallo",
+          "start": 6.26,
+          "end": 6.66
+        },
+        {
+          "index": 5,
+          "text": "Fabi!",
+          "start": 6.66,
+          "end": 7.6
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Super Kostüm, Fabi!",
+      "start": 7.6,
+      "end": 9.52,
+      "words": [
+        {
+          "index": 6,
+          "text": "Super",
+          "start": 7.6,
+          "end": 8.14
+        },
+        {
+          "index": 7,
+          "text": "Kostüm,",
+          "start": 8.14,
+          "end": 8.92
+        },
+        {
+          "index": 8,
+          "text": "Fabi!",
+          "start": 8.92,
+          "end": 9.52
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Danke!",
+      "start": 9.52,
+      "end": 10.48,
+      "words": [
+        {
+          "index": 9,
+          "text": "Danke!",
+          "start": 9.52,
+          "end": 10.48
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Ihr seht aber auch echt hässlich aus.",
+      "start": 10.48,
+      "end": 13.56,
+      "words": [
+        {
+          "index": 10,
+          "text": "Ihr",
+          "start": 10.48,
+          "end": 11.08
+        },
+        {
+          "index": 11,
+          "text": "seht",
+          "start": 11.08,
+          "end": 11.3
+        },
+        {
+          "index": 12,
+          "text": "aber",
+          "start": 11.3,
+          "end": 11.5
+        },
+        {
+          "index": 13,
+          "text": "auch",
+          "start": 11.5,
+          "end": 11.8
+        },
+        {
+          "index": 14,
+          "text": "echt",
+          "start": 11.8,
+          "end": 12.18
+        },
+        {
+          "index": 15,
+          "text": "hässlich",
+          "start": 12.18,
+          "end": 12.78
+        },
+        {
+          "index": 16,
+          "text": "aus.",
+          "start": 12.78,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Bis später!",
+      "start": 13.56,
+      "end": 14.58,
+      "words": [
+        {
+          "index": 17,
+          "text": "Bis",
+          "start": 13.56,
+          "end": 13.92
+        },
+        {
+          "index": 18,
+          "text": "später!",
+          "start": 13.92,
+          "end": 14.58
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ja?",
+      "start": 14.58,
+      "end": 15.46,
+      "words": [
+        {
+          "index": 19,
+          "text": "Ja?",
+          "start": 14.58,
+          "end": 15.46
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Am besten sind seine Schuhe, ja, stimmt, und seine Strümpfe sehen auch wahnsinnig billig aus.",
+      "start": 15.46,
+      "end": 25.18,
+      "words": [
+        {
+          "index": 20,
+          "text": "Am",
+          "start": 15.46,
+          "end": 17.86
+        },
+        {
+          "index": 21,
+          "text": "besten",
+          "start": 17.86,
+          "end": 18.36
+        },
+        {
+          "index": 22,
+          "text": "sind",
+          "start": 18.36,
+          "end": 18.72
+        },
+        {
+          "index": 23,
+          "text": "seine",
+          "start": 18.72,
+          "end": 19.1
+        },
+        {
+          "index": 24,
+          "text": "Schuhe,",
+          "start": 19.1,
+          "end": 19.98
+        },
+        {
+          "index": 25,
+          "text": "ja,",
+          "start": 19.98,
+          "end": 20.64
+        },
+        {
+          "index": 26,
+          "text": "stimmt,",
+          "start": 20.64,
+          "end": 21.34
+        },
+        {
+          "index": 27,
+          "text": "und",
+          "start": 21.34,
+          "end": 21.86
+        },
+        {
+          "index": 28,
+          "text": "seine",
+          "start": 21.86,
+          "end": 22.2
+        },
+        {
+          "index": 29,
+          "text": "Strümpfe",
+          "start": 22.2,
+          "end": 22.82
+        },
+        {
+          "index": 30,
+          "text": "sehen",
+          "start": 22.82,
+          "end": 23.12
+        },
+        {
+          "index": 31,
+          "text": "auch",
+          "start": 23.12,
+          "end": 23.44
+        },
+        {
+          "index": 32,
+          "text": "wahnsinnig",
+          "start": 23.44,
+          "end": 24.26
+        },
+        {
+          "index": 33,
+          "text": "billig",
+          "start": 24.26,
+          "end": 24.7
+        },
+        {
+          "index": 34,
+          "text": "aus.",
+          "start": 24.7,
+          "end": 25.18
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Und Janas Hose, wie gefällt dir die?",
+      "start": 26.06,
+      "end": 28.66,
+      "words": [
+        {
+          "index": 35,
+          "text": "Und",
+          "start": 26.06,
+          "end": 26.22
+        },
+        {
+          "index": 36,
+          "text": "Janas",
+          "start": 26.22,
+          "end": 26.7
+        },
+        {
+          "index": 37,
+          "text": "Hose,",
+          "start": 26.7,
+          "end": 27.34
+        },
+        {
+          "index": 38,
+          "text": "wie",
+          "start": 27.34,
+          "end": 27.58
+        },
+        {
+          "index": 39,
+          "text": "gefällt",
+          "start": 27.58,
+          "end": 27.92
+        },
+        {
+          "index": 40,
+          "text": "dir",
+          "start": 27.92,
+          "end": 28.12
+        },
+        {
+          "index": 41,
+          "text": "die?",
+          "start": 28.12,
+          "end": 28.66
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Die gefällt mir gerne.",
+      "start": 28.96,
+      "end": 29.98,
+      "words": [
+        {
+          "index": 42,
+          "text": "Die",
+          "start": 28.96,
+          "end": 29.18
+        },
+        {
+          "index": 43,
+          "text": "gefällt",
+          "start": 29.18,
+          "end": 29.68
+        },
+        {
+          "index": 44,
+          "text": "mir",
+          "start": 29.68,
+          "end": 29.86
+        },
+        {
+          "index": 45,
+          "text": "gerne.",
+          "start": 29.86,
+          "end": 29.98
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Ja, stimmt.",
+      "start": 29.98,
+      "end": 30.06,
+      "words": [
+        {
+          "index": 46,
+          "text": "Ja,",
+          "start": 29.98,
+          "end": 30.02
+        },
+        {
+          "index": 47,
+          "text": "stimmt.",
+          "start": 30.02,
+          "end": 30.06
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Und seine Strümpfe sehen auch wahnsinnig billig aus.",
+      "start": 30.06,
+      "end": 30.38,
+      "words": [
+        {
+          "index": 48,
+          "text": "Und",
+          "start": 30.06,
+          "end": 30.1
+        },
+        {
+          "index": 49,
+          "text": "seine",
+          "start": 30.1,
+          "end": 30.14
+        },
+        {
+          "index": 50,
+          "text": "Strümpfe",
+          "start": 30.14,
+          "end": 30.18
+        },
+        {
+          "index": 51,
+          "text": "sehen",
+          "start": 30.18,
+          "end": 30.22
+        },
+        {
+          "index": 52,
+          "text": "auch",
+          "start": 30.22,
+          "end": 30.26
+        },
+        {
+          "index": 53,
+          "text": "wahnsinnig",
+          "start": 30.26,
+          "end": 30.3
+        },
+        {
+          "index": 54,
+          "text": "billig",
+          "start": 30.3,
+          "end": 30.34
+        },
+        {
+          "index": 55,
+          "text": "aus.",
+          "start": 30.34,
+          "end": 30.38
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Und Janas Hose, wie gefällt dir die?",
+      "start": 30.38,
+      "end": 30.66,
+      "words": [
+        {
+          "index": 56,
+          "text": "Und",
+          "start": 30.38,
+          "end": 30.42
+        },
+        {
+          "index": 57,
+          "text": "Janas",
+          "start": 30.42,
+          "end": 30.46
+        },
+        {
+          "index": 58,
+          "text": "Hose,",
+          "start": 30.46,
+          "end": 30.5
+        },
+        {
+          "index": 59,
+          "text": "wie",
+          "start": 30.5,
+          "end": 30.54
+        },
+        {
+          "index": 60,
+          "text": "gefällt",
+          "start": 30.54,
+          "end": 30.58
+        },
+        {
+          "index": 61,
+          "text": "dir",
+          "start": 30.58,
+          "end": 30.62
+        },
+        {
+          "index": 62,
+          "text": "die?",
+          "start": 30.62,
+          "end": 30.66
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Die gefällt mir genauso gut wie ihr Mantel und ihre Bluse.",
+      "start": 30.66,
+      "end": 33.5,
+      "words": [
+        {
+          "index": 63,
+          "text": "Die",
+          "start": 30.66,
+          "end": 30.7
+        },
+        {
+          "index": 64,
+          "text": "gefällt",
+          "start": 30.7,
+          "end": 30.74
+        },
+        {
+          "index": 65,
+          "text": "mir",
+          "start": 30.74,
+          "end": 30.78
+        },
+        {
+          "index": 66,
+          "text": "genauso",
+          "start": 30.78,
+          "end": 30.82
+        },
+        {
+          "index": 67,
+          "text": "gut",
+          "start": 30.82,
+          "end": 30.86
+        },
+        {
+          "index": 68,
+          "text": "wie",
+          "start": 30.86,
+          "end": 31.02
+        },
+        {
+          "index": 69,
+          "text": "ihr",
+          "start": 31.02,
+          "end": 31.22
+        },
+        {
+          "index": 70,
+          "text": "Mantel",
+          "start": 31.22,
+          "end": 31.86
+        },
+        {
+          "index": 71,
+          "text": "und",
+          "start": 31.86,
+          "end": 32.3
+        },
+        {
+          "index": 72,
+          "text": "ihre",
+          "start": 32.3,
+          "end": 32.62
+        },
+        {
+          "index": 73,
+          "text": "Bluse.",
+          "start": 32.62,
+          "end": 33.5
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Das ist alles so richtig schön golden.",
+      "start": 34.04,
+      "end": 37.18,
+      "words": [
+        {
+          "index": 74,
+          "text": "Das",
+          "start": 34.04,
+          "end": 34.28
+        },
+        {
+          "index": 75,
+          "text": "ist",
+          "start": 34.28,
+          "end": 34.5
+        },
+        {
+          "index": 76,
+          "text": "alles",
+          "start": 34.5,
+          "end": 34.96
+        },
+        {
+          "index": 77,
+          "text": "so",
+          "start": 34.96,
+          "end": 35.22
+        },
+        {
+          "index": 78,
+          "text": "richtig",
+          "start": 35.22,
+          "end": 35.68
+        },
+        {
+          "index": 79,
+          "text": "schön",
+          "start": 35.68,
+          "end": 36.26
+        },
+        {
+          "index": 80,
+          "text": "golden.",
+          "start": 36.26,
+          "end": 37.18
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Hey, guck mal, Veras Strumpfhose ist auch nicht schlecht.",
+      "start": 38.9,
+      "end": 44.48,
+      "words": [
+        {
+          "index": 81,
+          "text": "Hey,",
+          "start": 38.9,
+          "end": 40.94
+        },
+        {
+          "index": 82,
+          "text": "guck",
+          "start": 40.94,
+          "end": 41.24
+        },
+        {
+          "index": 83,
+          "text": "mal,",
+          "start": 41.24,
+          "end": 41.9
+        },
+        {
+          "index": 84,
+          "text": "Veras",
+          "start": 41.9,
+          "end": 42.46
+        },
+        {
+          "index": 85,
+          "text": "Strumpfhose",
+          "start": 42.46,
+          "end": 43.24
+        },
+        {
+          "index": 86,
+          "text": "ist",
+          "start": 43.24,
+          "end": 43.42
+        },
+        {
+          "index": 87,
+          "text": "auch",
+          "start": 43.42,
+          "end": 43.68
+        },
+        {
+          "index": 88,
+          "text": "nicht",
+          "start": 43.68,
+          "end": 43.92
+        },
+        {
+          "index": 89,
+          "text": "schlecht.",
+          "start": 43.92,
+          "end": 44.48
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Rosa und lila, das gefällt mir.",
+      "start": 44.8,
+      "end": 47.42,
+      "words": [
+        {
+          "index": 90,
+          "text": "Rosa",
+          "start": 44.8,
+          "end": 45.18
+        },
+        {
+          "index": 91,
+          "text": "und",
+          "start": 45.18,
+          "end": 45.6
+        },
+        {
+          "index": 92,
+          "text": "lila,",
+          "start": 45.6,
+          "end": 46.28
+        },
+        {
+          "index": 93,
+          "text": "das",
+          "start": 46.28,
+          "end": 46.54
+        },
+        {
+          "index": 94,
+          "text": "gefällt",
+          "start": 46.54,
+          "end": 46.98
+        },
+        {
+          "index": 95,
+          "text": "mir.",
+          "start": 46.98,
+          "end": 47.42
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Dir nicht?",
+      "start": 47.98,
+      "end": 48.74,
+      "words": [
+        {
+          "index": 96,
+          "text": "Dir",
+          "start": 47.98,
+          "end": 48.12
+        },
+        {
+          "index": 97,
+          "text": "nicht?",
+          "start": 48.12,
+          "end": 48.74
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Nö, lila mag ich nicht so gern.",
+      "start": 48.74,
+      "end": 52.24,
+      "words": [
+        {
+          "index": 98,
+          "text": "Nö,",
+          "start": 48.74,
+          "end": 50.22
+        },
+        {
+          "index": 99,
+          "text": "lila",
+          "start": 50.22,
+          "end": 50.66
+        },
+        {
+          "index": 100,
+          "text": "mag",
+          "start": 50.66,
+          "end": 50.98
+        },
+        {
+          "index": 101,
+          "text": "ich",
+          "start": 50.98,
+          "end": 51.14
+        },
+        {
+          "index": 102,
+          "text": "nicht",
+          "start": 51.14,
+          "end": 51.4
+        },
+        {
+          "index": 103,
+          "text": "so",
+          "start": 51.4,
+          "end": 51.64
+        },
+        {
+          "index": 104,
+          "text": "gern.",
+          "start": 51.64,
+          "end": 52.24
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Ach?",
+      "start": 52.68,
+      "end": 53.28,
+      "words": [
+        {
+          "index": 105,
+          "text": "Ach?",
+          "start": 52.68,
+          "end": 53.28
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Ich mag lieber beige.",
+      "start": 53.28,
+      "end": 55.32,
+      "words": [
+        {
+          "index": 106,
+          "text": "Ich",
+          "start": 53.28,
+          "end": 53.86
+        },
+        {
+          "index": 107,
+          "text": "mag",
+          "start": 53.86,
+          "end": 54.14
+        },
+        {
+          "index": 108,
+          "text": "lieber",
+          "start": 54.14,
+          "end": 54.52
+        },
+        {
+          "index": 109,
+          "text": "beige.",
+          "start": 54.52,
+          "end": 55.32
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Echt?",
+      "start": 56.08,
+      "end": 56.88,
+      "words": [
+        {
+          "index": 110,
+          "text": "Echt?",
+          "start": 56.08,
+          "end": 56.88
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Beige?",
+      "start": 56.88,
+      "end": 57.78,
+      "words": [
+        {
+          "index": 111,
+          "text": "Beige?",
+          "start": 56.88,
+          "end": 57.78
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "So wie Harrys Jacke?",
+      "start": 57.78,
+      "end": 60.0,
+      "words": [
+        {
+          "index": 112,
+          "text": "So",
+          "start": 57.78,
+          "end": 58.46
+        },
+        {
+          "index": 113,
+          "text": "wie",
+          "start": 58.46,
+          "end": 58.74
+        },
+        {
+          "index": 114,
+          "text": "Harrys",
+          "start": 58.74,
+          "end": 59.5
+        },
+        {
+          "index": 115,
+          "text": "Jacke?",
+          "start": 59.5,
+          "end": 60.0
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Oder sein Hut?",
+      "start": 60.0,
+      "end": 61.8,
+      "words": [
+        {
+          "index": 116,
+          "text": "Oder",
+          "start": 60.0,
+          "end": 60.62
+        },
+        {
+          "index": 117,
+          "text": "sein",
+          "start": 60.62,
+          "end": 61.06
+        },
+        {
+          "index": 118,
+          "text": "Hut?",
+          "start": 61.06,
+          "end": 61.8
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Sieh doch mal, findest du diesen Hut wirklich gut, Maike?",
+      "start": 61.8,
+      "end": 67.22,
+      "words": [
+        {
+          "index": 119,
+          "text": "Sieh",
+          "start": 61.8,
+          "end": 63.6
+        },
+        {
+          "index": 120,
+          "text": "doch",
+          "start": 63.6,
+          "end": 63.72
+        },
+        {
+          "index": 121,
+          "text": "mal,",
+          "start": 63.72,
+          "end": 64.42
+        },
+        {
+          "index": 122,
+          "text": "findest",
+          "start": 64.42,
+          "end": 64.86
+        },
+        {
+          "index": 123,
+          "text": "du",
+          "start": 64.86,
+          "end": 65.0
+        },
+        {
+          "index": 124,
+          "text": "diesen",
+          "start": 65.0,
+          "end": 65.34
+        },
+        {
+          "index": 125,
+          "text": "Hut",
+          "start": 65.34,
+          "end": 65.64
+        },
+        {
+          "index": 126,
+          "text": "wirklich",
+          "start": 65.64,
+          "end": 66.1
+        },
+        {
+          "index": 127,
+          "text": "gut,",
+          "start": 66.1,
+          "end": 66.68
+        },
+        {
+          "index": 128,
+          "text": "Maike?",
+          "start": 66.68,
+          "end": 67.22
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Immer noch besser als Jasmins Mütze, oder?",
+      "start": 67.22,
+      "end": 70.98,
+      "words": [
+        {
+          "index": 129,
+          "text": "Immer",
+          "start": 67.22,
+          "end": 67.9
+        },
+        {
+          "index": 130,
+          "text": "noch",
+          "start": 67.9,
+          "end": 68.18
+        },
+        {
+          "index": 131,
+          "text": "besser",
+          "start": 68.18,
+          "end": 68.56
+        },
+        {
+          "index": 132,
+          "text": "als",
+          "start": 68.56,
+          "end": 68.86
+        },
+        {
+          "index": 133,
+          "text": "Jasmins",
+          "start": 68.86,
+          "end": 69.62
+        },
+        {
+          "index": 134,
+          "text": "Mütze,",
+          "start": 69.62,
+          "end": 70.46
+        },
+        {
+          "index": 135,
+          "text": "oder?",
+          "start": 70.46,
+          "end": 70.98
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Na ja, Jasmin.",
+      "start": 71.3,
+      "end": 73.82,
+      "words": [
+        {
+          "index": 136,
+          "text": "Na",
+          "start": 71.3,
+          "end": 71.48
+        },
+        {
+          "index": 137,
+          "text": "ja,",
+          "start": 71.48,
+          "end": 72.44
+        },
+        {
+          "index": 138,
+          "text": "Jasmin.",
+          "start": 72.44,
+          "end": 73.82
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "Hast du ihr Kleid schon gesehen?",
+      "start": 73.82,
+      "end": 77.5,
+      "words": [
+        {
+          "index": 139,
+          "text": "Hast",
+          "start": 73.82,
+          "end": 75.98
+        },
+        {
+          "index": 140,
+          "text": "du",
+          "start": 75.98,
+          "end": 76.18
+        },
+        {
+          "index": 141,
+          "text": "ihr",
+          "start": 76.18,
+          "end": 76.3
+        },
+        {
+          "index": 142,
+          "text": "Kleid",
+          "start": 76.3,
+          "end": 76.6
+        },
+        {
+          "index": 143,
+          "text": "schon",
+          "start": 76.6,
+          "end": 76.8
+        },
+        {
+          "index": 144,
+          "text": "gesehen?",
+          "start": 76.8,
+          "end": 77.5
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Dieses Kleid ist ja so langweilig.",
+      "start": 77.5,
+      "end": 83.24,
+      "words": [
+        {
+          "index": 145,
+          "text": "Dieses",
+          "start": 77.5,
+          "end": 80.3
+        },
+        {
+          "index": 146,
+          "text": "Kleid",
+          "start": 80.3,
+          "end": 80.98
+        },
+        {
+          "index": 147,
+          "text": "ist",
+          "start": 80.98,
+          "end": 81.2
+        },
+        {
+          "index": 148,
+          "text": "ja",
+          "start": 81.2,
+          "end": 81.46
+        },
+        {
+          "index": 149,
+          "text": "so",
+          "start": 81.46,
+          "end": 81.84
+        },
+        {
+          "index": 150,
+          "text": "langweilig.",
+          "start": 81.84,
+          "end": 83.24
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "Und ihr Pullover ist auch nicht besser.",
+      "start": 83.44,
+      "end": 85.94,
+      "words": [
+        {
+          "index": 151,
+          "text": "Und",
+          "start": 83.44,
+          "end": 83.62
+        },
+        {
+          "index": 152,
+          "text": "ihr",
+          "start": 83.62,
+          "end": 83.86
+        },
+        {
+          "index": 153,
+          "text": "Pullover",
+          "start": 83.86,
+          "end": 84.44
+        },
+        {
+          "index": 154,
+          "text": "ist",
+          "start": 84.44,
+          "end": 84.72
+        },
+        {
+          "index": 155,
+          "text": "auch",
+          "start": 84.72,
+          "end": 85.12
+        },
+        {
+          "index": 156,
+          "text": "nicht",
+          "start": 85.12,
+          "end": 85.38
+        },
+        {
+          "index": 157,
+          "text": "besser.",
+          "start": 85.38,
+          "end": 85.94
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "Hallo Maike, hallo Elena.",
+      "start": 86.1,
+      "end": 88.04,
+      "words": [
+        {
+          "index": 158,
+          "text": "Hallo",
+          "start": 86.1,
+          "end": 86.28
+        },
+        {
+          "index": 159,
+          "text": "Maike,",
+          "start": 86.28,
+          "end": 87.04
+        },
+        {
+          "index": 160,
+          "text": "hallo",
+          "start": 87.04,
+          "end": 87.4
+        },
+        {
+          "index": 161,
+          "text": "Elena.",
+          "start": 87.4,
+          "end": 88.04
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "Hallo Jasmin!",
+      "start": 88.34,
+      "end": 90.48,
+      "words": [
+        {
+          "index": 162,
+          "text": "Hallo",
+          "start": 88.34,
+          "end": 88.9
+        },
+        {
+          "index": 163,
+          "text": "Jasmin!",
+          "start": 88.9,
+          "end": 90.48
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "Na, wie findet ihr mein Outfit?",
+      "start": 91.44,
+      "end": 93.88,
+      "words": [
+        {
+          "index": 164,
+          "text": "Na,",
+          "start": 91.44,
+          "end": 91.94
+        },
+        {
+          "index": 165,
+          "text": "wie",
+          "start": 91.94,
+          "end": 92.5
+        },
+        {
+          "index": 166,
+          "text": "findet",
+          "start": 92.5,
+          "end": 92.78
+        },
+        {
+          "index": 167,
+          "text": "ihr",
+          "start": 92.78,
+          "end": 92.98
+        },
+        {
+          "index": 168,
+          "text": "mein",
+          "start": 92.98,
+          "end": 93.22
+        },
+        {
+          "index": 169,
+          "text": "Outfit?",
+          "start": 93.22,
+          "end": 93.88
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "Total lustig.",
+      "start": 94.88,
+      "end": 96.48,
+      "words": [
+        {
+          "index": 170,
+          "text": "Total",
+          "start": 94.88,
+          "end": 95.12
+        },
+        {
+          "index": 171,
+          "text": "lustig.",
+          "start": 95.12,
+          "end": 96.48
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "Ja, das Kleid.",
+      "start": 96.6,
+      "end": 98.7,
+      "words": [
+        {
+          "index": 172,
+          "text": "Ja,",
+          "start": 96.6,
+          "end": 97.34
+        },
+        {
+          "index": 173,
+          "text": "das",
+          "start": 97.34,
+          "end": 97.92
+        },
+        {
+          "index": 174,
+          "text": "Kleid.",
+          "start": 97.92,
+          "end": 98.7
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "Und der Pullover.",
+      "start": 98.74,
+      "end": 100.18,
+      "words": [
+        {
+          "index": 175,
+          "text": "Und",
+          "start": 98.74,
+          "end": 98.98
+        },
+        {
+          "index": 176,
+          "text": "der",
+          "start": 98.98,
+          "end": 99.18
+        },
+        {
+          "index": 177,
+          "text": "Pullover.",
+          "start": 99.18,
+          "end": 100.18
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "So viele Farben.",
+      "start": 100.5,
+      "end": 102.14,
+      "words": [
+        {
+          "index": 178,
+          "text": "So",
+          "start": 100.5,
+          "end": 100.7
+        },
+        {
+          "index": 179,
+          "text": "viele",
+          "start": 100.7,
+          "end": 101.16
+        },
+        {
+          "index": 180,
+          "text": "Farben.",
+          "start": 101.16,
+          "end": 102.14
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "Ja, stimmt.",
+      "start": 102.24,
+      "end": 103.38,
+      "words": [
+        {
+          "index": 181,
+          "text": "Ja,",
+          "start": 102.24,
+          "end": 102.78
+        },
+        {
+          "index": 182,
+          "text": "stimmt.",
+          "start": 102.78,
+          "end": 103.38
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "Wirklich?",
+      "start": 103.72,
+      "end": 104.38,
+      "words": [
+        {
+          "index": 183,
+          "text": "Wirklich?",
+          "start": 103.72,
+          "end": 104.38
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "text": "Ihr beide seht aber auch richtig hässlich aus.",
+      "start": 105.44,
+      "end": 108.02,
+      "words": [
+        {
+          "index": 184,
+          "text": "Ihr",
+          "start": 105.44,
+          "end": 105.64
+        },
+        {
+          "index": 185,
+          "text": "beide",
+          "start": 105.64,
+          "end": 105.94
+        },
+        {
+          "index": 186,
+          "text": "seht",
+          "start": 105.94,
+          "end": 106.22
+        },
+        {
+          "index": 187,
+          "text": "aber",
+          "start": 106.22,
+          "end": 106.44
+        },
+        {
+          "index": 188,
+          "text": "auch",
+          "start": 106.44,
+          "end": 106.7
+        },
+        {
+          "index": 189,
+          "text": "richtig",
+          "start": 106.7,
+          "end": 107.06
+        },
+        {
+          "index": 190,
+          "text": "hässlich",
+          "start": 107.06,
+          "end": 107.58
+        },
+        {
+          "index": 191,
+          "text": "aus.",
+          "start": 107.58,
+          "end": 108.02
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "text": "Oh, danke!",
+      "start": 108.16,
+      "end": 110.46,
+      "words": [
+        {
+          "index": 192,
+          "text": "Oh,",
+          "start": 108.16,
+          "end": 109.14
+        },
+        {
+          "index": 193,
+          "text": "danke!",
+          "start": 109.14,
+          "end": 110.46
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "text": "Tja dann, viel Spass noch.",
+      "start": 110.76,
+      "end": 112.64,
+      "words": [
+        {
+          "index": 194,
+          "text": "Tja",
+          "start": 110.76,
+          "end": 110.94
+        },
+        {
+          "index": 195,
+          "text": "dann,",
+          "start": 110.94,
+          "end": 111.42
+        },
+        {
+          "index": 196,
+          "text": "viel",
+          "start": 111.42,
+          "end": 111.86
+        },
+        {
+          "index": 197,
+          "text": "Spass",
+          "start": 111.86,
+          "end": 112.24
+        },
+        {
+          "index": 198,
+          "text": "noch.",
+          "start": 112.24,
+          "end": 112.64
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "Dir auch!",
+      "start": 112.74,
+      "end": 114.16,
+      "words": [
+        {
+          "index": 199,
+          "text": "Dir",
+          "start": 112.74,
+          "end": 113.02
+        },
+        {
+          "index": 200,
+          "text": "auch!",
+          "start": 113.02,
+          "end": 114.16
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "text": "Tschüss!",
+      "start": 114.16,
+      "end": 115.74,
+      "words": [
+        {
+          "index": 201,
+          "text": "Tschüss!",
+          "start": 114.16,
+          "end": 115.74
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "text": "Puh, aber echt!",
+      "start": 116.04,
+      "end": 118.22,
+      "words": [
+        {
+          "index": 202,
+          "text": "Puh,",
+          "start": 116.04,
+          "end": 116.9
+        },
+        {
+          "index": 203,
+          "text": "aber",
+          "start": 116.9,
+          "end": 117.3
+        },
+        {
+          "index": 204,
+          "text": "echt!",
+          "start": 117.3,
+          "end": 118.22
+        }
+      ]
+    }
+  ]
+}

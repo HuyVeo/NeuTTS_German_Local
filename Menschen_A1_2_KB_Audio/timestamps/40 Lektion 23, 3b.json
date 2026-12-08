@@ -1,0 +1,25 @@
+{
+  "id": "40 Lektion 23, 3b",
+  "audio_file": "40 Lektion 23, 3b.mp3",
+  "text_file": "40 Lektion 23, 3b.txt",
+  "duration": 27.06,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740566.3672843,
+  "raw_text": "Drei.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Drei.",
+      "start": 0.0,
+      "end": 0.82,
+      "words": [
+        {
+          "index": 0,
+          "text": "Drei.",
+          "start": 0.0,
+          "end": 0.82
+        }
+      ]
+    }
+  ]
+}

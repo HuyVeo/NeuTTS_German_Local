@@ -1,0 +1,619 @@
+{
+  "id": "10-Lektion4-1",
+  "audio_file": "10-Lektion4-1.mp3",
+  "text_file": "10-Lektion4-1.txt",
+  "duration": 76.36,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741319.7519753,
+  "raw_text": "Lektion vier. Was darf es sein? Aufgabe eins. Die sind lustig, das kann doch keiner lesen. Was steht da? Hase? Nase? Ach, Käse soll das heissen. Einen Käse will er. Einen was? Einen wilden Käse? Quatsch. Mild steht da. Einen milden Käse. Tz, diese Schrift. Sie suchen ein stilles Mineralwasser? Probieren Sie doch mal purer Quell. Heute im Sonderangebot nehmen Sie drei Flaschen mit und bezahlen Sie nur für zwei. Purer Quell, direkt aus der Natur.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion vier.",
+      "start": 0.0,
+      "end": 1.82,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 0.9
+        },
+        {
+          "index": 1,
+          "text": "vier.",
+          "start": 0.9,
+          "end": 1.82
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Was darf es sein?",
+      "start": 1.82,
+      "end": 3.74,
+      "words": [
+        {
+          "index": 2,
+          "text": "Was",
+          "start": 1.82,
+          "end": 2.56
+        },
+        {
+          "index": 3,
+          "text": "darf",
+          "start": 2.56,
+          "end": 2.78
+        },
+        {
+          "index": 4,
+          "text": "es",
+          "start": 2.78,
+          "end": 2.98
+        },
+        {
+          "index": 5,
+          "text": "sein?",
+          "start": 2.98,
+          "end": 3.74
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe eins.",
+      "start": 3.74,
+      "end": 6.38,
+      "words": [
+        {
+          "index": 6,
+          "text": "Aufgabe",
+          "start": 3.74,
+          "end": 5.24
+        },
+        {
+          "index": 7,
+          "text": "eins.",
+          "start": 5.24,
+          "end": 6.38
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Die sind lustig, das kann doch keiner lesen.",
+      "start": 6.38,
+      "end": 29.38,
+      "words": [
+        {
+          "index": 8,
+          "text": "Die",
+          "start": 6.38,
+          "end": 7.08
+        },
+        {
+          "index": 9,
+          "text": "sind",
+          "start": 13.72,
+          "end": 14.42
+        },
+        {
+          "index": 10,
+          "text": "lustig,",
+          "start": 26.18,
+          "end": 27.2
+        },
+        {
+          "index": 11,
+          "text": "das",
+          "start": 27.2,
+          "end": 27.68
+        },
+        {
+          "index": 12,
+          "text": "kann",
+          "start": 27.68,
+          "end": 27.9
+        },
+        {
+          "index": 13,
+          "text": "doch",
+          "start": 27.9,
+          "end": 28.1
+        },
+        {
+          "index": 14,
+          "text": "keiner",
+          "start": 28.1,
+          "end": 28.54
+        },
+        {
+          "index": 15,
+          "text": "lesen.",
+          "start": 28.54,
+          "end": 29.38
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Was steht da?",
+      "start": 29.38,
+      "end": 32.3,
+      "words": [
+        {
+          "index": 16,
+          "text": "Was",
+          "start": 29.38,
+          "end": 30.98
+        },
+        {
+          "index": 17,
+          "text": "steht",
+          "start": 30.98,
+          "end": 31.28
+        },
+        {
+          "index": 18,
+          "text": "da?",
+          "start": 31.28,
+          "end": 32.3
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Hase?",
+      "start": 32.3,
+      "end": 34.12,
+      "words": [
+        {
+          "index": 19,
+          "text": "Hase?",
+          "start": 32.3,
+          "end": 34.12
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Nase?",
+      "start": 34.12,
+      "end": 34.82,
+      "words": [
+        {
+          "index": 20,
+          "text": "Nase?",
+          "start": 34.12,
+          "end": 34.82
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ach, Käse soll das heissen.",
+      "start": 37.2,
+      "end": 40.78,
+      "words": [
+        {
+          "index": 21,
+          "text": "Ach,",
+          "start": 37.2,
+          "end": 38.86
+        },
+        {
+          "index": 22,
+          "text": "Käse",
+          "start": 38.86,
+          "end": 39.42
+        },
+        {
+          "index": 23,
+          "text": "soll",
+          "start": 39.42,
+          "end": 39.7
+        },
+        {
+          "index": 24,
+          "text": "das",
+          "start": 39.7,
+          "end": 39.96
+        },
+        {
+          "index": 25,
+          "text": "heissen.",
+          "start": 39.96,
+          "end": 40.78
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Einen Käse will er.",
+      "start": 40.78,
+      "end": 43.86,
+      "words": [
+        {
+          "index": 26,
+          "text": "Einen",
+          "start": 40.78,
+          "end": 42.4
+        },
+        {
+          "index": 27,
+          "text": "Käse",
+          "start": 42.4,
+          "end": 43.02
+        },
+        {
+          "index": 28,
+          "text": "will",
+          "start": 43.02,
+          "end": 43.26
+        },
+        {
+          "index": 29,
+          "text": "er.",
+          "start": 43.26,
+          "end": 43.86
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Einen was?",
+      "start": 43.86,
+      "end": 45.76,
+      "words": [
+        {
+          "index": 30,
+          "text": "Einen",
+          "start": 43.86,
+          "end": 44.68
+        },
+        {
+          "index": 31,
+          "text": "was?",
+          "start": 44.68,
+          "end": 45.76
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Einen wilden Käse?",
+      "start": 45.76,
+      "end": 48.52,
+      "words": [
+        {
+          "index": 32,
+          "text": "Einen",
+          "start": 45.76,
+          "end": 47.0
+        },
+        {
+          "index": 33,
+          "text": "wilden",
+          "start": 47.0,
+          "end": 47.64
+        },
+        {
+          "index": 34,
+          "text": "Käse?",
+          "start": 47.64,
+          "end": 48.52
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Quatsch.",
+      "start": 48.52,
+      "end": 50.42,
+      "words": [
+        {
+          "index": 35,
+          "text": "Quatsch.",
+          "start": 48.52,
+          "end": 50.42
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Mild steht da.",
+      "start": 50.42,
+      "end": 52.86,
+      "words": [
+        {
+          "index": 36,
+          "text": "Mild",
+          "start": 50.42,
+          "end": 51.9
+        },
+        {
+          "index": 37,
+          "text": "steht",
+          "start": 51.9,
+          "end": 52.22
+        },
+        {
+          "index": 38,
+          "text": "da.",
+          "start": 52.22,
+          "end": 52.86
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Einen milden Käse.",
+      "start": 52.86,
+      "end": 55.7,
+      "words": [
+        {
+          "index": 39,
+          "text": "Einen",
+          "start": 52.86,
+          "end": 53.74
+        },
+        {
+          "index": 40,
+          "text": "milden",
+          "start": 53.74,
+          "end": 54.32
+        },
+        {
+          "index": 41,
+          "text": "Käse.",
+          "start": 54.32,
+          "end": 55.7
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Tz, diese Schrift.",
+      "start": 55.7,
+      "end": 58.32,
+      "words": [
+        {
+          "index": 42,
+          "text": "Tz,",
+          "start": 55.7,
+          "end": 56.94
+        },
+        {
+          "index": 43,
+          "text": "diese",
+          "start": 56.94,
+          "end": 57.5
+        },
+        {
+          "index": 44,
+          "text": "Schrift.",
+          "start": 57.5,
+          "end": 58.32
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Sie suchen ein stilles Mineralwasser?",
+      "start": 60.0,
+      "end": 64.82,
+      "words": [
+        {
+          "index": 45,
+          "text": "Sie",
+          "start": 60.0,
+          "end": 62.76
+        },
+        {
+          "index": 46,
+          "text": "suchen",
+          "start": 62.76,
+          "end": 63.1
+        },
+        {
+          "index": 47,
+          "text": "ein",
+          "start": 63.1,
+          "end": 63.34
+        },
+        {
+          "index": 48,
+          "text": "stilles",
+          "start": 63.34,
+          "end": 63.82
+        },
+        {
+          "index": 49,
+          "text": "Mineralwasser?",
+          "start": 63.82,
+          "end": 64.82
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Probieren Sie doch mal purer Quell.",
+      "start": 64.82,
+      "end": 67.06,
+      "words": [
+        {
+          "index": 50,
+          "text": "Probieren",
+          "start": 64.82,
+          "end": 65.56
+        },
+        {
+          "index": 51,
+          "text": "Sie",
+          "start": 65.56,
+          "end": 65.7
+        },
+        {
+          "index": 52,
+          "text": "doch",
+          "start": 65.7,
+          "end": 65.88
+        },
+        {
+          "index": 53,
+          "text": "mal",
+          "start": 65.88,
+          "end": 66.12
+        },
+        {
+          "index": 54,
+          "text": "purer",
+          "start": 66.12,
+          "end": 66.62
+        },
+        {
+          "index": 55,
+          "text": "Quell.",
+          "start": 66.62,
+          "end": 67.06
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Heute im Sonderangebot nehmen Sie drei Flaschen mit und bezahlen Sie nur für zwei.",
+      "start": 67.2,
+      "end": 72.16,
+      "words": [
+        {
+          "index": 56,
+          "text": "Heute",
+          "start": 67.2,
+          "end": 67.44
+        },
+        {
+          "index": 57,
+          "text": "im",
+          "start": 67.44,
+          "end": 67.72
+        },
+        {
+          "index": 58,
+          "text": "Sonderangebot",
+          "start": 67.72,
+          "end": 68.62
+        },
+        {
+          "index": 59,
+          "text": "nehmen",
+          "start": 68.62,
+          "end": 68.94
+        },
+        {
+          "index": 60,
+          "text": "Sie",
+          "start": 68.94,
+          "end": 69.16
+        },
+        {
+          "index": 61,
+          "text": "drei",
+          "start": 69.16,
+          "end": 69.44
+        },
+        {
+          "index": 62,
+          "text": "Flaschen",
+          "start": 69.44,
+          "end": 69.86
+        },
+        {
+          "index": 63,
+          "text": "mit",
+          "start": 69.86,
+          "end": 70.1
+        },
+        {
+          "index": 64,
+          "text": "und",
+          "start": 70.1,
+          "end": 70.52
+        },
+        {
+          "index": 65,
+          "text": "bezahlen",
+          "start": 70.52,
+          "end": 71.02
+        },
+        {
+          "index": 66,
+          "text": "Sie",
+          "start": 71.02,
+          "end": 71.18
+        },
+        {
+          "index": 67,
+          "text": "nur",
+          "start": 71.18,
+          "end": 71.36
+        },
+        {
+          "index": 68,
+          "text": "für",
+          "start": 71.36,
+          "end": 71.56
+        },
+        {
+          "index": 69,
+          "text": "zwei.",
+          "start": 71.56,
+          "end": 72.16
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Purer Quell, direkt aus der Natur.",
+      "start": 72.38,
+      "end": 74.68,
+      "words": [
+        {
+          "index": 70,
+          "text": "Purer",
+          "start": 72.38,
+          "end": 72.6
+        },
+        {
+          "index": 71,
+          "text": "Quell,",
+          "start": 72.6,
+          "end": 73.22
+        },
+        {
+          "index": 72,
+          "text": "direkt",
+          "start": 73.22,
+          "end": 73.62
+        },
+        {
+          "index": 73,
+          "text": "aus",
+          "start": 73.62,
+          "end": 73.86
+        },
+        {
+          "index": 74,
+          "text": "der",
+          "start": 73.86,
+          "end": 74.0
+        },
+        {
+          "index": 75,
+          "text": "Natur.",
+          "start": 74.0,
+          "end": 74.68
+        }
+      ]
+    }
+  ]
+}

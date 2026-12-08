@@ -1,0 +1,509 @@
+{
+  "id": "06-Lektion2-2",
+  "audio_file": "06-Lektion2-2.mp3",
+  "text_file": "06-Lektion2-2.txt",
+  "duration": 76.41,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741255.2900016,
+  "raw_text": "Lektion zwei. Wohin mit der Kommode? Gleich neben die Tür. Nein, Stefan, nicht neben die Tür. Lieber unter das Fenster, das sieht besser aus. Stopp, nicht unter das Fenster, das finde ich blöd. Dann lieber neben den Fernseher. Was meinst du, Jasmin? Oder zwischen den Fernseher und die Stehlampe. Ja, auch eine gute Idee. Entschuldigen Sie, wie lange wollen Sie noch diskutieren? Das Ding hier ist schwer.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion zwei.",
+      "start": 0.0,
+      "end": 2.08,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.08
+        },
+        {
+          "index": 1,
+          "text": "zwei.",
+          "start": 1.08,
+          "end": 2.08
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Wohin mit der Kommode?",
+      "start": 2.08,
+      "end": 34.12,
+      "words": [
+        {
+          "index": 2,
+          "text": "Wohin",
+          "start": 2.08,
+          "end": 3.36
+        },
+        {
+          "index": 3,
+          "text": "mit",
+          "start": 3.36,
+          "end": 3.58
+        },
+        {
+          "index": 4,
+          "text": "der",
+          "start": 3.58,
+          "end": 3.78
+        },
+        {
+          "index": 5,
+          "text": "Kommode?",
+          "start": 33.32,
+          "end": 34.12
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Gleich neben die Tür.",
+      "start": 34.12,
+      "end": 35.7,
+      "words": [
+        {
+          "index": 6,
+          "text": "Gleich",
+          "start": 34.12,
+          "end": 34.7
+        },
+        {
+          "index": 7,
+          "text": "neben",
+          "start": 34.7,
+          "end": 35.0
+        },
+        {
+          "index": 8,
+          "text": "die",
+          "start": 35.0,
+          "end": 35.18
+        },
+        {
+          "index": 9,
+          "text": "Tür.",
+          "start": 35.18,
+          "end": 35.7
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Nein, Stefan, nicht neben die Tür.",
+      "start": 36.92,
+      "end": 40.0,
+      "words": [
+        {
+          "index": 10,
+          "text": "Nein,",
+          "start": 36.92,
+          "end": 37.4
+        },
+        {
+          "index": 11,
+          "text": "Stefan,",
+          "start": 37.4,
+          "end": 38.06
+        },
+        {
+          "index": 12,
+          "text": "nicht",
+          "start": 38.06,
+          "end": 38.36
+        },
+        {
+          "index": 13,
+          "text": "neben",
+          "start": 38.36,
+          "end": 38.6
+        },
+        {
+          "index": 14,
+          "text": "die",
+          "start": 38.6,
+          "end": 38.8
+        },
+        {
+          "index": 15,
+          "text": "Tür.",
+          "start": 38.8,
+          "end": 40.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Lieber unter das Fenster, das sieht besser aus.",
+      "start": 42.2,
+      "end": 45.12,
+      "words": [
+        {
+          "index": 16,
+          "text": "Lieber",
+          "start": 42.2,
+          "end": 42.62
+        },
+        {
+          "index": 17,
+          "text": "unter",
+          "start": 42.62,
+          "end": 42.82
+        },
+        {
+          "index": 18,
+          "text": "das",
+          "start": 42.82,
+          "end": 43.04
+        },
+        {
+          "index": 19,
+          "text": "Fenster,",
+          "start": 43.04,
+          "end": 43.74
+        },
+        {
+          "index": 20,
+          "text": "das",
+          "start": 43.74,
+          "end": 44.06
+        },
+        {
+          "index": 21,
+          "text": "sieht",
+          "start": 44.06,
+          "end": 44.22
+        },
+        {
+          "index": 22,
+          "text": "besser",
+          "start": 44.22,
+          "end": 44.54
+        },
+        {
+          "index": 23,
+          "text": "aus.",
+          "start": 44.54,
+          "end": 45.12
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Stopp, nicht unter das Fenster, das finde ich blöd.",
+      "start": 49.44,
+      "end": 53.02,
+      "words": [
+        {
+          "index": 24,
+          "text": "Stopp,",
+          "start": 49.44,
+          "end": 50.08
+        },
+        {
+          "index": 25,
+          "text": "nicht",
+          "start": 50.08,
+          "end": 50.58
+        },
+        {
+          "index": 26,
+          "text": "unter",
+          "start": 50.58,
+          "end": 50.82
+        },
+        {
+          "index": 27,
+          "text": "das",
+          "start": 50.82,
+          "end": 51.04
+        },
+        {
+          "index": 28,
+          "text": "Fenster,",
+          "start": 51.04,
+          "end": 51.72
+        },
+        {
+          "index": 29,
+          "text": "das",
+          "start": 51.72,
+          "end": 52.1
+        },
+        {
+          "index": 30,
+          "text": "finde",
+          "start": 52.1,
+          "end": 52.32
+        },
+        {
+          "index": 31,
+          "text": "ich",
+          "start": 52.32,
+          "end": 52.46
+        },
+        {
+          "index": 32,
+          "text": "blöd.",
+          "start": 52.46,
+          "end": 53.02
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Dann lieber neben den Fernseher.",
+      "start": 53.02,
+      "end": 54.94,
+      "words": [
+        {
+          "index": 33,
+          "text": "Dann",
+          "start": 53.02,
+          "end": 53.44
+        },
+        {
+          "index": 34,
+          "text": "lieber",
+          "start": 53.44,
+          "end": 53.76
+        },
+        {
+          "index": 35,
+          "text": "neben",
+          "start": 53.76,
+          "end": 54.0
+        },
+        {
+          "index": 36,
+          "text": "den",
+          "start": 54.0,
+          "end": 54.22
+        },
+        {
+          "index": 37,
+          "text": "Fernseher.",
+          "start": 54.22,
+          "end": 54.94
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Was meinst du, Jasmin?",
+      "start": 54.94,
+      "end": 56.36,
+      "words": [
+        {
+          "index": 38,
+          "text": "Was",
+          "start": 54.94,
+          "end": 55.42
+        },
+        {
+          "index": 39,
+          "text": "meinst",
+          "start": 55.42,
+          "end": 55.68
+        },
+        {
+          "index": 40,
+          "text": "du,",
+          "start": 55.68,
+          "end": 55.94
+        },
+        {
+          "index": 41,
+          "text": "Jasmin?",
+          "start": 55.94,
+          "end": 56.36
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Oder zwischen den Fernseher und die Stehlampe.",
+      "start": 59.28,
+      "end": 62.28,
+      "words": [
+        {
+          "index": 42,
+          "text": "Oder",
+          "start": 59.28,
+          "end": 59.66
+        },
+        {
+          "index": 43,
+          "text": "zwischen",
+          "start": 59.66,
+          "end": 60.3
+        },
+        {
+          "index": 44,
+          "text": "den",
+          "start": 60.3,
+          "end": 60.56
+        },
+        {
+          "index": 45,
+          "text": "Fernseher",
+          "start": 60.56,
+          "end": 61.16
+        },
+        {
+          "index": 46,
+          "text": "und",
+          "start": 61.16,
+          "end": 61.4
+        },
+        {
+          "index": 47,
+          "text": "die",
+          "start": 61.4,
+          "end": 61.62
+        },
+        {
+          "index": 48,
+          "text": "Stehlampe.",
+          "start": 61.62,
+          "end": 62.28
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ja, auch eine gute Idee.",
+      "start": 64.14,
+      "end": 66.24,
+      "words": [
+        {
+          "index": 49,
+          "text": "Ja,",
+          "start": 64.14,
+          "end": 64.76
+        },
+        {
+          "index": 50,
+          "text": "auch",
+          "start": 64.76,
+          "end": 65.1
+        },
+        {
+          "index": 51,
+          "text": "eine",
+          "start": 65.1,
+          "end": 65.36
+        },
+        {
+          "index": 52,
+          "text": "gute",
+          "start": 65.36,
+          "end": 65.62
+        },
+        {
+          "index": 53,
+          "text": "Idee.",
+          "start": 65.62,
+          "end": 66.24
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Entschuldigen Sie, wie lange wollen Sie noch diskutieren?",
+      "start": 66.86,
+      "end": 70.36,
+      "words": [
+        {
+          "index": 54,
+          "text": "Entschuldigen",
+          "start": 66.86,
+          "end": 67.54
+        },
+        {
+          "index": 55,
+          "text": "Sie,",
+          "start": 67.54,
+          "end": 68.06
+        },
+        {
+          "index": 56,
+          "text": "wie",
+          "start": 68.06,
+          "end": 68.56
+        },
+        {
+          "index": 57,
+          "text": "lange",
+          "start": 68.56,
+          "end": 68.8
+        },
+        {
+          "index": 58,
+          "text": "wollen",
+          "start": 68.8,
+          "end": 69.1
+        },
+        {
+          "index": 59,
+          "text": "Sie",
+          "start": 69.1,
+          "end": 69.26
+        },
+        {
+          "index": 60,
+          "text": "noch",
+          "start": 69.26,
+          "end": 69.48
+        },
+        {
+          "index": 61,
+          "text": "diskutieren?",
+          "start": 69.48,
+          "end": 70.36
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Das Ding hier ist schwer.",
+      "start": 70.36,
+      "end": 72.06,
+      "words": [
+        {
+          "index": 62,
+          "text": "Das",
+          "start": 70.36,
+          "end": 70.76
+        },
+        {
+          "index": 63,
+          "text": "Ding",
+          "start": 70.76,
+          "end": 70.96
+        },
+        {
+          "index": 64,
+          "text": "hier",
+          "start": 70.96,
+          "end": 71.16
+        },
+        {
+          "index": 65,
+          "text": "ist",
+          "start": 71.16,
+          "end": 71.36
+        },
+        {
+          "index": 66,
+          "text": "schwer.",
+          "start": 71.36,
+          "end": 72.06
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,927 @@
+{
+  "id": "05-Lektion1-5-7",
+  "audio_file": "05-Lektion1-5-7.mp3",
+  "text_file": "05-Lektion1-5-7.txt",
+  "duration": 82.49,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741241.7527945,
+  "raw_text": "Aufgabe fünf und sieben Na gut, also passt auf. Onkel Willi war nicht sehr fleissig. Er hat nicht gern gearbeitet. Er ist lieber mit den Mädchen tanzen gegangen. Einmal war sein Vater sehr krank. Er konnte nicht in die Bäckerei gehen und backen, also hat er Onkel Willi darum gebeten. Aber Onkel Willi ist zu spät aus dem Bett gekommen, keiner hat Brezeln gebacken, niemand hatte Brötchen zum Frühstück. Die Bäckerei hatte den ganzen Tag geschlossen. Sein Vater war sehr wütend. Sie haben gestritten. Grossvater hat gerufen, nie machst du, was ich sage, geh doch dahin, wo der Pfeffer wächst. Und wisst ihr, was dann passiert ist? Am nächsten Tag hat Onkel Willi sich ein Motorrad gekauft und ist dorthin gefahren, wo der Pfeffer wächst, nach Indien. Er war schon verrückt, mein Onkel Willi.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe fünf und sieben Na gut, also passt auf.",
+      "start": 0.0,
+      "end": 11.02,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 0.88
+        },
+        {
+          "index": 1,
+          "text": "fünf",
+          "start": 0.88,
+          "end": 1.78
+        },
+        {
+          "index": 2,
+          "text": "und",
+          "start": 1.78,
+          "end": 2.48
+        },
+        {
+          "index": 3,
+          "text": "sieben",
+          "start": 2.48,
+          "end": 3.12
+        },
+        {
+          "index": 4,
+          "text": "Na",
+          "start": 7.58,
+          "end": 7.96
+        },
+        {
+          "index": 5,
+          "text": "gut,",
+          "start": 7.96,
+          "end": 8.94
+        },
+        {
+          "index": 6,
+          "text": "also",
+          "start": 8.94,
+          "end": 9.84
+        },
+        {
+          "index": 7,
+          "text": "passt",
+          "start": 9.84,
+          "end": 10.36
+        },
+        {
+          "index": 8,
+          "text": "auf.",
+          "start": 10.36,
+          "end": 11.02
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Onkel Willi war nicht sehr fleissig.",
+      "start": 11.64,
+      "end": 14.58,
+      "words": [
+        {
+          "index": 9,
+          "text": "Onkel",
+          "start": 11.64,
+          "end": 12.14
+        },
+        {
+          "index": 10,
+          "text": "Willi",
+          "start": 12.14,
+          "end": 12.64
+        },
+        {
+          "index": 11,
+          "text": "war",
+          "start": 12.64,
+          "end": 13.12
+        },
+        {
+          "index": 12,
+          "text": "nicht",
+          "start": 13.12,
+          "end": 13.42
+        },
+        {
+          "index": 13,
+          "text": "sehr",
+          "start": 13.42,
+          "end": 13.76
+        },
+        {
+          "index": 14,
+          "text": "fleissig.",
+          "start": 13.76,
+          "end": 14.58
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Er hat nicht gern gearbeitet.",
+      "start": 15.08,
+      "end": 17.2,
+      "words": [
+        {
+          "index": 15,
+          "text": "Er",
+          "start": 15.08,
+          "end": 15.28
+        },
+        {
+          "index": 16,
+          "text": "hat",
+          "start": 15.28,
+          "end": 15.48
+        },
+        {
+          "index": 17,
+          "text": "nicht",
+          "start": 15.48,
+          "end": 15.76
+        },
+        {
+          "index": 18,
+          "text": "gern",
+          "start": 15.76,
+          "end": 16.16
+        },
+        {
+          "index": 19,
+          "text": "gearbeitet.",
+          "start": 16.16,
+          "end": 17.2
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Er ist lieber mit den Mädchen tanzen gegangen.",
+      "start": 17.78,
+      "end": 20.84,
+      "words": [
+        {
+          "index": 20,
+          "text": "Er",
+          "start": 17.78,
+          "end": 18.0
+        },
+        {
+          "index": 21,
+          "text": "ist",
+          "start": 18.0,
+          "end": 18.2
+        },
+        {
+          "index": 22,
+          "text": "lieber",
+          "start": 18.2,
+          "end": 18.58
+        },
+        {
+          "index": 23,
+          "text": "mit",
+          "start": 18.58,
+          "end": 18.84
+        },
+        {
+          "index": 24,
+          "text": "den",
+          "start": 18.84,
+          "end": 19.06
+        },
+        {
+          "index": 25,
+          "text": "Mädchen",
+          "start": 19.06,
+          "end": 19.54
+        },
+        {
+          "index": 26,
+          "text": "tanzen",
+          "start": 19.54,
+          "end": 20.08
+        },
+        {
+          "index": 27,
+          "text": "gegangen.",
+          "start": 20.08,
+          "end": 20.84
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Einmal war sein Vater sehr krank.",
+      "start": 21.5,
+      "end": 24.2,
+      "words": [
+        {
+          "index": 28,
+          "text": "Einmal",
+          "start": 21.5,
+          "end": 22.12
+        },
+        {
+          "index": 29,
+          "text": "war",
+          "start": 22.12,
+          "end": 22.52
+        },
+        {
+          "index": 30,
+          "text": "sein",
+          "start": 22.52,
+          "end": 22.76
+        },
+        {
+          "index": 31,
+          "text": "Vater",
+          "start": 22.76,
+          "end": 23.1
+        },
+        {
+          "index": 32,
+          "text": "sehr",
+          "start": 23.1,
+          "end": 23.52
+        },
+        {
+          "index": 33,
+          "text": "krank.",
+          "start": 23.52,
+          "end": 24.2
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Er konnte nicht in die Bäckerei gehen und backen, also hat er Onkel Willi darum gebeten.",
+      "start": 24.64,
+      "end": 31.58,
+      "words": [
+        {
+          "index": 34,
+          "text": "Er",
+          "start": 24.64,
+          "end": 24.86
+        },
+        {
+          "index": 35,
+          "text": "konnte",
+          "start": 24.86,
+          "end": 25.26
+        },
+        {
+          "index": 36,
+          "text": "nicht",
+          "start": 25.26,
+          "end": 25.56
+        },
+        {
+          "index": 37,
+          "text": "in",
+          "start": 25.58,
+          "end": 25.76
+        },
+        {
+          "index": 38,
+          "text": "die",
+          "start": 25.76,
+          "end": 25.9
+        },
+        {
+          "index": 39,
+          "text": "Bäckerei",
+          "start": 25.9,
+          "end": 26.48
+        },
+        {
+          "index": 40,
+          "text": "gehen",
+          "start": 26.48,
+          "end": 26.86
+        },
+        {
+          "index": 41,
+          "text": "und",
+          "start": 26.86,
+          "end": 27.18
+        },
+        {
+          "index": 42,
+          "text": "backen,",
+          "start": 27.18,
+          "end": 27.8
+        },
+        {
+          "index": 43,
+          "text": "also",
+          "start": 28.34,
+          "end": 28.82
+        },
+        {
+          "index": 44,
+          "text": "hat",
+          "start": 28.82,
+          "end": 29.22
+        },
+        {
+          "index": 45,
+          "text": "er",
+          "start": 29.22,
+          "end": 29.38
+        },
+        {
+          "index": 46,
+          "text": "Onkel",
+          "start": 29.38,
+          "end": 29.88
+        },
+        {
+          "index": 47,
+          "text": "Willi",
+          "start": 29.88,
+          "end": 30.3
+        },
+        {
+          "index": 48,
+          "text": "darum",
+          "start": 30.3,
+          "end": 30.64
+        },
+        {
+          "index": 49,
+          "text": "gebeten.",
+          "start": 30.64,
+          "end": 31.58
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Aber Onkel Willi ist zu spät aus dem Bett gekommen, keiner hat Brezeln gebacken, niemand hatte Brötchen zum Frühstück.",
+      "start": 31.58,
+      "end": 41.72,
+      "words": [
+        {
+          "index": 50,
+          "text": "Aber",
+          "start": 31.58,
+          "end": 32.54
+        },
+        {
+          "index": 51,
+          "text": "Onkel",
+          "start": 32.54,
+          "end": 33.06
+        },
+        {
+          "index": 52,
+          "text": "Willi",
+          "start": 33.06,
+          "end": 33.46
+        },
+        {
+          "index": 53,
+          "text": "ist",
+          "start": 33.46,
+          "end": 33.68
+        },
+        {
+          "index": 54,
+          "text": "zu",
+          "start": 33.68,
+          "end": 33.96
+        },
+        {
+          "index": 55,
+          "text": "spät",
+          "start": 33.96,
+          "end": 34.44
+        },
+        {
+          "index": 56,
+          "text": "aus",
+          "start": 34.44,
+          "end": 34.7
+        },
+        {
+          "index": 57,
+          "text": "dem",
+          "start": 34.7,
+          "end": 34.94
+        },
+        {
+          "index": 58,
+          "text": "Bett",
+          "start": 34.94,
+          "end": 35.26
+        },
+        {
+          "index": 59,
+          "text": "gekommen,",
+          "start": 35.26,
+          "end": 35.94
+        },
+        {
+          "index": 60,
+          "text": "keiner",
+          "start": 36.54,
+          "end": 36.92
+        },
+        {
+          "index": 61,
+          "text": "hat",
+          "start": 36.92,
+          "end": 37.18
+        },
+        {
+          "index": 62,
+          "text": "Brezeln",
+          "start": 37.18,
+          "end": 37.7
+        },
+        {
+          "index": 63,
+          "text": "gebacken,",
+          "start": 37.7,
+          "end": 38.78
+        },
+        {
+          "index": 64,
+          "text": "niemand",
+          "start": 38.78,
+          "end": 39.46
+        },
+        {
+          "index": 65,
+          "text": "hatte",
+          "start": 39.46,
+          "end": 39.84
+        },
+        {
+          "index": 66,
+          "text": "Brötchen",
+          "start": 39.84,
+          "end": 40.38
+        },
+        {
+          "index": 67,
+          "text": "zum",
+          "start": 40.38,
+          "end": 40.62
+        },
+        {
+          "index": 68,
+          "text": "Frühstück.",
+          "start": 40.62,
+          "end": 41.72
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Die Bäckerei hatte den ganzen Tag geschlossen.",
+      "start": 41.72,
+      "end": 45.88,
+      "words": [
+        {
+          "index": 69,
+          "text": "Die",
+          "start": 41.72,
+          "end": 42.36
+        },
+        {
+          "index": 70,
+          "text": "Bäckerei",
+          "start": 42.36,
+          "end": 42.96
+        },
+        {
+          "index": 71,
+          "text": "hatte",
+          "start": 42.96,
+          "end": 43.62
+        },
+        {
+          "index": 72,
+          "text": "den",
+          "start": 43.64,
+          "end": 43.8
+        },
+        {
+          "index": 73,
+          "text": "ganzen",
+          "start": 43.8,
+          "end": 44.26
+        },
+        {
+          "index": 74,
+          "text": "Tag",
+          "start": 44.26,
+          "end": 44.8
+        },
+        {
+          "index": 75,
+          "text": "geschlossen.",
+          "start": 44.8,
+          "end": 45.88
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Sein Vater war sehr wütend.",
+      "start": 45.88,
+      "end": 49.1,
+      "words": [
+        {
+          "index": 76,
+          "text": "Sein",
+          "start": 45.88,
+          "end": 46.88
+        },
+        {
+          "index": 77,
+          "text": "Vater",
+          "start": 46.88,
+          "end": 47.28
+        },
+        {
+          "index": 78,
+          "text": "war",
+          "start": 47.28,
+          "end": 47.62
+        },
+        {
+          "index": 79,
+          "text": "sehr",
+          "start": 47.62,
+          "end": 48.0
+        },
+        {
+          "index": 80,
+          "text": "wütend.",
+          "start": 48.0,
+          "end": 49.1
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Sie haben gestritten.",
+      "start": 49.1,
+      "end": 51.52,
+      "words": [
+        {
+          "index": 81,
+          "text": "Sie",
+          "start": 49.1,
+          "end": 49.7
+        },
+        {
+          "index": 82,
+          "text": "haben",
+          "start": 49.7,
+          "end": 50.08
+        },
+        {
+          "index": 83,
+          "text": "gestritten.",
+          "start": 50.08,
+          "end": 51.52
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Grossvater hat gerufen, nie machst du, was ich sage, geh doch dahin, wo der Pfeffer wächst.",
+      "start": 51.52,
+      "end": 59.2,
+      "words": [
+        {
+          "index": 84,
+          "text": "Grossvater",
+          "start": 51.52,
+          "end": 52.54
+        },
+        {
+          "index": 85,
+          "text": "hat",
+          "start": 52.54,
+          "end": 52.76
+        },
+        {
+          "index": 86,
+          "text": "gerufen,",
+          "start": 52.76,
+          "end": 53.52
+        },
+        {
+          "index": 87,
+          "text": "nie",
+          "start": 53.52,
+          "end": 54.22
+        },
+        {
+          "index": 88,
+          "text": "machst",
+          "start": 54.22,
+          "end": 54.64
+        },
+        {
+          "index": 89,
+          "text": "du,",
+          "start": 54.64,
+          "end": 54.98
+        },
+        {
+          "index": 90,
+          "text": "was",
+          "start": 54.98,
+          "end": 55.14
+        },
+        {
+          "index": 91,
+          "text": "ich",
+          "start": 55.14,
+          "end": 55.44
+        },
+        {
+          "index": 92,
+          "text": "sage,",
+          "start": 55.44,
+          "end": 56.34
+        },
+        {
+          "index": 93,
+          "text": "geh",
+          "start": 56.34,
+          "end": 56.86
+        },
+        {
+          "index": 94,
+          "text": "doch",
+          "start": 56.86,
+          "end": 57.16
+        },
+        {
+          "index": 95,
+          "text": "dahin,",
+          "start": 57.16,
+          "end": 57.8
+        },
+        {
+          "index": 96,
+          "text": "wo",
+          "start": 57.8,
+          "end": 57.92
+        },
+        {
+          "index": 97,
+          "text": "der",
+          "start": 57.92,
+          "end": 58.14
+        },
+        {
+          "index": 98,
+          "text": "Pfeffer",
+          "start": 58.14,
+          "end": 58.62
+        },
+        {
+          "index": 99,
+          "text": "wächst.",
+          "start": 58.62,
+          "end": 59.2
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Und wisst ihr, was dann passiert ist?",
+      "start": 59.2,
+      "end": 62.74,
+      "words": [
+        {
+          "index": 100,
+          "text": "Und",
+          "start": 59.2,
+          "end": 60.72
+        },
+        {
+          "index": 101,
+          "text": "wisst",
+          "start": 60.72,
+          "end": 61.1
+        },
+        {
+          "index": 102,
+          "text": "ihr,",
+          "start": 61.1,
+          "end": 61.32
+        },
+        {
+          "index": 103,
+          "text": "was",
+          "start": 61.32,
+          "end": 61.46
+        },
+        {
+          "index": 104,
+          "text": "dann",
+          "start": 61.46,
+          "end": 61.68
+        },
+        {
+          "index": 105,
+          "text": "passiert",
+          "start": 61.68,
+          "end": 62.16
+        },
+        {
+          "index": 106,
+          "text": "ist?",
+          "start": 62.16,
+          "end": 62.74
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Am nächsten Tag hat Onkel Willi sich ein Motorrad gekauft und ist dorthin gefahren, wo der Pfeffer wächst, nach Indien.",
+      "start": 62.74,
+      "end": 74.24,
+      "words": [
+        {
+          "index": 107,
+          "text": "Am",
+          "start": 62.74,
+          "end": 63.92
+        },
+        {
+          "index": 108,
+          "text": "nächsten",
+          "start": 63.92,
+          "end": 64.44
+        },
+        {
+          "index": 109,
+          "text": "Tag",
+          "start": 64.44,
+          "end": 64.9
+        },
+        {
+          "index": 110,
+          "text": "hat",
+          "start": 64.9,
+          "end": 65.54
+        },
+        {
+          "index": 111,
+          "text": "Onkel",
+          "start": 65.54,
+          "end": 66.02
+        },
+        {
+          "index": 112,
+          "text": "Willi",
+          "start": 66.02,
+          "end": 66.38
+        },
+        {
+          "index": 113,
+          "text": "sich",
+          "start": 66.38,
+          "end": 66.58
+        },
+        {
+          "index": 114,
+          "text": "ein",
+          "start": 66.58,
+          "end": 66.84
+        },
+        {
+          "index": 115,
+          "text": "Motorrad",
+          "start": 66.84,
+          "end": 67.4
+        },
+        {
+          "index": 116,
+          "text": "gekauft",
+          "start": 67.4,
+          "end": 67.9
+        },
+        {
+          "index": 117,
+          "text": "und",
+          "start": 67.9,
+          "end": 68.58
+        },
+        {
+          "index": 118,
+          "text": "ist",
+          "start": 68.58,
+          "end": 68.86
+        },
+        {
+          "index": 119,
+          "text": "dorthin",
+          "start": 68.86,
+          "end": 69.38
+        },
+        {
+          "index": 120,
+          "text": "gefahren,",
+          "start": 69.38,
+          "end": 70.18
+        },
+        {
+          "index": 121,
+          "text": "wo",
+          "start": 70.18,
+          "end": 70.5
+        },
+        {
+          "index": 122,
+          "text": "der",
+          "start": 70.5,
+          "end": 70.8
+        },
+        {
+          "index": 123,
+          "text": "Pfeffer",
+          "start": 70.8,
+          "end": 71.28
+        },
+        {
+          "index": 124,
+          "text": "wächst,",
+          "start": 71.28,
+          "end": 72.0
+        },
+        {
+          "index": 125,
+          "text": "nach",
+          "start": 72.0,
+          "end": 72.98
+        },
+        {
+          "index": 126,
+          "text": "Indien.",
+          "start": 72.98,
+          "end": 74.24
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Er war schon verrückt, mein Onkel Willi.",
+      "start": 74.24,
+      "end": 78.7,
+      "words": [
+        {
+          "index": 127,
+          "text": "Er",
+          "start": 74.24,
+          "end": 75.56
+        },
+        {
+          "index": 128,
+          "text": "war",
+          "start": 75.56,
+          "end": 75.82
+        },
+        {
+          "index": 129,
+          "text": "schon",
+          "start": 75.82,
+          "end": 76.2
+        },
+        {
+          "index": 130,
+          "text": "verrückt,",
+          "start": 76.2,
+          "end": 77.2
+        },
+        {
+          "index": 131,
+          "text": "mein",
+          "start": 77.2,
+          "end": 77.66
+        },
+        {
+          "index": 132,
+          "text": "Onkel",
+          "start": 77.66,
+          "end": 78.12
+        },
+        {
+          "index": 133,
+          "text": "Willi.",
+          "start": 78.12,
+          "end": 78.7
+        }
+      ]
+    }
+  ]
+}

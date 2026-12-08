@@ -1,0 +1,219 @@
+{
+  "id": "11 Lektion 15, 1b",
+  "audio_file": "11 Lektion 15, 1b.mp3",
+  "text_file": "11 Lektion 15, 1b.txt",
+  "duration": 19.41,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740418.4552653,
+  "raw_text": "Ich wohne in Hatzenbühl, das ist ein Ort in der Pfalz. Zum Rhein sind es von hier nur ein paar Kilometer, aber den Fluss kann ich leider nicht sehen, nur unser Rathaus.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Ich wohne in Hatzenbühl, das ist ein Ort in der Pfalz.",
+      "start": 0.0,
+      "end": 6.48,
+      "words": [
+        {
+          "index": 0,
+          "text": "Ich",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "index": 1,
+          "text": "wohne",
+          "start": 3.02,
+          "end": 3.4
+        },
+        {
+          "index": 2,
+          "text": "in",
+          "start": 3.4,
+          "end": 3.54
+        },
+        {
+          "index": 3,
+          "text": "Hatzenbühl,",
+          "start": 3.54,
+          "end": 4.46
+        },
+        {
+          "index": 4,
+          "text": "das",
+          "start": 4.46,
+          "end": 4.86
+        },
+        {
+          "index": 5,
+          "text": "ist",
+          "start": 4.86,
+          "end": 4.98
+        },
+        {
+          "index": 6,
+          "text": "ein",
+          "start": 4.98,
+          "end": 5.16
+        },
+        {
+          "index": 7,
+          "text": "Ort",
+          "start": 5.16,
+          "end": 5.46
+        },
+        {
+          "index": 8,
+          "text": "in",
+          "start": 5.46,
+          "end": 5.62
+        },
+        {
+          "index": 9,
+          "text": "der",
+          "start": 5.62,
+          "end": 5.72
+        },
+        {
+          "index": 10,
+          "text": "Pfalz.",
+          "start": 5.72,
+          "end": 6.48
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Zum Rhein sind es von hier nur ein paar Kilometer, aber den Fluss kann ich leider nicht sehen, nur unser Rathaus.",
+      "start": 6.48,
+      "end": 14.14,
+      "words": [
+        {
+          "index": 11,
+          "text": "Zum",
+          "start": 6.48,
+          "end": 7.26
+        },
+        {
+          "index": 12,
+          "text": "Rhein",
+          "start": 7.26,
+          "end": 7.58
+        },
+        {
+          "index": 13,
+          "text": "sind",
+          "start": 7.58,
+          "end": 7.78
+        },
+        {
+          "index": 14,
+          "text": "es",
+          "start": 7.78,
+          "end": 7.94
+        },
+        {
+          "index": 15,
+          "text": "von",
+          "start": 7.94,
+          "end": 8.12
+        },
+        {
+          "index": 16,
+          "text": "hier",
+          "start": 8.12,
+          "end": 8.3
+        },
+        {
+          "index": 17,
+          "text": "nur",
+          "start": 8.3,
+          "end": 8.46
+        },
+        {
+          "index": 18,
+          "text": "ein",
+          "start": 8.46,
+          "end": 8.64
+        },
+        {
+          "index": 19,
+          "text": "paar",
+          "start": 8.64,
+          "end": 8.8
+        },
+        {
+          "index": 20,
+          "text": "Kilometer,",
+          "start": 8.8,
+          "end": 9.78
+        },
+        {
+          "index": 21,
+          "text": "aber",
+          "start": 9.78,
+          "end": 10.54
+        },
+        {
+          "index": 22,
+          "text": "den",
+          "start": 10.54,
+          "end": 10.74
+        },
+        {
+          "index": 23,
+          "text": "Fluss",
+          "start": 10.74,
+          "end": 11.08
+        },
+        {
+          "index": 24,
+          "text": "kann",
+          "start": 11.08,
+          "end": 11.28
+        },
+        {
+          "index": 25,
+          "text": "ich",
+          "start": 11.28,
+          "end": 11.4
+        },
+        {
+          "index": 26,
+          "text": "leider",
+          "start": 11.4,
+          "end": 11.58
+        },
+        {
+          "index": 27,
+          "text": "nicht",
+          "start": 11.58,
+          "end": 11.88
+        },
+        {
+          "index": 28,
+          "text": "sehen,",
+          "start": 11.88,
+          "end": 12.5
+        },
+        {
+          "index": 29,
+          "text": "nur",
+          "start": 12.5,
+          "end": 13.02
+        },
+        {
+          "index": 30,
+          "text": "unser",
+          "start": 13.02,
+          "end": 13.34
+        },
+        {
+          "index": 31,
+          "text": "Rathaus.",
+          "start": 13.34,
+          "end": 14.14
+        }
+      ]
+    }
+  ]
+}

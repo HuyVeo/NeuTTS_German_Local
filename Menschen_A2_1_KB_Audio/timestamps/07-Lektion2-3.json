@@ -1,0 +1,983 @@
+{
+  "id": "07-Lektion2-3",
+  "audio_file": "07-Lektion2-3.mp3",
+  "text_file": "07-Lektion2-3.txt",
+  "duration": 68.52,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741266.2643101,
+  "raw_text": "Aufgabe drei. Eins. Wenn ich in eine Wohnung einziehe, stelle ich zuerst das Sofa in das Wohnzimmer. Dann stelle ich das Fernsehgerät vor das Sofa. Das Fernsehgerät muss vor dem Sofa stehen, sonst ist es nicht gemütlich. Alles andere ist unwichtig. Ob nun die Lampe neben dem Schrank steht, der Schrank in der Ecke oder neben dem Sofa, ist egal. Hauptsache ich fühle mich in meiner Wohnung wohl. Wenn ich in eine Wohnung einziehe, renoviere ich erst alles. Wohnzimmer, Küche und Bad müssen besonders ordentlich sein, denn dort sitzen auch mal Gäste. Auch unter dem Sofa muss es sauber sein. Auf dem Sofa liegen ein paar hübsche Kissen, das Fernsehgerät verstecke ich im Schrank. An der Wand hängen Bilder und auf der Kommode stehen Blumen. Ich möchte, dass alles sauber und ordentlich aussieht. Hauptsache, die Gäste fühlen sich in meiner Wohnung wohl.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe drei.",
+      "start": 0.0,
+      "end": 2.2,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 0.98
+        },
+        {
+          "index": 1,
+          "text": "drei.",
+          "start": 0.98,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Eins.",
+      "start": 2.2,
+      "end": 3.62,
+      "words": [
+        {
+          "index": 2,
+          "text": "Eins.",
+          "start": 2.2,
+          "end": 3.62
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Wenn ich in eine Wohnung einziehe, stelle ich zuerst das Sofa in das Wohnzimmer.",
+      "start": 3.62,
+      "end": 9.0,
+      "words": [
+        {
+          "index": 3,
+          "text": "Wenn",
+          "start": 3.62,
+          "end": 4.78
+        },
+        {
+          "index": 4,
+          "text": "ich",
+          "start": 4.78,
+          "end": 4.96
+        },
+        {
+          "index": 5,
+          "text": "in",
+          "start": 4.96,
+          "end": 5.12
+        },
+        {
+          "index": 6,
+          "text": "eine",
+          "start": 5.12,
+          "end": 5.3
+        },
+        {
+          "index": 7,
+          "text": "Wohnung",
+          "start": 5.3,
+          "end": 5.68
+        },
+        {
+          "index": 8,
+          "text": "einziehe,",
+          "start": 5.68,
+          "end": 6.66
+        },
+        {
+          "index": 9,
+          "text": "stelle",
+          "start": 6.66,
+          "end": 6.86
+        },
+        {
+          "index": 10,
+          "text": "ich",
+          "start": 6.86,
+          "end": 6.94
+        },
+        {
+          "index": 11,
+          "text": "zuerst",
+          "start": 6.94,
+          "end": 7.36
+        },
+        {
+          "index": 12,
+          "text": "das",
+          "start": 7.36,
+          "end": 7.58
+        },
+        {
+          "index": 13,
+          "text": "Sofa",
+          "start": 7.58,
+          "end": 7.9
+        },
+        {
+          "index": 14,
+          "text": "in",
+          "start": 7.9,
+          "end": 8.04
+        },
+        {
+          "index": 15,
+          "text": "das",
+          "start": 8.04,
+          "end": 8.2
+        },
+        {
+          "index": 16,
+          "text": "Wohnzimmer.",
+          "start": 8.2,
+          "end": 9.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Dann stelle ich das Fernsehgerät vor das Sofa.",
+      "start": 9.0,
+      "end": 12.08,
+      "words": [
+        {
+          "index": 17,
+          "text": "Dann",
+          "start": 9.0,
+          "end": 9.6
+        },
+        {
+          "index": 18,
+          "text": "stelle",
+          "start": 9.6,
+          "end": 9.94
+        },
+        {
+          "index": 19,
+          "text": "ich",
+          "start": 9.94,
+          "end": 10.06
+        },
+        {
+          "index": 20,
+          "text": "das",
+          "start": 10.06,
+          "end": 10.22
+        },
+        {
+          "index": 21,
+          "text": "Fernsehgerät",
+          "start": 10.22,
+          "end": 10.96
+        },
+        {
+          "index": 22,
+          "text": "vor",
+          "start": 10.96,
+          "end": 11.28
+        },
+        {
+          "index": 23,
+          "text": "das",
+          "start": 11.28,
+          "end": 11.5
+        },
+        {
+          "index": 24,
+          "text": "Sofa.",
+          "start": 11.5,
+          "end": 12.08
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Das Fernsehgerät muss vor dem Sofa stehen, sonst ist es nicht gemütlich.",
+      "start": 12.08,
+      "end": 17.46,
+      "words": [
+        {
+          "index": 25,
+          "text": "Das",
+          "start": 12.08,
+          "end": 12.66
+        },
+        {
+          "index": 26,
+          "text": "Fernsehgerät",
+          "start": 12.66,
+          "end": 13.46
+        },
+        {
+          "index": 27,
+          "text": "muss",
+          "start": 13.46,
+          "end": 13.94
+        },
+        {
+          "index": 28,
+          "text": "vor",
+          "start": 13.94,
+          "end": 14.34
+        },
+        {
+          "index": 29,
+          "text": "dem",
+          "start": 14.34,
+          "end": 14.5
+        },
+        {
+          "index": 30,
+          "text": "Sofa",
+          "start": 14.5,
+          "end": 14.86
+        },
+        {
+          "index": 31,
+          "text": "stehen,",
+          "start": 14.86,
+          "end": 15.62
+        },
+        {
+          "index": 32,
+          "text": "sonst",
+          "start": 15.62,
+          "end": 16.0
+        },
+        {
+          "index": 33,
+          "text": "ist",
+          "start": 16.0,
+          "end": 16.2
+        },
+        {
+          "index": 34,
+          "text": "es",
+          "start": 16.2,
+          "end": 16.34
+        },
+        {
+          "index": 35,
+          "text": "nicht",
+          "start": 16.34,
+          "end": 16.48
+        },
+        {
+          "index": 36,
+          "text": "gemütlich.",
+          "start": 16.48,
+          "end": 17.46
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Alles andere ist unwichtig.",
+      "start": 17.46,
+      "end": 19.64,
+      "words": [
+        {
+          "index": 37,
+          "text": "Alles",
+          "start": 17.46,
+          "end": 18.12
+        },
+        {
+          "index": 38,
+          "text": "andere",
+          "start": 18.12,
+          "end": 18.58
+        },
+        {
+          "index": 39,
+          "text": "ist",
+          "start": 18.58,
+          "end": 18.86
+        },
+        {
+          "index": 40,
+          "text": "unwichtig.",
+          "start": 18.86,
+          "end": 19.64
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ob nun die Lampe neben dem Schrank steht, der Schrank in der Ecke oder neben dem Sofa, ist egal.",
+      "start": 19.64,
+      "end": 25.78,
+      "words": [
+        {
+          "index": 41,
+          "text": "Ob",
+          "start": 19.64,
+          "end": 20.36
+        },
+        {
+          "index": 42,
+          "text": "nun",
+          "start": 20.36,
+          "end": 20.52
+        },
+        {
+          "index": 43,
+          "text": "die",
+          "start": 20.52,
+          "end": 20.66
+        },
+        {
+          "index": 44,
+          "text": "Lampe",
+          "start": 20.66,
+          "end": 21.02
+        },
+        {
+          "index": 45,
+          "text": "neben",
+          "start": 21.02,
+          "end": 21.24
+        },
+        {
+          "index": 46,
+          "text": "dem",
+          "start": 21.24,
+          "end": 21.44
+        },
+        {
+          "index": 47,
+          "text": "Schrank",
+          "start": 21.44,
+          "end": 21.74
+        },
+        {
+          "index": 48,
+          "text": "steht,",
+          "start": 21.74,
+          "end": 22.26
+        },
+        {
+          "index": 49,
+          "text": "der",
+          "start": 22.26,
+          "end": 22.58
+        },
+        {
+          "index": 50,
+          "text": "Schrank",
+          "start": 22.58,
+          "end": 22.94
+        },
+        {
+          "index": 51,
+          "text": "in",
+          "start": 22.94,
+          "end": 23.1
+        },
+        {
+          "index": 52,
+          "text": "der",
+          "start": 23.1,
+          "end": 23.22
+        },
+        {
+          "index": 53,
+          "text": "Ecke",
+          "start": 23.22,
+          "end": 23.52
+        },
+        {
+          "index": 54,
+          "text": "oder",
+          "start": 23.52,
+          "end": 24.02
+        },
+        {
+          "index": 55,
+          "text": "neben",
+          "start": 24.02,
+          "end": 24.3
+        },
+        {
+          "index": 56,
+          "text": "dem",
+          "start": 24.3,
+          "end": 24.46
+        },
+        {
+          "index": 57,
+          "text": "Sofa,",
+          "start": 24.46,
+          "end": 24.96
+        },
+        {
+          "index": 58,
+          "text": "ist",
+          "start": 24.96,
+          "end": 25.2
+        },
+        {
+          "index": 59,
+          "text": "egal.",
+          "start": 25.2,
+          "end": 25.78
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Hauptsache ich fühle mich in meiner Wohnung wohl.",
+      "start": 26.32,
+      "end": 28.98,
+      "words": [
+        {
+          "index": 60,
+          "text": "Hauptsache",
+          "start": 26.32,
+          "end": 26.92
+        },
+        {
+          "index": 61,
+          "text": "ich",
+          "start": 26.92,
+          "end": 27.22
+        },
+        {
+          "index": 62,
+          "text": "fühle",
+          "start": 27.22,
+          "end": 27.56
+        },
+        {
+          "index": 63,
+          "text": "mich",
+          "start": 27.56,
+          "end": 27.7
+        },
+        {
+          "index": 64,
+          "text": "in",
+          "start": 27.7,
+          "end": 27.86
+        },
+        {
+          "index": 65,
+          "text": "meiner",
+          "start": 27.86,
+          "end": 28.12
+        },
+        {
+          "index": 66,
+          "text": "Wohnung",
+          "start": 28.12,
+          "end": 28.46
+        },
+        {
+          "index": 67,
+          "text": "wohl.",
+          "start": 28.46,
+          "end": 28.98
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Wenn ich in eine Wohnung einziehe, renoviere ich erst alles.",
+      "start": 34.42,
+      "end": 38.44,
+      "words": [
+        {
+          "index": 68,
+          "text": "Wenn",
+          "start": 34.42,
+          "end": 34.62
+        },
+        {
+          "index": 69,
+          "text": "ich",
+          "start": 34.62,
+          "end": 34.86
+        },
+        {
+          "index": 70,
+          "text": "in",
+          "start": 34.86,
+          "end": 35.02
+        },
+        {
+          "index": 71,
+          "text": "eine",
+          "start": 35.02,
+          "end": 35.28
+        },
+        {
+          "index": 72,
+          "text": "Wohnung",
+          "start": 35.28,
+          "end": 35.7
+        },
+        {
+          "index": 73,
+          "text": "einziehe,",
+          "start": 35.7,
+          "end": 36.56
+        },
+        {
+          "index": 74,
+          "text": "renoviere",
+          "start": 36.56,
+          "end": 37.2
+        },
+        {
+          "index": 75,
+          "text": "ich",
+          "start": 37.2,
+          "end": 37.46
+        },
+        {
+          "index": 76,
+          "text": "erst",
+          "start": 37.46,
+          "end": 37.74
+        },
+        {
+          "index": 77,
+          "text": "alles.",
+          "start": 37.74,
+          "end": 38.44
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Wohnzimmer, Küche und Bad müssen besonders ordentlich sein, denn dort sitzen auch mal Gäste.",
+      "start": 38.98,
+      "end": 45.48,
+      "words": [
+        {
+          "index": 78,
+          "text": "Wohnzimmer,",
+          "start": 38.98,
+          "end": 39.9
+        },
+        {
+          "index": 79,
+          "text": "Küche",
+          "start": 39.9,
+          "end": 40.28
+        },
+        {
+          "index": 80,
+          "text": "und",
+          "start": 40.28,
+          "end": 40.86
+        },
+        {
+          "index": 81,
+          "text": "Bad",
+          "start": 40.86,
+          "end": 41.2
+        },
+        {
+          "index": 82,
+          "text": "müssen",
+          "start": 41.2,
+          "end": 41.5
+        },
+        {
+          "index": 83,
+          "text": "besonders",
+          "start": 41.5,
+          "end": 42.08
+        },
+        {
+          "index": 84,
+          "text": "ordentlich",
+          "start": 42.08,
+          "end": 42.64
+        },
+        {
+          "index": 85,
+          "text": "sein,",
+          "start": 42.64,
+          "end": 43.26
+        },
+        {
+          "index": 86,
+          "text": "denn",
+          "start": 43.26,
+          "end": 43.52
+        },
+        {
+          "index": 87,
+          "text": "dort",
+          "start": 43.52,
+          "end": 43.82
+        },
+        {
+          "index": 88,
+          "text": "sitzen",
+          "start": 43.82,
+          "end": 44.24
+        },
+        {
+          "index": 89,
+          "text": "auch",
+          "start": 44.24,
+          "end": 44.48
+        },
+        {
+          "index": 90,
+          "text": "mal",
+          "start": 44.48,
+          "end": 44.66
+        },
+        {
+          "index": 91,
+          "text": "Gäste.",
+          "start": 44.66,
+          "end": 45.48
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Auch unter dem Sofa muss es sauber sein.",
+      "start": 46.32,
+      "end": 48.66,
+      "words": [
+        {
+          "index": 92,
+          "text": "Auch",
+          "start": 46.32,
+          "end": 46.42
+        },
+        {
+          "index": 93,
+          "text": "unter",
+          "start": 46.42,
+          "end": 46.78
+        },
+        {
+          "index": 94,
+          "text": "dem",
+          "start": 46.78,
+          "end": 47.02
+        },
+        {
+          "index": 95,
+          "text": "Sofa",
+          "start": 47.02,
+          "end": 47.34
+        },
+        {
+          "index": 96,
+          "text": "muss",
+          "start": 47.34,
+          "end": 47.54
+        },
+        {
+          "index": 97,
+          "text": "es",
+          "start": 47.54,
+          "end": 47.72
+        },
+        {
+          "index": 98,
+          "text": "sauber",
+          "start": 47.72,
+          "end": 48.08
+        },
+        {
+          "index": 99,
+          "text": "sein.",
+          "start": 48.08,
+          "end": 48.66
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Auf dem Sofa liegen ein paar hübsche Kissen, das Fernsehgerät verstecke ich im Schrank.",
+      "start": 49.76,
+      "end": 55.7,
+      "words": [
+        {
+          "index": 100,
+          "text": "Auf",
+          "start": 49.76,
+          "end": 49.8
+        },
+        {
+          "index": 101,
+          "text": "dem",
+          "start": 49.8,
+          "end": 49.98
+        },
+        {
+          "index": 102,
+          "text": "Sofa",
+          "start": 49.98,
+          "end": 50.4
+        },
+        {
+          "index": 103,
+          "text": "liegen",
+          "start": 50.4,
+          "end": 50.98
+        },
+        {
+          "index": 104,
+          "text": "ein",
+          "start": 50.98,
+          "end": 51.26
+        },
+        {
+          "index": 105,
+          "text": "paar",
+          "start": 51.26,
+          "end": 51.38
+        },
+        {
+          "index": 106,
+          "text": "hübsche",
+          "start": 51.38,
+          "end": 51.8
+        },
+        {
+          "index": 107,
+          "text": "Kissen,",
+          "start": 51.8,
+          "end": 52.46
+        },
+        {
+          "index": 108,
+          "text": "das",
+          "start": 52.46,
+          "end": 53.16
+        },
+        {
+          "index": 109,
+          "text": "Fernsehgerät",
+          "start": 53.16,
+          "end": 53.96
+        },
+        {
+          "index": 110,
+          "text": "verstecke",
+          "start": 53.96,
+          "end": 54.66
+        },
+        {
+          "index": 111,
+          "text": "ich",
+          "start": 54.66,
+          "end": 54.88
+        },
+        {
+          "index": 112,
+          "text": "im",
+          "start": 54.88,
+          "end": 55.06
+        },
+        {
+          "index": 113,
+          "text": "Schrank.",
+          "start": 55.06,
+          "end": 55.7
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "An der Wand hängen Bilder und auf der Kommode stehen Blumen.",
+      "start": 56.68,
+      "end": 60.68,
+      "words": [
+        {
+          "index": 114,
+          "text": "An",
+          "start": 56.68,
+          "end": 56.82
+        },
+        {
+          "index": 115,
+          "text": "der",
+          "start": 56.82,
+          "end": 56.96
+        },
+        {
+          "index": 116,
+          "text": "Wand",
+          "start": 56.96,
+          "end": 57.28
+        },
+        {
+          "index": 117,
+          "text": "hängen",
+          "start": 57.28,
+          "end": 57.64
+        },
+        {
+          "index": 118,
+          "text": "Bilder",
+          "start": 57.64,
+          "end": 58.04
+        },
+        {
+          "index": 119,
+          "text": "und",
+          "start": 58.04,
+          "end": 58.86
+        },
+        {
+          "index": 120,
+          "text": "auf",
+          "start": 58.86,
+          "end": 59.1
+        },
+        {
+          "index": 121,
+          "text": "der",
+          "start": 59.1,
+          "end": 59.26
+        },
+        {
+          "index": 122,
+          "text": "Kommode",
+          "start": 59.26,
+          "end": 59.72
+        },
+        {
+          "index": 123,
+          "text": "stehen",
+          "start": 59.72,
+          "end": 60.04
+        },
+        {
+          "index": 124,
+          "text": "Blumen.",
+          "start": 60.04,
+          "end": 60.68
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Ich möchte, dass alles sauber und ordentlich aussieht.",
+      "start": 61.24,
+      "end": 64.16,
+      "words": [
+        {
+          "index": 125,
+          "text": "Ich",
+          "start": 61.24,
+          "end": 61.36
+        },
+        {
+          "index": 126,
+          "text": "möchte,",
+          "start": 61.36,
+          "end": 61.92
+        },
+        {
+          "index": 127,
+          "text": "dass",
+          "start": 61.92,
+          "end": 61.96
+        },
+        {
+          "index": 128,
+          "text": "alles",
+          "start": 61.96,
+          "end": 62.26
+        },
+        {
+          "index": 129,
+          "text": "sauber",
+          "start": 62.26,
+          "end": 62.62
+        },
+        {
+          "index": 130,
+          "text": "und",
+          "start": 62.62,
+          "end": 62.82
+        },
+        {
+          "index": 131,
+          "text": "ordentlich",
+          "start": 62.82,
+          "end": 63.32
+        },
+        {
+          "index": 132,
+          "text": "aussieht.",
+          "start": 63.32,
+          "end": 64.16
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Hauptsache, die Gäste fühlen sich in meiner Wohnung wohl.",
+      "start": 64.78,
+      "end": 67.7,
+      "words": [
+        {
+          "index": 133,
+          "text": "Hauptsache,",
+          "start": 64.78,
+          "end": 65.36
+        },
+        {
+          "index": 134,
+          "text": "die",
+          "start": 65.36,
+          "end": 65.56
+        },
+        {
+          "index": 135,
+          "text": "Gäste",
+          "start": 65.56,
+          "end": 65.92
+        },
+        {
+          "index": 136,
+          "text": "fühlen",
+          "start": 65.92,
+          "end": 66.26
+        },
+        {
+          "index": 137,
+          "text": "sich",
+          "start": 66.26,
+          "end": 66.44
+        },
+        {
+          "index": 138,
+          "text": "in",
+          "start": 66.44,
+          "end": 66.62
+        },
+        {
+          "index": 139,
+          "text": "meiner",
+          "start": 66.62,
+          "end": 66.88
+        },
+        {
+          "index": 140,
+          "text": "Wohnung",
+          "start": 66.88,
+          "end": 67.22
+        },
+        {
+          "index": 141,
+          "text": "wohl.",
+          "start": 67.22,
+          "end": 67.7
+        }
+      ]
+    }
+  ]
+}

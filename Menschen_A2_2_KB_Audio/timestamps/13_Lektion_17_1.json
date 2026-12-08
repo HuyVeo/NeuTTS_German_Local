@@ -1,0 +1,801 @@
+{
+  "id": "13_Lektion_17_1",
+  "audio_file": "13_Lektion_17_1.mp3",
+  "text_file": "13_Lektion_17_1.txt",
+  "duration": 73.25,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742172.9151578,
+  "raw_text": "Lektion siebzehn. Wir wollen nach Rumänien. Aufgabe eins. So, fertig. Habt ihr alles? Ja, nein, warte, Felix. Wo sind denn unsere Regensachen? Hier, ich hab sie. Ah, okay. Am besten, du packst sie ganz oben rein, falls wir sie schnell brauchen. Hab ich schon. Gut, dann kann's ja losgehen. Also, ciao! Tschüss ihr beiden, passt gut auf euch auf. Und passt du gut auf unser Haus auf? Na klar, schreibt mir mal eine Karte. Wir schreiben doch ein Reisetagebuch im Internet, da kannst du immer sehen, wo wir gerade sind. Ciao! Gute Fahrt, ihr zwei! Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion siebzehn.",
+      "start": 0.0,
+      "end": 2.3,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 0.92
+        },
+        {
+          "index": 1,
+          "text": "siebzehn.",
+          "start": 0.92,
+          "end": 2.3
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Wir wollen nach Rumänien.",
+      "start": 2.3,
+      "end": 4.82,
+      "words": [
+        {
+          "index": 2,
+          "text": "Wir",
+          "start": 2.3,
+          "end": 2.9
+        },
+        {
+          "index": 3,
+          "text": "wollen",
+          "start": 2.9,
+          "end": 3.36
+        },
+        {
+          "index": 4,
+          "text": "nach",
+          "start": 3.36,
+          "end": 3.66
+        },
+        {
+          "index": 5,
+          "text": "Rumänien.",
+          "start": 3.66,
+          "end": 4.82
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe eins.",
+      "start": 4.82,
+      "end": 7.0,
+      "words": [
+        {
+          "index": 6,
+          "text": "Aufgabe",
+          "start": 4.82,
+          "end": 5.76
+        },
+        {
+          "index": 7,
+          "text": "eins.",
+          "start": 5.76,
+          "end": 7.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "So, fertig.",
+      "start": 9.96,
+      "end": 11.22,
+      "words": [
+        {
+          "index": 8,
+          "text": "So,",
+          "start": 9.96,
+          "end": 10.48
+        },
+        {
+          "index": 9,
+          "text": "fertig.",
+          "start": 10.48,
+          "end": 11.22
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Habt ihr alles?",
+      "start": 11.72,
+      "end": 12.78,
+      "words": [
+        {
+          "index": 10,
+          "text": "Habt",
+          "start": 11.72,
+          "end": 12.04
+        },
+        {
+          "index": 11,
+          "text": "ihr",
+          "start": 12.04,
+          "end": 12.1
+        },
+        {
+          "index": 12,
+          "text": "alles?",
+          "start": 12.1,
+          "end": 12.78
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Ja, nein, warte, Felix.",
+      "start": 13.34,
+      "end": 16.12,
+      "words": [
+        {
+          "index": 13,
+          "text": "Ja,",
+          "start": 13.34,
+          "end": 13.96
+        },
+        {
+          "index": 14,
+          "text": "nein,",
+          "start": 13.96,
+          "end": 14.94
+        },
+        {
+          "index": 15,
+          "text": "warte,",
+          "start": 14.94,
+          "end": 15.42
+        },
+        {
+          "index": 16,
+          "text": "Felix.",
+          "start": 15.42,
+          "end": 16.12
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Wo sind denn unsere Regensachen?",
+      "start": 16.12,
+      "end": 18.56,
+      "words": [
+        {
+          "index": 17,
+          "text": "Wo",
+          "start": 16.12,
+          "end": 16.68
+        },
+        {
+          "index": 18,
+          "text": "sind",
+          "start": 16.68,
+          "end": 16.88
+        },
+        {
+          "index": 19,
+          "text": "denn",
+          "start": 16.88,
+          "end": 17.06
+        },
+        {
+          "index": 20,
+          "text": "unsere",
+          "start": 17.06,
+          "end": 17.5
+        },
+        {
+          "index": 21,
+          "text": "Regensachen?",
+          "start": 17.5,
+          "end": 18.56
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Hier, ich hab sie.",
+      "start": 19.24,
+      "end": 21.04,
+      "words": [
+        {
+          "index": 22,
+          "text": "Hier,",
+          "start": 19.24,
+          "end": 19.78
+        },
+        {
+          "index": 23,
+          "text": "ich",
+          "start": 19.78,
+          "end": 20.48
+        },
+        {
+          "index": 24,
+          "text": "hab",
+          "start": 20.48,
+          "end": 20.62
+        },
+        {
+          "index": 25,
+          "text": "sie.",
+          "start": 20.62,
+          "end": 21.04
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ah, okay.",
+      "start": 21.48,
+      "end": 22.78,
+      "words": [
+        {
+          "index": 26,
+          "text": "Ah,",
+          "start": 21.48,
+          "end": 21.96
+        },
+        {
+          "index": 27,
+          "text": "okay.",
+          "start": 21.96,
+          "end": 22.78
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Am besten, du packst sie ganz oben rein, falls wir sie schnell brauchen.",
+      "start": 22.78,
+      "end": 27.9,
+      "words": [
+        {
+          "index": 28,
+          "text": "Am",
+          "start": 22.78,
+          "end": 23.56
+        },
+        {
+          "index": 29,
+          "text": "besten,",
+          "start": 23.56,
+          "end": 24.12
+        },
+        {
+          "index": 30,
+          "text": "du",
+          "start": 24.12,
+          "end": 24.18
+        },
+        {
+          "index": 31,
+          "text": "packst",
+          "start": 24.18,
+          "end": 24.6
+        },
+        {
+          "index": 32,
+          "text": "sie",
+          "start": 24.6,
+          "end": 24.72
+        },
+        {
+          "index": 33,
+          "text": "ganz",
+          "start": 24.72,
+          "end": 24.98
+        },
+        {
+          "index": 34,
+          "text": "oben",
+          "start": 24.98,
+          "end": 25.32
+        },
+        {
+          "index": 35,
+          "text": "rein,",
+          "start": 25.32,
+          "end": 26.12
+        },
+        {
+          "index": 36,
+          "text": "falls",
+          "start": 26.12,
+          "end": 26.54
+        },
+        {
+          "index": 37,
+          "text": "wir",
+          "start": 26.54,
+          "end": 26.72
+        },
+        {
+          "index": 38,
+          "text": "sie",
+          "start": 26.72,
+          "end": 26.86
+        },
+        {
+          "index": 39,
+          "text": "schnell",
+          "start": 26.86,
+          "end": 27.16
+        },
+        {
+          "index": 40,
+          "text": "brauchen.",
+          "start": 27.16,
+          "end": 27.9
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Hab ich schon.",
+      "start": 28.26,
+      "end": 29.1,
+      "words": [
+        {
+          "index": 41,
+          "text": "Hab",
+          "start": 28.26,
+          "end": 28.5
+        },
+        {
+          "index": 42,
+          "text": "ich",
+          "start": 28.5,
+          "end": 28.64
+        },
+        {
+          "index": 43,
+          "text": "schon.",
+          "start": 28.64,
+          "end": 29.1
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Gut, dann kann's ja losgehen.",
+      "start": 29.36,
+      "end": 31.92,
+      "words": [
+        {
+          "index": 44,
+          "text": "Gut,",
+          "start": 29.36,
+          "end": 29.98
+        },
+        {
+          "index": 45,
+          "text": "dann",
+          "start": 29.98,
+          "end": 30.62
+        },
+        {
+          "index": 46,
+          "text": "kann's",
+          "start": 30.62,
+          "end": 30.98
+        },
+        {
+          "index": 47,
+          "text": "ja",
+          "start": 30.98,
+          "end": 31.1
+        },
+        {
+          "index": 48,
+          "text": "losgehen.",
+          "start": 31.1,
+          "end": 31.92
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Also, ciao!",
+      "start": 34.88,
+      "end": 36.3,
+      "words": [
+        {
+          "index": 49,
+          "text": "Also,",
+          "start": 34.88,
+          "end": 35.56
+        },
+        {
+          "index": 50,
+          "text": "ciao!",
+          "start": 35.56,
+          "end": 36.3
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Tschüss ihr beiden, passt gut auf euch auf.",
+      "start": 36.8,
+      "end": 39.34,
+      "words": [
+        {
+          "index": 51,
+          "text": "Tschüss",
+          "start": 36.8,
+          "end": 37.08
+        },
+        {
+          "index": 52,
+          "text": "ihr",
+          "start": 37.08,
+          "end": 37.22
+        },
+        {
+          "index": 53,
+          "text": "beiden,",
+          "start": 37.22,
+          "end": 37.98
+        },
+        {
+          "index": 54,
+          "text": "passt",
+          "start": 37.98,
+          "end": 38.22
+        },
+        {
+          "index": 55,
+          "text": "gut",
+          "start": 38.22,
+          "end": 38.4
+        },
+        {
+          "index": 56,
+          "text": "auf",
+          "start": 38.4,
+          "end": 38.62
+        },
+        {
+          "index": 57,
+          "text": "euch",
+          "start": 38.62,
+          "end": 38.82
+        },
+        {
+          "index": 58,
+          "text": "auf.",
+          "start": 38.82,
+          "end": 39.34
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Und passt du gut auf unser Haus auf?",
+      "start": 40.02,
+      "end": 42.44,
+      "words": [
+        {
+          "index": 59,
+          "text": "Und",
+          "start": 40.02,
+          "end": 40.22
+        },
+        {
+          "index": 60,
+          "text": "passt",
+          "start": 40.22,
+          "end": 40.48
+        },
+        {
+          "index": 61,
+          "text": "du",
+          "start": 40.48,
+          "end": 40.76
+        },
+        {
+          "index": 62,
+          "text": "gut",
+          "start": 40.76,
+          "end": 41.08
+        },
+        {
+          "index": 63,
+          "text": "auf",
+          "start": 41.08,
+          "end": 41.28
+        },
+        {
+          "index": 64,
+          "text": "unser",
+          "start": 41.28,
+          "end": 41.52
+        },
+        {
+          "index": 65,
+          "text": "Haus",
+          "start": 41.52,
+          "end": 41.8
+        },
+        {
+          "index": 66,
+          "text": "auf?",
+          "start": 41.8,
+          "end": 42.44
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Na klar, schreibt mir mal eine Karte.",
+      "start": 42.44,
+      "end": 45.66,
+      "words": [
+        {
+          "index": 67,
+          "text": "Na",
+          "start": 42.44,
+          "end": 42.86
+        },
+        {
+          "index": 68,
+          "text": "klar,",
+          "start": 42.86,
+          "end": 43.94
+        },
+        {
+          "index": 69,
+          "text": "schreibt",
+          "start": 43.94,
+          "end": 44.4
+        },
+        {
+          "index": 70,
+          "text": "mir",
+          "start": 44.4,
+          "end": 44.6
+        },
+        {
+          "index": 71,
+          "text": "mal",
+          "start": 44.6,
+          "end": 44.74
+        },
+        {
+          "index": 72,
+          "text": "eine",
+          "start": 44.74,
+          "end": 44.98
+        },
+        {
+          "index": 73,
+          "text": "Karte.",
+          "start": 44.98,
+          "end": 45.66
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Wir schreiben doch ein Reisetagebuch im Internet, da kannst du immer sehen, wo wir gerade sind.",
+      "start": 45.98,
+      "end": 51.9,
+      "words": [
+        {
+          "index": 74,
+          "text": "Wir",
+          "start": 45.98,
+          "end": 46.16
+        },
+        {
+          "index": 75,
+          "text": "schreiben",
+          "start": 46.16,
+          "end": 46.48
+        },
+        {
+          "index": 76,
+          "text": "doch",
+          "start": 46.48,
+          "end": 46.66
+        },
+        {
+          "index": 77,
+          "text": "ein",
+          "start": 46.66,
+          "end": 46.86
+        },
+        {
+          "index": 78,
+          "text": "Reisetagebuch",
+          "start": 46.86,
+          "end": 47.78
+        },
+        {
+          "index": 79,
+          "text": "im",
+          "start": 47.78,
+          "end": 48.02
+        },
+        {
+          "index": 80,
+          "text": "Internet,",
+          "start": 48.02,
+          "end": 48.82
+        },
+        {
+          "index": 81,
+          "text": "da",
+          "start": 48.82,
+          "end": 49.18
+        },
+        {
+          "index": 82,
+          "text": "kannst",
+          "start": 49.18,
+          "end": 49.52
+        },
+        {
+          "index": 83,
+          "text": "du",
+          "start": 49.52,
+          "end": 49.7
+        },
+        {
+          "index": 84,
+          "text": "immer",
+          "start": 49.7,
+          "end": 50.06
+        },
+        {
+          "index": 85,
+          "text": "sehen,",
+          "start": 50.06,
+          "end": 50.58
+        },
+        {
+          "index": 86,
+          "text": "wo",
+          "start": 50.58,
+          "end": 50.68
+        },
+        {
+          "index": 87,
+          "text": "wir",
+          "start": 50.68,
+          "end": 50.86
+        },
+        {
+          "index": 88,
+          "text": "gerade",
+          "start": 50.86,
+          "end": 51.22
+        },
+        {
+          "index": 89,
+          "text": "sind.",
+          "start": 51.22,
+          "end": 51.9
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Ciao!",
+      "start": 52.08,
+      "end": 52.86,
+      "words": [
+        {
+          "index": 90,
+          "text": "Ciao!",
+          "start": 52.08,
+          "end": 52.86
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Gute Fahrt, ihr zwei!",
+      "start": 54.06,
+      "end": 55.54,
+      "words": [
+        {
+          "index": 91,
+          "text": "Gute",
+          "start": 54.06,
+          "end": 54.38
+        },
+        {
+          "index": 92,
+          "text": "Fahrt,",
+          "start": 54.38,
+          "end": 54.76
+        },
+        {
+          "index": 93,
+          "text": "ihr",
+          "start": 54.76,
+          "end": 54.92
+        },
+        {
+          "index": 94,
+          "text": "zwei!",
+          "start": 54.92,
+          "end": 55.54
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+      "start": 60.0,
+      "end": 72.8,
+      "words": [
+        {
+          "index": 95,
+          "text": "Vertraue",
+          "start": 60.0,
+          "end": 61.12
+        },
+        {
+          "index": 96,
+          "text": "und",
+          "start": 72.44,
+          "end": 72.48
+        },
+        {
+          "index": 97,
+          "text": "glaube,",
+          "start": 72.48,
+          "end": 72.52
+        },
+        {
+          "index": 98,
+          "text": "es",
+          "start": 72.52,
+          "end": 72.56
+        },
+        {
+          "index": 99,
+          "text": "hilft,",
+          "start": 72.56,
+          "end": 72.6
+        },
+        {
+          "index": 100,
+          "text": "es",
+          "start": 72.6,
+          "end": 72.64
+        },
+        {
+          "index": 101,
+          "text": "heilt",
+          "start": 72.64,
+          "end": 72.68
+        },
+        {
+          "index": 102,
+          "text": "die",
+          "start": 72.68,
+          "end": 72.72
+        },
+        {
+          "index": 103,
+          "text": "göttliche",
+          "start": 72.72,
+          "end": 72.76
+        },
+        {
+          "index": 104,
+          "text": "Kraft!",
+          "start": 72.76,
+          "end": 72.8
+        }
+      ]
+    }
+  ]
+}

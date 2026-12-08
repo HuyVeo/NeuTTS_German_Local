@@ -1,5 +1,30 @@
 document.addEventListener("DOMContentLoaded", () => {
+    const BOOK_META = {
+        a1_1: {
+            id: "a1_1",
+            title: "Menschen A1.1",
+            viFolder: "Menschen_A1_1_KB_Audio/vi/",
+        },
+        a1_2: {
+            id: "a1_2",
+            title: "Menschen A1.2",
+            viFolder: "Menschen_A1_2_KB_Audio/vi/",
+        },
+        a2_1: {
+            id: "a2_1",
+            title: "Menschen A2.1",
+            viFolder: "Menschen_A2_1_KB_Audio/vi/",
+        },
+        a2_2: {
+            id: "a2_2",
+            title: "Menschen A2.2",
+            viFolder: "Menschen_A2_2_KB_Audio/vi/",
+        },
+    };
+
+    const savedBook = localStorage.getItem("menschen_active_book");
     const state = {
+        activeBook: BOOK_META[savedBook] ? savedBook : "a1_1",
         tracks: [],
         filteredTracks: [],
         activeTrackId: null,
@@ -10,7 +35,7 @@ document.addEventListener("DOMContentLoaded", () => {
         activeSentenceIdx: 0,
         activeWordIdx: -1,
         autoScroll: true,
-        showVi: true,
+        showVi: false,
         loopSentence: false,
         loopTrack: false,
         rafId: null,
@@ -20,6 +45,12 @@ document.addEventListener("DOMContentLoaded", () => {
     // DOM Elements
     const sidebar = document.getElementById("sidebar");
     const sidebarBackdrop = document.getElementById("sidebarBackdrop");
+    const bookSwitcherBtn = document.getElementById("bookSwitcherBtn");
+    const bookMenu = document.getElementById("bookMenu");
+    const bookMenuItems = document.querySelectorAll(".book-menu-item");
+    const brandTitle = document.getElementById("brandTitle");
+    const brandSwitchPill = document.getElementById("brandSwitchPill");
+    const viEditorNote = document.getElementById("viEditorNote");
     const toggleSidebarBtn = document.getElementById("toggleSidebarBtn");
     const closeSidebarBtn = document.getElementById("closeSidebarBtn");
     const trackSearchInput = document.getElementById("trackSearchInput");
@@ -89,19 +120,74 @@ document.addEventListener("DOMContentLoaded", () => {
     closeSidebarBtn.addEventListener("click", () => toggleSidebar(false));
     sidebarBackdrop.addEventListener("click", () => toggleSidebar(false));
 
+    function updateBookHeaderUI() {
+        const meta = BOOK_META[state.activeBook] || BOOK_META.a1_1;
+        brandTitle.textContent = meta.title;
+        brandSwitchPill.textContent = "▾ Đổi sách";
+        document.title = `${meta.title} — Shadowing Đồng Bộ Từng Từ`;
+        if (viEditorNote) {
+            viEditorNote.innerHTML = `Lưu vào thư mục <code>${escapeHtml(meta.viFolder)}</code>.`;
+        }
+        bookMenuItems.forEach((item) => {
+            item.classList.toggle("active", item.dataset.book === state.activeBook);
+        });
+    }
+
+    function setBookMenuOpen(open) {
+        bookMenu.classList.toggle("hidden", !open);
+        bookSwitcherBtn.setAttribute("aria-expanded", String(open));
+    }
+
+    async function switchBook(nextBookId) {
+        setBookMenuOpen(false);
+        if (!BOOK_META[nextBookId] || nextBookId === state.activeBook) return;
+        state.activeBook = nextBookId;
+        state.activeTrackId = null;
+        localStorage.setItem("menschen_active_book", nextBookId);
+        trackSearchInput.value = "";
+        updateBookHeaderUI();
+        await loadTracks();
+    }
+
+    bookSwitcherBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const isOpen = !bookMenu.classList.contains("hidden");
+        setBookMenuOpen(!isOpen);
+    });
+
+    bookMenuItems.forEach((item) => {
+        item.addEventListener("click", (e) => {
+            e.stopPropagation();
+            switchBook(item.dataset.book);
+        });
+    });
+
+    document.addEventListener("click", (e) => {
+        if (!bookMenu.classList.contains("hidden") && !bookMenu.contains(e.target) && !bookSwitcherBtn.contains(e.target)) {
+            setBookMenuOpen(false);
+        }
+    });
+
     // Load tracks
     async function loadTracks(selectTrackId = null) {
-        const res = await fetch("/api/tracks");
+        updateBookHeaderUI();
+        trackList.innerHTML = `<div class="loading-hint">Đang tải danh sách bài...</div>`;
+        const res = await fetch(`/api/tracks?book=${encodeURIComponent(state.activeBook)}`);
         const data = await res.json();
         state.tracks = data.tracks || [];
         applyTrackFilter();
 
-        if (selectTrackId) {
+        if (selectTrackId && state.tracks.some((t) => t.id === selectTrackId)) {
             await selectTrack(selectTrackId);
-        } else if (!state.activeTrackId && state.tracks.length > 0) {
-            const saved = localStorage.getItem("menschen_last_track");
+        } else if (state.tracks.length > 0) {
+            const storageKey = `menschen_last_track_${state.activeBook}`;
+            const saved = localStorage.getItem(storageKey) || (state.activeBook === "a1_1" ? localStorage.getItem("menschen_last_track") : null);
             const exists = state.tracks.some((t) => t.id === saved);
             await selectTrack(exists ? saved : state.tracks[0].id);
+        } else {
+            state.activeTrackId = null;
+            state.sentences = [];
+            sentencesList.innerHTML = `<div class="loading-hint">Chưa có bài học nào trong bộ sách này.</div>`;
         }
     }
 
@@ -160,7 +246,7 @@ document.addEventListener("DOMContentLoaded", () => {
     async function selectTrack(trackId) {
         state.activeTrackId = trackId;
         state.pendingSeekTime = null;
-        localStorage.setItem("menschen_last_track", trackId);
+        localStorage.setItem(`menschen_last_track_${state.activeBook}`, trackId);
         renderTrackList();
 
         audio.pause();
@@ -169,7 +255,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
         sentencesList.innerHTML = `<div class="loading-hint">Đang nạp bài nghe và đồng bộ từng từ...</div>`;
 
-        const res = await fetch(`/api/tracks/${encodeURIComponent(trackId)}`);
+        const res = await fetch(
+            `/api/tracks/${encodeURIComponent(trackId)}?book=${encodeURIComponent(state.activeBook)}`
+        );
         const data = await res.json();
         state.trackData = data;
         state.sentences = data.sentences || [];
@@ -182,8 +270,7 @@ document.addEventListener("DOMContentLoaded", () => {
         syncBadge.textContent = isExact ? "Whisper Sync" : "Ước lượng";
         syncBadge.classList.toggle("approx", !isExact);
 
-        const hasAnyVi = state.sentences.some((s) => s.vi && s.vi.trim().length > 0);
-        toggleViBtn.classList.toggle("active", state.showVi && hasAnyVi);
+        toggleViBtn.classList.toggle("active", state.showVi);
 
         renderSentences();
 
@@ -551,6 +638,7 @@ document.addEventListener("DOMContentLoaded", () => {
         state.showVi = !state.showVi;
         toggleViBtn.classList.toggle("active", state.showVi);
         state.sentenceEls.forEach((el) => el.classList.toggle("vi-hidden", !state.showVi));
+        requestAnimationFrame(repositionFocusBox);
         setTimeout(repositionFocusBox, 40);
     });
 
@@ -630,7 +718,7 @@ document.addEventListener("DOMContentLoaded", () => {
         await fetch(`/api/tracks/${encodeURIComponent(state.activeTrackId)}/text`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ text }),
+            body: JSON.stringify({ book: state.activeBook, text }),
         });
         editorModal.classList.add("hidden");
         await loadTracks(state.activeTrackId);
@@ -648,7 +736,7 @@ document.addEventListener("DOMContentLoaded", () => {
         await fetch(`/api/tracks/${encodeURIComponent(state.activeTrackId)}/vi`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ translations }),
+            body: JSON.stringify({ book: state.activeBook, translations }),
         });
         editorModal.classList.add("hidden");
         state.showVi = true;

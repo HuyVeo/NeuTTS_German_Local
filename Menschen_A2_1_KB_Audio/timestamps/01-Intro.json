@@ -1,0 +1,91 @@
+{
+  "id": "01-Intro",
+  "audio_file": "01-Intro.mp3",
+  "text_file": "01-Intro.txt",
+  "duration": 9.67,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741180.2851422,
+  "raw_text": "Menschen A2, ein Lehrwerk für Deutsch als Fremdsprache, Kursbuch, Huber Verlag, Ismaning.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Menschen A2, ein Lehrwerk für Deutsch als Fremdsprache, Kursbuch, Huber Verlag, Ismaning.",
+      "start": 0.0,
+      "end": 9.06,
+      "words": [
+        {
+          "index": 0,
+          "text": "Menschen",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "index": 1,
+          "text": "A2,",
+          "start": 0.6,
+          "end": 1.68
+        },
+        {
+          "index": 2,
+          "text": "ein",
+          "start": 1.68,
+          "end": 2.2
+        },
+        {
+          "index": 3,
+          "text": "Lehrwerk",
+          "start": 2.2,
+          "end": 2.84
+        },
+        {
+          "index": 4,
+          "text": "für",
+          "start": 2.84,
+          "end": 3.12
+        },
+        {
+          "index": 5,
+          "text": "Deutsch",
+          "start": 3.12,
+          "end": 3.52
+        },
+        {
+          "index": 6,
+          "text": "als",
+          "start": 3.52,
+          "end": 3.82
+        },
+        {
+          "index": 7,
+          "text": "Fremdsprache,",
+          "start": 3.82,
+          "end": 5.22
+        },
+        {
+          "index": 8,
+          "text": "Kursbuch,",
+          "start": 5.22,
+          "end": 6.8
+        },
+        {
+          "index": 9,
+          "text": "Huber",
+          "start": 6.8,
+          "end": 7.44
+        },
+        {
+          "index": 10,
+          "text": "Verlag,",
+          "start": 7.44,
+          "end": 8.42
+        },
+        {
+          "index": 11,
+          "text": "Ismaning.",
+          "start": 8.42,
+          "end": 9.06
+        }
+      ]
+    }
+  ]
+}

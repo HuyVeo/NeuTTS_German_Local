@@ -1,0 +1,387 @@
+{
+  "id": "32 Lektion 21, 1",
+  "audio_file": "32 Lektion 21, 1.mp3",
+  "text_file": "32 Lektion 21, 1.txt",
+  "duration": 48.25,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740460.476993,
+  "raw_text": "Lektion einundzwanzig Bei Rot musst du stehen, bei Grün darfst du gehen. Aufgabe eins Hey Papa, guck mal, die gehen bei Rot, das darf man doch gar nicht. Richtig, Leo. Wie heisst die Regel? Weisst du das noch? Hm, natürlich! Bei Rot musst du stehen, bei Grün darfst du gehen. Sehr gut!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion einundzwanzig Bei Rot musst du stehen, bei Grün darfst du gehen.",
+      "start": 0.0,
+      "end": 6.84,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.12
+        },
+        {
+          "index": 1,
+          "text": "einundzwanzig",
+          "start": 1.12,
+          "end": 2.2
+        },
+        {
+          "index": 2,
+          "text": "Bei",
+          "start": 2.2,
+          "end": 3.0
+        },
+        {
+          "index": 3,
+          "text": "Rot",
+          "start": 3.0,
+          "end": 3.5
+        },
+        {
+          "index": 4,
+          "text": "musst",
+          "start": 3.5,
+          "end": 3.88
+        },
+        {
+          "index": 5,
+          "text": "du",
+          "start": 3.88,
+          "end": 4.08
+        },
+        {
+          "index": 6,
+          "text": "stehen,",
+          "start": 4.08,
+          "end": 4.76
+        },
+        {
+          "index": 7,
+          "text": "bei",
+          "start": 4.76,
+          "end": 5.22
+        },
+        {
+          "index": 8,
+          "text": "Grün",
+          "start": 5.22,
+          "end": 5.72
+        },
+        {
+          "index": 9,
+          "text": "darfst",
+          "start": 5.72,
+          "end": 6.22
+        },
+        {
+          "index": 10,
+          "text": "du",
+          "start": 6.22,
+          "end": 6.34
+        },
+        {
+          "index": 11,
+          "text": "gehen.",
+          "start": 6.34,
+          "end": 6.84
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Aufgabe eins Hey Papa, guck mal, die gehen bei Rot, das darf man doch gar nicht.",
+      "start": 8.24,
+      "end": 21.72,
+      "words": [
+        {
+          "index": 12,
+          "text": "Aufgabe",
+          "start": 8.24,
+          "end": 8.74
+        },
+        {
+          "index": 13,
+          "text": "eins",
+          "start": 8.74,
+          "end": 9.28
+        },
+        {
+          "index": 14,
+          "text": "Hey",
+          "start": 17.02,
+          "end": 17.32
+        },
+        {
+          "index": 15,
+          "text": "Papa,",
+          "start": 17.32,
+          "end": 18.14
+        },
+        {
+          "index": 16,
+          "text": "guck",
+          "start": 18.14,
+          "end": 18.5
+        },
+        {
+          "index": 17,
+          "text": "mal,",
+          "start": 18.5,
+          "end": 19.04
+        },
+        {
+          "index": 18,
+          "text": "die",
+          "start": 19.04,
+          "end": 19.22
+        },
+        {
+          "index": 19,
+          "text": "gehen",
+          "start": 19.22,
+          "end": 19.46
+        },
+        {
+          "index": 20,
+          "text": "bei",
+          "start": 19.46,
+          "end": 19.64
+        },
+        {
+          "index": 21,
+          "text": "Rot,",
+          "start": 19.64,
+          "end": 20.24
+        },
+        {
+          "index": 22,
+          "text": "das",
+          "start": 20.24,
+          "end": 20.52
+        },
+        {
+          "index": 23,
+          "text": "darf",
+          "start": 20.52,
+          "end": 20.78
+        },
+        {
+          "index": 24,
+          "text": "man",
+          "start": 20.78,
+          "end": 20.94
+        },
+        {
+          "index": 25,
+          "text": "doch",
+          "start": 20.94,
+          "end": 21.1
+        },
+        {
+          "index": 26,
+          "text": "gar",
+          "start": 21.1,
+          "end": 21.34
+        },
+        {
+          "index": 27,
+          "text": "nicht.",
+          "start": 21.34,
+          "end": 21.72
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Richtig, Leo.",
+      "start": 21.98,
+      "end": 23.08,
+      "words": [
+        {
+          "index": 28,
+          "text": "Richtig,",
+          "start": 21.98,
+          "end": 22.56
+        },
+        {
+          "index": 29,
+          "text": "Leo.",
+          "start": 22.56,
+          "end": 23.08
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Wie heisst die Regel?",
+      "start": 23.08,
+      "end": 24.86,
+      "words": [
+        {
+          "index": 30,
+          "text": "Wie",
+          "start": 23.08,
+          "end": 23.74
+        },
+        {
+          "index": 31,
+          "text": "heisst",
+          "start": 23.74,
+          "end": 24.06
+        },
+        {
+          "index": 32,
+          "text": "die",
+          "start": 24.06,
+          "end": 24.22
+        },
+        {
+          "index": 33,
+          "text": "Regel?",
+          "start": 24.22,
+          "end": 24.86
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Weisst du das noch?",
+      "start": 24.86,
+      "end": 26.32,
+      "words": [
+        {
+          "index": 34,
+          "text": "Weisst",
+          "start": 24.86,
+          "end": 25.68
+        },
+        {
+          "index": 35,
+          "text": "du",
+          "start": 25.68,
+          "end": 25.78
+        },
+        {
+          "index": 36,
+          "text": "das",
+          "start": 25.78,
+          "end": 25.96
+        },
+        {
+          "index": 37,
+          "text": "noch?",
+          "start": 25.96,
+          "end": 26.32
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Hm, natürlich!",
+      "start": 26.46,
+      "end": 27.96,
+      "words": [
+        {
+          "index": 38,
+          "text": "Hm,",
+          "start": 26.46,
+          "end": 27.02
+        },
+        {
+          "index": 39,
+          "text": "natürlich!",
+          "start": 27.02,
+          "end": 27.96
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Bei Rot musst du stehen, bei Grün darfst du gehen.",
+      "start": 27.96,
+      "end": 31.2,
+      "words": [
+        {
+          "index": 40,
+          "text": "Bei",
+          "start": 27.96,
+          "end": 28.4
+        },
+        {
+          "index": 41,
+          "text": "Rot",
+          "start": 28.4,
+          "end": 28.54
+        },
+        {
+          "index": 42,
+          "text": "musst",
+          "start": 28.54,
+          "end": 28.88
+        },
+        {
+          "index": 43,
+          "text": "du",
+          "start": 28.88,
+          "end": 29.06
+        },
+        {
+          "index": 44,
+          "text": "stehen,",
+          "start": 29.06,
+          "end": 29.64
+        },
+        {
+          "index": 45,
+          "text": "bei",
+          "start": 29.64,
+          "end": 29.84
+        },
+        {
+          "index": 46,
+          "text": "Grün",
+          "start": 29.84,
+          "end": 30.16
+        },
+        {
+          "index": 47,
+          "text": "darfst",
+          "start": 30.16,
+          "end": 30.48
+        },
+        {
+          "index": 48,
+          "text": "du",
+          "start": 30.48,
+          "end": 30.56
+        },
+        {
+          "index": 49,
+          "text": "gehen.",
+          "start": 30.56,
+          "end": 31.2
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Sehr gut!",
+      "start": 31.6,
+      "end": 32.52,
+      "words": [
+        {
+          "index": 50,
+          "text": "Sehr",
+          "start": 31.6,
+          "end": 31.88
+        },
+        {
+          "index": 51,
+          "text": "gut!",
+          "start": 31.88,
+          "end": 32.52
+        }
+      ]
+    }
+  ]
+}

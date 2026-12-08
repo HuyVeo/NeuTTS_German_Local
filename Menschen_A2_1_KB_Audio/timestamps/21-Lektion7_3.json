@@ -1,0 +1,1097 @@
+{
+  "id": "21-Lektion7_3",
+  "audio_file": "21-Lektion7_3.mp3",
+  "text_file": "21-Lektion7_3.txt",
+  "duration": 89.03,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741511.515519,
+  "raw_text": "Aufgabe drei Puh, das war super. Ich fühle mich schon viel schlanker. Wie viel Kilo möchten Sie denn abnehmen? Hm, na ja, so ungefähr acht. Dann sollten wir mal über Ihren Fitnessplan sprechen. Wir könnten montags und mittwochs joggen gehen. Aha, also jeden zweiten Tag? Ist das nicht ein bisschen …? Dienstags und donnerstags könnten wir schwimmen gehen. Wir treffen uns zwischen sieben und viertel nach sieben vor dem Schwimmbad. Einverstanden? Geht es nicht ein bisschen später, so um elf? Und abends sollten Sie keine Kohlenhydrate mehr essen. Abends esse ich gerne Pasta. Nudeln sind Kohlenhydrate. Erlaubt sind nur Obst, Gemüse, Käse oder Fleisch. Aha. Wann fangen wir an? Ich rufe Sie an, dann machen wir einen Termin aus. Auf Wiedersehen. Auf Wiedersehen, Herr Peters! Hi, Amelie! Du sag mal, du hast mir doch von diesem Buch erzählt, Schlank und fit im Schlaf. Kannst du mir das mal leihen?",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe drei Puh, das war super.",
+      "start": 0.0,
+      "end": 8.42,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 1.06
+        },
+        {
+          "index": 1,
+          "text": "drei",
+          "start": 1.06,
+          "end": 1.5
+        },
+        {
+          "index": 2,
+          "text": "Puh,",
+          "start": 4.9,
+          "end": 6.82
+        },
+        {
+          "index": 3,
+          "text": "das",
+          "start": 6.82,
+          "end": 7.42
+        },
+        {
+          "index": 4,
+          "text": "war",
+          "start": 7.42,
+          "end": 7.62
+        },
+        {
+          "index": 5,
+          "text": "super.",
+          "start": 7.62,
+          "end": 8.42
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich fühle mich schon viel schlanker.",
+      "start": 8.42,
+      "end": 10.84,
+      "words": [
+        {
+          "index": 6,
+          "text": "Ich",
+          "start": 8.42,
+          "end": 8.94
+        },
+        {
+          "index": 7,
+          "text": "fühle",
+          "start": 8.94,
+          "end": 9.22
+        },
+        {
+          "index": 8,
+          "text": "mich",
+          "start": 9.22,
+          "end": 9.34
+        },
+        {
+          "index": 9,
+          "text": "schon",
+          "start": 9.34,
+          "end": 9.56
+        },
+        {
+          "index": 10,
+          "text": "viel",
+          "start": 9.56,
+          "end": 9.98
+        },
+        {
+          "index": 11,
+          "text": "schlanker.",
+          "start": 9.98,
+          "end": 10.84
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Wie viel Kilo möchten Sie denn abnehmen?",
+      "start": 11.16,
+      "end": 13.34,
+      "words": [
+        {
+          "index": 12,
+          "text": "Wie",
+          "start": 11.16,
+          "end": 11.32
+        },
+        {
+          "index": 13,
+          "text": "viel",
+          "start": 11.32,
+          "end": 11.6
+        },
+        {
+          "index": 14,
+          "text": "Kilo",
+          "start": 11.6,
+          "end": 11.96
+        },
+        {
+          "index": 15,
+          "text": "möchten",
+          "start": 11.96,
+          "end": 12.28
+        },
+        {
+          "index": 16,
+          "text": "Sie",
+          "start": 12.28,
+          "end": 12.48
+        },
+        {
+          "index": 17,
+          "text": "denn",
+          "start": 12.48,
+          "end": 12.66
+        },
+        {
+          "index": 18,
+          "text": "abnehmen?",
+          "start": 12.66,
+          "end": 13.34
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Hm, na ja, so ungefähr acht.",
+      "start": 13.84,
+      "end": 17.34,
+      "words": [
+        {
+          "index": 19,
+          "text": "Hm,",
+          "start": 13.84,
+          "end": 14.56
+        },
+        {
+          "index": 20,
+          "text": "na",
+          "start": 14.56,
+          "end": 14.76
+        },
+        {
+          "index": 21,
+          "text": "ja,",
+          "start": 14.76,
+          "end": 15.36
+        },
+        {
+          "index": 22,
+          "text": "so",
+          "start": 15.36,
+          "end": 16.0
+        },
+        {
+          "index": 23,
+          "text": "ungefähr",
+          "start": 16.0,
+          "end": 16.54
+        },
+        {
+          "index": 24,
+          "text": "acht.",
+          "start": 16.54,
+          "end": 17.34
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Dann sollten wir mal über Ihren Fitnessplan sprechen.",
+      "start": 17.66,
+      "end": 20.68,
+      "words": [
+        {
+          "index": 25,
+          "text": "Dann",
+          "start": 17.66,
+          "end": 17.82
+        },
+        {
+          "index": 26,
+          "text": "sollten",
+          "start": 17.82,
+          "end": 18.22
+        },
+        {
+          "index": 27,
+          "text": "wir",
+          "start": 18.22,
+          "end": 18.42
+        },
+        {
+          "index": 28,
+          "text": "mal",
+          "start": 18.42,
+          "end": 18.68
+        },
+        {
+          "index": 29,
+          "text": "über",
+          "start": 18.68,
+          "end": 18.94
+        },
+        {
+          "index": 30,
+          "text": "Ihren",
+          "start": 18.94,
+          "end": 19.26
+        },
+        {
+          "index": 31,
+          "text": "Fitnessplan",
+          "start": 19.26,
+          "end": 19.96
+        },
+        {
+          "index": 32,
+          "text": "sprechen.",
+          "start": 19.96,
+          "end": 20.68
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Wir könnten montags und mittwochs joggen gehen.",
+      "start": 20.68,
+      "end": 24.28,
+      "words": [
+        {
+          "index": 33,
+          "text": "Wir",
+          "start": 20.68,
+          "end": 21.38
+        },
+        {
+          "index": 34,
+          "text": "könnten",
+          "start": 21.38,
+          "end": 21.86
+        },
+        {
+          "index": 35,
+          "text": "montags",
+          "start": 21.86,
+          "end": 22.74
+        },
+        {
+          "index": 36,
+          "text": "und",
+          "start": 22.74,
+          "end": 22.94
+        },
+        {
+          "index": 37,
+          "text": "mittwochs",
+          "start": 22.94,
+          "end": 23.5
+        },
+        {
+          "index": 38,
+          "text": "joggen",
+          "start": 23.5,
+          "end": 23.88
+        },
+        {
+          "index": 39,
+          "text": "gehen.",
+          "start": 23.88,
+          "end": 24.28
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Aha, also jeden zweiten Tag?",
+      "start": 24.28,
+      "end": 27.72,
+      "words": [
+        {
+          "index": 40,
+          "text": "Aha,",
+          "start": 24.28,
+          "end": 25.28
+        },
+        {
+          "index": 41,
+          "text": "also",
+          "start": 25.28,
+          "end": 25.78
+        },
+        {
+          "index": 42,
+          "text": "jeden",
+          "start": 25.78,
+          "end": 26.38
+        },
+        {
+          "index": 43,
+          "text": "zweiten",
+          "start": 26.38,
+          "end": 26.96
+        },
+        {
+          "index": 44,
+          "text": "Tag?",
+          "start": 26.96,
+          "end": 27.72
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ist das nicht ein bisschen …?",
+      "start": 28.14,
+      "end": 29.94,
+      "words": [
+        {
+          "index": 45,
+          "text": "Ist",
+          "start": 28.14,
+          "end": 28.34
+        },
+        {
+          "index": 46,
+          "text": "das",
+          "start": 28.34,
+          "end": 28.58
+        },
+        {
+          "index": 47,
+          "text": "nicht",
+          "start": 28.58,
+          "end": 28.82
+        },
+        {
+          "index": 48,
+          "text": "ein",
+          "start": 28.82,
+          "end": 29.04
+        },
+        {
+          "index": 49,
+          "text": "bisschen",
+          "start": 29.04,
+          "end": 29.44
+        },
+        {
+          "index": 50,
+          "text": "…?",
+          "start": 29.44,
+          "end": 29.94
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Dienstags und donnerstags könnten wir schwimmen gehen.",
+      "start": 29.94,
+      "end": 33.74,
+      "words": [
+        {
+          "index": 51,
+          "text": "Dienstags",
+          "start": 29.94,
+          "end": 30.78
+        },
+        {
+          "index": 52,
+          "text": "und",
+          "start": 30.78,
+          "end": 31.02
+        },
+        {
+          "index": 53,
+          "text": "donnerstags",
+          "start": 31.02,
+          "end": 31.76
+        },
+        {
+          "index": 54,
+          "text": "könnten",
+          "start": 31.76,
+          "end": 32.48
+        },
+        {
+          "index": 55,
+          "text": "wir",
+          "start": 32.48,
+          "end": 32.72
+        },
+        {
+          "index": 56,
+          "text": "schwimmen",
+          "start": 32.72,
+          "end": 33.1
+        },
+        {
+          "index": 57,
+          "text": "gehen.",
+          "start": 33.1,
+          "end": 33.74
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Wir treffen uns zwischen sieben und viertel nach sieben vor dem Schwimmbad.",
+      "start": 33.74,
+      "end": 38.26,
+      "words": [
+        {
+          "index": 58,
+          "text": "Wir",
+          "start": 33.74,
+          "end": 34.26
+        },
+        {
+          "index": 59,
+          "text": "treffen",
+          "start": 34.38,
+          "end": 34.6
+        },
+        {
+          "index": 60,
+          "text": "uns",
+          "start": 34.6,
+          "end": 34.9
+        },
+        {
+          "index": 61,
+          "text": "zwischen",
+          "start": 34.9,
+          "end": 35.28
+        },
+        {
+          "index": 62,
+          "text": "sieben",
+          "start": 35.28,
+          "end": 35.68
+        },
+        {
+          "index": 63,
+          "text": "und",
+          "start": 35.68,
+          "end": 35.92
+        },
+        {
+          "index": 64,
+          "text": "viertel",
+          "start": 35.92,
+          "end": 36.28
+        },
+        {
+          "index": 65,
+          "text": "nach",
+          "start": 36.28,
+          "end": 36.48
+        },
+        {
+          "index": 66,
+          "text": "sieben",
+          "start": 36.48,
+          "end": 36.88
+        },
+        {
+          "index": 67,
+          "text": "vor",
+          "start": 36.88,
+          "end": 37.1
+        },
+        {
+          "index": 68,
+          "text": "dem",
+          "start": 37.1,
+          "end": 37.26
+        },
+        {
+          "index": 69,
+          "text": "Schwimmbad.",
+          "start": 37.26,
+          "end": 38.26
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Einverstanden?",
+      "start": 38.26,
+      "end": 39.18,
+      "words": [
+        {
+          "index": 70,
+          "text": "Einverstanden?",
+          "start": 38.26,
+          "end": 39.18
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Geht es nicht ein bisschen später, so um elf?",
+      "start": 39.7,
+      "end": 43.5,
+      "words": [
+        {
+          "index": 71,
+          "text": "Geht",
+          "start": 39.7,
+          "end": 39.96
+        },
+        {
+          "index": 72,
+          "text": "es",
+          "start": 39.96,
+          "end": 40.1
+        },
+        {
+          "index": 73,
+          "text": "nicht",
+          "start": 40.1,
+          "end": 40.32
+        },
+        {
+          "index": 74,
+          "text": "ein",
+          "start": 40.32,
+          "end": 40.56
+        },
+        {
+          "index": 75,
+          "text": "bisschen",
+          "start": 40.56,
+          "end": 40.94
+        },
+        {
+          "index": 76,
+          "text": "später,",
+          "start": 40.94,
+          "end": 41.54
+        },
+        {
+          "index": 77,
+          "text": "so",
+          "start": 41.54,
+          "end": 42.56
+        },
+        {
+          "index": 78,
+          "text": "um",
+          "start": 42.56,
+          "end": 42.82
+        },
+        {
+          "index": 79,
+          "text": "elf?",
+          "start": 42.82,
+          "end": 43.5
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Und abends sollten Sie keine Kohlenhydrate mehr essen.",
+      "start": 43.5,
+      "end": 47.14,
+      "words": [
+        {
+          "index": 80,
+          "text": "Und",
+          "start": 43.5,
+          "end": 44.08
+        },
+        {
+          "index": 81,
+          "text": "abends",
+          "start": 44.08,
+          "end": 44.62
+        },
+        {
+          "index": 82,
+          "text": "sollten",
+          "start": 44.62,
+          "end": 45.16
+        },
+        {
+          "index": 83,
+          "text": "Sie",
+          "start": 45.16,
+          "end": 45.34
+        },
+        {
+          "index": 84,
+          "text": "keine",
+          "start": 45.34,
+          "end": 45.68
+        },
+        {
+          "index": 85,
+          "text": "Kohlenhydrate",
+          "start": 45.68,
+          "end": 46.54
+        },
+        {
+          "index": 86,
+          "text": "mehr",
+          "start": 46.54,
+          "end": 46.68
+        },
+        {
+          "index": 87,
+          "text": "essen.",
+          "start": 46.68,
+          "end": 47.14
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Abends esse ich gerne Pasta.",
+      "start": 47.7,
+      "end": 49.94,
+      "words": [
+        {
+          "index": 88,
+          "text": "Abends",
+          "start": 47.7,
+          "end": 48.24
+        },
+        {
+          "index": 89,
+          "text": "esse",
+          "start": 48.24,
+          "end": 48.6
+        },
+        {
+          "index": 90,
+          "text": "ich",
+          "start": 48.6,
+          "end": 48.8
+        },
+        {
+          "index": 91,
+          "text": "gerne",
+          "start": 48.8,
+          "end": 49.14
+        },
+        {
+          "index": 92,
+          "text": "Pasta.",
+          "start": 49.14,
+          "end": 49.94
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Nudeln sind Kohlenhydrate.",
+      "start": 50.54,
+      "end": 52.8,
+      "words": [
+        {
+          "index": 93,
+          "text": "Nudeln",
+          "start": 50.54,
+          "end": 51.0
+        },
+        {
+          "index": 94,
+          "text": "sind",
+          "start": 51.0,
+          "end": 51.56
+        },
+        {
+          "index": 95,
+          "text": "Kohlenhydrate.",
+          "start": 51.56,
+          "end": 52.8
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Erlaubt sind nur Obst, Gemüse, Käse oder Fleisch.",
+      "start": 52.8,
+      "end": 56.6,
+      "words": [
+        {
+          "index": 96,
+          "text": "Erlaubt",
+          "start": 52.8,
+          "end": 53.58
+        },
+        {
+          "index": 97,
+          "text": "sind",
+          "start": 53.58,
+          "end": 53.76
+        },
+        {
+          "index": 98,
+          "text": "nur",
+          "start": 53.76,
+          "end": 54.04
+        },
+        {
+          "index": 99,
+          "text": "Obst,",
+          "start": 54.04,
+          "end": 54.6
+        },
+        {
+          "index": 100,
+          "text": "Gemüse,",
+          "start": 54.6,
+          "end": 55.26
+        },
+        {
+          "index": 101,
+          "text": "Käse",
+          "start": 55.26,
+          "end": 55.68
+        },
+        {
+          "index": 102,
+          "text": "oder",
+          "start": 55.68,
+          "end": 55.94
+        },
+        {
+          "index": 103,
+          "text": "Fleisch.",
+          "start": 55.94,
+          "end": 56.6
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Aha.",
+      "start": 57.08,
+      "end": 57.78,
+      "words": [
+        {
+          "index": 104,
+          "text": "Aha.",
+          "start": 57.08,
+          "end": 57.78
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Wann fangen wir an?",
+      "start": 58.16,
+      "end": 59.24,
+      "words": [
+        {
+          "index": 105,
+          "text": "Wann",
+          "start": 58.16,
+          "end": 58.42
+        },
+        {
+          "index": 106,
+          "text": "fangen",
+          "start": 58.42,
+          "end": 58.68
+        },
+        {
+          "index": 107,
+          "text": "wir",
+          "start": 58.68,
+          "end": 58.84
+        },
+        {
+          "index": 108,
+          "text": "an?",
+          "start": 58.84,
+          "end": 59.24
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Ich rufe Sie an, dann machen wir einen Termin aus.",
+      "start": 59.9,
+      "end": 64.02,
+      "words": [
+        {
+          "index": 109,
+          "text": "Ich",
+          "start": 59.9,
+          "end": 60.18
+        },
+        {
+          "index": 110,
+          "text": "rufe",
+          "start": 60.18,
+          "end": 60.58
+        },
+        {
+          "index": 111,
+          "text": "Sie",
+          "start": 60.58,
+          "end": 60.76
+        },
+        {
+          "index": 112,
+          "text": "an,",
+          "start": 60.76,
+          "end": 61.44
+        },
+        {
+          "index": 113,
+          "text": "dann",
+          "start": 61.44,
+          "end": 61.84
+        },
+        {
+          "index": 114,
+          "text": "machen",
+          "start": 61.84,
+          "end": 62.12
+        },
+        {
+          "index": 115,
+          "text": "wir",
+          "start": 62.12,
+          "end": 62.3
+        },
+        {
+          "index": 116,
+          "text": "einen",
+          "start": 62.3,
+          "end": 62.52
+        },
+        {
+          "index": 117,
+          "text": "Termin",
+          "start": 62.52,
+          "end": 62.98
+        },
+        {
+          "index": 118,
+          "text": "aus.",
+          "start": 62.98,
+          "end": 64.02
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Auf Wiedersehen.",
+      "start": 64.02,
+      "end": 65.66,
+      "words": [
+        {
+          "index": 119,
+          "text": "Auf",
+          "start": 64.02,
+          "end": 64.8
+        },
+        {
+          "index": 120,
+          "text": "Wiedersehen.",
+          "start": 64.8,
+          "end": 65.66
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Auf Wiedersehen, Herr Peters!",
+      "start": 65.84,
+      "end": 67.18,
+      "words": [
+        {
+          "index": 121,
+          "text": "Auf",
+          "start": 65.84,
+          "end": 65.98
+        },
+        {
+          "index": 122,
+          "text": "Wiedersehen,",
+          "start": 65.98,
+          "end": 66.46
+        },
+        {
+          "index": 123,
+          "text": "Herr",
+          "start": 66.46,
+          "end": 66.54
+        },
+        {
+          "index": 124,
+          "text": "Peters!",
+          "start": 66.54,
+          "end": 67.18
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Hi, Amelie!",
+      "start": 76.06,
+      "end": 77.22,
+      "words": [
+        {
+          "index": 125,
+          "text": "Hi,",
+          "start": 76.06,
+          "end": 76.52
+        },
+        {
+          "index": 126,
+          "text": "Amelie!",
+          "start": 76.52,
+          "end": 77.22
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Du sag mal, du hast mir doch von diesem Buch erzählt, Schlank und fit im Schlaf.",
+      "start": 77.22,
+      "end": 83.0,
+      "words": [
+        {
+          "index": 127,
+          "text": "Du",
+          "start": 77.22,
+          "end": 77.64
+        },
+        {
+          "index": 128,
+          "text": "sag",
+          "start": 77.64,
+          "end": 77.94
+        },
+        {
+          "index": 129,
+          "text": "mal,",
+          "start": 77.94,
+          "end": 78.4
+        },
+        {
+          "index": 130,
+          "text": "du",
+          "start": 78.4,
+          "end": 78.54
+        },
+        {
+          "index": 131,
+          "text": "hast",
+          "start": 78.54,
+          "end": 78.8
+        },
+        {
+          "index": 132,
+          "text": "mir",
+          "start": 78.8,
+          "end": 78.98
+        },
+        {
+          "index": 133,
+          "text": "doch",
+          "start": 78.98,
+          "end": 79.14
+        },
+        {
+          "index": 134,
+          "text": "von",
+          "start": 79.14,
+          "end": 79.34
+        },
+        {
+          "index": 135,
+          "text": "diesem",
+          "start": 79.34,
+          "end": 79.6
+        },
+        {
+          "index": 136,
+          "text": "Buch",
+          "start": 79.6,
+          "end": 79.98
+        },
+        {
+          "index": 137,
+          "text": "erzählt,",
+          "start": 79.98,
+          "end": 80.8
+        },
+        {
+          "index": 138,
+          "text": "Schlank",
+          "start": 80.8,
+          "end": 81.46
+        },
+        {
+          "index": 139,
+          "text": "und",
+          "start": 81.46,
+          "end": 81.72
+        },
+        {
+          "index": 140,
+          "text": "fit",
+          "start": 81.72,
+          "end": 82.02
+        },
+        {
+          "index": 141,
+          "text": "im",
+          "start": 82.02,
+          "end": 82.22
+        },
+        {
+          "index": 142,
+          "text": "Schlaf.",
+          "start": 82.22,
+          "end": 83.0
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Kannst du mir das mal leihen?",
+      "start": 83.0,
+      "end": 84.86,
+      "words": [
+        {
+          "index": 143,
+          "text": "Kannst",
+          "start": 83.0,
+          "end": 83.58
+        },
+        {
+          "index": 144,
+          "text": "du",
+          "start": 83.58,
+          "end": 83.68
+        },
+        {
+          "index": 145,
+          "text": "mir",
+          "start": 83.68,
+          "end": 83.8
+        },
+        {
+          "index": 146,
+          "text": "das",
+          "start": 83.8,
+          "end": 84.06
+        },
+        {
+          "index": 147,
+          "text": "mal",
+          "start": 84.06,
+          "end": 84.3
+        },
+        {
+          "index": 148,
+          "text": "leihen?",
+          "start": 84.3,
+          "end": 84.86
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1211 @@
+{
+  "id": "33 Modul 7, 1",
+  "audio_file": "33 Modul 7, 1.mp3",
+  "text_file": "33 Modul 7, 1.txt",
+  "duration": 163.34,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740486.0812123,
+  "raw_text": "Modul 7 Ausklang Der Bitte-Danke-Walzer Entschuldigung, Sie verzeihen, dürfen wir mal eben hier vorbei? Sehr freundlich. Herzlichen Dank. Herr Ober, sagen Sie, ist hier noch frei, wir möchten einen Tisch für zwei. Natürlich, bitte nehmen Sie Platz. Was darf ich Ihnen bringen? Jawohl, sehr gern, vielen Dank. Oh, ein Walzer, darf ich bitten, schenken Sie mir diesen Tanz? Darf ich Sie etwas fragen, können Sie mir bitte sagen, wie spät ist es jetzt? Aber natürlich kein Problem, es ist gerade 0 null Uhr zehn. Dankeschön. Bitte, gern geschehen. Müssen Sie wirklich schon gehen? Bitte, bleiben Sie noch etwas hier, machen Sie mir doch die Freude und tanzen den nächsten Walzer noch mit mir? Ach nein, es tut mir wirklich leid, ich habe leider keine Zeit mehr. Ich muss jetzt nach Hause gehen. Wie schade, vielleicht nächstes Mal. Sehr gern, ja auf jeden Fall. Na schön, dann also bis bald. Es hat mich sehr gefreut, der Abend mit Ihnen war schön. Mir hat es auch gut gefallen, Ich freue mich auf ein Wiedersehen.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Modul 7 Ausklang Der Bitte-Danke-Walzer Entschuldigung, Sie verzeihen, dürfen wir mal eben hier vorbei?",
+      "start": 0.0,
+      "end": 31.56,
+      "words": [
+        {
+          "index": 0,
+          "text": "Modul",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "index": 1,
+          "text": "7",
+          "start": 0.64,
+          "end": 0.98
+        },
+        {
+          "index": 2,
+          "text": "Ausklang",
+          "start": 0.98,
+          "end": 2.8
+        },
+        {
+          "index": 3,
+          "text": "Der",
+          "start": 2.8,
+          "end": 3.92
+        },
+        {
+          "index": 4,
+          "text": "Bitte-Danke-Walzer",
+          "start": 3.92,
+          "end": 6.04
+        },
+        {
+          "index": 5,
+          "text": "Entschuldigung,",
+          "start": 20.0,
+          "end": 21.8
+        },
+        {
+          "index": 6,
+          "text": "Sie",
+          "start": 27.34,
+          "end": 27.44
+        },
+        {
+          "index": 7,
+          "text": "verzeihen,",
+          "start": 27.44,
+          "end": 28.68
+        },
+        {
+          "index": 8,
+          "text": "dürfen",
+          "start": 28.68,
+          "end": 29.28
+        },
+        {
+          "index": 9,
+          "text": "wir",
+          "start": 29.28,
+          "end": 29.64
+        },
+        {
+          "index": 10,
+          "text": "mal",
+          "start": 29.64,
+          "end": 30.0
+        },
+        {
+          "index": 11,
+          "text": "eben",
+          "start": 30.0,
+          "end": 30.46
+        },
+        {
+          "index": 12,
+          "text": "hier",
+          "start": 30.46,
+          "end": 30.74
+        },
+        {
+          "index": 13,
+          "text": "vorbei?",
+          "start": 30.74,
+          "end": 31.56
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Sehr freundlich.",
+      "start": 32.82,
+      "end": 33.94,
+      "words": [
+        {
+          "index": 14,
+          "text": "Sehr",
+          "start": 32.82,
+          "end": 33.06
+        },
+        {
+          "index": 15,
+          "text": "freundlich.",
+          "start": 33.06,
+          "end": 33.94
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Herzlichen Dank.",
+      "start": 34.72,
+      "end": 35.76,
+      "words": [
+        {
+          "index": 16,
+          "text": "Herzlichen",
+          "start": 34.72,
+          "end": 35.24
+        },
+        {
+          "index": 17,
+          "text": "Dank.",
+          "start": 35.24,
+          "end": 35.76
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Herr Ober, sagen Sie, ist hier noch frei, wir möchten einen Tisch für zwei.",
+      "start": 38.34,
+      "end": 44.7,
+      "words": [
+        {
+          "index": 18,
+          "text": "Herr",
+          "start": 38.34,
+          "end": 38.64
+        },
+        {
+          "index": 19,
+          "text": "Ober,",
+          "start": 38.64,
+          "end": 39.22
+        },
+        {
+          "index": 20,
+          "text": "sagen",
+          "start": 39.22,
+          "end": 39.54
+        },
+        {
+          "index": 21,
+          "text": "Sie,",
+          "start": 39.54,
+          "end": 40.02
+        },
+        {
+          "index": 22,
+          "text": "ist",
+          "start": 40.02,
+          "end": 40.16
+        },
+        {
+          "index": 23,
+          "text": "hier",
+          "start": 40.16,
+          "end": 40.4
+        },
+        {
+          "index": 24,
+          "text": "noch",
+          "start": 40.4,
+          "end": 40.66
+        },
+        {
+          "index": 25,
+          "text": "frei,",
+          "start": 40.66,
+          "end": 41.48
+        },
+        {
+          "index": 26,
+          "text": "wir",
+          "start": 41.48,
+          "end": 42.24
+        },
+        {
+          "index": 27,
+          "text": "möchten",
+          "start": 42.24,
+          "end": 42.72
+        },
+        {
+          "index": 28,
+          "text": "einen",
+          "start": 42.72,
+          "end": 43.2
+        },
+        {
+          "index": 29,
+          "text": "Tisch",
+          "start": 43.2,
+          "end": 43.64
+        },
+        {
+          "index": 30,
+          "text": "für",
+          "start": 43.64,
+          "end": 43.94
+        },
+        {
+          "index": 31,
+          "text": "zwei.",
+          "start": 43.94,
+          "end": 44.7
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Natürlich, bitte nehmen Sie Platz.",
+      "start": 46.08,
+      "end": 49.06,
+      "words": [
+        {
+          "index": 32,
+          "text": "Natürlich,",
+          "start": 46.08,
+          "end": 47.0
+        },
+        {
+          "index": 33,
+          "text": "bitte",
+          "start": 47.0,
+          "end": 47.52
+        },
+        {
+          "index": 34,
+          "text": "nehmen",
+          "start": 47.86,
+          "end": 48.18
+        },
+        {
+          "index": 35,
+          "text": "Sie",
+          "start": 48.18,
+          "end": 48.34
+        },
+        {
+          "index": 36,
+          "text": "Platz.",
+          "start": 48.34,
+          "end": 49.06
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Was darf ich Ihnen bringen?",
+      "start": 52.54,
+      "end": 54.08,
+      "words": [
+        {
+          "index": 37,
+          "text": "Was",
+          "start": 52.54,
+          "end": 52.78
+        },
+        {
+          "index": 38,
+          "text": "darf",
+          "start": 52.78,
+          "end": 52.96
+        },
+        {
+          "index": 39,
+          "text": "ich",
+          "start": 52.96,
+          "end": 53.14
+        },
+        {
+          "index": 40,
+          "text": "Ihnen",
+          "start": 53.14,
+          "end": 53.3
+        },
+        {
+          "index": 41,
+          "text": "bringen?",
+          "start": 53.3,
+          "end": 54.08
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Jawohl, sehr gern, vielen Dank.",
+      "start": 55.44,
+      "end": 58.76,
+      "words": [
+        {
+          "index": 42,
+          "text": "Jawohl,",
+          "start": 55.44,
+          "end": 56.1
+        },
+        {
+          "index": 43,
+          "text": "sehr",
+          "start": 56.1,
+          "end": 57.24
+        },
+        {
+          "index": 44,
+          "text": "gern,",
+          "start": 57.24,
+          "end": 57.82
+        },
+        {
+          "index": 45,
+          "text": "vielen",
+          "start": 57.82,
+          "end": 58.24
+        },
+        {
+          "index": 46,
+          "text": "Dank.",
+          "start": 58.24,
+          "end": 58.76
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Oh, ein Walzer, darf ich bitten, schenken Sie mir diesen Tanz?",
+      "start": 60.36,
+      "end": 65.62,
+      "words": [
+        {
+          "index": 47,
+          "text": "Oh,",
+          "start": 60.36,
+          "end": 60.84
+        },
+        {
+          "index": 48,
+          "text": "ein",
+          "start": 60.84,
+          "end": 61.04
+        },
+        {
+          "index": 49,
+          "text": "Walzer,",
+          "start": 61.04,
+          "end": 61.84
+        },
+        {
+          "index": 50,
+          "text": "darf",
+          "start": 61.84,
+          "end": 62.24
+        },
+        {
+          "index": 51,
+          "text": "ich",
+          "start": 62.24,
+          "end": 62.44
+        },
+        {
+          "index": 52,
+          "text": "bitten,",
+          "start": 62.44,
+          "end": 63.26
+        },
+        {
+          "index": 53,
+          "text": "schenken",
+          "start": 63.26,
+          "end": 63.98
+        },
+        {
+          "index": 54,
+          "text": "Sie",
+          "start": 63.98,
+          "end": 64.16
+        },
+        {
+          "index": 55,
+          "text": "mir",
+          "start": 64.16,
+          "end": 64.34
+        },
+        {
+          "index": 56,
+          "text": "diesen",
+          "start": 64.34,
+          "end": 64.68
+        },
+        {
+          "index": 57,
+          "text": "Tanz?",
+          "start": 64.68,
+          "end": 65.62
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Darf ich Sie etwas fragen, können Sie mir bitte sagen, wie spät ist es jetzt?",
+      "start": 67.98,
+      "end": 76.82,
+      "words": [
+        {
+          "index": 58,
+          "text": "Darf",
+          "start": 67.98,
+          "end": 68.44
+        },
+        {
+          "index": 59,
+          "text": "ich",
+          "start": 68.44,
+          "end": 68.54
+        },
+        {
+          "index": 60,
+          "text": "Sie",
+          "start": 68.54,
+          "end": 68.74
+        },
+        {
+          "index": 61,
+          "text": "etwas",
+          "start": 68.74,
+          "end": 69.46
+        },
+        {
+          "index": 62,
+          "text": "fragen,",
+          "start": 69.46,
+          "end": 70.68
+        },
+        {
+          "index": 63,
+          "text": "können",
+          "start": 70.68,
+          "end": 71.58
+        },
+        {
+          "index": 64,
+          "text": "Sie",
+          "start": 71.58,
+          "end": 71.94
+        },
+        {
+          "index": 65,
+          "text": "mir",
+          "start": 71.94,
+          "end": 72.26
+        },
+        {
+          "index": 66,
+          "text": "bitte",
+          "start": 72.26,
+          "end": 72.7
+        },
+        {
+          "index": 67,
+          "text": "sagen,",
+          "start": 72.7,
+          "end": 73.9
+        },
+        {
+          "index": 68,
+          "text": "wie",
+          "start": 73.9,
+          "end": 75.24
+        },
+        {
+          "index": 69,
+          "text": "spät",
+          "start": 75.24,
+          "end": 75.78
+        },
+        {
+          "index": 70,
+          "text": "ist",
+          "start": 75.78,
+          "end": 75.96
+        },
+        {
+          "index": 71,
+          "text": "es",
+          "start": 75.96,
+          "end": 76.14
+        },
+        {
+          "index": 72,
+          "text": "jetzt?",
+          "start": 76.14,
+          "end": 76.82
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Aber natürlich kein Problem, es ist gerade 0 null Uhr zehn.",
+      "start": 80.32,
+      "end": 86.52,
+      "words": [
+        {
+          "index": 73,
+          "text": "Aber",
+          "start": 80.32,
+          "end": 80.6
+        },
+        {
+          "index": 74,
+          "text": "natürlich",
+          "start": 80.6,
+          "end": 81.28
+        },
+        {
+          "index": 75,
+          "text": "kein",
+          "start": 81.28,
+          "end": 82.16
+        },
+        {
+          "index": 76,
+          "text": "Problem,",
+          "start": 82.16,
+          "end": 83.28
+        },
+        {
+          "index": 77,
+          "text": "es",
+          "start": 83.28,
+          "end": 84.14
+        },
+        {
+          "index": 78,
+          "text": "ist",
+          "start": 84.14,
+          "end": 84.42
+        },
+        {
+          "index": 79,
+          "text": "gerade",
+          "start": 84.42,
+          "end": 85.02
+        },
+        {
+          "index": 80,
+          "text": "0",
+          "start": 85.02,
+          "end": 85.34
+        },
+        {
+          "index": 81,
+          "text": "null",
+          "start": 85.34,
+          "end": 85.38
+        },
+        {
+          "index": 82,
+          "text": "Uhr",
+          "start": 85.38,
+          "end": 85.66
+        },
+        {
+          "index": 83,
+          "text": "zehn.",
+          "start": 85.66,
+          "end": 86.52
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Dankeschön.",
+      "start": 87.74,
+      "end": 88.56,
+      "words": [
+        {
+          "index": 84,
+          "text": "Dankeschön.",
+          "start": 87.74,
+          "end": 88.56
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Bitte, gern geschehen.",
+      "start": 89.5,
+      "end": 91.8,
+      "words": [
+        {
+          "index": 85,
+          "text": "Bitte,",
+          "start": 89.5,
+          "end": 90.52
+        },
+        {
+          "index": 86,
+          "text": "gern",
+          "start": 90.52,
+          "end": 90.9
+        },
+        {
+          "index": 87,
+          "text": "geschehen.",
+          "start": 90.9,
+          "end": 91.8
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Müssen Sie wirklich schon gehen?",
+      "start": 94.14,
+      "end": 95.96,
+      "words": [
+        {
+          "index": 88,
+          "text": "Müssen",
+          "start": 94.14,
+          "end": 94.46
+        },
+        {
+          "index": 89,
+          "text": "Sie",
+          "start": 94.46,
+          "end": 94.62
+        },
+        {
+          "index": 90,
+          "text": "wirklich",
+          "start": 94.62,
+          "end": 94.94
+        },
+        {
+          "index": 91,
+          "text": "schon",
+          "start": 94.94,
+          "end": 95.26
+        },
+        {
+          "index": 92,
+          "text": "gehen?",
+          "start": 95.26,
+          "end": 95.96
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Bitte, bleiben Sie noch etwas hier, machen Sie mir doch die Freude und tanzen den nächsten Walzer noch mit mir?",
+      "start": 97.4,
+      "end": 106.14,
+      "words": [
+        {
+          "index": 93,
+          "text": "Bitte,",
+          "start": 97.4,
+          "end": 98.32
+        },
+        {
+          "index": 94,
+          "text": "bleiben",
+          "start": 98.32,
+          "end": 98.96
+        },
+        {
+          "index": 95,
+          "text": "Sie",
+          "start": 98.96,
+          "end": 99.12
+        },
+        {
+          "index": 96,
+          "text": "noch",
+          "start": 99.12,
+          "end": 99.3
+        },
+        {
+          "index": 97,
+          "text": "etwas",
+          "start": 99.3,
+          "end": 99.6
+        },
+        {
+          "index": 98,
+          "text": "hier,",
+          "start": 99.6,
+          "end": 100.54
+        },
+        {
+          "index": 99,
+          "text": "machen",
+          "start": 100.54,
+          "end": 101.52
+        },
+        {
+          "index": 100,
+          "text": "Sie",
+          "start": 101.52,
+          "end": 101.72
+        },
+        {
+          "index": 101,
+          "text": "mir",
+          "start": 101.72,
+          "end": 101.86
+        },
+        {
+          "index": 102,
+          "text": "doch",
+          "start": 101.86,
+          "end": 102.04
+        },
+        {
+          "index": 103,
+          "text": "die",
+          "start": 102.04,
+          "end": 102.2
+        },
+        {
+          "index": 104,
+          "text": "Freude",
+          "start": 102.2,
+          "end": 102.62
+        },
+        {
+          "index": 105,
+          "text": "und",
+          "start": 102.62,
+          "end": 103.0
+        },
+        {
+          "index": 106,
+          "text": "tanzen",
+          "start": 103.0,
+          "end": 104.14
+        },
+        {
+          "index": 107,
+          "text": "den",
+          "start": 104.14,
+          "end": 104.34
+        },
+        {
+          "index": 108,
+          "text": "nächsten",
+          "start": 104.34,
+          "end": 104.7
+        },
+        {
+          "index": 109,
+          "text": "Walzer",
+          "start": 104.7,
+          "end": 105.2
+        },
+        {
+          "index": 110,
+          "text": "noch",
+          "start": 105.2,
+          "end": 105.42
+        },
+        {
+          "index": 111,
+          "text": "mit",
+          "start": 105.42,
+          "end": 105.64
+        },
+        {
+          "index": 112,
+          "text": "mir?",
+          "start": 105.64,
+          "end": 106.14
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Ach nein, es tut mir wirklich leid, ich habe leider keine Zeit mehr.",
+      "start": 109.32,
+      "end": 115.8,
+      "words": [
+        {
+          "index": 113,
+          "text": "Ach",
+          "start": 109.32,
+          "end": 109.66
+        },
+        {
+          "index": 114,
+          "text": "nein,",
+          "start": 109.66,
+          "end": 110.12
+        },
+        {
+          "index": 115,
+          "text": "es",
+          "start": 110.12,
+          "end": 110.32
+        },
+        {
+          "index": 116,
+          "text": "tut",
+          "start": 110.32,
+          "end": 110.62
+        },
+        {
+          "index": 117,
+          "text": "mir",
+          "start": 110.62,
+          "end": 110.84
+        },
+        {
+          "index": 118,
+          "text": "wirklich",
+          "start": 110.84,
+          "end": 111.36
+        },
+        {
+          "index": 119,
+          "text": "leid,",
+          "start": 111.36,
+          "end": 112.26
+        },
+        {
+          "index": 120,
+          "text": "ich",
+          "start": 112.26,
+          "end": 112.92
+        },
+        {
+          "index": 121,
+          "text": "habe",
+          "start": 112.92,
+          "end": 113.42
+        },
+        {
+          "index": 122,
+          "text": "leider",
+          "start": 113.42,
+          "end": 113.86
+        },
+        {
+          "index": 123,
+          "text": "keine",
+          "start": 113.86,
+          "end": 114.44
+        },
+        {
+          "index": 124,
+          "text": "Zeit",
+          "start": 114.44,
+          "end": 115.04
+        },
+        {
+          "index": 125,
+          "text": "mehr.",
+          "start": 115.04,
+          "end": 115.8
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Ich muss jetzt nach Hause gehen.",
+      "start": 116.62,
+      "end": 118.72,
+      "words": [
+        {
+          "index": 126,
+          "text": "Ich",
+          "start": 116.62,
+          "end": 116.9
+        },
+        {
+          "index": 127,
+          "text": "muss",
+          "start": 116.9,
+          "end": 117.24
+        },
+        {
+          "index": 128,
+          "text": "jetzt",
+          "start": 117.24,
+          "end": 117.54
+        },
+        {
+          "index": 129,
+          "text": "nach",
+          "start": 117.54,
+          "end": 117.78
+        },
+        {
+          "index": 130,
+          "text": "Hause",
+          "start": 117.78,
+          "end": 118.06
+        },
+        {
+          "index": 131,
+          "text": "gehen.",
+          "start": 118.06,
+          "end": 118.72
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Wie schade, vielleicht nächstes Mal.",
+      "start": 122.38,
+      "end": 125.3,
+      "words": [
+        {
+          "index": 132,
+          "text": "Wie",
+          "start": 122.38,
+          "end": 122.6
+        },
+        {
+          "index": 133,
+          "text": "schade,",
+          "start": 122.6,
+          "end": 123.46
+        },
+        {
+          "index": 134,
+          "text": "vielleicht",
+          "start": 123.46,
+          "end": 123.74
+        },
+        {
+          "index": 135,
+          "text": "nächstes",
+          "start": 123.74,
+          "end": 124.4
+        },
+        {
+          "index": 136,
+          "text": "Mal.",
+          "start": 124.4,
+          "end": 125.3
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Sehr gern, ja auf jeden Fall.",
+      "start": 125.3,
+      "end": 128.4,
+      "words": [
+        {
+          "index": 137,
+          "text": "Sehr",
+          "start": 125.3,
+          "end": 125.84
+        },
+        {
+          "index": 138,
+          "text": "gern,",
+          "start": 125.84,
+          "end": 126.62
+        },
+        {
+          "index": 139,
+          "text": "ja",
+          "start": 126.62,
+          "end": 126.94
+        },
+        {
+          "index": 140,
+          "text": "auf",
+          "start": 126.94,
+          "end": 127.14
+        },
+        {
+          "index": 141,
+          "text": "jeden",
+          "start": 127.14,
+          "end": 127.5
+        },
+        {
+          "index": 142,
+          "text": "Fall.",
+          "start": 127.5,
+          "end": 128.4
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Na schön, dann also bis bald.",
+      "start": 128.82,
+      "end": 133.04,
+      "words": [
+        {
+          "index": 143,
+          "text": "Na",
+          "start": 128.82,
+          "end": 129.0
+        },
+        {
+          "index": 144,
+          "text": "schön,",
+          "start": 129.0,
+          "end": 129.86
+        },
+        {
+          "index": 145,
+          "text": "dann",
+          "start": 129.86,
+          "end": 130.38
+        },
+        {
+          "index": 146,
+          "text": "also",
+          "start": 130.38,
+          "end": 130.8
+        },
+        {
+          "index": 147,
+          "text": "bis",
+          "start": 130.8,
+          "end": 132.2
+        },
+        {
+          "index": 148,
+          "text": "bald.",
+          "start": 132.2,
+          "end": 133.04
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Es hat mich sehr gefreut, der Abend mit Ihnen war schön.",
+      "start": 136.5,
+      "end": 141.46,
+      "words": [
+        {
+          "index": 149,
+          "text": "Es",
+          "start": 136.5,
+          "end": 136.9
+        },
+        {
+          "index": 150,
+          "text": "hat",
+          "start": 136.9,
+          "end": 137.06
+        },
+        {
+          "index": 151,
+          "text": "mich",
+          "start": 137.06,
+          "end": 137.2
+        },
+        {
+          "index": 152,
+          "text": "sehr",
+          "start": 137.2,
+          "end": 137.42
+        },
+        {
+          "index": 153,
+          "text": "gefreut,",
+          "start": 137.42,
+          "end": 138.18
+        },
+        {
+          "index": 154,
+          "text": "der",
+          "start": 138.18,
+          "end": 139.28
+        },
+        {
+          "index": 155,
+          "text": "Abend",
+          "start": 139.28,
+          "end": 139.58
+        },
+        {
+          "index": 156,
+          "text": "mit",
+          "start": 139.58,
+          "end": 139.84
+        },
+        {
+          "index": 157,
+          "text": "Ihnen",
+          "start": 139.84,
+          "end": 140.06
+        },
+        {
+          "index": 158,
+          "text": "war",
+          "start": 140.06,
+          "end": 140.62
+        },
+        {
+          "index": 159,
+          "text": "schön.",
+          "start": 140.62,
+          "end": 141.46
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Mir hat es auch gut gefallen, Ich freue mich auf ein Wiedersehen.",
+      "start": 142.46,
+      "end": 146.58,
+      "words": [
+        {
+          "index": 160,
+          "text": "Mir",
+          "start": 142.46,
+          "end": 142.64
+        },
+        {
+          "index": 161,
+          "text": "hat",
+          "start": 142.64,
+          "end": 142.8
+        },
+        {
+          "index": 162,
+          "text": "es",
+          "start": 142.8,
+          "end": 142.94
+        },
+        {
+          "index": 163,
+          "text": "auch",
+          "start": 142.94,
+          "end": 143.14
+        },
+        {
+          "index": 164,
+          "text": "gut",
+          "start": 143.14,
+          "end": 143.36
+        },
+        {
+          "index": 165,
+          "text": "gefallen,",
+          "start": 143.36,
+          "end": 144.12
+        },
+        {
+          "index": 166,
+          "text": "Ich",
+          "start": 144.16,
+          "end": 144.88
+        },
+        {
+          "index": 167,
+          "text": "freue",
+          "start": 144.88,
+          "end": 145.18
+        },
+        {
+          "index": 168,
+          "text": "mich",
+          "start": 145.18,
+          "end": 145.4
+        },
+        {
+          "index": 169,
+          "text": "auf",
+          "start": 145.4,
+          "end": 145.58
+        },
+        {
+          "index": 170,
+          "text": "ein",
+          "start": 145.58,
+          "end": 145.74
+        },
+        {
+          "index": 171,
+          "text": "Wiedersehen.",
+          "start": 145.74,
+          "end": 146.58
+        }
+      ]
+    }
+  ]
+}

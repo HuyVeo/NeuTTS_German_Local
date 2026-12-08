@@ -1,0 +1,1581 @@
+{
+  "id": "35-Modul4-Ausklang",
+  "audio_file": "35-Modul4-Ausklang.mp3",
+  "text_file": "35-Modul4-Ausklang.txt",
+  "duration": 172.04,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741716.6743364,
+  "raw_text": "Modul 4 Ausklang Liebe geht durch den Magen Ich weiss, dass ich kein Traummann bin, und ich fühle mich auch nicht als Chemie. Ich weiss, dass ich keinen Sixpack hab und den Marathonlauf, den schaff ich nie. Aber wenn ich in meine Küche gehe, fühle ich mich plötzlich so sicher und frei. Und wenn ich dann in meiner Küche stehe, geht alles ganz einfach. Eins, zwei, drei, eins, zuerst die Vorspeise, zwei, und dann die Hauptspeise, drei, danach die Nachspeise und am Ende gibt es keine Fragen mehr, Denn jeder sollte wissen, bitte sehr, Liebe geht durch den Magen. Komm, lass es dir von mir sagen, da kannst du jeden Koch fragen, Liebe geht durch den Magen. Es ist wahr, dass er nicht so toll aussieht und dass er oft ärmacht, wenn er was sagt. Es stimmt, dass er nichts von Mode versteht und dass er keinen sportlichen Körper hat. Aber all diese Fehler stören mich nicht und wenn er mich einlädt, freu ich mich sehr, denn bei ihm ist ein Menü wie ein Liebesgedicht, und wenn du's mal probiert hast, dann willst du mehr. Eins, zuerst die Vorspeise, zwei, und dann die Hauptspeise, drei, danach die Nachspeise und am Ende gibt es keine Fragen mehr, denn jetzt weiss es jeder, bitte sehr, Liebe geht durch den Magen, komm lass es dir von mir sagen, da kannst du jeden Koch fragen, Liebe geht durch den Magen, komm lass es dir von mir sagen.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Modul 4 Ausklang Liebe geht durch den Magen Ich weiss, dass ich kein Traummann bin, und ich fühle mich auch nicht als Chemie.",
+      "start": 0.0,
+      "end": 15.86,
+      "words": [
+        {
+          "index": 0,
+          "text": "Modul",
+          "start": 0.0,
+          "end": 0.88
+        },
+        {
+          "index": 1,
+          "text": "4",
+          "start": 0.88,
+          "end": 1.3
+        },
+        {
+          "index": 2,
+          "text": "Ausklang",
+          "start": 1.3,
+          "end": 2.94
+        },
+        {
+          "index": 3,
+          "text": "Liebe",
+          "start": 2.94,
+          "end": 4.26
+        },
+        {
+          "index": 4,
+          "text": "geht",
+          "start": 4.26,
+          "end": 4.78
+        },
+        {
+          "index": 5,
+          "text": "durch",
+          "start": 4.78,
+          "end": 5.18
+        },
+        {
+          "index": 6,
+          "text": "den",
+          "start": 5.18,
+          "end": 5.48
+        },
+        {
+          "index": 7,
+          "text": "Magen",
+          "start": 5.48,
+          "end": 5.9
+        },
+        {
+          "index": 8,
+          "text": "Ich",
+          "start": 8.58,
+          "end": 9.02
+        },
+        {
+          "index": 9,
+          "text": "weiss,",
+          "start": 9.02,
+          "end": 10.04
+        },
+        {
+          "index": 10,
+          "text": "dass",
+          "start": 10.04,
+          "end": 10.5
+        },
+        {
+          "index": 11,
+          "text": "ich",
+          "start": 10.5,
+          "end": 10.72
+        },
+        {
+          "index": 12,
+          "text": "kein",
+          "start": 10.72,
+          "end": 10.96
+        },
+        {
+          "index": 13,
+          "text": "Traummann",
+          "start": 10.96,
+          "end": 11.6
+        },
+        {
+          "index": 14,
+          "text": "bin,",
+          "start": 11.6,
+          "end": 12.06
+        },
+        {
+          "index": 15,
+          "text": "und",
+          "start": 12.06,
+          "end": 12.76
+        },
+        {
+          "index": 16,
+          "text": "ich",
+          "start": 12.76,
+          "end": 12.96
+        },
+        {
+          "index": 17,
+          "text": "fühle",
+          "start": 12.96,
+          "end": 13.4
+        },
+        {
+          "index": 18,
+          "text": "mich",
+          "start": 13.4,
+          "end": 13.66
+        },
+        {
+          "index": 19,
+          "text": "auch",
+          "start": 13.66,
+          "end": 14.12
+        },
+        {
+          "index": 20,
+          "text": "nicht",
+          "start": 14.12,
+          "end": 14.52
+        },
+        {
+          "index": 21,
+          "text": "als",
+          "start": 14.52,
+          "end": 15.0
+        },
+        {
+          "index": 22,
+          "text": "Chemie.",
+          "start": 15.0,
+          "end": 15.86
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich weiss, dass ich keinen Sixpack hab und den Marathonlauf, den schaff ich nie.",
+      "start": 16.64,
+      "end": 24.0,
+      "words": [
+        {
+          "index": 23,
+          "text": "Ich",
+          "start": 16.64,
+          "end": 16.88
+        },
+        {
+          "index": 24,
+          "text": "weiss,",
+          "start": 16.88,
+          "end": 17.48
+        },
+        {
+          "index": 25,
+          "text": "dass",
+          "start": 17.48,
+          "end": 17.64
+        },
+        {
+          "index": 26,
+          "text": "ich",
+          "start": 17.64,
+          "end": 17.88
+        },
+        {
+          "index": 27,
+          "text": "keinen",
+          "start": 17.88,
+          "end": 18.44
+        },
+        {
+          "index": 28,
+          "text": "Sixpack",
+          "start": 18.44,
+          "end": 19.38
+        },
+        {
+          "index": 29,
+          "text": "hab",
+          "start": 19.38,
+          "end": 19.96
+        },
+        {
+          "index": 30,
+          "text": "und",
+          "start": 19.96,
+          "end": 20.58
+        },
+        {
+          "index": 31,
+          "text": "den",
+          "start": 20.58,
+          "end": 20.8
+        },
+        {
+          "index": 32,
+          "text": "Marathonlauf,",
+          "start": 20.8,
+          "end": 22.3
+        },
+        {
+          "index": 33,
+          "text": "den",
+          "start": 22.3,
+          "end": 22.74
+        },
+        {
+          "index": 34,
+          "text": "schaff",
+          "start": 22.74,
+          "end": 23.1
+        },
+        {
+          "index": 35,
+          "text": "ich",
+          "start": 23.1,
+          "end": 23.4
+        },
+        {
+          "index": 36,
+          "text": "nie.",
+          "start": 23.4,
+          "end": 24.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aber wenn ich in meine Küche gehe, fühle ich mich plötzlich so sicher und frei.",
+      "start": 24.0,
+      "end": 31.98,
+      "words": [
+        {
+          "index": 37,
+          "text": "Aber",
+          "start": 24.0,
+          "end": 24.64
+        },
+        {
+          "index": 38,
+          "text": "wenn",
+          "start": 24.64,
+          "end": 25.02
+        },
+        {
+          "index": 39,
+          "text": "ich",
+          "start": 25.02,
+          "end": 25.48
+        },
+        {
+          "index": 40,
+          "text": "in",
+          "start": 25.48,
+          "end": 25.76
+        },
+        {
+          "index": 41,
+          "text": "meine",
+          "start": 25.76,
+          "end": 26.4
+        },
+        {
+          "index": 42,
+          "text": "Küche",
+          "start": 26.4,
+          "end": 27.24
+        },
+        {
+          "index": 43,
+          "text": "gehe,",
+          "start": 27.24,
+          "end": 28.18
+        },
+        {
+          "index": 44,
+          "text": "fühle",
+          "start": 28.18,
+          "end": 29.06
+        },
+        {
+          "index": 45,
+          "text": "ich",
+          "start": 29.06,
+          "end": 29.18
+        },
+        {
+          "index": 46,
+          "text": "mich",
+          "start": 29.18,
+          "end": 29.36
+        },
+        {
+          "index": 47,
+          "text": "plötzlich",
+          "start": 29.36,
+          "end": 30.0
+        },
+        {
+          "index": 48,
+          "text": "so",
+          "start": 30.0,
+          "end": 30.6
+        },
+        {
+          "index": 49,
+          "text": "sicher",
+          "start": 30.6,
+          "end": 31.08
+        },
+        {
+          "index": 50,
+          "text": "und",
+          "start": 31.08,
+          "end": 31.38
+        },
+        {
+          "index": 51,
+          "text": "frei.",
+          "start": 31.38,
+          "end": 31.98
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Und wenn ich dann in meiner Küche stehe, geht alles ganz einfach.",
+      "start": 32.44,
+      "end": 38.46,
+      "words": [
+        {
+          "index": 52,
+          "text": "Und",
+          "start": 32.44,
+          "end": 32.64
+        },
+        {
+          "index": 53,
+          "text": "wenn",
+          "start": 32.64,
+          "end": 32.88
+        },
+        {
+          "index": 54,
+          "text": "ich",
+          "start": 32.88,
+          "end": 33.14
+        },
+        {
+          "index": 55,
+          "text": "dann",
+          "start": 33.14,
+          "end": 33.36
+        },
+        {
+          "index": 56,
+          "text": "in",
+          "start": 33.36,
+          "end": 33.6
+        },
+        {
+          "index": 57,
+          "text": "meiner",
+          "start": 33.6,
+          "end": 34.26
+        },
+        {
+          "index": 58,
+          "text": "Küche",
+          "start": 34.26,
+          "end": 35.04
+        },
+        {
+          "index": 59,
+          "text": "stehe,",
+          "start": 35.04,
+          "end": 36.16
+        },
+        {
+          "index": 60,
+          "text": "geht",
+          "start": 36.16,
+          "end": 36.58
+        },
+        {
+          "index": 61,
+          "text": "alles",
+          "start": 36.58,
+          "end": 37.04
+        },
+        {
+          "index": 62,
+          "text": "ganz",
+          "start": 37.04,
+          "end": 37.3
+        },
+        {
+          "index": 63,
+          "text": "einfach.",
+          "start": 37.3,
+          "end": 38.46
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Eins, zwei, drei, eins, zuerst die Vorspeise, zwei, und dann die Hauptspeise, drei, danach die Nachspeise und am Ende gibt es keine Fragen mehr,",
+      "start": 38.46,
+      "end": 59.56,
+      "words": [
+        {
+          "index": 64,
+          "text": "Eins,",
+          "start": 38.46,
+          "end": 40.14
+        },
+        {
+          "index": 65,
+          "text": "zwei,",
+          "start": 40.14,
+          "end": 40.6
+        },
+        {
+          "index": 66,
+          "text": "drei,",
+          "start": 40.6,
+          "end": 41.58
+        },
+        {
+          "index": 67,
+          "text": "eins,",
+          "start": 41.58,
+          "end": 42.28
+        },
+        {
+          "index": 68,
+          "text": "zuerst",
+          "start": 45.26,
+          "end": 46.14
+        },
+        {
+          "index": 69,
+          "text": "die",
+          "start": 46.14,
+          "end": 46.36
+        },
+        {
+          "index": 70,
+          "text": "Vorspeise,",
+          "start": 46.36,
+          "end": 48.16
+        },
+        {
+          "index": 71,
+          "text": "zwei,",
+          "start": 48.16,
+          "end": 48.92
+        },
+        {
+          "index": 72,
+          "text": "und",
+          "start": 48.92,
+          "end": 49.86
+        },
+        {
+          "index": 73,
+          "text": "dann",
+          "start": 49.86,
+          "end": 50.04
+        },
+        {
+          "index": 74,
+          "text": "die",
+          "start": 50.04,
+          "end": 50.3
+        },
+        {
+          "index": 75,
+          "text": "Hauptspeise,",
+          "start": 50.3,
+          "end": 52.38
+        },
+        {
+          "index": 76,
+          "text": "drei,",
+          "start": 52.38,
+          "end": 53.5
+        },
+        {
+          "index": 77,
+          "text": "danach",
+          "start": 53.5,
+          "end": 53.86
+        },
+        {
+          "index": 78,
+          "text": "die",
+          "start": 53.86,
+          "end": 54.24
+        },
+        {
+          "index": 79,
+          "text": "Nachspeise",
+          "start": 54.24,
+          "end": 55.68
+        },
+        {
+          "index": 80,
+          "text": "und",
+          "start": 55.68,
+          "end": 56.0
+        },
+        {
+          "index": 81,
+          "text": "am",
+          "start": 56.0,
+          "end": 56.26
+        },
+        {
+          "index": 82,
+          "text": "Ende",
+          "start": 56.26,
+          "end": 56.66
+        },
+        {
+          "index": 83,
+          "text": "gibt",
+          "start": 56.66,
+          "end": 57.42
+        },
+        {
+          "index": 84,
+          "text": "es",
+          "start": 57.42,
+          "end": 57.68
+        },
+        {
+          "index": 85,
+          "text": "keine",
+          "start": 57.68,
+          "end": 58.02
+        },
+        {
+          "index": 86,
+          "text": "Fragen",
+          "start": 58.02,
+          "end": 58.6
+        },
+        {
+          "index": 87,
+          "text": "mehr,",
+          "start": 58.6,
+          "end": 59.56
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Denn jeder sollte wissen, bitte sehr, Liebe geht durch den Magen.",
+      "start": 59.56,
+      "end": 66.78,
+      "words": [
+        {
+          "index": 88,
+          "text": "Denn",
+          "start": 59.56,
+          "end": 60.12
+        },
+        {
+          "index": 89,
+          "text": "jeder",
+          "start": 60.12,
+          "end": 60.54
+        },
+        {
+          "index": 90,
+          "text": "sollte",
+          "start": 60.54,
+          "end": 60.98
+        },
+        {
+          "index": 91,
+          "text": "wissen,",
+          "start": 60.98,
+          "end": 62.16
+        },
+        {
+          "index": 92,
+          "text": "bitte",
+          "start": 62.16,
+          "end": 62.72
+        },
+        {
+          "index": 93,
+          "text": "sehr,",
+          "start": 62.72,
+          "end": 64.46
+        },
+        {
+          "index": 94,
+          "text": "Liebe",
+          "start": 64.46,
+          "end": 64.96
+        },
+        {
+          "index": 95,
+          "text": "geht",
+          "start": 64.96,
+          "end": 65.38
+        },
+        {
+          "index": 96,
+          "text": "durch",
+          "start": 65.38,
+          "end": 65.6
+        },
+        {
+          "index": 97,
+          "text": "den",
+          "start": 65.6,
+          "end": 65.84
+        },
+        {
+          "index": 98,
+          "text": "Magen.",
+          "start": 65.84,
+          "end": 66.78
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Komm, lass es dir von mir sagen, da kannst du jeden Koch fragen, Liebe geht durch den Magen.",
+      "start": 68.22,
+      "end": 79.38,
+      "words": [
+        {
+          "index": 99,
+          "text": "Komm,",
+          "start": 68.22,
+          "end": 68.64
+        },
+        {
+          "index": 100,
+          "text": "lass",
+          "start": 68.64,
+          "end": 68.78
+        },
+        {
+          "index": 101,
+          "text": "es",
+          "start": 68.78,
+          "end": 68.98
+        },
+        {
+          "index": 102,
+          "text": "dir",
+          "start": 68.98,
+          "end": 69.22
+        },
+        {
+          "index": 103,
+          "text": "von",
+          "start": 69.22,
+          "end": 69.5
+        },
+        {
+          "index": 104,
+          "text": "mir",
+          "start": 69.5,
+          "end": 69.72
+        },
+        {
+          "index": 105,
+          "text": "sagen,",
+          "start": 69.72,
+          "end": 71.14
+        },
+        {
+          "index": 106,
+          "text": "da",
+          "start": 71.14,
+          "end": 72.4
+        },
+        {
+          "index": 107,
+          "text": "kannst",
+          "start": 72.4,
+          "end": 72.74
+        },
+        {
+          "index": 108,
+          "text": "du",
+          "start": 72.74,
+          "end": 72.94
+        },
+        {
+          "index": 109,
+          "text": "jeden",
+          "start": 72.94,
+          "end": 73.36
+        },
+        {
+          "index": 110,
+          "text": "Koch",
+          "start": 73.36,
+          "end": 73.68
+        },
+        {
+          "index": 111,
+          "text": "fragen,",
+          "start": 73.68,
+          "end": 75.96
+        },
+        {
+          "index": 112,
+          "text": "Liebe",
+          "start": 75.96,
+          "end": 76.74
+        },
+        {
+          "index": 113,
+          "text": "geht",
+          "start": 76.74,
+          "end": 77.18
+        },
+        {
+          "index": 114,
+          "text": "durch",
+          "start": 77.18,
+          "end": 77.4
+        },
+        {
+          "index": 115,
+          "text": "den",
+          "start": 77.4,
+          "end": 77.64
+        },
+        {
+          "index": 116,
+          "text": "Magen.",
+          "start": 77.64,
+          "end": 79.38
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Es ist wahr, dass er nicht so toll aussieht und dass er oft ärmacht, wenn er was sagt.",
+      "start": 79.38,
+      "end": 91.08,
+      "words": [
+        {
+          "index": 117,
+          "text": "Es",
+          "start": 79.38,
+          "end": 80.08
+        },
+        {
+          "index": 118,
+          "text": "ist",
+          "start": 83.56,
+          "end": 83.78
+        },
+        {
+          "index": 119,
+          "text": "wahr,",
+          "start": 83.78,
+          "end": 84.62
+        },
+        {
+          "index": 120,
+          "text": "dass",
+          "start": 84.62,
+          "end": 84.96
+        },
+        {
+          "index": 121,
+          "text": "er",
+          "start": 84.96,
+          "end": 85.2
+        },
+        {
+          "index": 122,
+          "text": "nicht",
+          "start": 85.2,
+          "end": 85.42
+        },
+        {
+          "index": 123,
+          "text": "so",
+          "start": 85.42,
+          "end": 85.64
+        },
+        {
+          "index": 124,
+          "text": "toll",
+          "start": 85.64,
+          "end": 86.12
+        },
+        {
+          "index": 125,
+          "text": "aussieht",
+          "start": 86.12,
+          "end": 87.12
+        },
+        {
+          "index": 126,
+          "text": "und",
+          "start": 87.12,
+          "end": 87.68
+        },
+        {
+          "index": 127,
+          "text": "dass",
+          "start": 87.68,
+          "end": 87.98
+        },
+        {
+          "index": 128,
+          "text": "er",
+          "start": 87.98,
+          "end": 88.22
+        },
+        {
+          "index": 129,
+          "text": "oft",
+          "start": 88.22,
+          "end": 88.54
+        },
+        {
+          "index": 130,
+          "text": "ärmacht,",
+          "start": 88.54,
+          "end": 89.56
+        },
+        {
+          "index": 131,
+          "text": "wenn",
+          "start": 89.56,
+          "end": 89.92
+        },
+        {
+          "index": 132,
+          "text": "er",
+          "start": 89.92,
+          "end": 90.14
+        },
+        {
+          "index": 133,
+          "text": "was",
+          "start": 90.14,
+          "end": 90.46
+        },
+        {
+          "index": 134,
+          "text": "sagt.",
+          "start": 90.46,
+          "end": 91.08
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Es stimmt, dass er nichts von Mode versteht und dass er keinen sportlichen Körper hat.",
+      "start": 91.3,
+      "end": 98.74,
+      "words": [
+        {
+          "index": 135,
+          "text": "Es",
+          "start": 91.3,
+          "end": 91.58
+        },
+        {
+          "index": 136,
+          "text": "stimmt,",
+          "start": 91.58,
+          "end": 92.32
+        },
+        {
+          "index": 137,
+          "text": "dass",
+          "start": 92.32,
+          "end": 92.86
+        },
+        {
+          "index": 138,
+          "text": "er",
+          "start": 92.86,
+          "end": 93.1
+        },
+        {
+          "index": 139,
+          "text": "nichts",
+          "start": 93.1,
+          "end": 93.34
+        },
+        {
+          "index": 140,
+          "text": "von",
+          "start": 93.34,
+          "end": 93.6
+        },
+        {
+          "index": 141,
+          "text": "Mode",
+          "start": 93.6,
+          "end": 93.98
+        },
+        {
+          "index": 142,
+          "text": "versteht",
+          "start": 93.98,
+          "end": 94.94
+        },
+        {
+          "index": 143,
+          "text": "und",
+          "start": 94.94,
+          "end": 95.52
+        },
+        {
+          "index": 144,
+          "text": "dass",
+          "start": 95.52,
+          "end": 95.8
+        },
+        {
+          "index": 145,
+          "text": "er",
+          "start": 95.8,
+          "end": 96.02
+        },
+        {
+          "index": 146,
+          "text": "keinen",
+          "start": 96.02,
+          "end": 96.42
+        },
+        {
+          "index": 147,
+          "text": "sportlichen",
+          "start": 96.42,
+          "end": 97.22
+        },
+        {
+          "index": 148,
+          "text": "Körper",
+          "start": 97.22,
+          "end": 97.78
+        },
+        {
+          "index": 149,
+          "text": "hat.",
+          "start": 97.78,
+          "end": 98.74
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Aber all diese Fehler stören mich nicht und wenn er mich einlädt, freu ich mich sehr, denn bei ihm ist ein Menü wie ein Liebesgedicht,",
+      "start": 99.1,
+      "end": 110.78,
+      "words": [
+        {
+          "index": 150,
+          "text": "Aber",
+          "start": 99.1,
+          "end": 99.42
+        },
+        {
+          "index": 151,
+          "text": "all",
+          "start": 99.42,
+          "end": 99.82
+        },
+        {
+          "index": 152,
+          "text": "diese",
+          "start": 99.82,
+          "end": 100.2
+        },
+        {
+          "index": 153,
+          "text": "Fehler",
+          "start": 100.2,
+          "end": 100.96
+        },
+        {
+          "index": 154,
+          "text": "stören",
+          "start": 100.96,
+          "end": 101.9
+        },
+        {
+          "index": 155,
+          "text": "mich",
+          "start": 101.9,
+          "end": 102.22
+        },
+        {
+          "index": 156,
+          "text": "nicht",
+          "start": 102.22,
+          "end": 102.78
+        },
+        {
+          "index": 157,
+          "text": "und",
+          "start": 102.78,
+          "end": 103.34
+        },
+        {
+          "index": 158,
+          "text": "wenn",
+          "start": 103.34,
+          "end": 103.66
+        },
+        {
+          "index": 159,
+          "text": "er",
+          "start": 103.66,
+          "end": 103.92
+        },
+        {
+          "index": 160,
+          "text": "mich",
+          "start": 103.92,
+          "end": 104.16
+        },
+        {
+          "index": 161,
+          "text": "einlädt,",
+          "start": 104.16,
+          "end": 105.18
+        },
+        {
+          "index": 162,
+          "text": "freu",
+          "start": 105.18,
+          "end": 105.52
+        },
+        {
+          "index": 163,
+          "text": "ich",
+          "start": 105.52,
+          "end": 105.86
+        },
+        {
+          "index": 164,
+          "text": "mich",
+          "start": 105.86,
+          "end": 106.1
+        },
+        {
+          "index": 165,
+          "text": "sehr,",
+          "start": 106.1,
+          "end": 106.7
+        },
+        {
+          "index": 166,
+          "text": "denn",
+          "start": 106.92,
+          "end": 107.1
+        },
+        {
+          "index": 167,
+          "text": "bei",
+          "start": 107.1,
+          "end": 107.42
+        },
+        {
+          "index": 168,
+          "text": "ihm",
+          "start": 107.42,
+          "end": 107.68
+        },
+        {
+          "index": 169,
+          "text": "ist",
+          "start": 107.68,
+          "end": 107.88
+        },
+        {
+          "index": 170,
+          "text": "ein",
+          "start": 107.88,
+          "end": 108.14
+        },
+        {
+          "index": 171,
+          "text": "Menü",
+          "start": 108.14,
+          "end": 108.68
+        },
+        {
+          "index": 172,
+          "text": "wie",
+          "start": 108.68,
+          "end": 109.1
+        },
+        {
+          "index": 173,
+          "text": "ein",
+          "start": 109.1,
+          "end": 109.38
+        },
+        {
+          "index": 174,
+          "text": "Liebesgedicht,",
+          "start": 109.38,
+          "end": 110.78
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "und wenn du's mal probiert hast, dann willst du mehr.",
+      "start": 110.78,
+      "end": 117.1,
+      "words": [
+        {
+          "index": 175,
+          "text": "und",
+          "start": 110.78,
+          "end": 111.24
+        },
+        {
+          "index": 176,
+          "text": "wenn",
+          "start": 111.24,
+          "end": 111.5
+        },
+        {
+          "index": 177,
+          "text": "du's",
+          "start": 111.5,
+          "end": 111.78
+        },
+        {
+          "index": 178,
+          "text": "mal",
+          "start": 111.78,
+          "end": 111.98
+        },
+        {
+          "index": 179,
+          "text": "probiert",
+          "start": 111.98,
+          "end": 112.74
+        },
+        {
+          "index": 180,
+          "text": "hast,",
+          "start": 112.74,
+          "end": 113.62
+        },
+        {
+          "index": 181,
+          "text": "dann",
+          "start": 113.62,
+          "end": 114.08
+        },
+        {
+          "index": 182,
+          "text": "willst",
+          "start": 114.08,
+          "end": 114.56
+        },
+        {
+          "index": 183,
+          "text": "du",
+          "start": 114.56,
+          "end": 114.82
+        },
+        {
+          "index": 184,
+          "text": "mehr.",
+          "start": 114.82,
+          "end": 117.1
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Eins, zuerst die Vorspeise, zwei, und dann die Hauptspeise, drei, danach die Nachspeise und am Ende gibt es keine Fragen mehr, denn jetzt weiss es jeder,",
+      "start": 117.1,
+      "end": 136.78,
+      "words": [
+        {
+          "index": 185,
+          "text": "Eins,",
+          "start": 117.1,
+          "end": 117.8
+        },
+        {
+          "index": 186,
+          "text": "zuerst",
+          "start": 120.18,
+          "end": 120.9
+        },
+        {
+          "index": 187,
+          "text": "die",
+          "start": 120.9,
+          "end": 121.12
+        },
+        {
+          "index": 188,
+          "text": "Vorspeise,",
+          "start": 121.12,
+          "end": 123.2
+        },
+        {
+          "index": 189,
+          "text": "zwei,",
+          "start": 123.2,
+          "end": 123.92
+        },
+        {
+          "index": 190,
+          "text": "und",
+          "start": 123.92,
+          "end": 124.6
+        },
+        {
+          "index": 191,
+          "text": "dann",
+          "start": 124.6,
+          "end": 124.82
+        },
+        {
+          "index": 192,
+          "text": "die",
+          "start": 124.82,
+          "end": 125.04
+        },
+        {
+          "index": 193,
+          "text": "Hauptspeise,",
+          "start": 125.04,
+          "end": 127.12
+        },
+        {
+          "index": 194,
+          "text": "drei,",
+          "start": 127.12,
+          "end": 127.58
+        },
+        {
+          "index": 195,
+          "text": "danach",
+          "start": 128.26,
+          "end": 128.56
+        },
+        {
+          "index": 196,
+          "text": "die",
+          "start": 128.56,
+          "end": 128.98
+        },
+        {
+          "index": 197,
+          "text": "Nachspeise",
+          "start": 128.98,
+          "end": 130.4
+        },
+        {
+          "index": 198,
+          "text": "und",
+          "start": 130.4,
+          "end": 130.74
+        },
+        {
+          "index": 199,
+          "text": "am",
+          "start": 130.74,
+          "end": 131.02
+        },
+        {
+          "index": 200,
+          "text": "Ende",
+          "start": 131.02,
+          "end": 131.44
+        },
+        {
+          "index": 201,
+          "text": "gibt",
+          "start": 131.44,
+          "end": 132.02
+        },
+        {
+          "index": 202,
+          "text": "es",
+          "start": 132.02,
+          "end": 132.44
+        },
+        {
+          "index": 203,
+          "text": "keine",
+          "start": 132.44,
+          "end": 132.78
+        },
+        {
+          "index": 204,
+          "text": "Fragen",
+          "start": 132.78,
+          "end": 133.38
+        },
+        {
+          "index": 205,
+          "text": "mehr,",
+          "start": 133.38,
+          "end": 134.2
+        },
+        {
+          "index": 206,
+          "text": "denn",
+          "start": 134.64,
+          "end": 134.84
+        },
+        {
+          "index": 207,
+          "text": "jetzt",
+          "start": 134.84,
+          "end": 135.24
+        },
+        {
+          "index": 208,
+          "text": "weiss",
+          "start": 135.24,
+          "end": 135.7
+        },
+        {
+          "index": 209,
+          "text": "es",
+          "start": 135.7,
+          "end": 135.88
+        },
+        {
+          "index": 210,
+          "text": "jeder,",
+          "start": 135.88,
+          "end": 136.78
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "bitte sehr, Liebe geht durch den Magen, komm lass es dir von mir sagen, da kannst du jeden Koch fragen, Liebe geht durch den Magen,",
+      "start": 136.78,
+      "end": 165.42,
+      "words": [
+        {
+          "index": 211,
+          "text": "bitte",
+          "start": 136.78,
+          "end": 137.5
+        },
+        {
+          "index": 212,
+          "text": "sehr,",
+          "start": 137.5,
+          "end": 139.24
+        },
+        {
+          "index": 213,
+          "text": "Liebe",
+          "start": 139.24,
+          "end": 139.68
+        },
+        {
+          "index": 214,
+          "text": "geht",
+          "start": 139.68,
+          "end": 140.08
+        },
+        {
+          "index": 215,
+          "text": "durch",
+          "start": 140.08,
+          "end": 140.34
+        },
+        {
+          "index": 216,
+          "text": "den",
+          "start": 140.34,
+          "end": 140.6
+        },
+        {
+          "index": 217,
+          "text": "Magen,",
+          "start": 140.6,
+          "end": 141.7
+        },
+        {
+          "index": 218,
+          "text": "komm",
+          "start": 142.96,
+          "end": 143.24
+        },
+        {
+          "index": 219,
+          "text": "lass",
+          "start": 143.24,
+          "end": 143.52
+        },
+        {
+          "index": 220,
+          "text": "es",
+          "start": 143.52,
+          "end": 143.72
+        },
+        {
+          "index": 221,
+          "text": "dir",
+          "start": 143.72,
+          "end": 143.94
+        },
+        {
+          "index": 222,
+          "text": "von",
+          "start": 143.94,
+          "end": 144.22
+        },
+        {
+          "index": 223,
+          "text": "mir",
+          "start": 144.22,
+          "end": 144.46
+        },
+        {
+          "index": 224,
+          "text": "sagen,",
+          "start": 144.46,
+          "end": 145.3
+        },
+        {
+          "index": 225,
+          "text": "da",
+          "start": 157.88,
+          "end": 158.96
+        },
+        {
+          "index": 226,
+          "text": "kannst",
+          "start": 158.96,
+          "end": 159.26
+        },
+        {
+          "index": 227,
+          "text": "du",
+          "start": 159.26,
+          "end": 159.46
+        },
+        {
+          "index": 228,
+          "text": "jeden",
+          "start": 159.46,
+          "end": 159.88
+        },
+        {
+          "index": 229,
+          "text": "Koch",
+          "start": 159.88,
+          "end": 160.24
+        },
+        {
+          "index": 230,
+          "text": "fragen,",
+          "start": 160.24,
+          "end": 162.36
+        },
+        {
+          "index": 231,
+          "text": "Liebe",
+          "start": 162.36,
+          "end": 163.3
+        },
+        {
+          "index": 232,
+          "text": "geht",
+          "start": 163.3,
+          "end": 163.7
+        },
+        {
+          "index": 233,
+          "text": "durch",
+          "start": 163.7,
+          "end": 163.94
+        },
+        {
+          "index": 234,
+          "text": "den",
+          "start": 163.94,
+          "end": 164.18
+        },
+        {
+          "index": 235,
+          "text": "Magen,",
+          "start": 164.18,
+          "end": 165.42
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "komm lass es dir von mir sagen.",
+      "start": 165.42,
+      "end": 169.0,
+      "words": [
+        {
+          "index": 236,
+          "text": "komm",
+          "start": 165.42,
+          "end": 166.84
+        },
+        {
+          "index": 237,
+          "text": "lass",
+          "start": 166.84,
+          "end": 167.14
+        },
+        {
+          "index": 238,
+          "text": "es",
+          "start": 167.14,
+          "end": 167.34
+        },
+        {
+          "index": 239,
+          "text": "dir",
+          "start": 167.34,
+          "end": 167.56
+        },
+        {
+          "index": 240,
+          "text": "von",
+          "start": 167.56,
+          "end": 167.84
+        },
+        {
+          "index": 241,
+          "text": "mir",
+          "start": 167.84,
+          "end": 168.08
+        },
+        {
+          "index": 242,
+          "text": "sagen.",
+          "start": 168.08,
+          "end": 169.0
+        }
+      ]
+    }
+  ]
+}

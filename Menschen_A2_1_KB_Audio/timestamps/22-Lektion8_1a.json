@@ -1,0 +1,1169 @@
+{
+  "id": "22-Lektion8_1a",
+  "audio_file": "22-Lektion8_1a.mp3",
+  "text_file": "22-Lektion8_1a.txt",
+  "duration": 132.36,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741538.0909588,
+  "raw_text": "Lektion acht. Hoffentlich ist es nicht das Herz. Aufgabe eins a. Frau, ähm, ähm, ähm, Frau Charlotte Brudler, bitte ins Sprechzimmer. Guten Tag, Frau Brudler, bitte, nehmen Sie Platz. Danke. Danke. Na, was kann ich denn heute für Sie tun, Frau Brudler? Es ist ein Notfall, Herr Doktor. Ein Notfall? Es ist hier, im Bauch, hier, oben links. Und was ist da? Schmerzen. Ich habe Schmerzen. Starke Schmerzen? Nein, nicht sehr stark. Es ist eigentlich mehr ein Druck. Und haben Sie das auch jetzt gerade? Nein, im Moment nicht, aber es kommt immer wieder. Aha. Ich habe mal ins Internet geschaut und da steht, es muss nicht der Magen sein, es kann auch das Herz sein. Vielleicht ist es sogar ein Herzinfarkt. So, aus dem Internet haben Sie das. Na, dann kommen Sie doch mal mit ins Untersuchungszimmer. Hoffentlich ist es nicht das Herz. Ganz ruhig, Frau Brudler. Wir sehen uns das jetzt einfach mal an, ja?",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion acht.",
+      "start": 0.0,
+      "end": 1.8,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 0.98
+        },
+        {
+          "index": 1,
+          "text": "acht.",
+          "start": 0.98,
+          "end": 1.8
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Hoffentlich ist es nicht das Herz.",
+      "start": 1.8,
+      "end": 4.84,
+      "words": [
+        {
+          "index": 2,
+          "text": "Hoffentlich",
+          "start": 1.8,
+          "end": 2.72
+        },
+        {
+          "index": 3,
+          "text": "ist",
+          "start": 2.72,
+          "end": 3.18
+        },
+        {
+          "index": 4,
+          "text": "es",
+          "start": 3.18,
+          "end": 3.44
+        },
+        {
+          "index": 5,
+          "text": "nicht",
+          "start": 3.44,
+          "end": 3.76
+        },
+        {
+          "index": 6,
+          "text": "das",
+          "start": 3.76,
+          "end": 4.16
+        },
+        {
+          "index": 7,
+          "text": "Herz.",
+          "start": 4.16,
+          "end": 4.84
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe eins a.",
+      "start": 5.98,
+      "end": 7.92,
+      "words": [
+        {
+          "index": 8,
+          "text": "Aufgabe",
+          "start": 5.98,
+          "end": 6.66
+        },
+        {
+          "index": 9,
+          "text": "eins",
+          "start": 6.66,
+          "end": 7.26
+        },
+        {
+          "index": 10,
+          "text": "a.",
+          "start": 7.26,
+          "end": 7.92
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Frau, ähm, ähm, ähm, Frau Charlotte Brudler, bitte ins Sprechzimmer.",
+      "start": 22.62,
+      "end": 28.94,
+      "words": [
+        {
+          "index": 11,
+          "text": "Frau,",
+          "start": 22.62,
+          "end": 23.54
+        },
+        {
+          "index": 12,
+          "text": "ähm,",
+          "start": 23.54,
+          "end": 24.78
+        },
+        {
+          "index": 13,
+          "text": "ähm,",
+          "start": 24.78,
+          "end": 25.86
+        },
+        {
+          "index": 14,
+          "text": "ähm,",
+          "start": 25.86,
+          "end": 25.9
+        },
+        {
+          "index": 15,
+          "text": "Frau",
+          "start": 25.9,
+          "end": 26.16
+        },
+        {
+          "index": 16,
+          "text": "Charlotte",
+          "start": 26.16,
+          "end": 26.72
+        },
+        {
+          "index": 17,
+          "text": "Brudler,",
+          "start": 26.72,
+          "end": 27.5
+        },
+        {
+          "index": 18,
+          "text": "bitte",
+          "start": 27.5,
+          "end": 28.0
+        },
+        {
+          "index": 19,
+          "text": "ins",
+          "start": 28.0,
+          "end": 28.26
+        },
+        {
+          "index": 20,
+          "text": "Sprechzimmer.",
+          "start": 28.26,
+          "end": 28.94
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Guten Tag, Frau Brudler, bitte, nehmen Sie Platz.",
+      "start": 35.26,
+      "end": 39.84,
+      "words": [
+        {
+          "index": 21,
+          "text": "Guten",
+          "start": 35.26,
+          "end": 35.64
+        },
+        {
+          "index": 22,
+          "text": "Tag,",
+          "start": 35.64,
+          "end": 36.28
+        },
+        {
+          "index": 23,
+          "text": "Frau",
+          "start": 36.28,
+          "end": 36.38
+        },
+        {
+          "index": 24,
+          "text": "Brudler,",
+          "start": 36.38,
+          "end": 37.3
+        },
+        {
+          "index": 25,
+          "text": "bitte,",
+          "start": 37.3,
+          "end": 38.5
+        },
+        {
+          "index": 26,
+          "text": "nehmen",
+          "start": 38.5,
+          "end": 39.0
+        },
+        {
+          "index": 27,
+          "text": "Sie",
+          "start": 39.0,
+          "end": 39.22
+        },
+        {
+          "index": 28,
+          "text": "Platz.",
+          "start": 39.22,
+          "end": 39.84
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Danke.",
+      "start": 40.44,
+      "end": 41.0,
+      "words": [
+        {
+          "index": 29,
+          "text": "Danke.",
+          "start": 40.44,
+          "end": 41.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Danke.",
+      "start": 41.0,
+      "end": 41.08,
+      "words": [
+        {
+          "index": 30,
+          "text": "Danke.",
+          "start": 41.0,
+          "end": 41.08
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Na, was kann ich denn heute für Sie tun, Frau Brudler?",
+      "start": 51.02,
+      "end": 55.46,
+      "words": [
+        {
+          "index": 31,
+          "text": "Na,",
+          "start": 51.02,
+          "end": 51.68
+        },
+        {
+          "index": 32,
+          "text": "was",
+          "start": 51.68,
+          "end": 52.48
+        },
+        {
+          "index": 33,
+          "text": "kann",
+          "start": 52.48,
+          "end": 52.78
+        },
+        {
+          "index": 34,
+          "text": "ich",
+          "start": 52.78,
+          "end": 52.94
+        },
+        {
+          "index": 35,
+          "text": "denn",
+          "start": 52.94,
+          "end": 53.12
+        },
+        {
+          "index": 36,
+          "text": "heute",
+          "start": 53.12,
+          "end": 53.64
+        },
+        {
+          "index": 37,
+          "text": "für",
+          "start": 53.64,
+          "end": 53.98
+        },
+        {
+          "index": 38,
+          "text": "Sie",
+          "start": 53.98,
+          "end": 54.16
+        },
+        {
+          "index": 39,
+          "text": "tun,",
+          "start": 54.16,
+          "end": 54.66
+        },
+        {
+          "index": 40,
+          "text": "Frau",
+          "start": 54.66,
+          "end": 54.84
+        },
+        {
+          "index": 41,
+          "text": "Brudler?",
+          "start": 54.84,
+          "end": 55.46
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Es ist ein Notfall, Herr Doktor.",
+      "start": 55.64,
+      "end": 57.86,
+      "words": [
+        {
+          "index": 42,
+          "text": "Es",
+          "start": 55.64,
+          "end": 55.84
+        },
+        {
+          "index": 43,
+          "text": "ist",
+          "start": 55.84,
+          "end": 56.1
+        },
+        {
+          "index": 44,
+          "text": "ein",
+          "start": 56.1,
+          "end": 56.34
+        },
+        {
+          "index": 45,
+          "text": "Notfall,",
+          "start": 56.34,
+          "end": 57.14
+        },
+        {
+          "index": 46,
+          "text": "Herr",
+          "start": 57.14,
+          "end": 57.22
+        },
+        {
+          "index": 47,
+          "text": "Doktor.",
+          "start": 57.22,
+          "end": 57.86
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ein Notfall?",
+      "start": 58.36,
+      "end": 59.58,
+      "words": [
+        {
+          "index": 48,
+          "text": "Ein",
+          "start": 58.36,
+          "end": 58.66
+        },
+        {
+          "index": 49,
+          "text": "Notfall?",
+          "start": 58.66,
+          "end": 59.58
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Es ist hier, im Bauch, hier, oben links.",
+      "start": 59.7,
+      "end": 65.5,
+      "words": [
+        {
+          "index": 50,
+          "text": "Es",
+          "start": 59.7,
+          "end": 59.86
+        },
+        {
+          "index": 51,
+          "text": "ist",
+          "start": 59.86,
+          "end": 60.1
+        },
+        {
+          "index": 52,
+          "text": "hier,",
+          "start": 60.1,
+          "end": 60.76
+        },
+        {
+          "index": 53,
+          "text": "im",
+          "start": 60.76,
+          "end": 61.92
+        },
+        {
+          "index": 54,
+          "text": "Bauch,",
+          "start": 61.92,
+          "end": 62.62
+        },
+        {
+          "index": 55,
+          "text": "hier,",
+          "start": 62.62,
+          "end": 63.74
+        },
+        {
+          "index": 56,
+          "text": "oben",
+          "start": 63.74,
+          "end": 64.76
+        },
+        {
+          "index": 57,
+          "text": "links.",
+          "start": 64.76,
+          "end": 65.5
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Und was ist da?",
+      "start": 66.14,
+      "end": 68.34,
+      "words": [
+        {
+          "index": 58,
+          "text": "Und",
+          "start": 66.14,
+          "end": 66.46
+        },
+        {
+          "index": 59,
+          "text": "was",
+          "start": 66.46,
+          "end": 67.34
+        },
+        {
+          "index": 60,
+          "text": "ist",
+          "start": 67.34,
+          "end": 67.86
+        },
+        {
+          "index": 61,
+          "text": "da?",
+          "start": 67.86,
+          "end": 68.34
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Schmerzen.",
+      "start": 68.56,
+      "end": 69.6,
+      "words": [
+        {
+          "index": 62,
+          "text": "Schmerzen.",
+          "start": 68.56,
+          "end": 69.6
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Ich habe Schmerzen.",
+      "start": 69.6,
+      "end": 71.76,
+      "words": [
+        {
+          "index": 63,
+          "text": "Ich",
+          "start": 69.6,
+          "end": 70.56
+        },
+        {
+          "index": 64,
+          "text": "habe",
+          "start": 70.56,
+          "end": 70.76
+        },
+        {
+          "index": 65,
+          "text": "Schmerzen.",
+          "start": 70.76,
+          "end": 71.76
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Starke Schmerzen?",
+      "start": 72.18,
+      "end": 73.28,
+      "words": [
+        {
+          "index": 66,
+          "text": "Starke",
+          "start": 72.18,
+          "end": 72.62
+        },
+        {
+          "index": 67,
+          "text": "Schmerzen?",
+          "start": 72.62,
+          "end": 73.28
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Nein, nicht sehr stark.",
+      "start": 73.88,
+      "end": 76.96,
+      "words": [
+        {
+          "index": 68,
+          "text": "Nein,",
+          "start": 73.88,
+          "end": 74.92
+        },
+        {
+          "index": 69,
+          "text": "nicht",
+          "start": 74.92,
+          "end": 75.8
+        },
+        {
+          "index": 70,
+          "text": "sehr",
+          "start": 75.8,
+          "end": 76.1
+        },
+        {
+          "index": 71,
+          "text": "stark.",
+          "start": 76.1,
+          "end": 76.96
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Es ist eigentlich mehr ein Druck.",
+      "start": 76.96,
+      "end": 80.74,
+      "words": [
+        {
+          "index": 72,
+          "text": "Es",
+          "start": 76.96,
+          "end": 77.66
+        },
+        {
+          "index": 73,
+          "text": "ist",
+          "start": 77.66,
+          "end": 77.9
+        },
+        {
+          "index": 74,
+          "text": "eigentlich",
+          "start": 77.9,
+          "end": 78.4
+        },
+        {
+          "index": 75,
+          "text": "mehr",
+          "start": 78.4,
+          "end": 79.52
+        },
+        {
+          "index": 76,
+          "text": "ein",
+          "start": 79.52,
+          "end": 79.98
+        },
+        {
+          "index": 77,
+          "text": "Druck.",
+          "start": 79.98,
+          "end": 80.74
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Und haben Sie das auch jetzt gerade?",
+      "start": 81.36,
+      "end": 84.04,
+      "words": [
+        {
+          "index": 78,
+          "text": "Und",
+          "start": 81.36,
+          "end": 81.74
+        },
+        {
+          "index": 79,
+          "text": "haben",
+          "start": 81.74,
+          "end": 82.22
+        },
+        {
+          "index": 80,
+          "text": "Sie",
+          "start": 82.22,
+          "end": 82.36
+        },
+        {
+          "index": 81,
+          "text": "das",
+          "start": 82.36,
+          "end": 82.62
+        },
+        {
+          "index": 82,
+          "text": "auch",
+          "start": 82.62,
+          "end": 82.96
+        },
+        {
+          "index": 83,
+          "text": "jetzt",
+          "start": 82.96,
+          "end": 83.36
+        },
+        {
+          "index": 84,
+          "text": "gerade?",
+          "start": 83.36,
+          "end": 84.04
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Nein, im Moment nicht, aber es kommt immer wieder.",
+      "start": 84.08,
+      "end": 89.7,
+      "words": [
+        {
+          "index": 85,
+          "text": "Nein,",
+          "start": 84.08,
+          "end": 84.94
+        },
+        {
+          "index": 86,
+          "text": "im",
+          "start": 84.94,
+          "end": 85.66
+        },
+        {
+          "index": 87,
+          "text": "Moment",
+          "start": 85.66,
+          "end": 86.04
+        },
+        {
+          "index": 88,
+          "text": "nicht,",
+          "start": 86.04,
+          "end": 87.0
+        },
+        {
+          "index": 89,
+          "text": "aber",
+          "start": 87.0,
+          "end": 87.88
+        },
+        {
+          "index": 90,
+          "text": "es",
+          "start": 87.88,
+          "end": 88.18
+        },
+        {
+          "index": 91,
+          "text": "kommt",
+          "start": 88.18,
+          "end": 88.48
+        },
+        {
+          "index": 92,
+          "text": "immer",
+          "start": 88.48,
+          "end": 88.8
+        },
+        {
+          "index": 93,
+          "text": "wieder.",
+          "start": 88.96,
+          "end": 89.7
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Aha.",
+      "start": 89.7,
+      "end": 90.9,
+      "words": [
+        {
+          "index": 94,
+          "text": "Aha.",
+          "start": 89.7,
+          "end": 90.9
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Ich habe mal ins Internet geschaut und da steht, es muss nicht der Magen sein, es kann auch das Herz sein.",
+      "start": 90.9,
+      "end": 100.98,
+      "words": [
+        {
+          "index": 95,
+          "text": "Ich",
+          "start": 90.9,
+          "end": 91.42
+        },
+        {
+          "index": 96,
+          "text": "habe",
+          "start": 91.42,
+          "end": 92.9
+        },
+        {
+          "index": 97,
+          "text": "mal",
+          "start": 92.9,
+          "end": 93.16
+        },
+        {
+          "index": 98,
+          "text": "ins",
+          "start": 93.16,
+          "end": 93.48
+        },
+        {
+          "index": 99,
+          "text": "Internet",
+          "start": 93.48,
+          "end": 93.9
+        },
+        {
+          "index": 100,
+          "text": "geschaut",
+          "start": 93.9,
+          "end": 94.6
+        },
+        {
+          "index": 101,
+          "text": "und",
+          "start": 94.6,
+          "end": 95.1
+        },
+        {
+          "index": 102,
+          "text": "da",
+          "start": 95.1,
+          "end": 95.32
+        },
+        {
+          "index": 103,
+          "text": "steht,",
+          "start": 95.32,
+          "end": 95.98
+        },
+        {
+          "index": 104,
+          "text": "es",
+          "start": 95.98,
+          "end": 96.72
+        },
+        {
+          "index": 105,
+          "text": "muss",
+          "start": 96.72,
+          "end": 97.04
+        },
+        {
+          "index": 106,
+          "text": "nicht",
+          "start": 97.04,
+          "end": 97.34
+        },
+        {
+          "index": 107,
+          "text": "der",
+          "start": 97.34,
+          "end": 97.56
+        },
+        {
+          "index": 108,
+          "text": "Magen",
+          "start": 97.56,
+          "end": 97.92
+        },
+        {
+          "index": 109,
+          "text": "sein,",
+          "start": 97.92,
+          "end": 98.46
+        },
+        {
+          "index": 110,
+          "text": "es",
+          "start": 98.76,
+          "end": 98.94
+        },
+        {
+          "index": 111,
+          "text": "kann",
+          "start": 98.94,
+          "end": 99.16
+        },
+        {
+          "index": 112,
+          "text": "auch",
+          "start": 99.16,
+          "end": 99.38
+        },
+        {
+          "index": 113,
+          "text": "das",
+          "start": 99.38,
+          "end": 99.64
+        },
+        {
+          "index": 114,
+          "text": "Herz",
+          "start": 99.64,
+          "end": 100.0
+        },
+        {
+          "index": 115,
+          "text": "sein.",
+          "start": 100.0,
+          "end": 100.98
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Vielleicht ist es sogar ein Herzinfarkt.",
+      "start": 100.98,
+      "end": 104.1,
+      "words": [
+        {
+          "index": 116,
+          "text": "Vielleicht",
+          "start": 100.98,
+          "end": 102.0
+        },
+        {
+          "index": 117,
+          "text": "ist",
+          "start": 102.0,
+          "end": 102.3
+        },
+        {
+          "index": 118,
+          "text": "es",
+          "start": 102.3,
+          "end": 102.44
+        },
+        {
+          "index": 119,
+          "text": "sogar",
+          "start": 102.44,
+          "end": 102.64
+        },
+        {
+          "index": 120,
+          "text": "ein",
+          "start": 102.64,
+          "end": 102.86
+        },
+        {
+          "index": 121,
+          "text": "Herzinfarkt.",
+          "start": 102.86,
+          "end": 104.1
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "So, aus dem Internet haben Sie das.",
+      "start": 106.34,
+      "end": 111.12,
+      "words": [
+        {
+          "index": 122,
+          "text": "So,",
+          "start": 106.34,
+          "end": 107.18
+        },
+        {
+          "index": 123,
+          "text": "aus",
+          "start": 107.18,
+          "end": 107.84
+        },
+        {
+          "index": 124,
+          "text": "dem",
+          "start": 107.84,
+          "end": 108.14
+        },
+        {
+          "index": 125,
+          "text": "Internet",
+          "start": 108.14,
+          "end": 108.88
+        },
+        {
+          "index": 126,
+          "text": "haben",
+          "start": 108.88,
+          "end": 109.44
+        },
+        {
+          "index": 127,
+          "text": "Sie",
+          "start": 109.44,
+          "end": 109.7
+        },
+        {
+          "index": 128,
+          "text": "das.",
+          "start": 109.7,
+          "end": 111.12
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Na, dann kommen Sie doch mal mit ins Untersuchungszimmer.",
+      "start": 111.12,
+      "end": 116.52,
+      "words": [
+        {
+          "index": 129,
+          "text": "Na,",
+          "start": 111.12,
+          "end": 113.06
+        },
+        {
+          "index": 130,
+          "text": "dann",
+          "start": 113.06,
+          "end": 113.56
+        },
+        {
+          "index": 131,
+          "text": "kommen",
+          "start": 113.56,
+          "end": 113.88
+        },
+        {
+          "index": 132,
+          "text": "Sie",
+          "start": 113.88,
+          "end": 114.04
+        },
+        {
+          "index": 133,
+          "text": "doch",
+          "start": 114.04,
+          "end": 114.22
+        },
+        {
+          "index": 134,
+          "text": "mal",
+          "start": 114.22,
+          "end": 114.44
+        },
+        {
+          "index": 135,
+          "text": "mit",
+          "start": 114.44,
+          "end": 114.8
+        },
+        {
+          "index": 136,
+          "text": "ins",
+          "start": 114.8,
+          "end": 115.18
+        },
+        {
+          "index": 137,
+          "text": "Untersuchungszimmer.",
+          "start": 115.18,
+          "end": 116.52
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Hoffentlich ist es nicht das Herz.",
+      "start": 118.56,
+      "end": 120.76,
+      "words": [
+        {
+          "index": 138,
+          "text": "Hoffentlich",
+          "start": 118.56,
+          "end": 119.06
+        },
+        {
+          "index": 139,
+          "text": "ist",
+          "start": 119.06,
+          "end": 119.36
+        },
+        {
+          "index": 140,
+          "text": "es",
+          "start": 119.36,
+          "end": 119.52
+        },
+        {
+          "index": 141,
+          "text": "nicht",
+          "start": 119.52,
+          "end": 119.7
+        },
+        {
+          "index": 142,
+          "text": "das",
+          "start": 119.7,
+          "end": 119.94
+        },
+        {
+          "index": 143,
+          "text": "Herz.",
+          "start": 119.94,
+          "end": 120.76
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Ganz ruhig, Frau Brudler.",
+      "start": 122.58,
+      "end": 125.14,
+      "words": [
+        {
+          "index": 144,
+          "text": "Ganz",
+          "start": 122.58,
+          "end": 122.96
+        },
+        {
+          "index": 145,
+          "text": "ruhig,",
+          "start": 122.96,
+          "end": 124.1
+        },
+        {
+          "index": 146,
+          "text": "Frau",
+          "start": 124.1,
+          "end": 124.22
+        },
+        {
+          "index": 147,
+          "text": "Brudler.",
+          "start": 124.22,
+          "end": 125.14
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Wir sehen uns das jetzt einfach mal an, ja?",
+      "start": 125.14,
+      "end": 128.88,
+      "words": [
+        {
+          "index": 148,
+          "text": "Wir",
+          "start": 125.14,
+          "end": 126.04
+        },
+        {
+          "index": 149,
+          "text": "sehen",
+          "start": 126.04,
+          "end": 126.4
+        },
+        {
+          "index": 150,
+          "text": "uns",
+          "start": 126.4,
+          "end": 126.62
+        },
+        {
+          "index": 151,
+          "text": "das",
+          "start": 126.62,
+          "end": 126.82
+        },
+        {
+          "index": 152,
+          "text": "jetzt",
+          "start": 126.82,
+          "end": 127.04
+        },
+        {
+          "index": 153,
+          "text": "einfach",
+          "start": 127.04,
+          "end": 127.62
+        },
+        {
+          "index": 154,
+          "text": "mal",
+          "start": 127.62,
+          "end": 127.9
+        },
+        {
+          "index": 155,
+          "text": "an,",
+          "start": 127.9,
+          "end": 128.44
+        },
+        {
+          "index": 156,
+          "text": "ja?",
+          "start": 128.44,
+          "end": 128.88
+        }
+      ]
+    }
+  ]
+}

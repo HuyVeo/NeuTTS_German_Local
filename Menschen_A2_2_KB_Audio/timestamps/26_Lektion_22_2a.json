@@ -1,0 +1,517 @@
+{
+  "id": "26_Lektion_22_2a",
+  "audio_file": "26_Lektion_22_2a.mp3",
+  "text_file": "26_Lektion_22_2a.txt",
+  "duration": 39.13,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742362.0537796,
+  "raw_text": "Aufgabe 2a Carsharing hat sich im letzten Jahrzehnt in Deutschland sehr positiv entwickelt. Wer nicht mehr als 5000 Kilometer pro Jahr mit dem Auto fährt, kann viel Geld sparen. Vor allem in grösseren Städten entscheiden sich deshalb immer mehr Menschen gegen ein eigenes Auto und nutzen lieber die Angebote von weit über 100 professionellen Carsharing-Organisationen. Wir haben einige Leute befragt, warum sie sich für Carsharing und gegen ein eigenes Auto entschieden haben, wie zum Beispiel Carola Böck aus Frankfurt.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Aufgabe 2a Carsharing hat sich im letzten Jahrzehnt in Deutschland sehr positiv entwickelt.",
+      "start": 0.0,
+      "end": 8.44,
+      "words": [
+        {
+          "index": 0,
+          "text": "Aufgabe",
+          "start": 0.0,
+          "end": 0.88
+        },
+        {
+          "index": 1,
+          "text": "2a",
+          "start": 0.88,
+          "end": 2.04
+        },
+        {
+          "index": 2,
+          "text": "Carsharing",
+          "start": 3.56,
+          "end": 4.46
+        },
+        {
+          "index": 3,
+          "text": "hat",
+          "start": 4.46,
+          "end": 4.74
+        },
+        {
+          "index": 4,
+          "text": "sich",
+          "start": 4.74,
+          "end": 4.94
+        },
+        {
+          "index": 5,
+          "text": "im",
+          "start": 4.94,
+          "end": 5.14
+        },
+        {
+          "index": 6,
+          "text": "letzten",
+          "start": 5.14,
+          "end": 5.46
+        },
+        {
+          "index": 7,
+          "text": "Jahrzehnt",
+          "start": 5.46,
+          "end": 6.1
+        },
+        {
+          "index": 8,
+          "text": "in",
+          "start": 6.1,
+          "end": 6.3
+        },
+        {
+          "index": 9,
+          "text": "Deutschland",
+          "start": 6.3,
+          "end": 6.7
+        },
+        {
+          "index": 10,
+          "text": "sehr",
+          "start": 6.7,
+          "end": 7.16
+        },
+        {
+          "index": 11,
+          "text": "positiv",
+          "start": 7.16,
+          "end": 7.72
+        },
+        {
+          "index": 12,
+          "text": "entwickelt.",
+          "start": 7.72,
+          "end": 8.44
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Wer nicht mehr als 5000 Kilometer pro Jahr mit dem Auto fährt, kann viel Geld sparen.",
+      "start": 9.0,
+      "end": 14.88,
+      "words": [
+        {
+          "index": 13,
+          "text": "Wer",
+          "start": 9.0,
+          "end": 9.2
+        },
+        {
+          "index": 14,
+          "text": "nicht",
+          "start": 9.2,
+          "end": 9.44
+        },
+        {
+          "index": 15,
+          "text": "mehr",
+          "start": 9.44,
+          "end": 9.68
+        },
+        {
+          "index": 16,
+          "text": "als",
+          "start": 9.68,
+          "end": 9.98
+        },
+        {
+          "index": 17,
+          "text": "5000",
+          "start": 9.98,
+          "end": 10.42
+        },
+        {
+          "index": 18,
+          "text": "Kilometer",
+          "start": 10.42,
+          "end": 11.32
+        },
+        {
+          "index": 19,
+          "text": "pro",
+          "start": 11.32,
+          "end": 11.62
+        },
+        {
+          "index": 20,
+          "text": "Jahr",
+          "start": 11.62,
+          "end": 11.88
+        },
+        {
+          "index": 21,
+          "text": "mit",
+          "start": 11.88,
+          "end": 12.08
+        },
+        {
+          "index": 22,
+          "text": "dem",
+          "start": 12.08,
+          "end": 12.22
+        },
+        {
+          "index": 23,
+          "text": "Auto",
+          "start": 12.22,
+          "end": 12.48
+        },
+        {
+          "index": 24,
+          "text": "fährt,",
+          "start": 12.48,
+          "end": 13.18
+        },
+        {
+          "index": 25,
+          "text": "kann",
+          "start": 13.18,
+          "end": 13.52
+        },
+        {
+          "index": 26,
+          "text": "viel",
+          "start": 13.52,
+          "end": 13.96
+        },
+        {
+          "index": 27,
+          "text": "Geld",
+          "start": 13.96,
+          "end": 14.32
+        },
+        {
+          "index": 28,
+          "text": "sparen.",
+          "start": 14.32,
+          "end": 14.88
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Vor allem in grösseren Städten entscheiden sich deshalb immer mehr Menschen gegen ein eigenes Auto und nutzen lieber die Angebote von weit über 100 professionellen Carsharing-Organisationen.",
+      "start": 15.28,
+      "end": 27.82,
+      "words": [
+        {
+          "index": 29,
+          "text": "Vor",
+          "start": 15.28,
+          "end": 15.44
+        },
+        {
+          "index": 30,
+          "text": "allem",
+          "start": 15.44,
+          "end": 15.7
+        },
+        {
+          "index": 31,
+          "text": "in",
+          "start": 15.7,
+          "end": 15.88
+        },
+        {
+          "index": 32,
+          "text": "grösseren",
+          "start": 15.88,
+          "end": 16.42
+        },
+        {
+          "index": 33,
+          "text": "Städten",
+          "start": 16.42,
+          "end": 16.94
+        },
+        {
+          "index": 34,
+          "text": "entscheiden",
+          "start": 16.94,
+          "end": 17.4
+        },
+        {
+          "index": 35,
+          "text": "sich",
+          "start": 17.4,
+          "end": 17.7
+        },
+        {
+          "index": 36,
+          "text": "deshalb",
+          "start": 17.7,
+          "end": 18.1
+        },
+        {
+          "index": 37,
+          "text": "immer",
+          "start": 18.1,
+          "end": 18.42
+        },
+        {
+          "index": 38,
+          "text": "mehr",
+          "start": 18.42,
+          "end": 18.66
+        },
+        {
+          "index": 39,
+          "text": "Menschen",
+          "start": 18.66,
+          "end": 19.12
+        },
+        {
+          "index": 40,
+          "text": "gegen",
+          "start": 19.12,
+          "end": 19.72
+        },
+        {
+          "index": 41,
+          "text": "ein",
+          "start": 19.72,
+          "end": 20.04
+        },
+        {
+          "index": 42,
+          "text": "eigenes",
+          "start": 20.04,
+          "end": 20.62
+        },
+        {
+          "index": 43,
+          "text": "Auto",
+          "start": 20.62,
+          "end": 20.92
+        },
+        {
+          "index": 44,
+          "text": "und",
+          "start": 21.12,
+          "end": 21.34
+        },
+        {
+          "index": 45,
+          "text": "nutzen",
+          "start": 21.34,
+          "end": 21.78
+        },
+        {
+          "index": 46,
+          "text": "lieber",
+          "start": 21.78,
+          "end": 22.1
+        },
+        {
+          "index": 47,
+          "text": "die",
+          "start": 22.1,
+          "end": 22.3
+        },
+        {
+          "index": 48,
+          "text": "Angebote",
+          "start": 22.3,
+          "end": 22.96
+        },
+        {
+          "index": 49,
+          "text": "von",
+          "start": 22.96,
+          "end": 23.3
+        },
+        {
+          "index": 50,
+          "text": "weit",
+          "start": 23.3,
+          "end": 23.64
+        },
+        {
+          "index": 51,
+          "text": "über",
+          "start": 23.64,
+          "end": 23.92
+        },
+        {
+          "index": 52,
+          "text": "100",
+          "start": 23.92,
+          "end": 24.34
+        },
+        {
+          "index": 53,
+          "text": "professionellen",
+          "start": 24.34,
+          "end": 25.66
+        },
+        {
+          "index": 54,
+          "text": "Carsharing-Organisationen.",
+          "start": 25.66,
+          "end": 27.82
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Wir haben einige Leute befragt, warum sie sich für Carsharing und gegen ein eigenes Auto entschieden haben, wie zum Beispiel Carola Böck aus Frankfurt.",
+      "start": 28.9,
+      "end": 38.82,
+      "words": [
+        {
+          "index": 55,
+          "text": "Wir",
+          "start": 28.9,
+          "end": 29.06
+        },
+        {
+          "index": 56,
+          "text": "haben",
+          "start": 29.06,
+          "end": 29.32
+        },
+        {
+          "index": 57,
+          "text": "einige",
+          "start": 29.32,
+          "end": 29.68
+        },
+        {
+          "index": 58,
+          "text": "Leute",
+          "start": 29.68,
+          "end": 30.02
+        },
+        {
+          "index": 59,
+          "text": "befragt,",
+          "start": 30.02,
+          "end": 30.96
+        },
+        {
+          "index": 60,
+          "text": "warum",
+          "start": 30.96,
+          "end": 31.34
+        },
+        {
+          "index": 61,
+          "text": "sie",
+          "start": 31.34,
+          "end": 31.58
+        },
+        {
+          "index": 62,
+          "text": "sich",
+          "start": 31.58,
+          "end": 31.76
+        },
+        {
+          "index": 63,
+          "text": "für",
+          "start": 31.76,
+          "end": 31.96
+        },
+        {
+          "index": 64,
+          "text": "Carsharing",
+          "start": 31.96,
+          "end": 32.82
+        },
+        {
+          "index": 65,
+          "text": "und",
+          "start": 32.82,
+          "end": 33.26
+        },
+        {
+          "index": 66,
+          "text": "gegen",
+          "start": 33.26,
+          "end": 33.62
+        },
+        {
+          "index": 67,
+          "text": "ein",
+          "start": 33.62,
+          "end": 33.88
+        },
+        {
+          "index": 68,
+          "text": "eigenes",
+          "start": 33.88,
+          "end": 34.38
+        },
+        {
+          "index": 69,
+          "text": "Auto",
+          "start": 34.38,
+          "end": 34.64
+        },
+        {
+          "index": 70,
+          "text": "entschieden",
+          "start": 34.64,
+          "end": 35.02
+        },
+        {
+          "index": 71,
+          "text": "haben,",
+          "start": 35.02,
+          "end": 35.52
+        },
+        {
+          "index": 72,
+          "text": "wie",
+          "start": 35.52,
+          "end": 35.84
+        },
+        {
+          "index": 73,
+          "text": "zum",
+          "start": 35.84,
+          "end": 36.06
+        },
+        {
+          "index": 74,
+          "text": "Beispiel",
+          "start": 36.06,
+          "end": 36.46
+        },
+        {
+          "index": 75,
+          "text": "Carola",
+          "start": 36.46,
+          "end": 37.24
+        },
+        {
+          "index": 76,
+          "text": "Böck",
+          "start": 37.24,
+          "end": 37.62
+        },
+        {
+          "index": 77,
+          "text": "aus",
+          "start": 37.62,
+          "end": 38.06
+        },
+        {
+          "index": 78,
+          "text": "Frankfurt.",
+          "start": 38.06,
+          "end": 38.82
+        }
+      ]
+    }
+  ]
+}

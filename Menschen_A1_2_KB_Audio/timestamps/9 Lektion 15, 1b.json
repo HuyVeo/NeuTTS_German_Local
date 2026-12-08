@@ -1,0 +1,199 @@
+{
+  "id": "9 Lektion 15, 1b",
+  "audio_file": "9 Lektion 15, 1b.mp3",
+  "text_file": "9 Lektion 15, 1b.txt",
+  "duration": 24.27,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740655.2086558,
+  "raw_text": "3. Ich wohne in Halle. Mein Apartment ist genau in der Stadtmitte. Von meinem Fenster aus sehe ich den Marktplatz, den Roten Turm und die Marktkirche.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "3.",
+      "start": 0.0,
+      "end": 0.86,
+      "words": [
+        {
+          "index": 0,
+          "text": "3.",
+          "start": 0.0,
+          "end": 0.86
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Ich wohne in Halle.",
+      "start": 0.86,
+      "end": 4.68,
+      "words": [
+        {
+          "index": 1,
+          "text": "Ich",
+          "start": 0.86,
+          "end": 3.3
+        },
+        {
+          "index": 2,
+          "text": "wohne",
+          "start": 3.3,
+          "end": 3.74
+        },
+        {
+          "index": 3,
+          "text": "in",
+          "start": 3.74,
+          "end": 3.96
+        },
+        {
+          "index": 4,
+          "text": "Halle.",
+          "start": 3.96,
+          "end": 4.68
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Mein Apartment ist genau in der Stadtmitte.",
+      "start": 4.68,
+      "end": 8.18,
+      "words": [
+        {
+          "index": 5,
+          "text": "Mein",
+          "start": 4.68,
+          "end": 5.36
+        },
+        {
+          "index": 6,
+          "text": "Apartment",
+          "start": 5.36,
+          "end": 6.02
+        },
+        {
+          "index": 7,
+          "text": "ist",
+          "start": 6.02,
+          "end": 6.44
+        },
+        {
+          "index": 8,
+          "text": "genau",
+          "start": 6.44,
+          "end": 6.84
+        },
+        {
+          "index": 9,
+          "text": "in",
+          "start": 6.84,
+          "end": 7.14
+        },
+        {
+          "index": 10,
+          "text": "der",
+          "start": 7.14,
+          "end": 7.3
+        },
+        {
+          "index": 11,
+          "text": "Stadtmitte.",
+          "start": 7.3,
+          "end": 8.18
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Von meinem Fenster aus sehe ich den Marktplatz, den Roten Turm und die Marktkirche.",
+      "start": 11.06,
+      "end": 17.32,
+      "words": [
+        {
+          "index": 12,
+          "text": "Von",
+          "start": 11.06,
+          "end": 11.3
+        },
+        {
+          "index": 13,
+          "text": "meinem",
+          "start": 11.3,
+          "end": 11.62
+        },
+        {
+          "index": 14,
+          "text": "Fenster",
+          "start": 11.62,
+          "end": 12.12
+        },
+        {
+          "index": 15,
+          "text": "aus",
+          "start": 12.12,
+          "end": 12.42
+        },
+        {
+          "index": 16,
+          "text": "sehe",
+          "start": 12.42,
+          "end": 12.74
+        },
+        {
+          "index": 17,
+          "text": "ich",
+          "start": 12.74,
+          "end": 12.94
+        },
+        {
+          "index": 18,
+          "text": "den",
+          "start": 12.94,
+          "end": 13.14
+        },
+        {
+          "index": 19,
+          "text": "Marktplatz,",
+          "start": 13.14,
+          "end": 14.1
+        },
+        {
+          "index": 20,
+          "text": "den",
+          "start": 14.1,
+          "end": 14.64
+        },
+        {
+          "index": 21,
+          "text": "Roten",
+          "start": 14.64,
+          "end": 15.08
+        },
+        {
+          "index": 22,
+          "text": "Turm",
+          "start": 15.08,
+          "end": 15.46
+        },
+        {
+          "index": 23,
+          "text": "und",
+          "start": 15.46,
+          "end": 16.1
+        },
+        {
+          "index": 24,
+          "text": "die",
+          "start": 16.1,
+          "end": 16.34
+        },
+        {
+          "index": 25,
+          "text": "Marktkirche.",
+          "start": 16.34,
+          "end": 17.32
+        }
+      ]
+    }
+  ]
+}

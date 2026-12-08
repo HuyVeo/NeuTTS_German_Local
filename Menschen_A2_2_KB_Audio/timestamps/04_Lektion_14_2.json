@@ -1,0 +1,1097 @@
+{
+  "id": "04_Lektion_14_2",
+  "audio_file": "04_Lektion_14_2.mp3",
+  "text_file": "04_Lektion_14_2.txt",
+  "duration": 115.41,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742049.7511432,
+  "raw_text": "Lektion vierzehn. Es werden fleissig Päckchen gepackt. Aufgabe zwei. So, der Schuhkarton ist fertig. Jetzt können wir die Sachen einpacken. Gut, die Mütze, den Schal und die Handschuhe legen wir ganz unten rein. Darüber freut sich das Kind bestimmt. In Osteuropa ist es jetzt ganz schön kalt. Schau mal, ich habe auch ein Stofftier gekauft. Ist der Hund nicht süss? Sehr süss. Ein Musikinstrument war auch eine gute Idee. Was noch? Das kleine Auto! Diesmal geht das Päckchen an einen Jungen. Und zum Schluss noch was Süsses. Wo ist denn die Schokolade? Im Schrank, rechte Tür. Welche soll ich nehmen? Nicht die mit den Nüssen. Nüsse sind nicht erlaubt. Hier, eine Tafel Vollmilch und ein paar Bonbons. Wunderbar. Jetzt noch ein Foto von uns, damit das Kind auch weiss, von wem das Geschenk ist. Schreibst du die Karte? Gern. Frohe Weihnachten wünschen Georg und Erna.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion vierzehn.",
+      "start": 0.0,
+      "end": 2.0,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 0.9
+        },
+        {
+          "index": 1,
+          "text": "vierzehn.",
+          "start": 0.9,
+          "end": 2.0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Es werden fleissig Päckchen gepackt.",
+      "start": 2.0,
+      "end": 4.96,
+      "words": [
+        {
+          "index": 2,
+          "text": "Es",
+          "start": 2.0,
+          "end": 2.58
+        },
+        {
+          "index": 3,
+          "text": "werden",
+          "start": 2.58,
+          "end": 2.96
+        },
+        {
+          "index": 4,
+          "text": "fleissig",
+          "start": 2.96,
+          "end": 3.68
+        },
+        {
+          "index": 5,
+          "text": "Päckchen",
+          "start": 3.68,
+          "end": 4.2
+        },
+        {
+          "index": 6,
+          "text": "gepackt.",
+          "start": 4.2,
+          "end": 4.96
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Aufgabe zwei.",
+      "start": 5.96,
+      "end": 7.5,
+      "words": [
+        {
+          "index": 7,
+          "text": "Aufgabe",
+          "start": 5.96,
+          "end": 6.58
+        },
+        {
+          "index": 8,
+          "text": "zwei.",
+          "start": 6.58,
+          "end": 7.5
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "So, der Schuhkarton ist fertig.",
+      "start": 7.5,
+      "end": 27.9,
+      "words": [
+        {
+          "index": 9,
+          "text": "So,",
+          "start": 7.5,
+          "end": 8.2
+        },
+        {
+          "index": 10,
+          "text": "der",
+          "start": 25.92,
+          "end": 26.22
+        },
+        {
+          "index": 11,
+          "text": "Schuhkarton",
+          "start": 26.22,
+          "end": 26.92
+        },
+        {
+          "index": 12,
+          "text": "ist",
+          "start": 26.92,
+          "end": 27.14
+        },
+        {
+          "index": 13,
+          "text": "fertig.",
+          "start": 27.14,
+          "end": 27.9
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Jetzt können wir die Sachen einpacken.",
+      "start": 27.9,
+      "end": 30.38,
+      "words": [
+        {
+          "index": 14,
+          "text": "Jetzt",
+          "start": 27.9,
+          "end": 28.58
+        },
+        {
+          "index": 15,
+          "text": "können",
+          "start": 28.58,
+          "end": 28.92
+        },
+        {
+          "index": 16,
+          "text": "wir",
+          "start": 28.92,
+          "end": 29.1
+        },
+        {
+          "index": 17,
+          "text": "die",
+          "start": 29.1,
+          "end": 29.24
+        },
+        {
+          "index": 18,
+          "text": "Sachen",
+          "start": 29.24,
+          "end": 29.5
+        },
+        {
+          "index": 19,
+          "text": "einpacken.",
+          "start": 29.5,
+          "end": 30.38
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Gut, die Mütze, den Schal und die Handschuhe legen wir ganz unten rein.",
+      "start": 31.14,
+      "end": 39.32,
+      "words": [
+        {
+          "index": 20,
+          "text": "Gut,",
+          "start": 31.14,
+          "end": 31.96
+        },
+        {
+          "index": 21,
+          "text": "die",
+          "start": 31.96,
+          "end": 32.64
+        },
+        {
+          "index": 22,
+          "text": "Mütze,",
+          "start": 32.64,
+          "end": 33.66
+        },
+        {
+          "index": 23,
+          "text": "den",
+          "start": 33.66,
+          "end": 34.2
+        },
+        {
+          "index": 24,
+          "text": "Schal",
+          "start": 34.2,
+          "end": 34.82
+        },
+        {
+          "index": 25,
+          "text": "und",
+          "start": 34.82,
+          "end": 36.0
+        },
+        {
+          "index": 26,
+          "text": "die",
+          "start": 36.0,
+          "end": 36.3
+        },
+        {
+          "index": 27,
+          "text": "Handschuhe",
+          "start": 36.3,
+          "end": 36.98
+        },
+        {
+          "index": 28,
+          "text": "legen",
+          "start": 36.98,
+          "end": 37.32
+        },
+        {
+          "index": 29,
+          "text": "wir",
+          "start": 37.32,
+          "end": 37.56
+        },
+        {
+          "index": 30,
+          "text": "ganz",
+          "start": 37.56,
+          "end": 38.2
+        },
+        {
+          "index": 31,
+          "text": "unten",
+          "start": 38.2,
+          "end": 38.78
+        },
+        {
+          "index": 32,
+          "text": "rein.",
+          "start": 38.78,
+          "end": 39.32
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Darüber freut sich das Kind bestimmt.",
+      "start": 42.2,
+      "end": 44.74,
+      "words": [
+        {
+          "index": 33,
+          "text": "Darüber",
+          "start": 42.2,
+          "end": 42.72
+        },
+        {
+          "index": 34,
+          "text": "freut",
+          "start": 42.72,
+          "end": 43.16
+        },
+        {
+          "index": 35,
+          "text": "sich",
+          "start": 43.16,
+          "end": 43.34
+        },
+        {
+          "index": 36,
+          "text": "das",
+          "start": 43.34,
+          "end": 43.58
+        },
+        {
+          "index": 37,
+          "text": "Kind",
+          "start": 43.58,
+          "end": 43.82
+        },
+        {
+          "index": 38,
+          "text": "bestimmt.",
+          "start": 43.82,
+          "end": 44.74
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "In Osteuropa ist es jetzt ganz schön kalt.",
+      "start": 44.74,
+      "end": 48.16,
+      "words": [
+        {
+          "index": 39,
+          "text": "In",
+          "start": 44.74,
+          "end": 45.34
+        },
+        {
+          "index": 40,
+          "text": "Osteuropa",
+          "start": 45.34,
+          "end": 46.24
+        },
+        {
+          "index": 41,
+          "text": "ist",
+          "start": 46.24,
+          "end": 46.44
+        },
+        {
+          "index": 42,
+          "text": "es",
+          "start": 46.44,
+          "end": 46.62
+        },
+        {
+          "index": 43,
+          "text": "jetzt",
+          "start": 46.62,
+          "end": 46.84
+        },
+        {
+          "index": 44,
+          "text": "ganz",
+          "start": 46.84,
+          "end": 47.16
+        },
+        {
+          "index": 45,
+          "text": "schön",
+          "start": 47.16,
+          "end": 47.42
+        },
+        {
+          "index": 46,
+          "text": "kalt.",
+          "start": 47.42,
+          "end": 48.16
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Schau mal, ich habe auch ein Stofftier gekauft.",
+      "start": 49.02,
+      "end": 52.72,
+      "words": [
+        {
+          "index": 47,
+          "text": "Schau",
+          "start": 49.02,
+          "end": 49.38
+        },
+        {
+          "index": 48,
+          "text": "mal,",
+          "start": 49.38,
+          "end": 49.88
+        },
+        {
+          "index": 49,
+          "text": "ich",
+          "start": 49.88,
+          "end": 50.56
+        },
+        {
+          "index": 50,
+          "text": "habe",
+          "start": 50.56,
+          "end": 50.78
+        },
+        {
+          "index": 51,
+          "text": "auch",
+          "start": 50.78,
+          "end": 51.02
+        },
+        {
+          "index": 52,
+          "text": "ein",
+          "start": 51.02,
+          "end": 51.28
+        },
+        {
+          "index": 53,
+          "text": "Stofftier",
+          "start": 51.28,
+          "end": 51.88
+        },
+        {
+          "index": 54,
+          "text": "gekauft.",
+          "start": 51.88,
+          "end": 52.72
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Ist der Hund nicht süss?",
+      "start": 52.72,
+      "end": 54.7,
+      "words": [
+        {
+          "index": 55,
+          "text": "Ist",
+          "start": 52.72,
+          "end": 53.48
+        },
+        {
+          "index": 56,
+          "text": "der",
+          "start": 53.48,
+          "end": 53.64
+        },
+        {
+          "index": 57,
+          "text": "Hund",
+          "start": 53.64,
+          "end": 53.84
+        },
+        {
+          "index": 58,
+          "text": "nicht",
+          "start": 53.84,
+          "end": 54.08
+        },
+        {
+          "index": 59,
+          "text": "süss?",
+          "start": 54.08,
+          "end": 54.7
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Sehr süss.",
+      "start": 55.0,
+      "end": 56.06,
+      "words": [
+        {
+          "index": 60,
+          "text": "Sehr",
+          "start": 55.0,
+          "end": 55.3
+        },
+        {
+          "index": 61,
+          "text": "süss.",
+          "start": 55.3,
+          "end": 56.06
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Ein Musikinstrument war auch eine gute Idee.",
+      "start": 56.06,
+      "end": 60.16,
+      "words": [
+        {
+          "index": 62,
+          "text": "Ein",
+          "start": 56.06,
+          "end": 56.7
+        },
+        {
+          "index": 63,
+          "text": "Musikinstrument",
+          "start": 56.7,
+          "end": 57.9
+        },
+        {
+          "index": 64,
+          "text": "war",
+          "start": 57.9,
+          "end": 58.12
+        },
+        {
+          "index": 65,
+          "text": "auch",
+          "start": 58.12,
+          "end": 58.38
+        },
+        {
+          "index": 66,
+          "text": "eine",
+          "start": 58.38,
+          "end": 58.64
+        },
+        {
+          "index": 67,
+          "text": "gute",
+          "start": 58.64,
+          "end": 58.92
+        },
+        {
+          "index": 68,
+          "text": "Idee.",
+          "start": 58.92,
+          "end": 60.16
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Was noch?",
+      "start": 64.96,
+      "end": 65.94,
+      "words": [
+        {
+          "index": 69,
+          "text": "Was",
+          "start": 64.96,
+          "end": 65.28
+        },
+        {
+          "index": 70,
+          "text": "noch?",
+          "start": 65.28,
+          "end": 65.94
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Das kleine Auto!",
+      "start": 65.94,
+      "end": 67.9,
+      "words": [
+        {
+          "index": 71,
+          "text": "Das",
+          "start": 65.94,
+          "end": 66.62
+        },
+        {
+          "index": 72,
+          "text": "kleine",
+          "start": 66.62,
+          "end": 67.08
+        },
+        {
+          "index": 73,
+          "text": "Auto!",
+          "start": 67.08,
+          "end": 67.9
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Diesmal geht das Päckchen an einen Jungen.",
+      "start": 67.9,
+      "end": 70.66,
+      "words": [
+        {
+          "index": 74,
+          "text": "Diesmal",
+          "start": 67.9,
+          "end": 68.62
+        },
+        {
+          "index": 75,
+          "text": "geht",
+          "start": 68.62,
+          "end": 68.84
+        },
+        {
+          "index": 76,
+          "text": "das",
+          "start": 68.84,
+          "end": 69.06
+        },
+        {
+          "index": 77,
+          "text": "Päckchen",
+          "start": 69.06,
+          "end": 69.52
+        },
+        {
+          "index": 78,
+          "text": "an",
+          "start": 69.52,
+          "end": 69.72
+        },
+        {
+          "index": 79,
+          "text": "einen",
+          "start": 69.72,
+          "end": 70.04
+        },
+        {
+          "index": 80,
+          "text": "Jungen.",
+          "start": 70.04,
+          "end": 70.66
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Und zum Schluss noch was Süsses.",
+      "start": 71.46,
+      "end": 73.72,
+      "words": [
+        {
+          "index": 81,
+          "text": "Und",
+          "start": 71.46,
+          "end": 71.78
+        },
+        {
+          "index": 82,
+          "text": "zum",
+          "start": 71.78,
+          "end": 72.1
+        },
+        {
+          "index": 83,
+          "text": "Schluss",
+          "start": 72.1,
+          "end": 72.46
+        },
+        {
+          "index": 84,
+          "text": "noch",
+          "start": 72.46,
+          "end": 72.7
+        },
+        {
+          "index": 85,
+          "text": "was",
+          "start": 72.7,
+          "end": 72.94
+        },
+        {
+          "index": 86,
+          "text": "Süsses.",
+          "start": 72.94,
+          "end": 73.72
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Wo ist denn die Schokolade?",
+      "start": 73.72,
+      "end": 75.92,
+      "words": [
+        {
+          "index": 87,
+          "text": "Wo",
+          "start": 73.72,
+          "end": 74.6
+        },
+        {
+          "index": 88,
+          "text": "ist",
+          "start": 74.6,
+          "end": 74.76
+        },
+        {
+          "index": 89,
+          "text": "denn",
+          "start": 74.76,
+          "end": 74.92
+        },
+        {
+          "index": 90,
+          "text": "die",
+          "start": 74.92,
+          "end": 75.06
+        },
+        {
+          "index": 91,
+          "text": "Schokolade?",
+          "start": 75.06,
+          "end": 75.92
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Im Schrank, rechte Tür.",
+      "start": 76.12,
+      "end": 78.42,
+      "words": [
+        {
+          "index": 92,
+          "text": "Im",
+          "start": 76.12,
+          "end": 76.26
+        },
+        {
+          "index": 93,
+          "text": "Schrank,",
+          "start": 76.26,
+          "end": 76.98
+        },
+        {
+          "index": 94,
+          "text": "rechte",
+          "start": 76.98,
+          "end": 77.78
+        },
+        {
+          "index": 95,
+          "text": "Tür.",
+          "start": 77.78,
+          "end": 78.42
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Welche soll ich nehmen?",
+      "start": 79.0,
+      "end": 80.24,
+      "words": [
+        {
+          "index": 96,
+          "text": "Welche",
+          "start": 79.0,
+          "end": 79.4
+        },
+        {
+          "index": 97,
+          "text": "soll",
+          "start": 79.4,
+          "end": 79.56
+        },
+        {
+          "index": 98,
+          "text": "ich",
+          "start": 79.56,
+          "end": 79.7
+        },
+        {
+          "index": 99,
+          "text": "nehmen?",
+          "start": 79.7,
+          "end": 80.24
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Nicht die mit den Nüssen.",
+      "start": 80.86,
+      "end": 82.54,
+      "words": [
+        {
+          "index": 100,
+          "text": "Nicht",
+          "start": 80.86,
+          "end": 81.18
+        },
+        {
+          "index": 101,
+          "text": "die",
+          "start": 81.18,
+          "end": 81.46
+        },
+        {
+          "index": 102,
+          "text": "mit",
+          "start": 81.46,
+          "end": 81.72
+        },
+        {
+          "index": 103,
+          "text": "den",
+          "start": 81.72,
+          "end": 81.94
+        },
+        {
+          "index": 104,
+          "text": "Nüssen.",
+          "start": 81.94,
+          "end": 82.54
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Nüsse sind nicht erlaubt.",
+      "start": 82.54,
+      "end": 84.62,
+      "words": [
+        {
+          "index": 105,
+          "text": "Nüsse",
+          "start": 82.54,
+          "end": 83.14
+        },
+        {
+          "index": 106,
+          "text": "sind",
+          "start": 83.14,
+          "end": 83.44
+        },
+        {
+          "index": 107,
+          "text": "nicht",
+          "start": 83.44,
+          "end": 83.8
+        },
+        {
+          "index": 108,
+          "text": "erlaubt.",
+          "start": 83.8,
+          "end": 84.62
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Hier, eine Tafel Vollmilch und ein paar Bonbons.",
+      "start": 89.0,
+      "end": 93.32,
+      "words": [
+        {
+          "index": 109,
+          "text": "Hier,",
+          "start": 89.0,
+          "end": 89.68
+        },
+        {
+          "index": 110,
+          "text": "eine",
+          "start": 89.68,
+          "end": 90.14
+        },
+        {
+          "index": 111,
+          "text": "Tafel",
+          "start": 90.14,
+          "end": 90.58
+        },
+        {
+          "index": 112,
+          "text": "Vollmilch",
+          "start": 90.58,
+          "end": 91.34
+        },
+        {
+          "index": 113,
+          "text": "und",
+          "start": 91.34,
+          "end": 91.64
+        },
+        {
+          "index": 114,
+          "text": "ein",
+          "start": 91.64,
+          "end": 92.0
+        },
+        {
+          "index": 115,
+          "text": "paar",
+          "start": 92.0,
+          "end": 92.24
+        },
+        {
+          "index": 116,
+          "text": "Bonbons.",
+          "start": 92.24,
+          "end": 93.32
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Wunderbar.",
+      "start": 94.14,
+      "end": 95.24,
+      "words": [
+        {
+          "index": 117,
+          "text": "Wunderbar.",
+          "start": 94.14,
+          "end": 95.24
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Jetzt noch ein Foto von uns, damit das Kind auch weiss, von wem das Geschenk ist.",
+      "start": 95.24,
+      "end": 100.96,
+      "words": [
+        {
+          "index": 118,
+          "text": "Jetzt",
+          "start": 95.24,
+          "end": 96.04
+        },
+        {
+          "index": 119,
+          "text": "noch",
+          "start": 96.04,
+          "end": 96.46
+        },
+        {
+          "index": 120,
+          "text": "ein",
+          "start": 96.46,
+          "end": 96.68
+        },
+        {
+          "index": 121,
+          "text": "Foto",
+          "start": 96.68,
+          "end": 97.02
+        },
+        {
+          "index": 122,
+          "text": "von",
+          "start": 97.02,
+          "end": 97.26
+        },
+        {
+          "index": 123,
+          "text": "uns,",
+          "start": 97.26,
+          "end": 97.84
+        },
+        {
+          "index": 124,
+          "text": "damit",
+          "start": 97.84,
+          "end": 98.18
+        },
+        {
+          "index": 125,
+          "text": "das",
+          "start": 98.18,
+          "end": 98.46
+        },
+        {
+          "index": 126,
+          "text": "Kind",
+          "start": 98.46,
+          "end": 98.7
+        },
+        {
+          "index": 127,
+          "text": "auch",
+          "start": 98.7,
+          "end": 99.0
+        },
+        {
+          "index": 128,
+          "text": "weiss,",
+          "start": 99.0,
+          "end": 99.44
+        },
+        {
+          "index": 129,
+          "text": "von",
+          "start": 99.44,
+          "end": 99.58
+        },
+        {
+          "index": 130,
+          "text": "wem",
+          "start": 99.58,
+          "end": 99.8
+        },
+        {
+          "index": 131,
+          "text": "das",
+          "start": 99.8,
+          "end": 100.02
+        },
+        {
+          "index": 132,
+          "text": "Geschenk",
+          "start": 100.02,
+          "end": 100.48
+        },
+        {
+          "index": 133,
+          "text": "ist.",
+          "start": 100.48,
+          "end": 100.96
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Schreibst du die Karte?",
+      "start": 101.56,
+      "end": 102.98,
+      "words": [
+        {
+          "index": 134,
+          "text": "Schreibst",
+          "start": 101.56,
+          "end": 102.02
+        },
+        {
+          "index": 135,
+          "text": "du",
+          "start": 102.02,
+          "end": 102.16
+        },
+        {
+          "index": 136,
+          "text": "die",
+          "start": 102.16,
+          "end": 102.32
+        },
+        {
+          "index": 137,
+          "text": "Karte?",
+          "start": 102.32,
+          "end": 102.98
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Gern.",
+      "start": 102.98,
+      "end": 104.42,
+      "words": [
+        {
+          "index": 138,
+          "text": "Gern.",
+          "start": 102.98,
+          "end": 104.42
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Frohe Weihnachten wünschen Georg und Erna.",
+      "start": 104.42,
+      "end": 112.18,
+      "words": [
+        {
+          "index": 139,
+          "text": "Frohe",
+          "start": 104.42,
+          "end": 106.06
+        },
+        {
+          "index": 140,
+          "text": "Weihnachten",
+          "start": 106.06,
+          "end": 107.56
+        },
+        {
+          "index": 141,
+          "text": "wünschen",
+          "start": 107.56,
+          "end": 109.08
+        },
+        {
+          "index": 142,
+          "text": "Georg",
+          "start": 109.08,
+          "end": 109.9
+        },
+        {
+          "index": 143,
+          "text": "und",
+          "start": 109.9,
+          "end": 110.86
+        },
+        {
+          "index": 144,
+          "text": "Erna.",
+          "start": 110.86,
+          "end": 112.18
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1461 @@
+{
+  "id": "23_Lektion_21_4_a_und_b",
+  "audio_file": "23_Lektion_21_4_a_und_b.mp3",
+  "text_file": "23_Lektion_21_4_a_und_b.txt",
+  "duration": 118.36,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742316.7453477,
+  "raw_text": ",,Aufgabe 4a und b\". ... habe ich festgestellt, dass meine Jacke nicht im Auto war. Ich habe meinen Geldbeutel ins Auto gelegt, habe das Auto abgesperrt und bin zurück in meine Wohnung, weil ich die Jacke noch schnell holen wollte. Genau! Auf dem Weg zurück zum Auto habe ich gesehen, wie ein Mann mit einem Hammer das Autofenster eingeschlagen hat. Ich bin sofort losgerannt und habe gerufen. Der Mann hat meinen Geldbeutel genommen und ist dann weggelaufen. Ja, genau. Der Mann war etwa einen Meter achtzig gross, schlank, hatte ein langes, schmales Gesicht und kurze dunkle Haare. Er war zwischen fünfundzwanzig und dreissig Jahre alt. Exakt. In meinem Geldbeutel waren etwa zweihundertvierzig Euro in bar, zwei EC-Karten und eine Kreditkarte. Stimmen diese Angaben? Ja, alles ist genau richtig so. Dann unterschreiben Sie bitte hier unten. Ja, Moment. Ah ja. Danke sehr. Ich zeige Ihnen jetzt mal ein paar Fotos, die zu Ihrer Personenbeschreibung passen könnten. Ist der Täter vielleicht hier mit dabei? Nein, da ist er nicht mit dabei. Und hier? Oh ja, ich glaube, der da war es. Welcher denn, der? Nein, dieser da, unten links. Welchen meinen Sie, den mit der Nummer vier? Ja, genau den meine ich, der war's. Aha.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": ",,Aufgabe 4a und b\".",
+      "start": 0.44,
+      "end": 4.1,
+      "words": [
+        {
+          "index": 0,
+          "text": ",,Aufgabe",
+          "start": 0.44,
+          "end": 1.08
+        },
+        {
+          "index": 1,
+          "text": "4a",
+          "start": 1.08,
+          "end": 2.2
+        },
+        {
+          "index": 2,
+          "text": "und",
+          "start": 2.2,
+          "end": 2.7
+        },
+        {
+          "index": 3,
+          "text": "b\".",
+          "start": 2.7,
+          "end": 4.1
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "...",
+      "start": 4.84,
+      "end": 4.92,
+      "words": [
+        {
+          "index": 4,
+          "text": "...",
+          "start": 4.84,
+          "end": 4.92
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "habe ich festgestellt, dass meine Jacke nicht im Auto war.",
+      "start": 4.92,
+      "end": 8.16,
+      "words": [
+        {
+          "index": 5,
+          "text": "habe",
+          "start": 4.92,
+          "end": 5.22
+        },
+        {
+          "index": 6,
+          "text": "ich",
+          "start": 5.22,
+          "end": 5.36
+        },
+        {
+          "index": 7,
+          "text": "festgestellt,",
+          "start": 5.36,
+          "end": 6.2
+        },
+        {
+          "index": 8,
+          "text": "dass",
+          "start": 6.2,
+          "end": 6.32
+        },
+        {
+          "index": 9,
+          "text": "meine",
+          "start": 6.32,
+          "end": 6.6
+        },
+        {
+          "index": 10,
+          "text": "Jacke",
+          "start": 6.6,
+          "end": 6.9
+        },
+        {
+          "index": 11,
+          "text": "nicht",
+          "start": 6.9,
+          "end": 7.12
+        },
+        {
+          "index": 12,
+          "text": "im",
+          "start": 7.12,
+          "end": 7.34
+        },
+        {
+          "index": 13,
+          "text": "Auto",
+          "start": 7.34,
+          "end": 7.66
+        },
+        {
+          "index": 14,
+          "text": "war.",
+          "start": 7.66,
+          "end": 8.16
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Ich habe meinen Geldbeutel ins Auto gelegt, habe das Auto abgesperrt und bin zurück in meine Wohnung, weil ich die Jacke noch schnell holen wollte.",
+      "start": 8.72,
+      "end": 17.56,
+      "words": [
+        {
+          "index": 15,
+          "text": "Ich",
+          "start": 8.72,
+          "end": 8.78
+        },
+        {
+          "index": 16,
+          "text": "habe",
+          "start": 8.78,
+          "end": 9.0
+        },
+        {
+          "index": 17,
+          "text": "meinen",
+          "start": 9.0,
+          "end": 9.32
+        },
+        {
+          "index": 18,
+          "text": "Geldbeutel",
+          "start": 9.32,
+          "end": 10.02
+        },
+        {
+          "index": 19,
+          "text": "ins",
+          "start": 10.02,
+          "end": 10.22
+        },
+        {
+          "index": 20,
+          "text": "Auto",
+          "start": 10.22,
+          "end": 10.54
+        },
+        {
+          "index": 21,
+          "text": "gelegt,",
+          "start": 10.54,
+          "end": 11.24
+        },
+        {
+          "index": 22,
+          "text": "habe",
+          "start": 11.24,
+          "end": 11.56
+        },
+        {
+          "index": 23,
+          "text": "das",
+          "start": 11.56,
+          "end": 11.78
+        },
+        {
+          "index": 24,
+          "text": "Auto",
+          "start": 11.78,
+          "end": 12.08
+        },
+        {
+          "index": 25,
+          "text": "abgesperrt",
+          "start": 12.08,
+          "end": 12.84
+        },
+        {
+          "index": 26,
+          "text": "und",
+          "start": 12.84,
+          "end": 13.46
+        },
+        {
+          "index": 27,
+          "text": "bin",
+          "start": 13.46,
+          "end": 13.66
+        },
+        {
+          "index": 28,
+          "text": "zurück",
+          "start": 13.66,
+          "end": 13.98
+        },
+        {
+          "index": 29,
+          "text": "in",
+          "start": 13.98,
+          "end": 14.16
+        },
+        {
+          "index": 30,
+          "text": "meine",
+          "start": 14.16,
+          "end": 14.44
+        },
+        {
+          "index": 31,
+          "text": "Wohnung,",
+          "start": 14.44,
+          "end": 15.12
+        },
+        {
+          "index": 32,
+          "text": "weil",
+          "start": 15.12,
+          "end": 15.5
+        },
+        {
+          "index": 33,
+          "text": "ich",
+          "start": 15.5,
+          "end": 15.64
+        },
+        {
+          "index": 34,
+          "text": "die",
+          "start": 15.64,
+          "end": 15.78
+        },
+        {
+          "index": 35,
+          "text": "Jacke",
+          "start": 15.78,
+          "end": 16.08
+        },
+        {
+          "index": 36,
+          "text": "noch",
+          "start": 16.08,
+          "end": 16.24
+        },
+        {
+          "index": 37,
+          "text": "schnell",
+          "start": 16.24,
+          "end": 16.48
+        },
+        {
+          "index": 38,
+          "text": "holen",
+          "start": 16.48,
+          "end": 16.98
+        },
+        {
+          "index": 39,
+          "text": "wollte.",
+          "start": 16.98,
+          "end": 17.56
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Genau!",
+      "start": 18.08,
+      "end": 18.62,
+      "words": [
+        {
+          "index": 40,
+          "text": "Genau!",
+          "start": 18.08,
+          "end": 18.62
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Auf dem Weg zurück zum Auto habe ich gesehen, wie ein Mann mit einem Hammer das Autofenster eingeschlagen hat.",
+      "start": 19.24,
+      "end": 26.04,
+      "words": [
+        {
+          "index": 41,
+          "text": "Auf",
+          "start": 19.24,
+          "end": 19.48
+        },
+        {
+          "index": 42,
+          "text": "dem",
+          "start": 19.48,
+          "end": 19.66
+        },
+        {
+          "index": 43,
+          "text": "Weg",
+          "start": 19.66,
+          "end": 19.92
+        },
+        {
+          "index": 44,
+          "text": "zurück",
+          "start": 19.92,
+          "end": 20.22
+        },
+        {
+          "index": 45,
+          "text": "zum",
+          "start": 20.22,
+          "end": 20.52
+        },
+        {
+          "index": 46,
+          "text": "Auto",
+          "start": 20.52,
+          "end": 20.94
+        },
+        {
+          "index": 47,
+          "text": "habe",
+          "start": 20.94,
+          "end": 21.52
+        },
+        {
+          "index": 48,
+          "text": "ich",
+          "start": 21.52,
+          "end": 21.72
+        },
+        {
+          "index": 49,
+          "text": "gesehen,",
+          "start": 21.72,
+          "end": 22.34
+        },
+        {
+          "index": 50,
+          "text": "wie",
+          "start": 22.34,
+          "end": 22.46
+        },
+        {
+          "index": 51,
+          "text": "ein",
+          "start": 22.46,
+          "end": 22.66
+        },
+        {
+          "index": 52,
+          "text": "Mann",
+          "start": 22.66,
+          "end": 22.92
+        },
+        {
+          "index": 53,
+          "text": "mit",
+          "start": 22.92,
+          "end": 23.12
+        },
+        {
+          "index": 54,
+          "text": "einem",
+          "start": 23.12,
+          "end": 23.4
+        },
+        {
+          "index": 55,
+          "text": "Hammer",
+          "start": 23.4,
+          "end": 23.82
+        },
+        {
+          "index": 56,
+          "text": "das",
+          "start": 23.82,
+          "end": 24.18
+        },
+        {
+          "index": 57,
+          "text": "Autofenster",
+          "start": 24.18,
+          "end": 24.92
+        },
+        {
+          "index": 58,
+          "text": "eingeschlagen",
+          "start": 24.92,
+          "end": 25.62
+        },
+        {
+          "index": 59,
+          "text": "hat.",
+          "start": 25.62,
+          "end": 26.04
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ich bin sofort losgerannt und habe gerufen.",
+      "start": 26.52,
+      "end": 29.28,
+      "words": [
+        {
+          "index": 60,
+          "text": "Ich",
+          "start": 26.52,
+          "end": 26.74
+        },
+        {
+          "index": 61,
+          "text": "bin",
+          "start": 26.74,
+          "end": 26.94
+        },
+        {
+          "index": 62,
+          "text": "sofort",
+          "start": 26.94,
+          "end": 27.42
+        },
+        {
+          "index": 63,
+          "text": "losgerannt",
+          "start": 27.42,
+          "end": 28.12
+        },
+        {
+          "index": 64,
+          "text": "und",
+          "start": 28.12,
+          "end": 28.34
+        },
+        {
+          "index": 65,
+          "text": "habe",
+          "start": 28.34,
+          "end": 28.62
+        },
+        {
+          "index": 66,
+          "text": "gerufen.",
+          "start": 28.62,
+          "end": 29.28
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Der Mann hat meinen Geldbeutel genommen und ist dann weggelaufen.",
+      "start": 29.98,
+      "end": 33.86,
+      "words": [
+        {
+          "index": 67,
+          "text": "Der",
+          "start": 29.98,
+          "end": 30.12
+        },
+        {
+          "index": 68,
+          "text": "Mann",
+          "start": 30.12,
+          "end": 30.38
+        },
+        {
+          "index": 69,
+          "text": "hat",
+          "start": 30.38,
+          "end": 30.64
+        },
+        {
+          "index": 70,
+          "text": "meinen",
+          "start": 30.64,
+          "end": 30.96
+        },
+        {
+          "index": 71,
+          "text": "Geldbeutel",
+          "start": 30.96,
+          "end": 31.6
+        },
+        {
+          "index": 72,
+          "text": "genommen",
+          "start": 31.6,
+          "end": 31.92
+        },
+        {
+          "index": 73,
+          "text": "und",
+          "start": 31.92,
+          "end": 32.6
+        },
+        {
+          "index": 74,
+          "text": "ist",
+          "start": 32.6,
+          "end": 32.8
+        },
+        {
+          "index": 75,
+          "text": "dann",
+          "start": 32.8,
+          "end": 32.98
+        },
+        {
+          "index": 76,
+          "text": "weggelaufen.",
+          "start": 32.98,
+          "end": 33.86
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ja, genau.",
+      "start": 34.54,
+      "end": 35.98,
+      "words": [
+        {
+          "index": 77,
+          "text": "Ja,",
+          "start": 34.54,
+          "end": 35.16
+        },
+        {
+          "index": 78,
+          "text": "genau.",
+          "start": 35.16,
+          "end": 35.98
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Der Mann war etwa einen Meter achtzig gross, schlank, hatte ein langes, schmales Gesicht und kurze dunkle Haare.",
+      "start": 37.06,
+      "end": 44.98,
+      "words": [
+        {
+          "index": 79,
+          "text": "Der",
+          "start": 37.06,
+          "end": 37.24
+        },
+        {
+          "index": 80,
+          "text": "Mann",
+          "start": 37.24,
+          "end": 37.48
+        },
+        {
+          "index": 81,
+          "text": "war",
+          "start": 37.48,
+          "end": 37.66
+        },
+        {
+          "index": 82,
+          "text": "etwa",
+          "start": 37.66,
+          "end": 37.96
+        },
+        {
+          "index": 83,
+          "text": "einen",
+          "start": 37.96,
+          "end": 38.28
+        },
+        {
+          "index": 84,
+          "text": "Meter",
+          "start": 38.28,
+          "end": 38.6
+        },
+        {
+          "index": 85,
+          "text": "achtzig",
+          "start": 38.6,
+          "end": 39.1
+        },
+        {
+          "index": 86,
+          "text": "gross,",
+          "start": 39.1,
+          "end": 39.92
+        },
+        {
+          "index": 87,
+          "text": "schlank,",
+          "start": 39.92,
+          "end": 40.72
+        },
+        {
+          "index": 88,
+          "text": "hatte",
+          "start": 40.72,
+          "end": 41.26
+        },
+        {
+          "index": 89,
+          "text": "ein",
+          "start": 41.26,
+          "end": 41.48
+        },
+        {
+          "index": 90,
+          "text": "langes,",
+          "start": 41.48,
+          "end": 42.02
+        },
+        {
+          "index": 91,
+          "text": "schmales",
+          "start": 42.02,
+          "end": 42.4
+        },
+        {
+          "index": 92,
+          "text": "Gesicht",
+          "start": 42.4,
+          "end": 42.86
+        },
+        {
+          "index": 93,
+          "text": "und",
+          "start": 42.86,
+          "end": 43.48
+        },
+        {
+          "index": 94,
+          "text": "kurze",
+          "start": 43.48,
+          "end": 43.98
+        },
+        {
+          "index": 95,
+          "text": "dunkle",
+          "start": 43.98,
+          "end": 44.38
+        },
+        {
+          "index": 96,
+          "text": "Haare.",
+          "start": 44.38,
+          "end": 44.98
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Er war zwischen fünfundzwanzig und dreissig Jahre alt.",
+      "start": 44.98,
+      "end": 48.2,
+      "words": [
+        {
+          "index": 97,
+          "text": "Er",
+          "start": 44.98,
+          "end": 45.4
+        },
+        {
+          "index": 98,
+          "text": "war",
+          "start": 45.4,
+          "end": 45.62
+        },
+        {
+          "index": 99,
+          "text": "zwischen",
+          "start": 45.62,
+          "end": 45.94
+        },
+        {
+          "index": 100,
+          "text": "fünfundzwanzig",
+          "start": 45.94,
+          "end": 46.84
+        },
+        {
+          "index": 101,
+          "text": "und",
+          "start": 46.84,
+          "end": 47.0
+        },
+        {
+          "index": 102,
+          "text": "dreissig",
+          "start": 47.0,
+          "end": 47.44
+        },
+        {
+          "index": 103,
+          "text": "Jahre",
+          "start": 47.44,
+          "end": 47.7
+        },
+        {
+          "index": 104,
+          "text": "alt.",
+          "start": 47.7,
+          "end": 48.2
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Exakt.",
+      "start": 48.62,
+      "end": 49.5,
+      "words": [
+        {
+          "index": 105,
+          "text": "Exakt.",
+          "start": 48.62,
+          "end": 49.5
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "In meinem Geldbeutel waren etwa zweihundertvierzig Euro in bar, zwei EC-Karten und eine Kreditkarte.",
+      "start": 50.22,
+      "end": 57.52,
+      "words": [
+        {
+          "index": 106,
+          "text": "In",
+          "start": 50.22,
+          "end": 50.4
+        },
+        {
+          "index": 107,
+          "text": "meinem",
+          "start": 50.4,
+          "end": 50.72
+        },
+        {
+          "index": 108,
+          "text": "Geldbeutel",
+          "start": 50.72,
+          "end": 51.42
+        },
+        {
+          "index": 109,
+          "text": "waren",
+          "start": 51.42,
+          "end": 51.74
+        },
+        {
+          "index": 110,
+          "text": "etwa",
+          "start": 51.74,
+          "end": 52.14
+        },
+        {
+          "index": 111,
+          "text": "zweihundertvierzig",
+          "start": 52.14,
+          "end": 53.36
+        },
+        {
+          "index": 112,
+          "text": "Euro",
+          "start": 53.36,
+          "end": 53.7
+        },
+        {
+          "index": 113,
+          "text": "in",
+          "start": 53.7,
+          "end": 53.9
+        },
+        {
+          "index": 114,
+          "text": "bar,",
+          "start": 53.9,
+          "end": 54.8
+        },
+        {
+          "index": 115,
+          "text": "zwei",
+          "start": 54.8,
+          "end": 55.04
+        },
+        {
+          "index": 116,
+          "text": "EC-Karten",
+          "start": 55.04,
+          "end": 55.92
+        },
+        {
+          "index": 117,
+          "text": "und",
+          "start": 55.92,
+          "end": 56.3
+        },
+        {
+          "index": 118,
+          "text": "eine",
+          "start": 56.3,
+          "end": 56.56
+        },
+        {
+          "index": 119,
+          "text": "Kreditkarte.",
+          "start": 56.56,
+          "end": 57.52
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Stimmen diese Angaben?",
+      "start": 58.36,
+      "end": 59.58,
+      "words": [
+        {
+          "index": 120,
+          "text": "Stimmen",
+          "start": 58.36,
+          "end": 58.66
+        },
+        {
+          "index": 121,
+          "text": "diese",
+          "start": 58.66,
+          "end": 58.92
+        },
+        {
+          "index": 122,
+          "text": "Angaben?",
+          "start": 58.92,
+          "end": 59.58
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Ja, alles ist genau richtig so.",
+      "start": 60.14,
+      "end": 62.66,
+      "words": [
+        {
+          "index": 123,
+          "text": "Ja,",
+          "start": 60.14,
+          "end": 60.62
+        },
+        {
+          "index": 124,
+          "text": "alles",
+          "start": 60.62,
+          "end": 61.18
+        },
+        {
+          "index": 125,
+          "text": "ist",
+          "start": 61.18,
+          "end": 61.38
+        },
+        {
+          "index": 126,
+          "text": "genau",
+          "start": 61.38,
+          "end": 61.7
+        },
+        {
+          "index": 127,
+          "text": "richtig",
+          "start": 61.7,
+          "end": 62.14
+        },
+        {
+          "index": 128,
+          "text": "so.",
+          "start": 62.14,
+          "end": 62.66
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Dann unterschreiben Sie bitte hier unten.",
+      "start": 63.24,
+      "end": 66.18,
+      "words": [
+        {
+          "index": 129,
+          "text": "Dann",
+          "start": 63.24,
+          "end": 63.44
+        },
+        {
+          "index": 130,
+          "text": "unterschreiben",
+          "start": 63.44,
+          "end": 64.12
+        },
+        {
+          "index": 131,
+          "text": "Sie",
+          "start": 64.12,
+          "end": 64.3
+        },
+        {
+          "index": 132,
+          "text": "bitte",
+          "start": 64.3,
+          "end": 64.62
+        },
+        {
+          "index": 133,
+          "text": "hier",
+          "start": 64.62,
+          "end": 65.5
+        },
+        {
+          "index": 134,
+          "text": "unten.",
+          "start": 65.5,
+          "end": 66.18
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Ja, Moment.",
+      "start": 66.8,
+      "end": 68.68,
+      "words": [
+        {
+          "index": 135,
+          "text": "Ja,",
+          "start": 66.8,
+          "end": 67.56
+        },
+        {
+          "index": 136,
+          "text": "Moment.",
+          "start": 67.56,
+          "end": 68.68
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Ah ja.",
+      "start": 68.68,
+      "end": 69.82,
+      "words": [
+        {
+          "index": 137,
+          "text": "Ah",
+          "start": 68.68,
+          "end": 69.22
+        },
+        {
+          "index": 138,
+          "text": "ja.",
+          "start": 69.22,
+          "end": 69.82
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Danke sehr.",
+      "start": 72.36,
+      "end": 73.16,
+      "words": [
+        {
+          "index": 139,
+          "text": "Danke",
+          "start": 72.36,
+          "end": 72.66
+        },
+        {
+          "index": 140,
+          "text": "sehr.",
+          "start": 72.66,
+          "end": 73.16
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Ich zeige Ihnen jetzt mal ein paar Fotos, die zu Ihrer Personenbeschreibung passen könnten.",
+      "start": 74.62,
+      "end": 79.34,
+      "words": [
+        {
+          "index": 141,
+          "text": "Ich",
+          "start": 74.62,
+          "end": 74.84
+        },
+        {
+          "index": 142,
+          "text": "zeige",
+          "start": 74.84,
+          "end": 75.18
+        },
+        {
+          "index": 143,
+          "text": "Ihnen",
+          "start": 75.18,
+          "end": 75.46
+        },
+        {
+          "index": 144,
+          "text": "jetzt",
+          "start": 75.46,
+          "end": 75.74
+        },
+        {
+          "index": 145,
+          "text": "mal",
+          "start": 75.74,
+          "end": 75.96
+        },
+        {
+          "index": 146,
+          "text": "ein",
+          "start": 75.96,
+          "end": 76.14
+        },
+        {
+          "index": 147,
+          "text": "paar",
+          "start": 76.14,
+          "end": 76.28
+        },
+        {
+          "index": 148,
+          "text": "Fotos,",
+          "start": 76.28,
+          "end": 76.9
+        },
+        {
+          "index": 149,
+          "text": "die",
+          "start": 76.9,
+          "end": 77.0
+        },
+        {
+          "index": 150,
+          "text": "zu",
+          "start": 77.0,
+          "end": 77.18
+        },
+        {
+          "index": 151,
+          "text": "Ihrer",
+          "start": 77.18,
+          "end": 77.4
+        },
+        {
+          "index": 152,
+          "text": "Personenbeschreibung",
+          "start": 77.4,
+          "end": 78.38
+        },
+        {
+          "index": 153,
+          "text": "passen",
+          "start": 78.38,
+          "end": 78.78
+        },
+        {
+          "index": 154,
+          "text": "könnten.",
+          "start": 78.78,
+          "end": 79.34
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Ist der Täter vielleicht hier mit dabei?",
+      "start": 84.1,
+      "end": 86.12,
+      "words": [
+        {
+          "index": 155,
+          "text": "Ist",
+          "start": 84.1,
+          "end": 84.32
+        },
+        {
+          "index": 156,
+          "text": "der",
+          "start": 84.32,
+          "end": 84.46
+        },
+        {
+          "index": 157,
+          "text": "Täter",
+          "start": 84.46,
+          "end": 84.74
+        },
+        {
+          "index": 158,
+          "text": "vielleicht",
+          "start": 84.76,
+          "end": 85.06
+        },
+        {
+          "index": 159,
+          "text": "hier",
+          "start": 85.06,
+          "end": 85.32
+        },
+        {
+          "index": 160,
+          "text": "mit",
+          "start": 85.32,
+          "end": 85.52
+        },
+        {
+          "index": 161,
+          "text": "dabei?",
+          "start": 85.52,
+          "end": 86.12
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Nein, da ist er nicht mit dabei.",
+      "start": 90.48,
+      "end": 93.32,
+      "words": [
+        {
+          "index": 162,
+          "text": "Nein,",
+          "start": 90.48,
+          "end": 91.16
+        },
+        {
+          "index": 163,
+          "text": "da",
+          "start": 91.16,
+          "end": 91.74
+        },
+        {
+          "index": 164,
+          "text": "ist",
+          "start": 91.74,
+          "end": 91.98
+        },
+        {
+          "index": 165,
+          "text": "er",
+          "start": 91.98,
+          "end": 92.14
+        },
+        {
+          "index": 166,
+          "text": "nicht",
+          "start": 92.14,
+          "end": 92.4
+        },
+        {
+          "index": 167,
+          "text": "mit",
+          "start": 92.4,
+          "end": 92.78
+        },
+        {
+          "index": 168,
+          "text": "dabei.",
+          "start": 92.78,
+          "end": 93.32
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Und hier?",
+      "start": 94.54,
+      "end": 95.26,
+      "words": [
+        {
+          "index": 169,
+          "text": "Und",
+          "start": 94.54,
+          "end": 94.74
+        },
+        {
+          "index": 170,
+          "text": "hier?",
+          "start": 94.74,
+          "end": 95.26
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Oh ja, ich glaube, der da war es.",
+      "start": 96.86,
+      "end": 101.08,
+      "words": [
+        {
+          "index": 171,
+          "text": "Oh",
+          "start": 96.86,
+          "end": 97.4
+        },
+        {
+          "index": 172,
+          "text": "ja,",
+          "start": 97.4,
+          "end": 98.38
+        },
+        {
+          "index": 173,
+          "text": "ich",
+          "start": 98.38,
+          "end": 99.18
+        },
+        {
+          "index": 174,
+          "text": "glaube,",
+          "start": 99.18,
+          "end": 99.74
+        },
+        {
+          "index": 175,
+          "text": "der",
+          "start": 99.74,
+          "end": 100.08
+        },
+        {
+          "index": 176,
+          "text": "da",
+          "start": 100.08,
+          "end": 100.32
+        },
+        {
+          "index": 177,
+          "text": "war",
+          "start": 100.32,
+          "end": 100.62
+        },
+        {
+          "index": 178,
+          "text": "es.",
+          "start": 100.62,
+          "end": 101.08
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Welcher denn, der?",
+      "start": 101.3,
+      "end": 102.68,
+      "words": [
+        {
+          "index": 179,
+          "text": "Welcher",
+          "start": 101.3,
+          "end": 101.62
+        },
+        {
+          "index": 180,
+          "text": "denn,",
+          "start": 101.62,
+          "end": 102.04
+        },
+        {
+          "index": 181,
+          "text": "der?",
+          "start": 102.04,
+          "end": 102.68
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Nein, dieser da, unten links.",
+      "start": 103.2,
+      "end": 106.88,
+      "words": [
+        {
+          "index": 182,
+          "text": "Nein,",
+          "start": 103.2,
+          "end": 104.04
+        },
+        {
+          "index": 183,
+          "text": "dieser",
+          "start": 104.04,
+          "end": 104.62
+        },
+        {
+          "index": 184,
+          "text": "da,",
+          "start": 104.62,
+          "end": 105.6
+        },
+        {
+          "index": 185,
+          "text": "unten",
+          "start": 105.6,
+          "end": 106.18
+        },
+        {
+          "index": 186,
+          "text": "links.",
+          "start": 106.18,
+          "end": 106.88
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Welchen meinen Sie, den mit der Nummer vier?",
+      "start": 107.26,
+      "end": 110.1,
+      "words": [
+        {
+          "index": 187,
+          "text": "Welchen",
+          "start": 107.26,
+          "end": 107.62
+        },
+        {
+          "index": 188,
+          "text": "meinen",
+          "start": 107.62,
+          "end": 107.9
+        },
+        {
+          "index": 189,
+          "text": "Sie,",
+          "start": 107.9,
+          "end": 108.42
+        },
+        {
+          "index": 190,
+          "text": "den",
+          "start": 108.42,
+          "end": 108.9
+        },
+        {
+          "index": 191,
+          "text": "mit",
+          "start": 108.9,
+          "end": 109.08
+        },
+        {
+          "index": 192,
+          "text": "der",
+          "start": 109.08,
+          "end": 109.22
+        },
+        {
+          "index": 193,
+          "text": "Nummer",
+          "start": 109.22,
+          "end": 109.42
+        },
+        {
+          "index": 194,
+          "text": "vier?",
+          "start": 109.42,
+          "end": 110.1
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Ja, genau den meine ich, der war's.",
+      "start": 110.1,
+      "end": 114.22,
+      "words": [
+        {
+          "index": 195,
+          "text": "Ja,",
+          "start": 110.1,
+          "end": 111.18
+        },
+        {
+          "index": 196,
+          "text": "genau",
+          "start": 111.18,
+          "end": 111.7
+        },
+        {
+          "index": 197,
+          "text": "den",
+          "start": 111.7,
+          "end": 112.12
+        },
+        {
+          "index": 198,
+          "text": "meine",
+          "start": 112.12,
+          "end": 112.46
+        },
+        {
+          "index": 199,
+          "text": "ich,",
+          "start": 112.46,
+          "end": 112.98
+        },
+        {
+          "index": 200,
+          "text": "der",
+          "start": 112.98,
+          "end": 113.48
+        },
+        {
+          "index": 201,
+          "text": "war's.",
+          "start": 113.48,
+          "end": 114.22
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Aha.",
+      "start": 114.22,
+      "end": 115.12,
+      "words": [
+        {
+          "index": 202,
+          "text": "Aha.",
+          "start": 114.22,
+          "end": 115.12
+        }
+      ]
+    }
+  ]
+}

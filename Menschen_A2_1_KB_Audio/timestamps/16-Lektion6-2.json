@@ -1,0 +1,123 @@
+{
+  "id": "16-Lektion6-2",
+  "audio_file": "16-Lektion6-2.mp3",
+  "text_file": "16-Lektion6-2.txt",
+  "duration": 40.83,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741393.649825,
+  "raw_text": "Lektion sechs Meine Lieblingsveranstaltung, Aufgabe zwei. Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion sechs Meine Lieblingsveranstaltung, Aufgabe zwei.",
+      "start": 0.0,
+      "end": 7.82,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.3
+        },
+        {
+          "index": 1,
+          "text": "sechs",
+          "start": 1.3,
+          "end": 1.86
+        },
+        {
+          "index": 2,
+          "text": "Meine",
+          "start": 1.86,
+          "end": 3.12
+        },
+        {
+          "index": 3,
+          "text": "Lieblingsveranstaltung,",
+          "start": 3.12,
+          "end": 4.9
+        },
+        {
+          "index": 4,
+          "text": "Aufgabe",
+          "start": 4.9,
+          "end": 6.7
+        },
+        {
+          "index": 5,
+          "text": "zwei.",
+          "start": 6.7,
+          "end": 7.82
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+      "start": 20.0,
+      "end": 37.64,
+      "words": [
+        {
+          "index": 6,
+          "text": "Vertraue",
+          "start": 20.0,
+          "end": 21.12
+        },
+        {
+          "index": 7,
+          "text": "und",
+          "start": 32.66,
+          "end": 32.7
+        },
+        {
+          "index": 8,
+          "text": "glaube,",
+          "start": 32.7,
+          "end": 32.74
+        },
+        {
+          "index": 9,
+          "text": "es",
+          "start": 32.74,
+          "end": 32.78
+        },
+        {
+          "index": 10,
+          "text": "hilft,",
+          "start": 32.78,
+          "end": 32.82
+        },
+        {
+          "index": 11,
+          "text": "es",
+          "start": 32.82,
+          "end": 32.86
+        },
+        {
+          "index": 12,
+          "text": "heilt",
+          "start": 32.86,
+          "end": 33.02
+        },
+        {
+          "index": 13,
+          "text": "die",
+          "start": 33.02,
+          "end": 33.72
+        },
+        {
+          "index": 14,
+          "text": "göttliche",
+          "start": 37.2,
+          "end": 37.6
+        },
+        {
+          "index": 15,
+          "text": "Kraft!",
+          "start": 37.6,
+          "end": 37.64
+        }
+      ]
+    }
+  ]
+}

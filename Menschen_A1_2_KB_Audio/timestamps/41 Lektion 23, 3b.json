@@ -1,0 +1,25 @@
+{
+  "id": "41 Lektion 23, 3b",
+  "audio_file": "41 Lektion 23, 3b.mp3",
+  "text_file": "41 Lektion 23, 3b.txt",
+  "duration": 18.18,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740568.8773398,
+  "raw_text": "Vier.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Vier.",
+      "start": 0.0,
+      "end": 1.02,
+      "words": [
+        {
+          "index": 0,
+          "text": "Vier.",
+          "start": 0.0,
+          "end": 1.02
+        }
+      ]
+    }
+  ]
+}

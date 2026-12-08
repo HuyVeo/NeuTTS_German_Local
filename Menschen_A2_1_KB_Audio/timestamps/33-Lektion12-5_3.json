@@ -1,0 +1,325 @@
+{
+  "id": "33-Lektion12-5_3",
+  "audio_file": "33-Lektion12-5_3.mp3",
+  "text_file": "33-Lektion12-5_3.txt",
+  "duration": 21.52,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741673.6066043,
+  "raw_text": "3. Mama kocht viel zu oft Gemüse, aber wenn ich Geburtstag habe, dann darf ich mir ein Essen aussuchen, und dann wünsche ich mir Lasagne oder Pizza. Das sind meine Lieblingsessen. Wenn meine Freunde kommen, dann dürfen wir uns auch mal ein Eis aus dem Kühlschrank holen.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "3.",
+      "start": 0.0,
+      "end": 1.48,
+      "words": [
+        {
+          "index": 0,
+          "text": "3.",
+          "start": 0.0,
+          "end": 1.48
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Mama kocht viel zu oft Gemüse, aber wenn ich Geburtstag habe, dann darf ich mir ein Essen aussuchen, und dann wünsche ich mir Lasagne oder Pizza.",
+      "start": 1.48,
+      "end": 12.42,
+      "words": [
+        {
+          "index": 1,
+          "text": "Mama",
+          "start": 1.48,
+          "end": 2.44
+        },
+        {
+          "index": 2,
+          "text": "kocht",
+          "start": 2.44,
+          "end": 2.86
+        },
+        {
+          "index": 3,
+          "text": "viel",
+          "start": 2.86,
+          "end": 3.12
+        },
+        {
+          "index": 4,
+          "text": "zu",
+          "start": 3.12,
+          "end": 3.34
+        },
+        {
+          "index": 5,
+          "text": "oft",
+          "start": 3.34,
+          "end": 3.6
+        },
+        {
+          "index": 6,
+          "text": "Gemüse,",
+          "start": 3.6,
+          "end": 4.48
+        },
+        {
+          "index": 7,
+          "text": "aber",
+          "start": 4.48,
+          "end": 5.0
+        },
+        {
+          "index": 8,
+          "text": "wenn",
+          "start": 5.0,
+          "end": 5.24
+        },
+        {
+          "index": 9,
+          "text": "ich",
+          "start": 5.24,
+          "end": 5.4
+        },
+        {
+          "index": 10,
+          "text": "Geburtstag",
+          "start": 5.4,
+          "end": 6.16
+        },
+        {
+          "index": 11,
+          "text": "habe,",
+          "start": 6.16,
+          "end": 6.6
+        },
+        {
+          "index": 12,
+          "text": "dann",
+          "start": 6.6,
+          "end": 6.72
+        },
+        {
+          "index": 13,
+          "text": "darf",
+          "start": 6.72,
+          "end": 7.06
+        },
+        {
+          "index": 14,
+          "text": "ich",
+          "start": 7.06,
+          "end": 7.2
+        },
+        {
+          "index": 15,
+          "text": "mir",
+          "start": 7.2,
+          "end": 7.38
+        },
+        {
+          "index": 16,
+          "text": "ein",
+          "start": 7.38,
+          "end": 7.56
+        },
+        {
+          "index": 17,
+          "text": "Essen",
+          "start": 7.56,
+          "end": 7.98
+        },
+        {
+          "index": 18,
+          "text": "aussuchen,",
+          "start": 7.98,
+          "end": 8.92
+        },
+        {
+          "index": 19,
+          "text": "und",
+          "start": 8.92,
+          "end": 9.52
+        },
+        {
+          "index": 20,
+          "text": "dann",
+          "start": 9.52,
+          "end": 9.78
+        },
+        {
+          "index": 21,
+          "text": "wünsche",
+          "start": 9.78,
+          "end": 10.18
+        },
+        {
+          "index": 22,
+          "text": "ich",
+          "start": 10.18,
+          "end": 10.34
+        },
+        {
+          "index": 23,
+          "text": "mir",
+          "start": 10.34,
+          "end": 10.56
+        },
+        {
+          "index": 24,
+          "text": "Lasagne",
+          "start": 10.56,
+          "end": 11.28
+        },
+        {
+          "index": 25,
+          "text": "oder",
+          "start": 11.28,
+          "end": 11.58
+        },
+        {
+          "index": 26,
+          "text": "Pizza.",
+          "start": 11.58,
+          "end": 12.42
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Das sind meine Lieblingsessen.",
+      "start": 12.42,
+      "end": 15.34,
+      "words": [
+        {
+          "index": 27,
+          "text": "Das",
+          "start": 12.42,
+          "end": 13.14
+        },
+        {
+          "index": 28,
+          "text": "sind",
+          "start": 13.14,
+          "end": 13.46
+        },
+        {
+          "index": 29,
+          "text": "meine",
+          "start": 13.46,
+          "end": 13.86
+        },
+        {
+          "index": 30,
+          "text": "Lieblingsessen.",
+          "start": 13.86,
+          "end": 15.34
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Wenn meine Freunde kommen, dann dürfen wir uns auch mal ein Eis aus dem Kühlschrank holen.",
+      "start": 15.34,
+      "end": 20.9,
+      "words": [
+        {
+          "index": 31,
+          "text": "Wenn",
+          "start": 15.34,
+          "end": 15.74
+        },
+        {
+          "index": 32,
+          "text": "meine",
+          "start": 15.74,
+          "end": 16.1
+        },
+        {
+          "index": 33,
+          "text": "Freunde",
+          "start": 16.1,
+          "end": 16.6
+        },
+        {
+          "index": 34,
+          "text": "kommen,",
+          "start": 16.6,
+          "end": 17.2
+        },
+        {
+          "index": 35,
+          "text": "dann",
+          "start": 17.2,
+          "end": 17.3
+        },
+        {
+          "index": 36,
+          "text": "dürfen",
+          "start": 17.3,
+          "end": 17.66
+        },
+        {
+          "index": 37,
+          "text": "wir",
+          "start": 17.66,
+          "end": 17.86
+        },
+        {
+          "index": 38,
+          "text": "uns",
+          "start": 17.86,
+          "end": 18.02
+        },
+        {
+          "index": 39,
+          "text": "auch",
+          "start": 18.02,
+          "end": 18.18
+        },
+        {
+          "index": 40,
+          "text": "mal",
+          "start": 18.18,
+          "end": 18.42
+        },
+        {
+          "index": 41,
+          "text": "ein",
+          "start": 18.42,
+          "end": 18.7
+        },
+        {
+          "index": 42,
+          "text": "Eis",
+          "start": 18.7,
+          "end": 19.08
+        },
+        {
+          "index": 43,
+          "text": "aus",
+          "start": 19.08,
+          "end": 19.3
+        },
+        {
+          "index": 44,
+          "text": "dem",
+          "start": 19.3,
+          "end": 19.5
+        },
+        {
+          "index": 45,
+          "text": "Kühlschrank",
+          "start": 19.5,
+          "end": 20.16
+        },
+        {
+          "index": 46,
+          "text": "holen.",
+          "start": 20.16,
+          "end": 20.9
+        }
+      ]
+    }
+  ]
+}

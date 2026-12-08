@@ -1,0 +1,693 @@
+{
+  "id": "26-Lektion10-3",
+  "audio_file": "26-Lektion10-3.mp3",
+  "text_file": "26-Lektion10-3.txt",
+  "duration": 49.55,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796741612.3951328,
+  "raw_text": ",,Aufgabe drei\". Schade, dass es keine Pizza gibt. Das ist ja kein italienisches Lokal. Und Hamburger auch nicht. Zum Glück. Was nimmst du? Ich denke, dass ich den Fisch nehme. Ich hasse Fisch. Ich hoffe, dass sie wenigstens Pommes haben. Was nimmst du? Ich denke, dass ich den Fisch nehme. Ich hasse Fisch. Ich hoffe, dass sie wenigstens Pommes haben. Entschuldigung! Gleich. Gut, dass du reserviert hast. Es ist ziemlich voll hier. Hallo, wir würden gern bestellen. Kann es sein, dass er uns nicht sehen will? Ja.",
+  "sentences": [
+    {
+      "id": 0,
+      "text": ",,Aufgabe drei\".",
+      "start": 0.18,
+      "end": 1.88,
+      "words": [
+        {
+          "index": 0,
+          "text": ",,Aufgabe",
+          "start": 0.18,
+          "end": 0.96
+        },
+        {
+          "index": 1,
+          "text": "drei\".",
+          "start": 0.96,
+          "end": 1.88
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Schade, dass es keine Pizza gibt.",
+      "start": 10.54,
+      "end": 12.76,
+      "words": [
+        {
+          "index": 2,
+          "text": "Schade,",
+          "start": 10.54,
+          "end": 11.16
+        },
+        {
+          "index": 3,
+          "text": "dass",
+          "start": 11.16,
+          "end": 11.3
+        },
+        {
+          "index": 4,
+          "text": "es",
+          "start": 11.3,
+          "end": 11.46
+        },
+        {
+          "index": 5,
+          "text": "keine",
+          "start": 11.46,
+          "end": 11.74
+        },
+        {
+          "index": 6,
+          "text": "Pizza",
+          "start": 11.74,
+          "end": 12.16
+        },
+        {
+          "index": 7,
+          "text": "gibt.",
+          "start": 12.16,
+          "end": 12.76
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Das ist ja kein italienisches Lokal.",
+      "start": 13.52,
+      "end": 16.26,
+      "words": [
+        {
+          "index": 8,
+          "text": "Das",
+          "start": 13.52,
+          "end": 13.86
+        },
+        {
+          "index": 9,
+          "text": "ist",
+          "start": 13.86,
+          "end": 14.1
+        },
+        {
+          "index": 10,
+          "text": "ja",
+          "start": 14.1,
+          "end": 14.3
+        },
+        {
+          "index": 11,
+          "text": "kein",
+          "start": 14.3,
+          "end": 14.64
+        },
+        {
+          "index": 12,
+          "text": "italienisches",
+          "start": 14.64,
+          "end": 15.56
+        },
+        {
+          "index": 13,
+          "text": "Lokal.",
+          "start": 15.56,
+          "end": 16.26
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Und Hamburger auch nicht.",
+      "start": 16.98,
+      "end": 18.66,
+      "words": [
+        {
+          "index": 14,
+          "text": "Und",
+          "start": 16.98,
+          "end": 17.2
+        },
+        {
+          "index": 15,
+          "text": "Hamburger",
+          "start": 17.2,
+          "end": 17.84
+        },
+        {
+          "index": 16,
+          "text": "auch",
+          "start": 17.84,
+          "end": 18.16
+        },
+        {
+          "index": 17,
+          "text": "nicht.",
+          "start": 18.16,
+          "end": 18.66
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Zum Glück.",
+      "start": 18.84,
+      "end": 19.6,
+      "words": [
+        {
+          "index": 18,
+          "text": "Zum",
+          "start": 18.84,
+          "end": 19.04
+        },
+        {
+          "index": 19,
+          "text": "Glück.",
+          "start": 19.04,
+          "end": 19.6
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Was nimmst du?",
+      "start": 20.42,
+      "end": 21.46,
+      "words": [
+        {
+          "index": 20,
+          "text": "Was",
+          "start": 20.42,
+          "end": 20.66
+        },
+        {
+          "index": 21,
+          "text": "nimmst",
+          "start": 20.66,
+          "end": 21.0
+        },
+        {
+          "index": 22,
+          "text": "du?",
+          "start": 21.0,
+          "end": 21.46
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Ich denke, dass ich den Fisch nehme.",
+      "start": 22.66,
+      "end": 24.74,
+      "words": [
+        {
+          "index": 23,
+          "text": "Ich",
+          "start": 22.66,
+          "end": 22.92
+        },
+        {
+          "index": 24,
+          "text": "denke,",
+          "start": 22.92,
+          "end": 23.36
+        },
+        {
+          "index": 25,
+          "text": "dass",
+          "start": 23.36,
+          "end": 23.5
+        },
+        {
+          "index": 26,
+          "text": "ich",
+          "start": 23.5,
+          "end": 23.64
+        },
+        {
+          "index": 27,
+          "text": "den",
+          "start": 23.64,
+          "end": 23.8
+        },
+        {
+          "index": 28,
+          "text": "Fisch",
+          "start": 23.8,
+          "end": 24.14
+        },
+        {
+          "index": 29,
+          "text": "nehme.",
+          "start": 24.14,
+          "end": 24.74
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ich hasse Fisch.",
+      "start": 25.34,
+      "end": 26.88,
+      "words": [
+        {
+          "index": 30,
+          "text": "Ich",
+          "start": 25.34,
+          "end": 25.66
+        },
+        {
+          "index": 31,
+          "text": "hasse",
+          "start": 25.66,
+          "end": 26.16
+        },
+        {
+          "index": 32,
+          "text": "Fisch.",
+          "start": 26.16,
+          "end": 26.88
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Ich hoffe, dass sie wenigstens Pommes haben.",
+      "start": 26.88,
+      "end": 29.7,
+      "words": [
+        {
+          "index": 33,
+          "text": "Ich",
+          "start": 26.88,
+          "end": 27.54
+        },
+        {
+          "index": 34,
+          "text": "hoffe,",
+          "start": 27.54,
+          "end": 27.9
+        },
+        {
+          "index": 35,
+          "text": "dass",
+          "start": 27.9,
+          "end": 28.02
+        },
+        {
+          "index": 36,
+          "text": "sie",
+          "start": 28.02,
+          "end": 28.16
+        },
+        {
+          "index": 37,
+          "text": "wenigstens",
+          "start": 28.16,
+          "end": 28.74
+        },
+        {
+          "index": 38,
+          "text": "Pommes",
+          "start": 28.74,
+          "end": 29.16
+        },
+        {
+          "index": 39,
+          "text": "haben.",
+          "start": 29.16,
+          "end": 29.7
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Was nimmst du?",
+      "start": 29.7,
+      "end": 29.82,
+      "words": [
+        {
+          "index": 40,
+          "text": "Was",
+          "start": 29.7,
+          "end": 29.74
+        },
+        {
+          "index": 41,
+          "text": "nimmst",
+          "start": 29.74,
+          "end": 29.78
+        },
+        {
+          "index": 42,
+          "text": "du?",
+          "start": 29.78,
+          "end": 29.82
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Ich denke, dass ich den Fisch nehme.",
+      "start": 29.82,
+      "end": 30.1,
+      "words": [
+        {
+          "index": 43,
+          "text": "Ich",
+          "start": 29.82,
+          "end": 29.86
+        },
+        {
+          "index": 44,
+          "text": "denke,",
+          "start": 29.86,
+          "end": 29.9
+        },
+        {
+          "index": 45,
+          "text": "dass",
+          "start": 29.9,
+          "end": 29.94
+        },
+        {
+          "index": 46,
+          "text": "ich",
+          "start": 29.94,
+          "end": 29.98
+        },
+        {
+          "index": 47,
+          "text": "den",
+          "start": 29.98,
+          "end": 30.02
+        },
+        {
+          "index": 48,
+          "text": "Fisch",
+          "start": 30.02,
+          "end": 30.06
+        },
+        {
+          "index": 49,
+          "text": "nehme.",
+          "start": 30.06,
+          "end": 30.1
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Ich hasse Fisch.",
+      "start": 30.1,
+      "end": 30.22,
+      "words": [
+        {
+          "index": 50,
+          "text": "Ich",
+          "start": 30.1,
+          "end": 30.14
+        },
+        {
+          "index": 51,
+          "text": "hasse",
+          "start": 30.14,
+          "end": 30.18
+        },
+        {
+          "index": 52,
+          "text": "Fisch.",
+          "start": 30.18,
+          "end": 30.22
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Ich hoffe, dass sie wenigstens Pommes haben.",
+      "start": 30.22,
+      "end": 30.5,
+      "words": [
+        {
+          "index": 53,
+          "text": "Ich",
+          "start": 30.22,
+          "end": 30.26
+        },
+        {
+          "index": 54,
+          "text": "hoffe,",
+          "start": 30.26,
+          "end": 30.3
+        },
+        {
+          "index": 55,
+          "text": "dass",
+          "start": 30.3,
+          "end": 30.34
+        },
+        {
+          "index": 56,
+          "text": "sie",
+          "start": 30.34,
+          "end": 30.38
+        },
+        {
+          "index": 57,
+          "text": "wenigstens",
+          "start": 30.38,
+          "end": 30.42
+        },
+        {
+          "index": 58,
+          "text": "Pommes",
+          "start": 30.42,
+          "end": 30.46
+        },
+        {
+          "index": 59,
+          "text": "haben.",
+          "start": 30.46,
+          "end": 30.5
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Entschuldigung!",
+      "start": 30.5,
+      "end": 31.36,
+      "words": [
+        {
+          "index": 60,
+          "text": "Entschuldigung!",
+          "start": 30.5,
+          "end": 31.36
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Gleich.",
+      "start": 32.0,
+      "end": 32.9,
+      "words": [
+        {
+          "index": 61,
+          "text": "Gleich.",
+          "start": 32.0,
+          "end": 32.9
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Gut, dass du reserviert hast.",
+      "start": 34.1,
+      "end": 35.72,
+      "words": [
+        {
+          "index": 62,
+          "text": "Gut,",
+          "start": 34.1,
+          "end": 34.42
+        },
+        {
+          "index": 63,
+          "text": "dass",
+          "start": 34.42,
+          "end": 34.54
+        },
+        {
+          "index": 64,
+          "text": "du",
+          "start": 34.54,
+          "end": 34.68
+        },
+        {
+          "index": 65,
+          "text": "reserviert",
+          "start": 34.68,
+          "end": 35.26
+        },
+        {
+          "index": 66,
+          "text": "hast.",
+          "start": 35.26,
+          "end": 35.72
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Es ist ziemlich voll hier.",
+      "start": 35.72,
+      "end": 37.84,
+      "words": [
+        {
+          "index": 67,
+          "text": "Es",
+          "start": 35.72,
+          "end": 36.4
+        },
+        {
+          "index": 68,
+          "text": "ist",
+          "start": 36.4,
+          "end": 36.6
+        },
+        {
+          "index": 69,
+          "text": "ziemlich",
+          "start": 36.6,
+          "end": 36.98
+        },
+        {
+          "index": 70,
+          "text": "voll",
+          "start": 36.98,
+          "end": 37.34
+        },
+        {
+          "index": 71,
+          "text": "hier.",
+          "start": 37.34,
+          "end": 37.84
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Hallo, wir würden gern bestellen.",
+      "start": 38.38,
+      "end": 41.4,
+      "words": [
+        {
+          "index": 72,
+          "text": "Hallo,",
+          "start": 38.38,
+          "end": 38.78
+        },
+        {
+          "index": 73,
+          "text": "wir",
+          "start": 38.78,
+          "end": 39.66
+        },
+        {
+          "index": 74,
+          "text": "würden",
+          "start": 39.66,
+          "end": 40.02
+        },
+        {
+          "index": 75,
+          "text": "gern",
+          "start": 40.02,
+          "end": 40.3
+        },
+        {
+          "index": 76,
+          "text": "bestellen.",
+          "start": 40.3,
+          "end": 41.4
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Kann es sein, dass er uns nicht sehen will?",
+      "start": 41.4,
+      "end": 44.88,
+      "words": [
+        {
+          "index": 77,
+          "text": "Kann",
+          "start": 41.4,
+          "end": 42.58
+        },
+        {
+          "index": 78,
+          "text": "es",
+          "start": 42.58,
+          "end": 42.84
+        },
+        {
+          "index": 79,
+          "text": "sein,",
+          "start": 42.84,
+          "end": 43.14
+        },
+        {
+          "index": 80,
+          "text": "dass",
+          "start": 43.14,
+          "end": 43.28
+        },
+        {
+          "index": 81,
+          "text": "er",
+          "start": 43.28,
+          "end": 43.38
+        },
+        {
+          "index": 82,
+          "text": "uns",
+          "start": 43.38,
+          "end": 43.58
+        },
+        {
+          "index": 83,
+          "text": "nicht",
+          "start": 43.58,
+          "end": 43.84
+        },
+        {
+          "index": 84,
+          "text": "sehen",
+          "start": 43.84,
+          "end": 44.26
+        },
+        {
+          "index": 85,
+          "text": "will?",
+          "start": 44.26,
+          "end": 44.88
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Ja.",
+      "start": 45.46,
+      "end": 46.16,
+      "words": [
+        {
+          "index": 86,
+          "text": "Ja.",
+          "start": 45.46,
+          "end": 46.16
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "43 Lektion 23, 6a",
+  "audio_file": "43 Lektion 23, 6a.mp3",
+  "text_file": "43 Lektion 23, 6a.txt",
+  "duration": 55.3,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740582.3031597,
+  "raw_text": "Zwei. Untertitelung des ZDF für funk, 2017 Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Zwei.",
+      "start": 0.0,
+      "end": 0.8,
+      "words": [
+        {
+          "index": 0,
+          "text": "Zwei.",
+          "start": 0.0,
+          "end": 0.8
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Untertitelung des ZDF für funk, 2017 Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+      "start": 20.0,
+      "end": 55.3,
+      "words": [
+        {
+          "index": 1,
+          "text": "Untertitelung",
+          "start": 20.0,
+          "end": 21.8
+        },
+        {
+          "index": 2,
+          "text": "des",
+          "start": 33.36,
+          "end": 33.4
+        },
+        {
+          "index": 3,
+          "text": "ZDF",
+          "start": 33.4,
+          "end": 33.44
+        },
+        {
+          "index": 4,
+          "text": "für",
+          "start": 33.44,
+          "end": 35.4
+        },
+        {
+          "index": 5,
+          "text": "funk,",
+          "start": 35.4,
+          "end": 36.58
+        },
+        {
+          "index": 6,
+          "text": "2017",
+          "start": 36.58,
+          "end": 36.62
+        },
+        {
+          "index": 7,
+          "text": "Vertraue",
+          "start": 40.0,
+          "end": 41.12
+        },
+        {
+          "index": 8,
+          "text": "und",
+          "start": 51.48,
+          "end": 51.52
+        },
+        {
+          "index": 9,
+          "text": "glaube,",
+          "start": 51.52,
+          "end": 51.56
+        },
+        {
+          "index": 10,
+          "text": "es",
+          "start": 51.56,
+          "end": 51.6
+        },
+        {
+          "index": 11,
+          "text": "hilft,",
+          "start": 51.6,
+          "end": 52.16
+        },
+        {
+          "index": 12,
+          "text": "es",
+          "start": 52.16,
+          "end": 52.2
+        },
+        {
+          "index": 13,
+          "text": "heilt",
+          "start": 52.2,
+          "end": 52.52
+        },
+        {
+          "index": 14,
+          "text": "die",
+          "start": 52.52,
+          "end": 55.16
+        },
+        {
+          "index": 15,
+          "text": "göttliche",
+          "start": 55.16,
+          "end": 55.28
+        },
+        {
+          "index": 16,
+          "text": "Kraft!",
+          "start": 55.26,
+          "end": 55.3
+        }
+      ]
+    }
+  ]
+}

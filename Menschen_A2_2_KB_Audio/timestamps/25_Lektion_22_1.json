@@ -1,0 +1,731 @@
+{
+  "id": "25_Lektion_22_1",
+  "audio_file": "25_Lektion_22_1.mp3",
+  "text_file": "25_Lektion_22_1.txt",
+  "duration": 90.44,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796742355.413371,
+  "raw_text": "Lektion zweiundzwanzig. Seit ich meinen Wagen verkauft habe, Aufgabe eins. Hallo Frau Fischer, hier ist Dana Raditsch. Na, wie geht's? Schönden wir jetzt bitte umgehen. Schön, auch gut, danke. Also, ich bin gerade am Hauptbahnhof angekommen und komme jetzt gleich ins Büro. Ich habe eine Bitte, Frau Fischer, könnten Sie die Unterlagen für mich bitte zweimal kopieren? Na, Sie haben ja noch Zeit, bis ich da bin. Eine halbe Stunde oder so, denke ich. Ja, das ist prima, Frau Fischer. Vielen Dank. Also, bis gleich! Ah, ja, ich hab' you. Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Lektion zweiundzwanzig.",
+      "start": 0.0,
+      "end": 2.94,
+      "words": [
+        {
+          "index": 0,
+          "text": "Lektion",
+          "start": 0.0,
+          "end": 1.34
+        },
+        {
+          "index": 1,
+          "text": "zweiundzwanzig.",
+          "start": 1.34,
+          "end": 2.94
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Seit ich meinen Wagen verkauft habe, Aufgabe eins.",
+      "start": 2.94,
+      "end": 9.94,
+      "words": [
+        {
+          "index": 2,
+          "text": "Seit",
+          "start": 2.94,
+          "end": 4.54
+        },
+        {
+          "index": 3,
+          "text": "ich",
+          "start": 4.54,
+          "end": 4.94
+        },
+        {
+          "index": 4,
+          "text": "meinen",
+          "start": 4.94,
+          "end": 5.32
+        },
+        {
+          "index": 5,
+          "text": "Wagen",
+          "start": 5.32,
+          "end": 5.82
+        },
+        {
+          "index": 6,
+          "text": "verkauft",
+          "start": 5.82,
+          "end": 6.46
+        },
+        {
+          "index": 7,
+          "text": "habe,",
+          "start": 6.46,
+          "end": 7.14
+        },
+        {
+          "index": 8,
+          "text": "Aufgabe",
+          "start": 7.14,
+          "end": 8.84
+        },
+        {
+          "index": 9,
+          "text": "eins.",
+          "start": 8.84,
+          "end": 9.94
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Hallo Frau Fischer, hier ist Dana Raditsch.",
+      "start": 17.56,
+      "end": 21.2,
+      "words": [
+        {
+          "index": 10,
+          "text": "Hallo",
+          "start": 17.56,
+          "end": 17.9
+        },
+        {
+          "index": 11,
+          "text": "Frau",
+          "start": 17.9,
+          "end": 18.12
+        },
+        {
+          "index": 12,
+          "text": "Fischer,",
+          "start": 18.12,
+          "end": 19.06
+        },
+        {
+          "index": 13,
+          "text": "hier",
+          "start": 19.06,
+          "end": 19.82
+        },
+        {
+          "index": 14,
+          "text": "ist",
+          "start": 19.82,
+          "end": 19.96
+        },
+        {
+          "index": 15,
+          "text": "Dana",
+          "start": 19.96,
+          "end": 20.22
+        },
+        {
+          "index": 16,
+          "text": "Raditsch.",
+          "start": 20.22,
+          "end": 21.2
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Na, wie geht's?",
+      "start": 21.2,
+      "end": 22.7,
+      "words": [
+        {
+          "index": 17,
+          "text": "Na,",
+          "start": 21.2,
+          "end": 21.92
+        },
+        {
+          "index": 18,
+          "text": "wie",
+          "start": 21.92,
+          "end": 22.02
+        },
+        {
+          "index": 19,
+          "text": "geht's?",
+          "start": 22.02,
+          "end": 22.7
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Schönden wir jetzt bitte umgehen.",
+      "start": 22.7,
+      "end": 24.3,
+      "words": [
+        {
+          "index": 20,
+          "text": "Schönden",
+          "start": 22.7,
+          "end": 23.28
+        },
+        {
+          "index": 21,
+          "text": "wir",
+          "start": 23.28,
+          "end": 23.42
+        },
+        {
+          "index": 22,
+          "text": "jetzt",
+          "start": 23.42,
+          "end": 23.6
+        },
+        {
+          "index": 23,
+          "text": "bitte",
+          "start": 23.6,
+          "end": 23.76
+        },
+        {
+          "index": 24,
+          "text": "umgehen.",
+          "start": 23.76,
+          "end": 24.3
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Schön, auch gut, danke.",
+      "start": 24.7,
+      "end": 27.28,
+      "words": [
+        {
+          "index": 25,
+          "text": "Schön,",
+          "start": 24.7,
+          "end": 25.72
+        },
+        {
+          "index": 26,
+          "text": "auch",
+          "start": 25.72,
+          "end": 26.34
+        },
+        {
+          "index": 27,
+          "text": "gut,",
+          "start": 26.34,
+          "end": 26.72
+        },
+        {
+          "index": 28,
+          "text": "danke.",
+          "start": 26.72,
+          "end": 27.28
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Also, ich bin gerade am Hauptbahnhof angekommen und komme jetzt gleich ins Büro.",
+      "start": 28.62,
+      "end": 34.06,
+      "words": [
+        {
+          "index": 29,
+          "text": "Also,",
+          "start": 28.62,
+          "end": 29.14
+        },
+        {
+          "index": 30,
+          "text": "ich",
+          "start": 29.14,
+          "end": 29.74
+        },
+        {
+          "index": 31,
+          "text": "bin",
+          "start": 29.74,
+          "end": 29.92
+        },
+        {
+          "index": 32,
+          "text": "gerade",
+          "start": 29.92,
+          "end": 30.26
+        },
+        {
+          "index": 33,
+          "text": "am",
+          "start": 30.26,
+          "end": 30.52
+        },
+        {
+          "index": 34,
+          "text": "Hauptbahnhof",
+          "start": 30.52,
+          "end": 31.28
+        },
+        {
+          "index": 35,
+          "text": "angekommen",
+          "start": 31.28,
+          "end": 31.96
+        },
+        {
+          "index": 36,
+          "text": "und",
+          "start": 31.96,
+          "end": 32.54
+        },
+        {
+          "index": 37,
+          "text": "komme",
+          "start": 32.54,
+          "end": 32.78
+        },
+        {
+          "index": 38,
+          "text": "jetzt",
+          "start": 32.78,
+          "end": 33.0
+        },
+        {
+          "index": 39,
+          "text": "gleich",
+          "start": 33.0,
+          "end": 33.24
+        },
+        {
+          "index": 40,
+          "text": "ins",
+          "start": 33.24,
+          "end": 33.48
+        },
+        {
+          "index": 41,
+          "text": "Büro.",
+          "start": 33.48,
+          "end": 34.06
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Ich habe eine Bitte, Frau Fischer, könnten Sie die Unterlagen für mich bitte zweimal kopieren?",
+      "start": 36.7,
+      "end": 43.08,
+      "words": [
+        {
+          "index": 42,
+          "text": "Ich",
+          "start": 36.7,
+          "end": 36.94
+        },
+        {
+          "index": 43,
+          "text": "habe",
+          "start": 36.94,
+          "end": 37.18
+        },
+        {
+          "index": 44,
+          "text": "eine",
+          "start": 37.18,
+          "end": 37.38
+        },
+        {
+          "index": 45,
+          "text": "Bitte,",
+          "start": 37.38,
+          "end": 37.82
+        },
+        {
+          "index": 46,
+          "text": "Frau",
+          "start": 37.82,
+          "end": 37.94
+        },
+        {
+          "index": 47,
+          "text": "Fischer,",
+          "start": 37.94,
+          "end": 38.84
+        },
+        {
+          "index": 48,
+          "text": "könnten",
+          "start": 38.84,
+          "end": 39.48
+        },
+        {
+          "index": 49,
+          "text": "Sie",
+          "start": 39.48,
+          "end": 39.78
+        },
+        {
+          "index": 50,
+          "text": "die",
+          "start": 39.78,
+          "end": 40.04
+        },
+        {
+          "index": 51,
+          "text": "Unterlagen",
+          "start": 40.04,
+          "end": 40.64
+        },
+        {
+          "index": 52,
+          "text": "für",
+          "start": 40.64,
+          "end": 40.84
+        },
+        {
+          "index": 53,
+          "text": "mich",
+          "start": 40.84,
+          "end": 41.02
+        },
+        {
+          "index": 54,
+          "text": "bitte",
+          "start": 41.02,
+          "end": 41.3
+        },
+        {
+          "index": 55,
+          "text": "zweimal",
+          "start": 41.3,
+          "end": 42.08
+        },
+        {
+          "index": 56,
+          "text": "kopieren?",
+          "start": 42.08,
+          "end": 43.08
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Na, Sie haben ja noch Zeit, bis ich da bin.",
+      "start": 45.12,
+      "end": 48.84,
+      "words": [
+        {
+          "index": 57,
+          "text": "Na,",
+          "start": 45.12,
+          "end": 46.86
+        },
+        {
+          "index": 58,
+          "text": "Sie",
+          "start": 46.86,
+          "end": 47.08
+        },
+        {
+          "index": 59,
+          "text": "haben",
+          "start": 47.08,
+          "end": 47.34
+        },
+        {
+          "index": 60,
+          "text": "ja",
+          "start": 47.34,
+          "end": 47.48
+        },
+        {
+          "index": 61,
+          "text": "noch",
+          "start": 47.48,
+          "end": 47.64
+        },
+        {
+          "index": 62,
+          "text": "Zeit,",
+          "start": 47.64,
+          "end": 48.02
+        },
+        {
+          "index": 63,
+          "text": "bis",
+          "start": 48.02,
+          "end": 48.12
+        },
+        {
+          "index": 64,
+          "text": "ich",
+          "start": 48.12,
+          "end": 48.24
+        },
+        {
+          "index": 65,
+          "text": "da",
+          "start": 48.24,
+          "end": 48.44
+        },
+        {
+          "index": 66,
+          "text": "bin.",
+          "start": 48.44,
+          "end": 48.84
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Eine halbe Stunde oder so, denke ich.",
+      "start": 51.62,
+      "end": 54.08,
+      "words": [
+        {
+          "index": 67,
+          "text": "Eine",
+          "start": 51.62,
+          "end": 51.86
+        },
+        {
+          "index": 68,
+          "text": "halbe",
+          "start": 51.86,
+          "end": 52.3
+        },
+        {
+          "index": 69,
+          "text": "Stunde",
+          "start": 52.3,
+          "end": 52.64
+        },
+        {
+          "index": 70,
+          "text": "oder",
+          "start": 52.64,
+          "end": 52.94
+        },
+        {
+          "index": 71,
+          "text": "so,",
+          "start": 52.94,
+          "end": 53.3
+        },
+        {
+          "index": 72,
+          "text": "denke",
+          "start": 53.3,
+          "end": 53.54
+        },
+        {
+          "index": 73,
+          "text": "ich.",
+          "start": 53.54,
+          "end": 54.08
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Ja, das ist prima, Frau Fischer.",
+      "start": 54.08,
+      "end": 56.74,
+      "words": [
+        {
+          "index": 74,
+          "text": "Ja,",
+          "start": 54.08,
+          "end": 54.88
+        },
+        {
+          "index": 75,
+          "text": "das",
+          "start": 54.88,
+          "end": 55.36
+        },
+        {
+          "index": 76,
+          "text": "ist",
+          "start": 55.36,
+          "end": 55.5
+        },
+        {
+          "index": 77,
+          "text": "prima,",
+          "start": 55.5,
+          "end": 56.0
+        },
+        {
+          "index": 78,
+          "text": "Frau",
+          "start": 56.0,
+          "end": 56.1
+        },
+        {
+          "index": 79,
+          "text": "Fischer.",
+          "start": 56.1,
+          "end": 56.74
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Vielen Dank.",
+      "start": 56.74,
+      "end": 57.8,
+      "words": [
+        {
+          "index": 80,
+          "text": "Vielen",
+          "start": 56.74,
+          "end": 57.2
+        },
+        {
+          "index": 81,
+          "text": "Dank.",
+          "start": 57.2,
+          "end": 57.8
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Also, bis gleich!",
+      "start": 58.34,
+      "end": 60.02,
+      "words": [
+        {
+          "index": 82,
+          "text": "Also,",
+          "start": 58.34,
+          "end": 59.0
+        },
+        {
+          "index": 83,
+          "text": "bis",
+          "start": 59.0,
+          "end": 59.24
+        },
+        {
+          "index": 84,
+          "text": "gleich!",
+          "start": 59.24,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Ah, ja, ich hab' you.",
+      "start": 60.02,
+      "end": 61.12,
+      "words": [
+        {
+          "index": 85,
+          "text": "Ah,",
+          "start": 60.02,
+          "end": 60.38
+        },
+        {
+          "index": 86,
+          "text": "ja,",
+          "start": 60.38,
+          "end": 60.56
+        },
+        {
+          "index": 87,
+          "text": "ich",
+          "start": 60.56,
+          "end": 60.62
+        },
+        {
+          "index": 88,
+          "text": "hab'",
+          "start": 60.62,
+          "end": 60.82
+        },
+        {
+          "index": 89,
+          "text": "you.",
+          "start": 60.82,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+      "start": 80.0,
+      "end": 86.88,
+      "words": [
+        {
+          "index": 90,
+          "text": "Vertraue",
+          "start": 80.0,
+          "end": 81.12
+        },
+        {
+          "index": 91,
+          "text": "und",
+          "start": 85.22,
+          "end": 85.26
+        },
+        {
+          "index": 92,
+          "text": "glaube,",
+          "start": 85.26,
+          "end": 85.3
+        },
+        {
+          "index": 93,
+          "text": "es",
+          "start": 85.3,
+          "end": 85.34
+        },
+        {
+          "index": 94,
+          "text": "hilft,",
+          "start": 85.34,
+          "end": 85.38
+        },
+        {
+          "index": 95,
+          "text": "es",
+          "start": 85.38,
+          "end": 85.42
+        },
+        {
+          "index": 96,
+          "text": "heilt",
+          "start": 85.42,
+          "end": 85.46
+        },
+        {
+          "index": 97,
+          "text": "die",
+          "start": 85.46,
+          "end": 85.98
+        },
+        {
+          "index": 98,
+          "text": "göttliche",
+          "start": 85.98,
+          "end": 86.84
+        },
+        {
+          "index": 99,
+          "text": "Kraft!",
+          "start": 86.84,
+          "end": 86.88
+        }
+      ]
+    }
+  ]
+}

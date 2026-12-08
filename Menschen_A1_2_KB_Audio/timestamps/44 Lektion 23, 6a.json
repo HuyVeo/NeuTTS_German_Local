@@ -1,0 +1,85 @@
+{
+  "id": "44 Lektion 23, 6a",
+  "audio_file": "44 Lektion 23, 6a.mp3",
+  "text_file": "44 Lektion 23, 6a.txt",
+  "duration": 44.3,
+  "alignment_method": "whisper_word",
+  "source_mtime": 1796740586.696359,
+  "raw_text": "Drei Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Drei Vertraue und glaube, es hilft, es heilt die göttliche Kraft!",
+      "start": 0.0,
+      "end": 38.24,
+      "words": [
+        {
+          "index": 0,
+          "text": "Drei",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "index": 1,
+          "text": "Vertraue",
+          "start": 20.0,
+          "end": 21.12
+        },
+        {
+          "index": 2,
+          "text": "und",
+          "start": 33.94,
+          "end": 33.98
+        },
+        {
+          "index": 3,
+          "text": "glaube,",
+          "start": 33.98,
+          "end": 34.02
+        },
+        {
+          "index": 4,
+          "text": "es",
+          "start": 34.02,
+          "end": 34.06
+        },
+        {
+          "index": 5,
+          "text": "hilft,",
+          "start": 34.06,
+          "end": 34.1
+        },
+        {
+          "index": 6,
+          "text": "es",
+          "start": 34.1,
+          "end": 34.14
+        },
+        {
+          "index": 7,
+          "text": "heilt",
+          "start": 34.14,
+          "end": 34.42
+        },
+        {
+          "index": 8,
+          "text": "die",
+          "start": 34.42,
+          "end": 35.12
+        },
+        {
+          "index": 9,
+          "text": "göttliche",
+          "start": 38.0,
+          "end": 38.16
+        },
+        {
+          "index": 10,
+          "text": "Kraft!",
+          "start": 38.16,
+          "end": 38.24
+        }
+      ]
+    }
+  ]
+}
